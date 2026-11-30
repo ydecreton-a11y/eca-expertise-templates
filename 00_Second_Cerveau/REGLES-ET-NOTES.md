@@ -67,6 +67,34 @@
 - La trame N-1 n'est qu'une base : travail exhaustif sur les chiffres de l'exercice, revue de chaque rubrique du rapport de gestion (activité, événements avant et après clôture, risques et incertitudes), recherche des angles morts ; ne retenir que les points importants (09/11/2026).
 - Forme (16/11/2026) : « article 39,4 du CGI » (sans espace après la virgule) ; montants de l'affectation du résultat parfaitement alignés en colonne sur les tabulations ; déclaration de confidentialité avec la seule dénomination actuelle, sans « anciennement … » ; aucun montant isolé ou mal coupé en fin de ligne.
 
+  ### 5.3 Juridique annuel — règles décidées pour l'application de bureau (26 au 30/11/2026)
+
+> Règles de pratique du cabinet. Les références légales citées ici ont été lues à la source le 30/11/2026 (C. civ. 1422 le 26/11/2026), sauf mention contraire ; elles se relisent dans leur version applicable à la date de l'acte.
+
+**Documents à produire**
+- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D. 230-1), si elle relève des catégories exclues (L. 123-16-2), si son activité consiste à gérer des titres de participations ou des valeurs mobilières (holding : rapport obligatoire quelle que soit la taille), ou si les statuts l'imposent. Statuts introuvables : le rédiger et le signaler. Contenu : matrice des mentions obligatoires selon la forme, la taille, la présence d'un commissaire aux comptes, la qualité de holding ou de société de groupe ; mention du mécénat (L. 232-1, II, 5° bis) pour les rapports relevant de la version en vigueur au 01/01/2027.
+- Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une activité économique, qualification décidée par Yoann une fois par société (SCI de résidence principale ou de mise à disposition gratuite : non).
+- Sociétés en sommeil : exclues du juridique annuel (pratique du cabinet).
+- Assemblée réellement tenue : convocations des associés et du commissaire aux comptes, procuration (modèle de référence, texte non réécrit), feuille de présence, texte des projets de résolutions (identique mot pour mot aux résolutions du PV), rapport de gestion s'il est obligatoire. Rien de tout cela pour une décision d'associé unique, un acte unanime ou une consultation écrite.
+- Délai d'approbation dépassé : requête en prorogation si le délai court encore, PV de régularisation s'il est expiré, une décision par exercice en cas de retard multiple ; la sanction encourue figure dans la note interne, pas dans l'acte. Choix final : Yoann.
+- Capitaux propres inférieurs à la moitié du capital : décision dans le PV, lettre d'information et d'honoraires (honoraires fixes du modèle), rappel des formalités de publicité ; formulation plus ferme si aucune décision n'a été prise depuis plusieurs exercices.
+- Abandon de compte courant : convention non datée, date surlignée en jaune, jamais antidatée ; situation matrimoniale de l'associé demandée (C. civ. 1422) ; clause de retour à meilleure fortune validée par Yoann.
+- Dividendes : tableau par associé (identité, adresse, titres, brut, prélèvement de l'article 117 quater CGI avec ou sans dispense, prélèvements sociaux, net, part soumise à cotisations pour un dirigeant non salarié) ; taux en paramètres datés, jamais en dur.
+- Dispense du prélèvement de 12,8 % (dividendes : CGI 117 quater, I-1 ; intérêts : 125 A, non encore relu) : attestation sur l'honneur à remettre à la société au plus tard le 30 novembre de l'année précédant le paiement (CGI 242 quater) ; une attestation tardive ne vaut que pour l'année suivante ; la dispense ne couvre pas les prélèvements sociaux ; campagne de préparation chaque mois d'octobre.
+- Œuvres d'artistes vivants (CGI 238 bis AB) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture de l'exercice suivant ; en cas de perte, dotation par le débit du report à nouveau débiteur, toutes autres possibilités d'imputation épuisées (BOFiP, § 120) ; ventilation par exercice jointe à la liasse.
+- Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire. Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
+
+**Contrôles systématiques**
+- Commissaire aux comptes : seuils de la société seule (D. 221-5 : 5 M€ de bilan, 10 M€ de chiffre d'affaires, 50 salariés, deux critères sur trois à la clôture d'un exercice) ; seuils de groupe en cumul (L. 821-43, D. 821-171) et seuils des sociétés contrôlées (D. 821-172 : 2,5 M€, 5 M€, 25 salariés) ; sociétés détenues par une même personne physique : chiffres additionnés et cas signalé « à analyser » (question non tranchée par les textes).
+- Conventions entre sociétés liées : rapprochement des deux comptabilités (loyers, intérêts, soldes de comptes courants) et procédure dans chacune.
+- Associé ou dirigeant salarié, créances rattachées à des participations, abondements d'épargne salariale, compte courant débiteur, conventions réglementées, mandats arrivant à échéance, capital à jour, seuils de confidentialité recalculés chaque année.
+
+**Fonctionnement**
+- Relances : brouillons Outlook seulement ; mention « relancé le JJ/MM/AAAA » inscrite dans le tableau au clic « Relance envoyée ».
+- Rapprochement d'un client avec son dossier ou sa fiche Pennylane : confirmé la première fois, jamais silencieux (noms proches fréquents).
+- Ouverture d'une nouvelle année : toutes les sociétés reprises ; colonnes de suivi vidées ; observations d'exclusion conservées, sauf « 1ère clôture » de l'année nouvelle, effacée.
+- Auto-amélioration : chaque erreur de forme ou de fond relevée par Yoann devient, après sa validation, une règle anonymisée ajoutée ici et, si elle est mécanique, un contrôle automatique.
+
 ## 6. Mails
 
 - Jamais d'envoi sans accord explicite : brouillons uniquement. Exception : les tâches de veille programmées, qui n'écrivent qu'à Yoann.
@@ -79,7 +107,7 @@
 - Les documents ajoutés au dépôt au fil du temps sont une base secondaire de recherche pour toute demande, lus à 100 % du verbatim ; ils ne remplacent jamais Légifrance ou le BOFiP. Toute nouvelle source envoyée par Yoann : proposer son ajout au dépôt.
 - Mises à jour de skills : Claude fusionne lui-même les demandes de fusion qu'il crée, puis indique ce qui a été fusionné ; Yoann clique lui-même sur les cartes de mise à jour dans claude.ai.
 
-## 8. Notes et avis
+## 8. Notes et avis - 30/11/2026 : règles de l'application de bureau du juridique annuel consignées en 5.3.
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
