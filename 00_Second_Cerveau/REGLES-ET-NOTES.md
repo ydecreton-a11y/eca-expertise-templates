@@ -95,6 +95,21 @@
 - Ouverture d'une nouvelle année : toutes les sociétés reprises ; colonnes de suivi vidées ; observations d'exclusion conservées, sauf « 1ère clôture » de l'année nouvelle, effacée.
 - Auto-amélioration : chaque erreur de forme ou de fond relevée par Yoann devient, après sa validation, une règle anonymisée ajoutée ici et, si elle est mécanique, un contrôle automatique.
 
+  ### Juridique annuel – forme des PV et décisions (30/11/2026)
+- Aucun saut de page avant la première résolution ou décision, quelle que soit la forme (AG réellement tenue, décisions de l'associé unique, décisions unanimes) : elle suit directement le texte qui la précède (« … figurant à l'ordre du jour : »). Remplace la règle du 20/11/2026 (saut de page avant la première résolution).
+- Signatures, toujours sur la même page que la formule de clôture :
+  - un seul signataire : nom puis qualité, en gras, centrés, sans tableau ;
+  - plusieurs signataires : côte à côte, tableau sans bordure, deux par ligne, nom et qualité en gras centrés ; en nombre impair, le dernier centré seul en dessous.
+- SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature « Président de séance et gérant ».
+
+### Juridique annuel – points de fond relevés à la source (30/11/2026)
+
+- Article 243 bis du CGI : rappel des dividendes des trois exercices précédents dans toute résolution d'affectation d'une société à l'IS, même sans distribution (« aucun dividende… » à défaut), avec la ventilation éligible / non éligible à l'abattement de 40 %.
+- Courrier au greffe : le rapport de gestion n'est pas déposé (C. com. L. 232-22 pour les SARL ; L. 232-23 pour les sociétés par actions non cotées) ; il est seulement tenu à la disposition de toute personne qui le demande.
+- Capitaux propres inférieurs à la moitié du capital (C. com. L. 223-42 et L. 225-248, depuis la loi 2023-171) : à défaut de reconstitution à l'échéance, réduction obligatoire du capital lorsqu'il dépasse un seuil fixé par décret ; la dissolution judiciaire est encourue si les associés n'ont pas pu délibérer ou si cette réduction n'est pas faite. Le simple défaut de reconstitution n'est plus visé. Mettre à jour la lettre type d'information et d'honoraires.
+- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fiscal de référence : 50 000 € / 75 000 € pour les dividendes (CGI 117 quater), 25 000 € / 50 000 € pour les intérêts (CGI 125 A).
+- Convocation des associés de SARL : documents adressés quinze jours calendaires au moins avant l'assemblée (C. com. R. 223-18).
+
 ## 6. Mails
 
 - Jamais d'envoi sans accord explicite : brouillons uniquement. Exception : les tâches de veille programmées, qui n'écrivent qu'à Yoann.
