@@ -43,6 +43,7 @@
 - Évaluations de titres ou de fonds : livrable par défaut = tableau Excel seul (document de travail interne) ; pas de brouillon de mail automatique ; Word ou PowerPoint à en-tête ECA uniquement sur consigne expresse.
 - Présentations aux clients : type d'artefact Design de Claude par défaut.
 - Textes de diffusion (LinkedIn, PowerPoint de veille, mails, introductions et résumés de notes client) : pas de tics d'écriture IA (formules d'annonce, contrastes « ce n'est pas X, c'est Y », adverbes d'emphase, tirets cadratins) ; voix active ; phrases de longueur variée. Ne s'applique pas aux actes, contrats et consultations.
+- 01/12/2026 : aucune comparaison chiffrée, même théorique, sans les chiffres réels du dossier ; tout chiffrage remis à un client indique en tête qu'il repose sur des hypothèses à confirmer.
 
 ## 5. Actes
 
