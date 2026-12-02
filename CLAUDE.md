@@ -131,6 +131,7 @@ Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la p
 | Références citées dans les skills (« vérifié JJ/MM/AAAA »), pièges datés, échéances annoncées | `skills-user/maintenance/references-index.json` (vue lisible : `references-index.md`), tenu par `maintenance-skills` |
 | Rapports de maintenance des skills | `skills-user/maintenance/rapports/` |
 | Codes de prompt | `skills-user/prompt-codes-eca.md` |
+| Lecture de tout fichier reçu (PDF, scans, Word, .doc, PowerPoint, Excel, images, HEIC, mails .msg/.eml) | Sous OpenBot : `C:\Users\ydecreton\OpenBot\Shared\outils\lecteur-docs\venv\Scripts\python.exe -I C:\Users\ydecreton\OpenBot\Shared\outils\lecteur-docs\lire.py FICHIER` (OCR Windows français pour les scans et images ; `--ocr` pour forcer, `--max N` pour un aperçu) |
 | Contrôleur de livrable (script, configuration, banc d'essai) | Dossier `outils` de `socle-eca` — retrouvé par le nom du script (`socle-eca` § 9) |
 
 ---
