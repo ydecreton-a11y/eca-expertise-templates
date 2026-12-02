@@ -1,0 +1,122 @@
+# Index des modèles et précédents
+
+> Créé le 02/12/2026. Sert à choisir le bon point de départ ; il ne dispense pas de relire le modèle retenu **en entier** (second cerveau § 5).
+> Statuts : **Référence** = désigné par Yoann (second cerveau ou `socle-eca`) ; **Proposé** = version la plus aboutie du dossier, en attente de validation par Yoann ; **Précédent** = acte client, à utiliser comme source de clauses, jamais pour ses données (`CLAUDE.md` § 4).
+> Les skills retrouvent les fichiers par leur nom : déplacer un fichier entre dossiers est possible, le renommer est interdit. Ne pas renommer les dossiers numérotés.
+
+## Gabarits transverses
+
+| Usage | Fichier | Statut |
+|---|---|---|
+| Courriers, consultations, notes (charte ECA) | `courrier ECA.docx` (racine) | Référence (`socle-eca` § 8) |
+| Statuts de SAS : défauts connus des modèles | `01_Statuts/DEFAUTS_CONNUS_MODELES_SAS.md` | Référence, à appliquer à tout statut de SAS |
+
+## Actes de la vie sociale (pas de standard M&A)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| PV d'AGE de SARL | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` | Référence (`socle-eca` § 6, précédent « Glanworth ») |
+| Procuration / pouvoir guichet unique | `05_PV_Decisions/CELEFI_Pouvoir_guichet_unique_INPI.docx` | Référence (`socle-eca` § 6, précédent « CELEFI ») ; sert aussi au banc d'essai du contrôleur |
+| PV d'AGE de modifications statutaires (SAS) | `05_PV_Decisions/CELEFI_PV_AGE_modifications_statutaires.docx` | Proposé |
+| Réduction de capital (SARL) | `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` | Précédent |
+| Transformation de SARL | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` | Précédent |
+| Décision d'associé unique : dissolution / liquidation | `05_PV_Decisions/Ambassade_-_DU_DISSO_02-2026.docx`, `Ambassade_-_DU_liquid_XX_03_26.docx` | Proposé |
+| Décision de distribution de dividendes | `05_PV_Decisions/DA_17_03_2026_-_distrib_15_Ke.docx` | Proposé |
+| PV unique : cessions et refonte des statuts (dossier complet) | `05_PV_Decisions/EVOA IDF - PV unique 12-10-2026 (cessions et refonte des statuts).docx`, avec statuts mis à jour, ordres de mouvement, 2759 et courrier SDE | Précédent |
+| AGM d'intégration d'un associé (SEL) | `05_PV_Decisions/SEL J. LECAT - PV_AGM_Intégration Dr BONIFACE.pdf` | Précédent |
+| Agrément de cession par décisions unanimes | `07_Sortie_Associe_Liquidation/ODONTOPOLE - PV décisions unanimes agrément sortie BALLIEU HUON.docx`, `ODP FORMATIONS - PV décisions unanimes agrément cession BALLIEU HUON.docx` | Précédent |
+
+## Statuts (`01_Statuts`)
+
+| Forme | Fichier | Statut |
+|---|---|---|
+| SAS | `Méhuna_-_Statuts_SAS.docx`, `Decostone_-_Statuts_SAS.docx`, `EVOA IDF - Statuts SAS.docx` | Proposé (à croiser avec `DEFAUTS_CONNUS_MODELES_SAS.md`) |
+| SAS avec clauses du pacte intégrées | `EVOA IDF - Statuts_maj_clauses_pactes.docx` | Précédent |
+| SAS (projets) | `Chante_brise_-_Projet_Statuts.docx`, `EvoaNord_-_Projet_Statuts.docx`, `Lyre - Projet Statuts.docx`, `MNB_-_Projet_Statuts.docx`, `Perle_-_Statuts_V1 DEF.docx` | Précédent |
+| SELARL | `Selarl_-_statuts_CONSTIT.docx` | Proposé |
+| SPFPL (SAS) | `Statuts_SPPFL_-_SAS_constit.docx` | Proposé |
+| Autres (format .doc) | `ERDL PORT SOLEIL - Statuts.doc`, `MT_GERMAIN_-_Statuts.doc` | Précédent |
+
+## Cessions de titres (`02_Cessions_Titres`)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| Lettre d'intention d'achat de parts | `Coussemacq - L.O.I V6.docx` (V6, à préférer) ; `Coussemacq - L.O.1 V1 Matton.docx` (V1) | Proposé (V6) |
+| Acte de cession d'actions | `NCB_-_Acte_cession_actions__03-2026.docx`, `Ecotek_-_Acte_cession_actions__02-2026.docx` | Proposé (le plus récent : NCB) |
+| Acte de cession de parts sociales | `Vapote_-_Acte_cess_parts_02-26.docx`, `Sokalski_-_Cession_02-2026.docx`, `Roclincourt_-_Acte_cess_parts_12-24.docx`, `Initial_-_Cession_parts_V1.docx`, `Cohetif_-_Proj_cess_parts_GLUCHOWSKI.docx` | Proposé (le plus récent : Vapote) |
+| Cession d'une action de SELAS | `SELAS_ODONTOPOLE_cession_1_action_dr_nafash.docx` | Précédent |
+| AGE d'agrément et mise à jour des statuts liée à une cession | `Cohetifs_-_AGE_cession_parts___MAJ_statuts.docx` | Précédent |
+| Clause de promesse unilatérale de vente de parts (à insérer dans un pacte ou des statuts) | `promesse_vente_parts_securisee.docx` | Proposé |
+
+## Fonds de commerce et clientèle (`03_Fonds_Commerce`)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| Lettre d'intention | `LOI_Gressier_fonds_de_commerce_V1.docx`, `LOI_SAS_2AS_03-2025.docx` | Proposé (Gressier, même dossier que le compromis et l'acte) |
+| Compromis | `Gressier_-_Compromis_cession_V2.docx`, `Caradeuc_-_Compromis_cession_V1.docx` | Proposé (Gressier V2) |
+| Acte définitif | `Gressier_-_Acte_cession_DEF.docx`, `delcourt_-_acte_cession_fonds.docx` | Proposé (Gressier DEF) |
+| Cession de patientèle | `Les_cohetifs_-_cession_patientèle.docx` | Précédent |
+
+## M&A à standard international (`04_MA_*`)
+
+| Étape | Exotel | Garages Lucas / DLS | ADEQUA |
+|---|---|---|---|
+| LOI | `Exotel_-_LOI_acquisition_V1.docx` | `DPL_-_LOI_acquisition_V1.docx` | — |
+| Protocole / promesse | `Exotel_-_Protocole_cession_V1.docx` | `DPL_-_Protocole_cession_V1_GGe_Lucas___Gge_DLS.docx` ; avenant `DPL_-_Avenant_promesse_cession_30-06-2025.docx` | `Adequa_-_Protocole_cession_parts_V1_CARON-DELETOILLE.docx` |
+| Acte définitif | `Exotel_-_Projet_acte_def_V1.docx` | `DPL_-_Acte_Def_V1.docx` | `Adequa_-_Acte_Def_V1.docx` |
+| GAP | `Exotel_-_Projet_GAP_V1.doc` | `DLS-Lucas_gge_-_GAP_DEF.doc` (DEF, à préférer) ; `DPL_-_Gap_Gge_Lucas___Gge_DLS_v2.doc` | — |
+| Quittancement du prix | — | `DLS-Lucas_gge_-_Quittancement_prix_DEF.docx` | `Adequa_-_Quittancement_prix_DEF_02-01-26.docx` |
+| Divers | Cession de marque et de nom de domaine : `Exotel_-_Projet_cession_Marque___NDM_V1.docx` | — | AGM `Adequa_-_AGM_11_09_2025.doc` ; certificat de renonciation à recours en nullité (L. 223-14, R. 223-11) `certificat_renonciation_à_recours.docx` |
+
+Statut : séquences proposées comme référence de structure (Garages Lucas / DLS : la seule avec GAP et quittancement en version DEF) ; données toujours propres au dossier.
+
+## Apport et holding (`06_Apport_Holding`)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| Contrat / traité d'apport de titres | `MNB_-_Contrat_apport.docx` ; `PROJET - Traité d'apport de titres - MASOVALAN-JIC vers MASJIC.docx` | Proposé (MNB) |
+| Nomination du commissaire aux apports | `MNB_-_Acte_nomination_CAC.docx` | Proposé |
+| Attestation 150-0 B ter | `MNB_-_Attestation_150-0b_ter.docx` | Proposé |
+| Attestation de dépôt de parts | `attestation_dépôt_parts.docx` | Précédent |
+
+## Sortie d'associé, crédit-vendeur, liquidation (`07_Sortie_Associe_Liquidation`)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| Sortie d'associés, dossier complet (deux sociétés liées) | `ODONTOPOLE - …` et `ODP FORMATIONS - …` : agréments, actes de cession, ordres de mouvement, avenants au pacte, convention de résiliation, courrier d'enregistrement | Précédent (séquence de référence pour une sortie) |
+| Convention de crédit-vendeur | `ATC_Convention_credit-vendeur_ECA_pro-preteur_v2.docx` (version pro-prêteur) ; `Glanworth_-_Convention_crédit_vendeur.docx` | Proposé (ATC v2, version de travail ECA) |
+| Abandon de compte courant | `Glanworth_-_Convention_abandon_CC.doc` | Proposé |
+
+## Pacte d'associés (`08_Pacte_Associes`)
+
+`Modèle_de_pacte.docx`, `Clauses_sanctions_du_pacte.docx`, `guide-de-redaction-de-pacte-d-associés.pdf` : **Référence** (les trois documents de référence, repris mot pour mot ; second cerveau § 5). Ne rien ajouter à ce dossier.
+
+## Conventions (`09_Conventions`)
+
+| Acte | Fichier | Statut |
+|---|---|---|
+| Convention de commissionnement internationale (commettant belge) | `SERET_-_Contrat_2026.docx` | Précédent |
+| Convention d'exercice libéral en SEL | `SEL J. LECAT - Convent°_exercice libéral_ Dr Boniface.pdf` | Précédent |
+| Prêt de consommation d'une part | `SEL J. LECAT - Prêt_Consommation_1 part.pdf` | Précédent |
+
+## Opérationnel (`10_Operationnel_Immatriculation`)
+
+| Usage | Fichier | Statut |
+|---|---|---|
+| Devis de constitution (charte ECA) | `Devis_ECA_Constitution_SAS.docx` | Référence de forme |
+| Pouvoir, attestation de domiciliation, de non-condamnation | `Pouvoir___attestation_domiciliation___attestation_non_condamnation.docx` | Proposé |
+| Courrier au greffe : paraphe du registre des mouvements de titres | `co greffe RMT.docx` | Proposé |
+| Guide création d'entreprise et chômage | `Guide_Creation_entreprise_chomage.md` | Documentation |
+
+## Consultations (`11_Consultations`)
+
+Précédents de forme et de méthode (gabarit : `courrier ECA.docx`). Thèmes : transmission familiale (PIGACHE, DENOYELLE), patrimoine (CAVILLON), holding et AGA (CROMI), international (France-Québec, Maroc), LMNP et SCI, régime mère-fille en SEL, cumul de missions de CAC et transformation, notes de préparation et de synthèse de rendez-vous.
+
+## Évaluation (`12_évaluation_entreprise`)
+
+Voir le `README.md` du dossier.
+
+## Doublons supprimés le 02/12/2026 (contenu identique octet par octet, récupérables dans l'historique Git)
+
+- `01_Statuts/ERDL_PORT_SOLEIL_-_Statuts.doc` (identique à `ERDL PORT SOLEIL - Statuts.doc`).
+- Second exemplaire du traité d'apport MASOVALAN-JIC (était en `05_` et `09_`), conservé en `06_Apport_Holding`.

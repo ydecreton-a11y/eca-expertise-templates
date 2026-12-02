@@ -122,7 +122,7 @@ Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la p
 | Standard de rédaction M&A | `socle-eca` § 6 |
 | Charte et méthode Word | `socle-eca` § 8 |
 | Corpus documentaire (Dutreil 2026, Royal Formation, démembrement de l'immobilier d'entreprise, Revue Fiduciaire, AUREP) | Ce dépôt — repéré par titre, voir `socle-eca` § 4 bis |
-| Modèles et précédents d'actes | Ce dépôt (dossiers `01_` à `12_`) — trouvés par recherche, pas par chemin |
+| Modèles et précédents d'actes | Ce dépôt (dossiers `01_` à `12_`) — trouvés par recherche sur le nom de fichier ; modèle de référence par type d'acte : `INDEX-MODELES.md`. Ne renommer ni dossier numéroté ni fichier (les skills les citent) |
 | Données juridiques des sociétés du cabinet (capital, associés, dirigeants, siège) | Juriacte, recoupé avec Radar (`socle-eca` § 2) |
 | Positions ECA | Notion, collection `6dc1e530-7996-4a62-b5b6-b378b4c8f204` |
 | Veille | Notion, `f201a44e-556f-4420-8f61-eec1f8cb2d5a` (ne pas confondre avec la base Positions) |
