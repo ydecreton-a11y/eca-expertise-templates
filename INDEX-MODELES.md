@@ -1,6 +1,6 @@
 # Index des modèles et précédents
 
-> Créé le 02/12/2026. Sert à choisir le bon point de départ ; il ne dispense pas de relire le modèle retenu **en entier** (second cerveau § 5).
+> Créé le 02/12/2026. Sert à choisir le bon point de départ ; il ne dispense pas de relire le modèle retenu **en entier** (second cerveau § 5). Hors pacte d'associés, le modèle est une base de travail que l'on améliore librement (liberté de rédaction, second cerveau § 5) ; « Référence » désigne le meilleur point de départ, pas un texte à recopier.
 > Statuts : **Référence** = désigné par Yoann (second cerveau ou `socle-eca`) ; **Proposé** = version la plus aboutie du dossier, en attente de validation par Yoann ; **Précédent** = acte client, à utiliser comme source de clauses, jamais pour ses données (`CLAUDE.md` § 4).
 > Les skills retrouvent les fichiers par leur nom : déplacer un fichier entre dossiers est possible, le renommer est interdit. Ne pas renommer les dossiers numérotés.
 
