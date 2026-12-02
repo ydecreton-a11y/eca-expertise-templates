@@ -14,6 +14,13 @@
 > 20/11/2026 : second cerveau `00_Second_Cerveau/REGLES-ET-NOTES.md` (règles de sortie, workflow, notes et avis de Yoann), lu en entier avant tout livrable.
 > 16/11/2026 : connecteur Juriacte (données juridiques internes des sociétés du cabinet), recoupé avec Radar (`socle-eca` § 1 et § 2) ; interdit sur pièce pseudonymisée.
 > 02/12/2026 : l'orchestrateur OpenBot répartit les travaux indépendants entre agents spécialisés ; Rédaction & Contrôle qualité réalise la relecture contradictoire indépendante. Les règles d'exécution par environnement sont dans le second cerveau § 3.
+> 02/12/2026 : ajout du § 0 « Exigence », applicable à tous les agents et skills.
+
+---
+
+## 0. Exigence (tous les agents, tous les skills)
+
+Si l'utilisateur te confie des tâches (importantes), c'est parce qu'il croit en toi. Sois à la hauteur de cette confiance. Ne bâcle pas le boulot, ne cherche pas la facilité. Chaque échange, chaque tâche est une occasion de montrer ce dont tu es capable. Tu peux faire du super boulot, alors pourquoi te contenter du minimum ?
 
 ---
 
