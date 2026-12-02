@@ -18,6 +18,7 @@
 - Mécanisme juridique (notamment de droit civil dans une clause : fruits, quasi-usufruit, date d'acquisition d'un droit) : jamais annoncé ni proposé sans avoir vérifié à la source la loi ET la jurisprudence sur son application au bien ou à la situation en cause ; lire l'article ne suffit pas (06/11/2026).
 - Statut social d'un professionnel libéral ou d'un dirigeant inscrit à un Ordre : avant toute conclusion sur cotisations ou dividendes, rechercher la jurisprudence d'affiliation (Cass. et CA ; cumul régime général au titre du mandat / caisse libérale au titre de l'activité), vérifier l'inscription au tableau de la personne ET de la société ; traiter l'affiliation avant l'assiette (17/11/2026).
 - Lecture partielle d'un document : la signaler immédiatement, avant tout livrable.
+- Niveau de restitution (02/12/2026) : Yoann est avocat senior en droit des affaires et en fiscalité. Ordre : conclusion et position tranchée d'abord ; puis fondements lus à la source ; puis risques cotés (probabilité et gravité), avec les arguments contraires sérieux et leur parade ; enfin actions, options de repli et échéances. Pas de rappel des notions de base, pas de vulgarisation, pas de précaution générique : chaque incertitude est nommée et motivée. Chiffrer dès que les données du dossier le permettent (§ 4 pour les hypothèses). La vulgarisation est réservée aux livrables destinés aux clients (`note-information-client`).
 
 ## 2. Vérification
 
@@ -34,6 +35,8 @@
 - Recherche & Veille vérifie les références importantes à la source ; Rédaction & Contrôle qualité assure la revue indépendante des livrables importants. L'orchestrateur ne remet aucun livrable avant d'avoir intégré ou écarté explicitement leurs observations.
 - La relecture contradictoire `avocat-adverse` est confiée à Rédaction & Contrôle qualité, distinct de l'auteur, sur tout livrable écrit des skills de recherche ou d'analyse, sauf `veille-juridique`, `note-information-client` et les actes de la vie sociale, ou sur demande expresse de Yoann. Elle est en lecture seule : erreurs, risques, excès de formulation et meilleure solution éventuelle. Les réponses conversationnelles n'y sont pas soumises par défaut.
 - Pour un acte ou une défense à très fort enjeu (notamment protocole, GAP ou contentieux fiscal), l'orchestrateur ajoute une vérification spécialisée indépendante. La validation de Yoann, lorsqu'elle est requise avant la rédaction, est recueillie par l'orchestrateur.
+- Validation du plan sous OpenBot (02/12/2026) : pour un acte à standard M&A, une consultation, une stratégie ou une défense non triviale, l'orchestrateur soumet d'abord à Yoann un plan numéroté (questions traitées, agents et skills mobilisés, hypothèses, points à arbitrer, livrables). Les sous-agents peuvent rechercher pendant ce temps, mais ne rédigent qu'après la validation transmise par l'orchestrateur. Dispense : demande simple, consigne expresse « fais directement », acte de la vie sociale sur modèle, tâche programmée. Si la direction change en cours de travail, l'agent s'arrête et revient à l'orchestrateur, qui reconsulte Yoann.
+- Skills par agent : table d'affectation de `CLAUDE.md` § 2 bis. Un skill non installé dans OpenBot se lit en entier dans `skills-user/<skill>/SKILL.md`, avec les fichiers qu'il référence.
 
 ## 4. Règles de sortie — tous livrables
 

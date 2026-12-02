@@ -80,6 +80,35 @@ est désormais interrogé en direct comme connecteur).
 
 **Exécution selon l'environnement.** Dans OpenBot, l'orchestrateur pilote les agents spécialistes et assemble le livrable ; l'étape 3 bis est réalisée par Rédaction & Contrôle qualité, distinct de l'auteur, selon le périmètre du second cerveau § 3. Dans Claude, suivre le fil unique et le sous-agent prévus par l'environnement. En cas de divergence, les règles OpenBot et le second cerveau priment pour l'exécution OpenBot.
 
+**Validation du plan (étape 3).** Sous OpenBot, l'orchestrateur soumet le plan à Yoann avant toute rédaction, selon le second cerveau § 3 ; les spécialistes ne rédigent qu'après validation transmise par l'orchestrateur.
+
+**Niveau de restitution.** Conclusion d'abord, puis fondements, risques cotés avec arguments contraires, actions et échéances, sans rappel de base (second cerveau § 1).
+
+---
+
+## 2 bis. Affectation des skills aux agents OpenBot
+
+Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la pièce contient des marqueurs), `legal-hallucination-checker` en fin de livrable. Un skill non installé dans l'environnement se lit en entier dans `skills-user/<skill>/SKILL.md`, avec les fichiers qu'il référence ; ne jamais conclure qu'il n'existe pas.
+
+| Agent | Skills métier (principal en premier) |
+|---|---|
+| Orchestrateur | `router-eca`, `strategie-patrimoniale` (vue d'ensemble), `note-information-client` (assemblage) |
+| Sociétés & Corporate | `redaction-acte`, `juridique-annuel`, `pacte-associes`, `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `due-diligence-juridique`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
+| Contrats & Commercial | `analyse-contrat`, `cession-fonds`, `lettre-intention` (fonds) |
+| Fiscalité des entreprises & TVA | `consultation-juridique`, `contentieux-fiscal`, `restructurations` (volet fiscal), `holding-apport` (volet fiscal), `dissolution-liquidation-tup` (volet fiscal) |
+| Fiscalité des particuliers & internationale | `consultation-juridique`, `strategie-patrimoniale`, `calcul-plus-value` (régime), `holding-apport` (150-0 B ter) |
+| Fiscalité immobilière, locale & douanière | `consultation-juridique`, `calcul-plus-value` (immobilière), `contentieux-fiscal` |
+| Évaluation & Calculs fiscaux | `evaluation-titres-fonds`, `calcul-plus-value` |
+| Patrimoine & Droit de la famille | `strategie-patrimoniale`, `consultation-juridique` |
+| Immobilier & Baux | `analyse-contrat`, `consultation-juridique`, `cession-fonds` (volet bail) |
+| Banque, Finance & Assurance | `analyse-contrat`, `consultation-juridique` |
+| Droit social & Sécurité sociale | `consultation-juridique`, `due-diligence-juridique` (volet social) |
+| Comptabilité & Audit | `juridique-annuel` (comptes), `due-diligence-juridique` (volet comptable), `dissolution-liquidation-tup` (comptes de liquidation) |
+| Contentieux & Précontentieux | `contentieux-fiscal`, `consultation-juridique` |
+| Concurrence & Distribution, Propriété intellectuelle, Conformité & Réglementaire, Pénal des affaires, Droit public & International | `consultation-juridique`, `analyse-contrat`, `due-diligence-juridique` (volet de la matière) |
+| Recherche & Veille juridique | `veille-juridique`, `legal-hallucination-checker` (vérification des références) |
+| Rédaction & Contrôle qualité | `avocat-adverse`, contrôleur de livrable (`socle-eca` § 9), `note-information-client` |
+
 ---
 
 ## 3. Sources de vérité
