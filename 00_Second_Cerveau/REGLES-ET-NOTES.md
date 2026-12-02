@@ -114,8 +114,9 @@
 ## 6. Mails
 
 - Jamais d'envoi sans accord explicite : brouillons uniquement. Exception : les tâches de veille programmées, qui n'écrivent qu'à Yoann.
-- Forme : « Bonjour Mme/M. NOM, », corps en paragraphes courts au vouvoiement, sans puces ni tirets, sans ligne vide entre paragraphes ; « Restant à votre disposition, » puis « Bien cordialement, », et s'arrêter là (signature et bannière ajoutées par Yoann dans Outlook).
-- Brouillon Outlook : un paragraphe HTML `<p>` simple par bloc, sans `<br>` ni `<div>` vide, y compris après la salutation et avant chaque formule de fin (validé le 29/10/2026).
+- Forme Outlook validée le 02/12/2026 : police Outlook par défaut (Aptos 11) ; formule d'appel seule (« Bonjour Maître, »), suivie d'une ligne vide ; courte phrase d'introduction ; une partie par point, avec un titre en liste numérotée (« 1. », « 2. ») ; une ligne vide entre chaque paragraphe ou argument, ainsi qu'avant et après chaque liste à puces. Les montants et éléments chiffrés sont présentés en liste à puces serrée, sans ligne vide entre les puces.
+- Clôture : dernière phrase, puis « Bien cordialement, ». Juste sous cette formule, sans ligne vide supplémentaire, reproduire depuis un mail envoyé récent l'image de signature avec le logo ECA, puis immédiatement sous celle-ci la bannière, chacune sur sa ligne. Ne jamais recourir au presse-papiers pour cette insertion.
+- Brouillon Outlook : utiliser des paragraphes HTML distincts pour respecter les lignes vides ; ne pas ajouter de paragraphes vides à l'intérieur d'une liste à puces serrée.
 
 ## 7. Dépôt et skills
 
