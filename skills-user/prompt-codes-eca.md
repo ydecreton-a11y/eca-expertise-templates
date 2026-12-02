@@ -118,7 +118,7 @@ Compare ces 3 scénarios de transmission /dashboard
    → Réservé au ghostwriting LinkedIn ou aux communications internes
 
 4. Les codes Artifacts (`/dashboard`, `/calculator`, etc.) ne remplacent pas la vérification Légifrance
-   → Un outil interactif de calcul doit toujours être précédé d'une vérification des taux via BOFiP/shared
+   → Un outil interactif de calcul doit toujours être précédé d'une vérification des taux à la source, selon la carte des connecteurs de `socle-eca` § 2.
 
 ---
 

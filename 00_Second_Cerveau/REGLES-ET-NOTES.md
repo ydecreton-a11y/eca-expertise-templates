@@ -30,9 +30,10 @@
 
 ## 3. Sous-agents
 
-- Recherche, analyse, rédaction et contrôle des références en fil unique.
-- Un seul sous-agent : l'avocat contradicteur (avocat-adverse), lancé automatiquement sur tout livrable écrit des skills de recherche ou d'analyse (sauf veille-juridique, note-information-client et actes de la vie sociale) ; jamais sur une réponse conversationnelle sauf demande expresse. Il dit si un point est une erreur, un risque, ou si une autre solution est préférable. Budget d'une dizaine d'appels d'outils.
-- Vérificateur séparé possible pour les actes à très fort enjeu (protocole, GAP, défense en contentieux fiscal).
+- **Exécution OpenBot — règle en vigueur le 02/12/2026.** L'orchestrateur est l'interlocuteur unique de Yoann. Pour toute demande non triviale, il découpe le dossier par matières et confie en parallèle les travaux indépendants aux agents spécialistes ; il conserve l'analyse transversale, l'arbitrage, l'assemblage et la réponse finale. Un même point de droit n'est pas recherché deux fois sans utilité : chaque agent reçoit un périmètre et une question précis.
+- Recherche & Veille vérifie les références importantes à la source ; Rédaction & Contrôle qualité assure la revue indépendante des livrables importants. L'orchestrateur ne remet aucun livrable avant d'avoir intégré ou écarté explicitement leurs observations.
+- La relecture contradictoire `avocat-adverse` est confiée à Rédaction & Contrôle qualité, distinct de l'auteur, sur tout livrable écrit des skills de recherche ou d'analyse, sauf `veille-juridique`, `note-information-client` et les actes de la vie sociale, ou sur demande expresse de Yoann. Elle est en lecture seule : erreurs, risques, excès de formulation et meilleure solution éventuelle. Les réponses conversationnelles n'y sont pas soumises par défaut.
+- Pour un acte ou une défense à très fort enjeu (notamment protocole, GAP ou contentieux fiscal), l'orchestrateur ajoute une vérification spécialisée indépendante. La validation de Yoann, lorsqu'elle est requise avant la rédaction, est recueillie par l'orchestrateur.
 
 ## 4. Règles de sortie — tous livrables
 
@@ -60,8 +61,7 @@
 - Répartition du capital en tableau sans bordures verticales (associé / pleine propriété / nue-propriété / total, numéros des parts en petit sous chaque nombre, ligne de total), suivi de « Soit … parts présentes, représentant la totalité… ».
 - Usufruitiers en un paragraphe précisant les numéros de parts de chaque nu-propriétaire.
 - Un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
-- Vrai saut de page avant la première résolution ; titres de résolution solidaires de leur texte.
-- Bloc de signatures en tableau sans bordure, sur la même page que la formule de clôture ; « 1er » en exposant.
+- Résolutions et signatures : appliquer la règle générale du § 5.3, qui remplace les règles de présentation antérieures sur ces deux points.
 
 ### 5.2 Juridique annuel
 
@@ -81,7 +81,7 @@
 - Capitaux propres inférieurs à la moitié du capital : décision dans le PV, lettre d'information et d'honoraires (honoraires fixes du modèle), rappel des formalités de publicité ; formulation plus ferme si aucune décision n'a été prise depuis plusieurs exercices.
 - Abandon de compte courant : convention non datée, date surlignée en jaune, jamais antidatée ; situation matrimoniale de l'associé demandée (C. civ. 1422) ; clause de retour à meilleure fortune validée par Yoann.
 - Dividendes : tableau par associé (identité, adresse, titres, brut, prélèvement de l'article 117 quater CGI avec ou sans dispense, prélèvements sociaux, net, part soumise à cotisations pour un dirigeant non salarié) ; taux en paramètres datés, jamais en dur.
-- Dispense du prélèvement de 12,8 % (dividendes : CGI 117 quater, I-1 ; intérêts : 125 A, non encore relu) : attestation sur l'honneur à remettre à la société au plus tard le 30 novembre de l'année précédant le paiement (CGI 242 quater) ; une attestation tardive ne vaut que pour l'année suivante ; la dispense ne couvre pas les prélèvements sociaux ; campagne de préparation chaque mois d'octobre.
+- Dispense du prélèvement de 12,8 % : appliquer la règle consolidée et les références vérifiées du point « Juridique annuel – points de fond relevés à la source » ci-dessous ; une attestation tardive ne vaut que pour l'année suivante et la dispense ne couvre pas les prélèvements sociaux. Campagne de préparation chaque mois d'octobre.
 - Œuvres d'artistes vivants (CGI 238 bis AB) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture de l'exercice suivant ; en cas de perte, dotation par le débit du report à nouveau débiteur, toutes autres possibilités d'imputation épuisées (BOFiP, § 120) ; ventilation par exercice jointe à la liasse.
 - Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire. Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
 
@@ -96,7 +96,7 @@
 - Ouverture d'une nouvelle année : toutes les sociétés reprises ; colonnes de suivi vidées ; observations d'exclusion conservées, sauf « 1ère clôture » de l'année nouvelle, effacée.
 - Auto-amélioration : chaque erreur de forme ou de fond relevée par Yoann devient, après sa validation, une règle anonymisée ajoutée ici et, si elle est mécanique, un contrôle automatique.
 
-  ### Juridique annuel – forme des PV et décisions (30/11/2026)
+### Forme des PV et décisions — application générale (30/11/2026)
 - Aucun saut de page avant la première résolution ou décision, quelle que soit la forme (AG réellement tenue, décisions de l'associé unique, décisions unanimes) : elle suit directement le texte qui la précède (« … figurant à l'ordre du jour : »). Remplace la règle du 20/11/2026 (saut de page avant la première résolution).
 - Signatures, toujours sur la même page que la formule de clôture :
   - un seul signataire : nom puis qualité, en gras, centrés, sans tableau ;
@@ -114,6 +114,7 @@
 ## 6. Mails
 
 - Jamais d'envoi sans accord explicite : brouillons uniquement. Exception : les tâches de veille programmées, qui n'écrivent qu'à Yoann.
+- Sous OpenBot, l'orchestrateur prépare seul les brouillons Outlook ; les sous-agents fournissent des éléments de fond mais ne créent ni n'envoient de mail. Une évaluation de titres ou de fonds ne déclenche jamais de brouillon automatique.
 - Forme Outlook validée le 02/12/2026 : police Outlook par défaut (Aptos 11) ; formule d'appel seule (« Bonjour Maître, »), suivie d'une ligne vide ; courte phrase d'introduction ; une partie par point, avec un titre en liste numérotée (« 1. », « 2. ») ; une ligne vide entre chaque paragraphe ou argument, ainsi qu'avant et après chaque liste à puces. Les montants et éléments chiffrés sont présentés en liste à puces serrée, sans ligne vide entre les puces.
 - Clôture : dernière phrase, puis « Bien cordialement, ». Juste sous cette formule, sans ligne vide supplémentaire, reproduire depuis un mail envoyé récent l'image de signature avec le logo ECA, puis immédiatement sous celle-ci la bannière, chacune sur sa ligne. Ne jamais recourir au presse-papiers pour cette insertion.
 - Brouillon Outlook : utiliser des paragraphes HTML distincts pour respecter les lignes vides ; ne pas ajouter de paragraphes vides à l'intérieur d'une liste à puces serrée.
@@ -122,7 +123,7 @@
 
 - Le dépôt reste public (décision prise, ne plus reposer la question).
 - Les documents ajoutés au dépôt au fil du temps sont une base secondaire de recherche pour toute demande, lus à 100 % du verbatim ; ils ne remplacent jamais Légifrance ou le BOFiP. Toute nouvelle source envoyée par Yoann : proposer son ajout au dépôt.
-- Mises à jour de skills : Claude fusionne lui-même les demandes de fusion qu'il crée, puis indique ce qui a été fusionné ; Yoann clique lui-même sur les cartes de mise à jour dans claude.ai.
+- Mises à jour de skills : le dépôt est la source de vérité. Dans OpenBot, les skills disponibles sont installés depuis la bibliothèque locale ; si un skill du dépôt n'est pas disponible, l'orchestrateur lit sa version `skills-user/` avant de l'appliquer et signale la limite d'installation. Dans Claude, les copies synchronisées sont réinstallées après chaque modification. Toute évolution est versionnée et publiée avant synchronisation.
 
 ## 8. Notes et avis - 30/11/2026 : règles de l'application de bureau du juridique annuel consignées en 5.3.
 

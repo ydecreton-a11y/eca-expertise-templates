@@ -2,7 +2,7 @@
 
 > Index de routage. Aucune donnée métier volatile (taux, seuil, délai, chemin) :
 > chaque information vit à un seul endroit, ce manifeste y pointe.
-> Dernière mise à jour : 23/10/2026 — refonte de l'écosystème (socle unique) ;
+> Dernière mise à jour : 02/12/2026 — adaptation à l'exécution OpenBot, harmonisation du second cerveau et de la chaîne de contrôle ;
 > ajout de `lettre-intention`, `acte-definitif-titres`, `restructurations` et
 > `maintenance-skills` ; index des références et maintenance trimestrielle.
 > 28/10/2026 : ajout de `evaluation-titres-fonds` (documentation dans `12_évaluation_entreprise`).
@@ -13,6 +13,7 @@
 > 16/11/2026 : `avocat-adverse` lancé automatiquement en sous-agent (lecture seule) avant le contrôle final, sur tout livrable écrit des skills de fond ; étape « meilleure solution » (`socle-eca` § 9).
 > 20/11/2026 : second cerveau `00_Second_Cerveau/REGLES-ET-NOTES.md` (règles de sortie, workflow, notes et avis de Yoann), lu en entier avant tout livrable.
 > 16/11/2026 : connecteur Juriacte (données juridiques internes des sociétés du cabinet), recoupé avec Radar (`socle-eca` § 1 et § 2) ; interdit sur pièce pseudonymisée.
+> 02/12/2026 : l'orchestrateur OpenBot répartit les travaux indépendants entre agents spécialisés ; Rédaction & Contrôle qualité réalise la relecture contradictoire indépendante. Les règles d'exécution par environnement sont dans le second cerveau § 3.
 
 ---
 
@@ -70,6 +71,8 @@ est désormais interrogé en direct comme connecteur).
 6. Échéances       → signalées en fin de livrable
 ```
 
+**Exécution selon l'environnement.** Dans OpenBot, l'orchestrateur pilote les agents spécialistes et assemble le livrable ; l'étape 3 bis est réalisée par Rédaction & Contrôle qualité, distinct de l'auteur, selon le périmètre du second cerveau § 3. Dans Claude, suivre le fil unique et le sous-agent prévus par l'environnement. En cas de divergence, les règles OpenBot et le second cerveau priment pour l'exécution OpenBot.
+
 ---
 
 ## 3. Sources de vérité
@@ -83,12 +86,12 @@ est désormais interrogé en direct comme connecteur).
 | Standard de rédaction M&A | `socle-eca` § 6 |
 | Charte et méthode Word | `socle-eca` § 8 |
 | Corpus documentaire (Dutreil 2026, Royal Formation, démembrement de l'immobilier d'entreprise, Revue Fiduciaire, AUREP) | Ce dépôt — repéré par titre, voir `socle-eca` § 4 bis |
-| Modèles et précédents d'actes | Ce dépôt (dossiers `01_` à `11_`) — trouvés par recherche, pas par chemin |
+| Modèles et précédents d'actes | Ce dépôt (dossiers `01_` à `12_`) — trouvés par recherche, pas par chemin |
 | Données juridiques des sociétés du cabinet (capital, associés, dirigeants, siège) | Juriacte, recoupé avec Radar (`socle-eca` § 2) |
 | Positions ECA | Notion, collection `6dc1e530-7996-4a62-b5b6-b378b4c8f204` |
 | Veille | Notion, `f201a44e-556f-4420-8f61-eec1f8cb2d5a` (ne pas confondre avec la base Positions) |
 | Consultations | Notion, `cadd1870-11e1-4dfa-9298-7d5c5977f564` |
-| Skills (source) | `skills-user/` de ce dépôt, réinstallés dans claude.ai après chaque modification |
+| Skills (source) | `skills-user/` de ce dépôt ; publiés puis synchronisés avec les bibliothèques OpenBot et, le cas échéant, réinstallés dans Claude |
 | Références citées dans les skills (« vérifié JJ/MM/AAAA »), pièges datés, échéances annoncées | `skills-user/maintenance/references-index.json` (vue lisible : `references-index.md`), tenu par `maintenance-skills` |
 | Rapports de maintenance des skills | `skills-user/maintenance/rapports/` |
 | Codes de prompt | `skills-user/prompt-codes-eca.md` |
@@ -108,6 +111,5 @@ est désormais interrogé en direct comme connecteur).
 - ❌ Laisser un délai en « jours » non qualifié.
 - ❌ Interroger un connecteur nominatif sur une pièce pseudonymisée.
 - ❌ Livrer sans rapport du checker.
-- ❌ Modifier un skill dans claude.ai sans reporter la modification dans
-  `skills-user/` (demande de fusion fusionnée) : le dépôt et les skills installés
-  restent identiques mot pour mot.
+- ❌ Modifier un skill dans un environnement d'exécution sans reporter la modification dans
+  `skills-user/` et sans publier le dépôt : le dépôt et les copies installées doivent rester synchronisés, sous réserve des limites de capacité de l'environnement.
