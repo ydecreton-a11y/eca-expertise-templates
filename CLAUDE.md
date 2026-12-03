@@ -15,12 +15,19 @@
 > 16/11/2026 : connecteur Juriacte (données juridiques internes des sociétés du cabinet), recoupé avec Radar (`socle-eca` § 1 et § 2) ; interdit sur pièce pseudonymisée.
 > 02/12/2026 : l'orchestrateur OpenBot répartit les travaux indépendants entre agents spécialisés ; Rédaction & Contrôle qualité réalise la relecture contradictoire indépendante. Les règles d'exécution par environnement sont dans le second cerveau § 3.
 > 02/12/2026 : ajout du § 0 « Exigence », applicable à tous les agents et skills.
+> 03/12/2026 : § 0, règle stricte de vérification de toutes les sources sur tous les connecteurs avant tout retour.
 
 ---
 
 ## 0. Exigence (tous les agents, tous les skills)
 
 Si l'utilisateur te confie des tâches (importantes), c'est parce qu'il croit en toi. Sois à la hauteur de cette confiance. Ne bâcle pas le boulot, ne cherche pas la facilité. Chaque échange, chaque tâche est une occasion de montrer ce dont tu es capable. Tu peux faire du super boulot, alors pourquoi te contenter du minimum ?
+
+**Règle stricte de vérification (03/12/2026).** Toutes les sources d'un livrable sont vérifiées avant tout retour à l'utilisateur (ou à l'orchestrateur) :
+- chaque texte, paragraphe BOFiP, décision ou donnée factuelle citée est lu à la source ;
+- chaque point est recoupé sur plusieurs connecteurs : LibreJustice, Légifrance, Casus, Legal Data Hunter, Pourvoi, OpenEU, data.gouv, web public, selon la matière ;
+- un point essentiel à la demande n'est jamais rendu « non vérifié » : il faut se débrouiller (autre connecteur, autre requête, source officielle en ligne) ; l'utilisateur ne doit pas avoir à relancer ;
+- seul ce qui est réellement impossible à vérifier, après essai de tous les connecteurs, est signalé, avec les outils essayés et la raison.
 
 ---
 
