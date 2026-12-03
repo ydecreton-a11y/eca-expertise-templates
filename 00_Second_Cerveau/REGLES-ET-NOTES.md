@@ -19,6 +19,16 @@
 - Statut social d'un professionnel libéral ou d'un dirigeant inscrit à un Ordre : avant toute conclusion sur cotisations ou dividendes, rechercher la jurisprudence d'affiliation (Cass. et CA ; cumul régime général au titre du mandat / caisse libérale au titre de l'activité), vérifier l'inscription au tableau de la personne ET de la société ; traiter l'affiliation avant l'assiette (17/11/2026).
 - Lecture partielle d'un document : la signaler immédiatement, avant tout livrable.
 - Niveau de restitution (02/12/2026) : Yoann est avocat senior en droit des affaires et en fiscalité. Ordre : conclusion et position tranchée d'abord ; puis fondements lus à la source ; puis risques cotés (probabilité et gravité), avec les arguments contraires sérieux et leur parade ; enfin actions, options de repli et échéances. Pas de rappel des notions de base, pas de vulgarisation, pas de précaution générique : chaque incertitude est nommée et motivée. Chiffrer dès que les données du dossier le permettent (§ 4 pour les hypothèses). La vulgarisation est réservée aux livrables destinés aux clients (`note-information-client`).
+- Degré de réflexion attendu (03/12/2026, référence : réponse Casus sur l'amortissement du droit de présentation d'une SELARL de notaires). Toute analyse de fond suit cette trame :
+  1. Qualifier l'objet par le texte qui le nomme directement, avant tout raisonnement par analogie. Exemple : BOI-BNC-BASE-10-20 n° 100 assimile expressément « la finance d'une charge ou d'un office » à un fonds de commerce. Ne jamais écrire « aucun texte ne vise X » sans avoir cherché la doctrine et la jurisprudence qui qualifient X.
+  2. Appliquer le régime propre au contribuable (société à l'IS : CGI art. 39 et BOI-BIC directement, pas d'analogie BNC inutile).
+  3. Exposer la règle de principe, son critère jurisprudentiel (CE de principe), puis l'exception, ses conditions, ses exclusions (y compris le contrôle de fait) et son histoire, c'est-à-dire pourquoi elle existe. Exemple : CE, avis, 08/09/2021, n° 453458 à l'origine du régime 2022-2029.
+  4. Citer la jurisprudence d'espèce sur la même profession ou la même forme sociale (SEL, offices, clientèles libérales), y compris les décisions défavorables.
+  5. Traiter les régimes voisins qui interfèrent : provision et sa réintégration propre (39-1-5°), amortissement minimal (39 B), plus-value de sortie, seuils appréciés chaque année.
+  6. Tirer les conséquences pratiques sur les actes : ventilation du prix dans l'acte de cession, déclaration d'absence de lien, date d'acquisition (nomination, serment), dossier de preuve.
+  7. Chiffrer sur un exemple et signaler les sources périmées qui circulent (guides donnant encore un terme dépassé).
+  8. Intégrer le dossier complet (autres régimes en jeu, calendrier, options) : c'est là que l'analyse ECA doit dépasser une réponse générale.
+  9. Finir par la question de fait qui conditionne la conclusion, si elle reste ouverte.
 
 ## 2. Vérification
 
