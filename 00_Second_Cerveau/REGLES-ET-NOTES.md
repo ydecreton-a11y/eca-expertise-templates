@@ -132,9 +132,13 @@
 
 - Jamais d'envoi sans accord explicite : brouillons uniquement. Exception : les tâches de veille programmées, qui n'écrivent qu'à Yoann.
 - Sous OpenBot, l'orchestrateur prépare seul les brouillons Outlook ; les sous-agents fournissent des éléments de fond mais ne créent ni n'envoient de mail. Une évaluation de titres ou de fonds ne déclenche jamais de brouillon automatique.
-- Forme Outlook validée le 02/12/2026 : police Outlook par défaut (Aptos 11) ; formule d'appel seule (« Bonjour Maître, »), suivie d'une ligne vide ; courte phrase d'introduction ; une partie par point, avec un titre en liste numérotée (« 1. », « 2. ») ; une ligne vide entre chaque paragraphe ou argument, ainsi qu'avant et après chaque liste à puces. Les montants et éléments chiffrés sont présentés en liste à puces serrée, sans ligne vide entre les puces.
-- Clôture : dernière phrase, puis « Bien cordialement, ». Juste sous cette formule, sans ligne vide supplémentaire, reproduire depuis un mail envoyé récent l'image de signature avec le logo ECA, puis immédiatement sous celle-ci la bannière, chacune sur sa ligne. Ne jamais recourir au presse-papiers pour cette insertion.
-- Brouillon Outlook : utiliser des paragraphes HTML distincts pour respecter les lignes vides ; ne pas ajouter de paragraphes vides à l'intérieur d'une liste à puces serrée.
+- Forme des mails, règle permanente imposée le 07/12/2026 (remplace les règles des 29/10 et 02/12/2026), pour tout mail rédigé pour Yoann (brouillon Outlook ou texte dans la conversation, tous environnements) :
+  - formule d'appel seule, en paragraphe distinct (« Bonjour Monsieur/Madame NOM, ») ;
+  - un paragraphe HTML `<p>` simple par bloc, sans aucun paragraphe vide de séparation (`<p>&nbsp;</p>`), sans `<br>` ni `<div>` vide ajoutés ;
+  - mail structuré en parties à titre numéroté en gras, chacune dans son propre paragraphe (`<p><b>1. Titre</b></p>`) ;
+  - listes à puces autorisées pour les énumérations (`<ul><li>`) : chaque puce commence par une majuscule et finit par « ; », la dernière par « . » ;
+  - références légales citées dans le corps du mail ;
+  - clôture : « Nous restons à votre disposition, » puis « Bien cordialement, », et rien après : Yoann ajoute lui-même sa signature ECA et sa bannière ; ne pas les insérer ni les reproduire depuis un mail envoyé.
 
 ## 7. Dépôt et skills
 
@@ -146,4 +150,5 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 07/12/2026 : forme des mails fixée de façon permanente (§ 6) ; elle remplace les règles des 29/10 et 02/12/2026 (lignes vides entre paragraphes, signature et bannière à recopier).
 - 20/11/2026 : ce fichier devient le second cerveau du travail juridique et fiscal ; il remplace l'ancien dispositif (coffre local et miroir quotidien), abandonné.
