@@ -179,6 +179,8 @@ N-1 n'est reprise que si elle reste exacte.
 | Délais de paiement | Tableau établi selon D. 441-6 (le logiciel comptable permet en principe de le produire) | Reconduire d'année en année une impossibilité de le produire |
 | Conventions | Conventions nouvelles **et** conventions antérieures poursuivies, identifiées par les flux du grand livre (loyers, prestations, comptes courants) | Se contenter de la liste de N-1 |
 | Mandats | Échéances réelles des mandats de dirigeant et de commissaire aux comptes | Reconduire une décision de renouvellement sans objet |
+| **Tableau comparatif N / N-1 (OBLIGATOIRE, bloquant)** | Tout tableau du rapport (y compris un classeur Excel intégré en objet OLE, invisible au texte brut) : colonne N = chiffres de l'exercice, colonne N-1 = ancienne colonne N, variations recalculées, aperçu de l'objet régénéré. Repérer les tableaux et objets par inspection du XML (`w:tbl`, `w:object`, `word/embeddings/`) avant toute rédaction | Laisser le tableau de N-1 inchangé (« grave erreur », rappelée à plusieurs reprises par Yoann) |
+| **Charges non déductibles art. 39,4 CGI (OBLIGATOIRE, sociétés à l'IS)** | Vérifier systématiquement, à chaque exercice, les dépenses et charges à réintégrer : amortissements et loyers excédentaires des véhicules de tourisme, dépenses somptuaires, et pénalités fiscales réintégrées (choix de Yoann : elles figurent dans la mention 39,4 avec l'IS correspondant). Sources : grand livre Pennylane (comptes 6582, 6712, 6811 sur véhicules, 6135 locations de véhicules, 625) et tableau des réintégrations de la liasse (2058-A). Montant global + IS correspondant au taux marginal effectivement appliqué, repris dans le PV (approbation au titre de l'art. 223 quater) et dans le rapport. **Si Pennylane est inaccessible ou incomplet : le dire immédiatement à Yoann et lui demander le bilan et la liasse en direct ; ne jamais écrire « aucune dépense » par défaut** | Recopier la mention « aucune dépense non déductible » de N-1 sans contrôle |
 
 ### Actes (PV, décisions)
 
@@ -212,6 +214,9 @@ N-1 n'est reprise que si elle reste exacte.
 
 ## Phase 4 — Contrôles et suites
 
+- **Contrôle bloquant du tableau comparatif** : avant remise, extraire le contenu de chaque tableau et de chaque objet intégré du rapport et vérifier que la colonne N porte les chiffres de l'exercice traité. Un rapport dont le tableau n'est pas mis à jour n'est pas remis.
+- **Contrôle bloquant 39,4** : la mention des charges non déductibles du PV et du rapport est établie à partir des comptes de l'exercice (Pennylane ou bilan et liasse transmis par Yoann), jamais reprise de N-1.
+- **Mise en page** (rendu PDF page par page avant remise) : aucun saut de page manuel caché dans un paragraphe, aucune série de lignes vides servant de faux saut de page, une ligne vide entre deux puces, titres solidaires de leur texte, signatures sur la page de la clôture, espaces insécables dans les montants ; ne jamais réécrire le texte d'un run qui contient un objet (le tableau intégré serait supprimé).
 - **Revue anti-reconduction** : comparer chaque paragraphe du rapport et du PV
   à N-1 ; tout paragraphe inchangé est justifié en une ligne (« toujours exact
   parce que… ») ou réécrit.

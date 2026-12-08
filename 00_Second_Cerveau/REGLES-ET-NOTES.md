@@ -84,6 +84,10 @@
 
 - La trame N-1 n'est qu'une base : travail exhaustif sur les chiffres de l'exercice, revue de chaque rubrique du rapport de gestion (activité, événements avant et après clôture, risques et incertitudes), recherche des angles morts ; ne retenir que les points importants (09/11/2026).
 - Forme (16/11/2026) : « article 39,4 du CGI » (sans espace après la virgule) ; montants de l'affectation du résultat parfaitement alignés en colonne sur les tabulations ; déclaration de confidentialité avec la seule dénomination actuelle, sans « anciennement … » ; aucun montant isolé ou mal coupé en fin de ligne.
+- Tableau comparatif N / N-1 du rapport de gestion (08/12/2026) : toujours mis à jour, y compris lorsqu'il s'agit d'un classeur Excel intégré (invisible au texte brut, à repérer dans la structure du fichier) ; un oubli est une « grave erreur ». Contrôle bloquant avant remise.
+- Charges non déductibles de l'article 39,4 du CGI (08/12/2026) : vérification systématique à chaque exercice pour les sociétés à l'IS (véhicules, dépenses somptuaires) ; les pénalités fiscales réintégrées y figurent, avec l'IS correspondant (choix assumé, même si elles relèvent juridiquement du 39,2). Mention dans le PV et le rapport. Si les comptes ne sont pas accessibles dans l'outil comptable : le dire et demander le bilan et la liasse, jamais « aucune dépense » par défaut.
+- Article 243 bis du CGI (08/12/2026) : les dividendes versés à un associé personne morale restent ventilés en « revenus éligibles à l'abattement de 40 % » (éligibilité du revenu, et non bénéfice effectif ; cohérence avec l'IFU 2561).
+- Mise en page (08/12/2026) : aucun saut de page caché ni série de lignes vides servant de faux saut de page, une ligne vide entre deux puces, espaces insécables dans les montants, total de pages du pied de page en champ et non en dur ; contrôle du rendu page par page avant remise.
 
   ### 5.3 Juridique annuel — règles décidées pour l'application de bureau (26 au 30/11/2026)
 
