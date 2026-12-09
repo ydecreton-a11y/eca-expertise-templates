@@ -74,7 +74,7 @@
 
 ### 5.1 Forme des PV et procurations pour le guichet unique (validée le 20/11/2026)
 
-- Une ligne vide entre chaque paragraphe et entre chaque puce ; puces Word (paragraphe de liste) avec majuscule en tête, pas de tirets tapés.
+- Une ligne vide entre chaque paragraphe ; puces TOUJOURS collées entre elles, sans ligne vide ni interligne entre deux puces (09/12/2026, remplace l'ancienne ligne vide entre puces) ; puces Word (paragraphe de liste) avec majuscule en tête, pas de tirets tapés.
 - Répartition du capital en tableau sans bordures verticales (associé / pleine propriété / nue-propriété / total, numéros des parts en petit sous chaque nombre, ligne de total), suivi de « Soit … parts présentes, représentant la totalité… ».
 - Usufruitiers en un paragraphe précisant les numéros de parts de chaque nu-propriétaire.
 - Un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
@@ -87,7 +87,7 @@
 - Tableau comparatif N / N-1 du rapport de gestion (08/12/2026) : toujours mis à jour, y compris lorsqu'il s'agit d'un classeur Excel intégré (invisible au texte brut, à repérer dans la structure du fichier) ; un oubli est une « grave erreur ». Contrôle bloquant avant remise.
 - Charges non déductibles de l'article 39,4 du CGI (08/12/2026) : vérification systématique à chaque exercice pour les sociétés à l'IS (véhicules, dépenses somptuaires) ; les pénalités fiscales réintégrées y figurent, avec l'IS correspondant (choix assumé, même si elles relèvent juridiquement du 39,2). Mention dans le PV et le rapport. Si les comptes ne sont pas accessibles dans l'outil comptable : le dire et demander le bilan et la liasse, jamais « aucune dépense » par défaut.
 - Article 243 bis du CGI (08/12/2026) : les dividendes versés à un associé personne morale restent ventilés en « revenus éligibles à l'abattement de 40 % » (éligibilité du revenu, et non bénéfice effectif ; cohérence avec l'IFU 2561).
-- Mise en page (08/12/2026) : aucun saut de page caché ni série de lignes vides servant de faux saut de page, une ligne vide entre deux puces, espaces insécables dans les montants, total de pages du pied de page en champ et non en dur ; contrôle du rendu page par page avant remise.
+- Mise en page (08/12/2026) : aucun saut de page caché ni série de lignes vides servant de faux saut de page, puces collées sans ligne vide entre elles (09/12/2026), espaces insécables dans les montants, total de pages du pied de page en champ et non en dur ; contrôle du rendu page par page avant remise.
 
   ### 5.3 Juridique annuel — règles décidées pour l'application de bureau (26 au 30/11/2026)
 
@@ -154,5 +154,6 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).
 - 07/12/2026 : forme des mails fixée de façon permanente (§ 6) ; elle remplace les règles des 29/10 et 02/12/2026 (lignes vides entre paragraphes, signature et bannière à recopier).
 - 20/11/2026 : ce fichier devient le second cerveau du travail juridique et fiscal ; il remplace l'ancien dispositif (coffre local et miroir quotidien), abandonné.
