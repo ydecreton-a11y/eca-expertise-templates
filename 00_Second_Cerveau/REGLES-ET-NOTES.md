@@ -123,6 +123,8 @@
   - un seul signataire : nom puis qualité, en gras, centrés, sans tableau ;
   - plusieurs signataires : côte à côte, tableau sans bordure, deux par ligne, nom et qualité en gras centrés ; en nombre impair, le dernier centré seul en dessous.
 - SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature « Président de séance et gérant ».
+- Signature électronique (09/12/2026), PV, décisions et procurations : toujours demander à Yoann si l'acte sera signé électroniquement. Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au règlement (UE) n° 910/2014 du 23 juillet 2014, dit « eIDAS » (textes relus à la source à chaque usage) ; plateforme : celle du modèle de PV d'AGE, sauf indication contraire de Yoann. Procuration signée électroniquement : supprimer la mention manuscrite « Bon pour pouvoir », sans objet, et la remplacer par la même mention eIDAS.
+- Énumérations (09/12/2026), notamment ordre du jour et documents mis à la disposition des associés : toujours en puces Word (paragraphe de liste), collées entre elles (§ 5.1) ; une ligne vide reste due entre la dernière puce et le paragraphe suivant. Oubli répété, à contrôler avant remise.
 
 ### Juridique annuel – points de fond relevés à la source (30/11/2026)
 
@@ -154,6 +156,7 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).
 - 07/12/2026 : forme des mails fixée de façon permanente (§ 6) ; elle remplace les règles des 29/10 et 02/12/2026 (lignes vides entre paragraphes, signature et bannière à recopier).
 - 20/11/2026 : ce fichier devient le second cerveau du travail juridique et fiscal ; il remplace l'ancien dispositif (coffre local et miroir quotidien), abandonné.
