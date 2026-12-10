@@ -38,6 +38,11 @@
 - Modèles d'actes : vérifier à la source toutes les références du modèle ; signaler tout écart et proposer la clause corrigée.
 - Connecteurs : interroger ceux qui sont pertinents pour la question posée, jamais un seul quand un autre couvre mieux le besoin, mais sans appels redondants ; tenir compte des quotas (Casus, Legal Data Hunter) (harmonisé le 22/11/2026).
 - Connecteur expiré : passer par un autre connecteur couvrant la même source, sans bloquer.
+- Vérifié ou raisonné (10/12/2026) : ne jamais présenter comme vérifié un point seulement déduit par raisonnement. Dans la restitution, distinguer ce qui a été lu à la source (référence précise) de ce qui est une déduction sans source, signalée comme telle. Un contrôle portant sur un point voisin (ex. la réintégration d'un avantage) ne couvre pas le point suivant (ex. le sort du plafonnement global).
+
+### 2.1 Règles fiscales de calcul relevées à la source
+
+- CDHR — plafonnement global des niches (10/12/2026) : dans l'impôt sur le revenu retenu pour la contribution différentielle (CGI art. 224), ne pas ajouter le complément de plafonnement global des avantages fiscaux qui provient des réductions et crédits d'impôt réintégrés (ex. réduction Pinel, dons). Le plafonnement n'est retenu que pour sa fraction relative aux avantages non réintégrés (ex. Sofica, frais de garde, crédit d'impôt pour l'emploi d'un salarié à domicile), afin de ne pas majorer artificiellement l'impôt. Source : guide usager CDHR de l'administration fiscale (impots.gouv.fr, revenus 2026) ; ni l'article 224 ni le BOI-IR-CDHR-10 ne traitent le point : il s'agit d'une position administrative, appliquée par le service de déclaration de l'acompte, à suivre faute de texte contraire. Le guide ne fixe pas la méthode de calcul de cette fraction (test du plafond sur les seuls avantages non réintégrés, ou répartition au prorata) : retenir la lecture la plus favorable justifiable, tester les deux et signaler l'écart s'il change le résultat. Relire le guide et le BOFiP à chaque usage.
 
 ## 3. Sous-agents
 
@@ -156,6 +161,7 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).
 - 07/12/2026 : forme des mails fixée de façon permanente (§ 6) ; elle remplace les règles des 29/10 et 02/12/2026 (lignes vides entre paragraphes, signature et bannière à recopier).
