@@ -512,6 +512,11 @@ Claude fusionne lui-même.
      les contrôles à la main (délais, mentions de tiers, champs et
      propriétés du fichier, montants, numérotation et renvois, fidélité au
      modèle) et ne jamais présenter le livrable comme contrôlé par l'outil.
+   - **Module H — règles de forme ECA** (16/12/2026) : il contrôle les règles
+     du second cerveau vérifiables mécaniquement (puces, tirets tapés, saut de
+     page avant la première résolution, lignes vides, « 1er », « 39,4 »,
+     « LJ/YD », « anciennement », espaces insécables). Toute règle de forme
+     nouvelle et mécanique que Yoann donne y est ajoutée.
    - **Limites** : contrôle de forme, mécanique ; il ne vérifie ni le fond ni
      l'exactitude des références, et ne remplace ni le checker ni la relecture
      (§ 6.12). Un délai reproduit d'un texte légal hors guillemets peut être
