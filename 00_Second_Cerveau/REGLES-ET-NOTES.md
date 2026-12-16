@@ -111,6 +111,7 @@
 - Œuvres d'artistes vivants (CGI 238 bis AB) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture de l'exercice suivant ; en cas de perte, dotation par le débit du report à nouveau débiteur, toutes autres possibilités d'imputation épuisées (BOFiP, § 120) ; ventilation par exercice jointe à la liasse.
 - Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire.
 - Courriers d'accompagnement (16/12/2026, consigne stricte permanente) : le courrier au client et le courrier au greffe sont toujours établis sur l'en-tête ECA (modèle « courrier ECA » du dépôt). Le rapport spécial sur les conventions n'est jamais oublié. Aucune note interne n'accompagne les actes, sauf demande de Yoann : les alertes figurent dans le message de remise.
+- Mise en forme exacte des courriers client et greffe (16/12/2026, « c'est comme ça que je veux à l'avenir ») : bloc destinataire (dénomination et nom en style RALEWAYADRESSEGRAS, retrait gauche 5664 ; adresse en RALEWAYADRESSE) ; une ligne vide ; références « LJ/YD » (LJ = expert-comptable signataire, YD = Yoann ; jamais « YD/YD »), tabulation gauche à 5664, « Saint-Nicolas, le … » ; deux lignes vides ; « Objet : » en gras ; une ligne vide ; formule d'appel ; une ligne vide entre chaque paragraphe et entre la phrase d'introduction et la première puce ; puces Word du modèle (courrier client : puces collées ; courrier greffe : une ligne vide entre ses deux puces) ; formule de politesse puis une seule ligne vide ; signature « Yoann DECRETON, » / « Service juridique. » en RALEWAYTEXTEGRAS centrée ; texte en noir.
 - Approbation des comptes d'une SARL ou SELARL (16/12/2026) : assemblée réellement tenue, selon la pratique de Yoann (pas d'acte unanime pour l'approbation). Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
 
 **Contrôles systématiques**
@@ -164,6 +165,7 @@
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
+- 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
 - 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).
