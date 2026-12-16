@@ -109,7 +109,9 @@
 - Dividendes : tableau par associé (identité, adresse, titres, brut, prélèvement de l'article 117 quater CGI avec ou sans dispense, prélèvements sociaux, net, part soumise à cotisations pour un dirigeant non salarié) ; taux en paramètres datés, jamais en dur.
 - Dispense du prélèvement de 12,8 % : appliquer la règle consolidée et les références vérifiées du point « Juridique annuel – points de fond relevés à la source » ci-dessous ; une attestation tardive ne vaut que pour l'année suivante et la dispense ne couvre pas les prélèvements sociaux. Campagne de préparation chaque mois d'octobre.
 - Œuvres d'artistes vivants (CGI 238 bis AB) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture de l'exercice suivant ; en cas de perte, dotation par le débit du report à nouveau débiteur, toutes autres possibilités d'imputation épuisées (BOFiP, § 120) ; ventilation par exercice jointe à la liasse.
-- Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire. Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
+- Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire.
+- Courriers d'accompagnement (16/12/2026, consigne stricte permanente) : le courrier au client et le courrier au greffe sont toujours établis sur l'en-tête ECA (modèle « courrier ECA » du dépôt). Le rapport spécial sur les conventions n'est jamais oublié. Aucune note interne n'accompagne les actes, sauf demande de Yoann : les alertes figurent dans le message de remise.
+- Approbation des comptes d'une SARL ou SELARL (16/12/2026) : assemblée réellement tenue, selon la pratique de Yoann (pas d'acte unanime pour l'approbation). Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
 
 **Contrôles systématiques**
 - Commissaire aux comptes : seuils de la société seule (D. 221-5 : 5 M€ de bilan, 10 M€ de chiffre d'affaires, 50 salariés, deux critères sur trois à la clôture d'un exercice) ; seuils de groupe en cumul (L. 821-43, D. 821-171) et seuils des sociétés contrôlées (D. 821-172 : 2,5 M€, 5 M€, 25 salariés) ; sociétés détenues par une même personne physique : chiffres additionnés et cas signalé « à analyser » (question non tranchée par les textes).
@@ -161,6 +163,7 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).
