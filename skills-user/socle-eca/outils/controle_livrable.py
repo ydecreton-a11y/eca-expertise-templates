@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Contrôleur de livrable ECA EXPERTISE — version 2 (modules A à G).
+Contrôleur de livrable ECA EXPERTISE — version 3 (modules A à H).
 
 Contrôles mécaniques d'un livrable Word (.docx), texte (.txt) ou Markdown (.md)
 avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pas.
@@ -22,6 +22,10 @@ avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pa
   G. Fidélité au modèle (option --modele) : paragraphes dont la rédaction
      s'écarte du modèle au-delà des données du dossier, paragraphes ajoutés ou
      supprimés, données du précédent restées dans le livrable.
+  H. Règles de forme validées par Yoann (second cerveau § 5) : puces
+     séparées par une ligne vide, tirets tapés, saut de page avant la
+     première résolution, lignes vides en série, « 1er » sans exposant,
+     « 39, 4 », « YD/YD », « anciennement », espaces insécables manquantes.
 
 Usage :
   python3 controle_livrable.py LIVRABLE.docx [--config fichier.json]
@@ -1111,6 +1115,186 @@ def _fmt(v):
 
 
 # --------------------------------------------------------------------------
+# Module H — règles de forme validées par Yoann (second cerveau § 5)
+# --------------------------------------------------------------------------
+
+RE_PREMIERE = re.compile(r"^\s*PREMI[ÈE]RE\s+(R[ÉE]SOLUTION|D[ÉE]CISION)\b", re.I)
+RE_TIRET_PUCE = re.compile(r"^\s*[-–—•·▪*]\s+\S")
+LONGUE_PUCE = 120  # caractères : au-delà, une puce est « longue » (exception des deux puces longues)
+
+
+class ParaH:
+    """Paragraphe de premier niveau du corps, vides compris, pour les règles d'espacement."""
+
+    def __init__(self, rang, texte, liste, saut_page_avant, saut_page_dedans):
+        self.rang, self.texte, self.liste = rang, texte, liste
+        self.saut_page_avant = saut_page_avant
+        self.saut_page_dedans = saut_page_dedans
+
+    @property
+    def vide(self):
+        return not self.texte.strip()
+
+
+def _paras_h(chemin):
+    """Paragraphes de premier niveau du corps (tableaux exclus) et runs « 1er »."""
+    with zipfile.ZipFile(chemin) as z:
+        racine = ET.fromstring(z.read("word/document.xml"))
+        styles_liste = set()
+        if "word/styles.xml" in z.namelist():
+            for st in ET.fromstring(z.read("word/styles.xml")).iter(W + "style"):
+                ppr = st.find(W + "pPr")
+                if ppr is not None and ppr.find(W + "numPr") is not None:
+                    styles_liste.add(st.get(W + "styleId", ""))
+    corps = racine.find(W + "body")
+    paras, rang = [], 0
+    for p in corps.findall(W + "p"):
+        rang += 1
+        ppr = p.find(W + "pPr")
+        liste = False
+        saut_avant = False
+        if ppr is not None:
+            liste = ppr.find(W + "numPr") is not None or _style(p) in styles_liste
+            pb = ppr.find(W + "pageBreakBefore")
+            saut_avant = pb is not None and pb.get(W + "val", "true") not in ("0", "false")
+        texte = _texte_paragraphe(p)
+        sauts = [b for b in p.iter(W + "br") if b.get(W + "type") == "page"]
+        paras.append(ParaH(rang, texte, liste, saut_avant, bool(sauts)))
+    premiers = []
+
+    def _exposant(r):
+        rpr = r.find(W + "rPr")
+        va = rpr.find(W + "vertAlign") if rpr is not None else None
+        return va is not None and va.get(W + "val") == "superscript"
+
+    for p in racine.iter(W + "p"):
+        prec = ""
+        for r in p.findall(".//" + W + "r"):
+            t = "".join((x.text or "") for x in r.iter(W + "t"))
+            if not _exposant(r):
+                if re.search(r"\b1er\b", t):
+                    premiers.append(t)
+                elif re.match(r"er\b", t) and prec.endswith("1"):
+                    premiers.append(prec[-20:] + t[:20])
+            prec = t
+    return paras, premiers
+
+
+def _lieu_h(par):
+    return "corps, paragraphe %d (« %s »)" % (par.rang, _court(par.texte, 45)) if par.texte.strip() else "corps, paragraphe %d" % par.rang
+
+
+def module_h(chemin, blocs, constats):
+    """Règles de forme ECA vérifiables mécaniquement. Les citations entre guillemets ne sont pas exclues :
+    chaque alerte « à vérifier » se tranche à la lecture."""
+    if os.path.splitext(chemin)[1].lower() == ".docx":
+        paras, premiers = _paras_h(chemin)
+
+        # H1 — puces séparées par une ligne vide (règle du 09/12/2026)
+        i = 0
+        while i < len(paras):
+            if not paras[i].liste:
+                i += 1
+                continue
+            items, vides_entre, j = [paras[i]], 0, i + 1
+            while j < len(paras):
+                if paras[j].liste:
+                    items.append(paras[j]); j += 1
+                elif paras[j].vide and j + 1 < len(paras) and paras[j + 1].liste:
+                    vides_entre += 1; j += 1
+                else:
+                    break
+            if vides_entre:
+                deux_longues = len(items) == 2 and all(len(x.texte) >= LONGUE_PUCE for x in items)
+                if deux_longues:
+                    constats.append(Constat("H", "information", _lieu_h(items[0]),
+                        "Deux puces longues séparées par une ligne vide",
+                        "Admis pour les énumérations de deux puces longues (rappel 243 bis, conventions, pièces au greffe) ; sinon, coller les puces."))
+                else:
+                    constats.append(Constat("H", "bloquant" if len(items) >= 3 else "a_verifier", _lieu_h(items[0]),
+                        "Ligne vide entre des puces (%d puces, %d ligne(s) vide(s))" % (len(items), vides_entre),
+                        "Règle du 09/12/2026 : puces toujours collées entre elles."))
+            # H3 — phrase d'introduction suivie directement de la première puce
+            k = i - 1
+            if k >= 0 and not paras[k].liste and not paras[k].vide and paras[k].texte.rstrip().endswith(":"):
+                constats.append(Constat("H", "a_verifier", _lieu_h(paras[k]),
+                    "Pas de ligne vide entre la phrase d'introduction et la première puce",
+                    "Règle du 16/12/2026 (décisions, rapports et courriers du juridique annuel)."))
+            i = j
+
+        # H2 — tirets ou puces tapés à la main
+        tapes = [p for p in paras if not p.liste and RE_TIRET_PUCE.match(p.texte)]
+        if tapes:
+            constats.append(Constat("H", "bloquant", _lieu_h(tapes[0]),
+                "%d énumération(s) en tirets ou puces tapés au lieu de puces Word" % len(tapes),
+                "Exemples : " + " | ".join(_court(p.texte, 45) for p in tapes[:4])))
+
+        # H4 — saut de page avant la première résolution ou décision (règle du 30/11/2026)
+        for n, p in enumerate(paras):
+            if RE_PREMIERE.match(p.texte):
+                k = n - 1
+                prec = []
+                while k >= 0 and paras[k].vide:
+                    prec.append(paras[k]); k -= 1
+                if p.saut_page_avant or any(x.saut_page_dedans or x.saut_page_avant for x in prec) or (k >= 0 and paras[k].saut_page_dedans):
+                    constats.append(Constat("H", "bloquant", _lieu_h(p),
+                        "Saut de page avant la première résolution ou décision",
+                        "Règle du 30/11/2026 : elle suit directement le texte qui la précède."))
+                break
+
+        # H5 — série de lignes vides servant de faux saut de page
+        serie = 0
+        for n, p in enumerate(paras):
+            serie = serie + 1 if p.vide and not p.saut_page_dedans else 0
+            if serie == 3:
+                constats.append(Constat("H", "a_verifier", "corps, paragraphe %d" % (p.rang - 2),
+                    "Trois lignes vides consécutives ou plus (faux saut de page ?)",
+                    "Règle du 08/12/2026 : aucun blanc parasite."))
+
+        # H6 — saut de page manuel caché dans un paragraphe qui porte du texte
+        caches = [p for p in paras if p.saut_page_dedans and p.texte.strip()]
+        if caches:
+            constats.append(Constat("H", "a_verifier", _lieu_h(caches[0]),
+                "%d saut(s) de page manuel(s) dans un paragraphe de texte" % len(caches),
+                "Vérifier au rendu qu'aucun blanc parasite n'en résulte."))
+
+        # H7 — « 1er » non mis en exposant
+        if premiers:
+            constats.append(Constat("H", "a_verifier", "Document",
+                "%d « 1er » non mis en exposant" % len(premiers),
+                "Exemples : " + " | ".join(_court(t, 40) for t in premiers[:4])))
+
+    # Règles de texte (tous formats)
+    regles = [
+        (re.compile(r"\b39\s+,\s*4\b|\b39,\s+4\b"), "bloquant", "« 39,4 » écrit avec une espace",
+         "Écrire « article 39,4 du CGI », sans espace après la virgule (16/11/2026)."),
+        (re.compile(r"\bYD\s*/\s*YD\b"), "bloquant", "Références « YD/YD »",
+         "Références « LJ/YD » : expert-comptable signataire / Yoann (16/12/2026)."),
+        (re.compile(r"\banciennement\b", re.I), "a_verifier", "Mention « anciennement »",
+         "Déclaration de confidentialité : seule la dénomination actuelle (16/11/2026)."),
+    ]
+    for rx, grav, objet, detail in regles:
+        for b in blocs:
+            m = rx.search(b.texte)
+            if m:
+                constats.append(Constat("H", grav, b.lieu(), objet, detail + " Extrait : " + _extrait(b.texte, m.start(), m.end(), 35)))
+
+    # H8 — espaces ordinaires là où une espace insécable est attendue
+    familles = [
+        ("nombre suivi de « % » ou « € »", re.compile(r"\d [%€]")),
+        ("guillemets « … »", re.compile(r"« |(?<=\S) »")),
+        ("« : » d'un intertitre", re.compile(r"^[^\n]{1,60}\S :$")),
+    ]
+    for libelle, rx in familles:
+        touches = [b for b in blocs if rx.search(b.texte)]
+        if touches:
+            constats.append(Constat("H", "a_verifier", touches[0].lieu(),
+                "Espace ordinaire au lieu d'une espace insécable : %s (%d paragraphe(s))" % (libelle, len(touches)),
+                "Règle du 16/12/2026 : aucun mot ou chiffre isolé en fin de ligne. Exemples : "
+                + " | ".join(_court(b.texte, 40) for b in touches[:3])))
+
+
+# --------------------------------------------------------------------------
 # Rapport
 # --------------------------------------------------------------------------
 
@@ -1122,6 +1306,7 @@ NOMS_MODULES = {
     "E": "E. Montants en chiffres et en lettres",
     "F": "F. Structure : numérotation, renvois internes, termes définis",
     "G": "G. Fidélité au modèle",
+    "H": "H. Règles de forme ECA (second cerveau § 5)",
 }
 
 
@@ -1138,7 +1323,7 @@ def rapport_markdown(nom, constats, inventaire, nb_blocs):
     l.append("")
     l.append("Contrôle mécanique de forme : il ne vérifie ni l'exactitude juridique ni le contenu des références "
              "(rôle du legal-hallucination-checker et de la relecture).")
-    for mod in "ACDEFGB":
+    for mod in "ACDEFGHB":
         liste = [c for c in constats if c.module == mod]
         if mod == "G" and not liste:
             continue
@@ -1190,11 +1375,12 @@ def controler(chemin, config, modele=None):
     module_f(blocs, constats, inventaire)
     if modele:
         module_g(blocs, constats, modele, config)
+    module_h(chemin, blocs, constats)
     return constats, inventaire, len(blocs), meta
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Contrôleur de livrable ECA EXPERTISE (modules A à G).")
+    ap = argparse.ArgumentParser(description="Contrôleur de livrable ECA EXPERTISE (modules A à H).")
     ap.add_argument("livrable")
     ap.add_argument("--config")
     ap.add_argument("--rapport", help="Chemin du rapport Markdown (sinon affiché)")

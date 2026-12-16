@@ -1,4 +1,4 @@
-# Contrôleur de livrable ECA — version 2
+# Contrôleur de livrable ECA — version 3
 
 Contrôle mécanique de forme d'un livrable avant remise (`socle-eca` § 9). Il
 repère, il ne certifie pas : ni l'exactitude juridique, ni le contenu des
@@ -33,6 +33,7 @@ bloquante subsiste, `0` sinon, `1` si le contrôle a échoué (ne jamais conclur
 | D | Champs non remplis, suivi des modifications, commentaires, texte masqué, surlignages, métadonnées hors auteurs autorisés | Bloquant, à vérifier ou information |
 | E | Montant ou nombre en chiffres discordant avec sa forme en lettres | Bloquant |
 | F | Numérotation des articles (y compris numérotation automatique de Word, tables des matières écartées), sous-numérotation, renvois internes vers un article inexistant, termes définis jamais utilisés ou définis deux fois, expressions en majuscules employées sans définition (10 au plus par document) | Bloquant pour une numérotation saisie discontinue ou un renvoi au-delà du dernier article d'une structure fiable ; à vérifier sinon |
+| H | Règles de forme validées par Yoann (second cerveau § 5) : ligne vide entre des puces Word (exception : deux puces longues), tirets ou puces tapés à la main, saut de page avant la première résolution ou décision, phrase d'introduction collée à la première puce, trois lignes vides consécutives, saut de page manuel dans un paragraphe de texte, « 1er » sans exposant, « 39, 4 », « YD/YD », « anciennement », espace ordinaire là où une insécable est attendue (nombre et « % » ou « € », guillemets, « : » d'un intertitre) | Bloquant pour les puces espacées (trois ou plus), les tirets tapés, le saut de page avant la première résolution, « 39, 4 » et « YD/YD » ; à vérifier sinon |
 | G | Avec `--modele` : rédaction modifiée par rapport au modèle hors données du dossier (accords en genre et en nombre, dates, noms, adresses et numéros tolérés), paragraphes supprimés ou ajoutés, données du précédent restées dans le livrable | À vérifier |
 
 ## Banc d'essai (05/11/2026)
@@ -48,6 +49,23 @@ bloquante subsiste, `0` sinon, `1` si le contrôle a échoué (ne jamais conclur
   aléatoire de 30 alertes bloquantes hors modèles, 30 correspondent à la règle
   ou à un champ non rempli, dont 3 à 4 reproductions de textes légaux non
   placées entre guillemets (non détectables comme citations).
+
+## Module H (16/12/2026)
+
+Essai sur les 94 fichiers .docx du dépôt : aucun échec de lecture. Sur les 12
+PV et actes du dossier des PV, le module relève des tirets tapés dans les
+modèles de référence eux-mêmes (PV d'AGE et procuration), des puces espacées
+dans des actes antérieurs à la règle du 09/12/2026 et de nombreuses espaces
+ordinaires avant « % », « € » et dans les guillemets. Documents fictifs : toutes
+les erreurs insérées sont relevées ; sur la version conforme, seules restent
+des alertes « à vérifier » justifiées.
+
+Limites du module H : il lit les paragraphes de premier niveau du corps (les
+tableaux sont exclus des règles d'espacement) ; il ne voit pas le rendu de
+page (signature isolée, titre séparé de son texte, montant coupé en fin de
+ligne) : le contrôle du rendu page par page reste obligatoire ; le « : »
+d'intertitre est repéré sur les paragraphes courts terminés par « : », ce
+qui peut viser une phrase d'introduction.
 
 Limites connues : un délai reproduit d'un texte légal sans guillemets est
 signalé comme bloquant (à vérifier si une règle de computation par défaut
