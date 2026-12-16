@@ -72,6 +72,8 @@
   - Extension de l'objet social à une nouvelle activité : vérifier si elle peut constituer un changement d'activité réelle au sens fiscal (cessation d'entreprise : imposition immédiate, déclaration, perte des déficits reportables) et, le cas échéant, le mentionner dans le PV et alerter Yoann.
 - Base par défaut : les modèles de ce dépôt. Survoler pour choisir le modèle, puis relire le modèle retenu EN ENTIER ; faire évoluer le modèle à chaque utilisation. Un associé unique ne justifie pas des statuts allégés. Statuts de SAS : appliquer `01_Statuts/DEFAUTS_CONNUS_MODELES_SAS.md`.
 - Standard M&A international (définitions et règles d'interprétation en tête, articles numérotés, paragraphes en bloc justifiés, règles de procédure, clauses de style, annexe « Points de vigilance ECA ») réservé aux gros actes : LOI, protocole de cession, GAP, acte définitif de cession de titres, compromis et acte définitif de cession de fonds, traité de fusion, traité d'APA (liste non limitative). Niveau de détail élevé par défaut, calibré sur le risque.
+- Liberté de rédaction et précédents (16/12/2026) : la liberté vaut aussi pour les procurations, mais elle s'exerce à partir du dépôt et des précédents validés (modèles, dossiers comparables, mémoire), qui montrent ce que Yoann attend ; elle remplace la reprise mot pour mot de la procuration de référence (27/10/2026).
+- Pas de note interne (16/12/2026) : pour tous les actes de la vie sociale, juridique annuel compris, aucune note interne n'accompagne les actes, sauf demande de Yoann ; les alertes figurent dans le message de remise.
 - PV, actes unanimes, procurations, statuts mis à jour, rapports de gérance : pas d'appareil formel M&A (article de définitions, règles d'interprétation, clauses de style, annexe de vigilance), mais même exigence de fond ; partir des modèles du dépôt (PV d'AGE, procuration de référence) et de leur présentation, avec la liberté de rédaction ci-dessus pour le texte (mise à jour du 02/12/2026).
 - Pactes et statuts : toute modification d'un terme ou d'une clause oblige à anticiper ses répercussions sur tout le document et à proposer la rédaction la plus sûre. Exemple : une formule de prix rend la valeur déterminable, l'article 1843-4 C. civ. ne s'applique plus de plein droit ; adapter la clause d'expertise par renvoi conventionnel exprès.
 - Pacte d'associés : seule exception à la liberté de rédaction. Les trois documents du dossier `08_Pacte_Associes` sont un modèle d'avocate de référence, superbement rédigé : en reprendre les clauses mot pour mot, lus en entier, adaptées aux seuls termes du dossier (skill `pacte-associes`). Reprise fidèle ne veut pas dire reprise aveugle (précision du 02/12/2026) : le modèle et les clauses sanctions sont à jour des textes au 1er juin 2025 ; à chaque utilisation, garder un regard critique et une hauteur de vue, et relever ce que la loi, la jurisprudence ou la doctrine administrative postérieures, ou les faits du dossier, rendent inexact, dépassé ou inadapté. Proposer alors une amélioration ciblée, sourcée et pragmatique (clause d'origine, rédaction proposée, motif), soumise à Yoann dans la rédaction finale du pacte du dossier ; ne pas réécrire ce qui reste correct.
@@ -83,6 +85,7 @@
 - Répartition du capital en tableau sans bordures verticales (associé / pleine propriété / nue-propriété / total, numéros des parts en petit sous chaque nombre, ligne de total), suivi de « Soit … parts présentes, représentant la totalité… ».
 - Usufruitiers en un paragraphe précisant les numéros de parts de chaque nu-propriétaire.
 - Un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
+- Titres de résolution solidaires de leur texte ; « 1er » en exposant (20/11/2026, reportés ici le 16/12/2026).
 - Résolutions et signatures : appliquer la règle générale du § 5.3, qui remplace les règles de présentation antérieures sur ces deux points.
 
 ### 5.2 Juridique annuel
@@ -96,7 +99,7 @@
 
   ### 5.3 Juridique annuel — règles décidées pour l'application de bureau (26 au 30/11/2026)
 
-> Règles de pratique du cabinet. Les références légales citées ici ont été lues à la source le 30/11/2026 (C. civ. 1422 le 26/11/2026), sauf mention contraire ; elles se relisent dans leur version applicable à la date de l'acte.
+> Règles de pratique du cabinet. Les règles de fond et de contrôle (documents à produire, contrôles systématiques, fonctionnement) s'appliquent par déduction à partir des données de chaque dossier et ne sont pas recopiées dans les skills ; les règles de forme (courriers, décisions d'associé unique) s'appliquent à la lettre (décision du 16/12/2026). Les références légales citées ici ont été lues à la source le 30/11/2026 (C. civ. 1422 le 26/11/2026), sauf mention contraire ; elles se relisent dans leur version applicable à la date de l'acte.
 
 **Documents à produire**
 - Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D. 230-1), si elle relève des catégories exclues (L. 123-16-2), si son activité consiste à gérer des titres de participations ou des valeurs mobilières (holding : rapport obligatoire quelle que soit la taille), ou si les statuts l'imposent. Statuts introuvables : le rédiger et le signaler. Contenu : matrice des mentions obligatoires selon la forme, la taille, la présence d'un commissaire aux comptes, la qualité de holding ou de société de groupe ; mention du mécénat (L. 232-1, II, 5° bis) pour les rapports relevant de la version en vigueur au 01/01/2027.
@@ -165,6 +168,7 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- 16/12/2026 : alignement des skills `juridique-annuel`, `redaction-acte` et `socle-eca` sur ce registre (puces collées, pas de note interne, courriers sur en-tête ECA, rapport spécial, 243 bis, signature électronique, liberté de rédaction guidée par les précédents) ; règles de pratique du § 5.3 appliquées par déduction dossier, non recopiées dans les skills.
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
 - 16/12/2026 : forme des décisions d'associé unique et du rapport de gestion (§ 5.3).

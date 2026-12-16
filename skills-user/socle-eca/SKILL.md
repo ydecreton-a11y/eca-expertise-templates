@@ -318,14 +318,18 @@ restructuration de même envergure.
 unanimes, décisions d'associé unique, statuts et statuts mis à jour, rapports
 de gérance ou de présidence, procurations et pouvoirs pour formalités : partir
 des **modèles du dépôt GitHub** (PV d'AGE de SARL : précédent « Glanworth » ;
-procuration : précédent « CELEFI »), en conserver la forme et la présentation.
-Si le modèle est insuffisant ou erroné, le compléter ou le corriger de sa
-propre initiative, avec l'exigence d'un avocat senior en droit des affaires
+procuration : précédent « CELEFI ») et des précédents validés, qui montrent ce
+que Yoann attend ; la présentation validée (REGLES-ET-NOTES.md § 5.1 et
+« Forme des PV et décisions ») est conservée, le texte est rédigé librement
+(liberté de rédaction, registre § 5, 02/12/2026). Si le modèle est
+insuffisant ou erroné, le compléter ou le corriger de sa propre initiative,
+avec l'exigence d'un avocat senior en droit des affaires
 (mentions obligatoires, majorités, renonciations, références exactes), sans
 l'habiller au standard M&A : pas d'article de définitions, pas de règles
 d'interprétation, pas de clauses de style, pas d'annexe « Points de
-vigilance » dans l'acte. Les points de vigilance vont dans une note interne
-séparée. Détail : `redaction-acte`, Étape 6.
+vigilance » dans l'acte. Les points de vigilance vont dans le message de
+remise à Yoann ; pas de note interne jointe aux actes, sauf demande (règle du
+16/12/2026). Détail : `redaction-acte`, Étape 6.
 
 Restent applicables à **tous** les actes : délais qualifiés (§ 6.3), aucune
 mention de tiers (§ 6.11), relecture profonde (§ 6.12), vérification des
