@@ -111,7 +111,7 @@ courant). Les points mineurs sont écartés ou regroupés.
 Tout chiffre du rapport est recalculé par script ; tout fait non établi par les
 pièces (perspectives, absence d'événement post-clôture, origine d'un produit)
 est soumis au client ou au collaborateur comptable avant signature, et listé
-dans la note interne.
+dans le message de remise à Yoann (pas de note interne, règle du 16/12/2026).
 
 ## Phase 2 — Tableau de contrôle (avant tout acte)
 
@@ -172,7 +172,7 @@ N-1 n'est reprise que si elle reste exacte.
 |---|---|---|
 | Situation et évolution de l'activité | Analyse objective et chiffrée : CA, marge, formation du résultat (postes explicatifs), situation financière et endettement | Formules creuses (« bonne orientation », « vigilance de la direction ») non étayées par les chiffres |
 | Événements importants | Faits de l'exercice dans la situation de l'exercice ; seuls les faits postérieurs à la clôture sous la rubrique post-clôture | Placer sous « depuis la clôture » un fait de l'exercice ; affirmer l'absence d'autre événement sans l'avoir fait confirmer |
-| Contentieux et contrôles en cours | Chronologie exacte de la procédure, enjeux notifiés, stade actuel | Toute phrase qui reconnaît le bien-fondé d'un redressement ou contredit la défense (le rapport peut être demandé par l'administration) ; les risques de même nature sur les exercices non prescrits vont dans la note interne, pas dans le rapport |
+| Contentieux et contrôles en cours | Chronologie exacte de la procédure, enjeux notifiés, stade actuel | Toute phrase qui reconnaît le bien-fondé d'un redressement ou contredit la défense (le rapport peut être demandé par l'administration) ; les risques de même nature sur les exercices non prescrits sont signalés à Yoann dans le message de remise, pas dans le rapport |
 | Risques et incertitudes | Risques propres à la société et chiffrés quand c'est possible : prix, crédit, liquidité et trésorerie, réglementaire, fiscal, dépendance | Liste générique reprise de N-1 |
 | Changement comptable | Changement de méthode ou de règlement et effet sur la comparabilité | Tableau N / N-1 présenté comme comparable sans réserve |
 | Filiales et participations | Activité et résultats de chaque filiale ou société contrôlée, dividendes reçus | Rubrique laissée vide ou reprise de N-1 |
@@ -198,32 +198,57 @@ N-1 n'est reprise que si elle reste exacte.
      autres réserves, dividendes, report à nouveau) avec contrôle arithmétique
      **par calcul**, pas de tête ;
    - distribution : montant global, montant par titre, date de mise en
-     paiement, postes prélevés (expressément pour les réserves) ; rappel des
-     distributions des trois exercices précédents si la loi l'exige pour la
-     forme ;
+     paiement, postes prélevés (expressément pour les réserves) ;
+   - société à l'IS : rappel des distributions des trois exercices précédents
+     dans **toute** résolution d'affectation, même sans distribution
+     (« aucun dividende… » à défaut), avec la ventilation éligible / non
+     éligible à l'abattement de 40 % ; dividendes versés à un associé personne
+     morale ventilés en « éligibles » (cohérence avec l'IFU) — CGI art. 243 bis,
+     à relire à la source ;
    - conventions réglementées ; rémunérations ; renouvellements de mandats ;
    - décision sur les capitaux propres si le seuil est franchi ;
    - situation C : reprise des engagements de la période de formation non
      couverts par l'état annexé ou le mandat, à valider avec Yoann ;
    - pouvoirs pour formalités.
-3. Standard du socle § 6 pour la forme ; Word ECA (socle § 8).
+3. Forme des actes de la vie sociale (socle § 6.0) ; Word ECA (socle § 8).
+   Règles de forme validées par Yoann : REGLES-ET-NOTES.md § 5.1, § 5.2,
+   règles de forme du § 5.3 (courriers, décisions d'associé unique) et
+   « Forme des PV et décisions », lus en entier et appliqués à la lettre ;
+   elles priment sur toute présentation d'une trame N-1. Les règles de
+   pratique du § 5.3 (documents à produire, contrôles, fonctionnement)
+   s'appliquent en les déduisant des données de chaque dossier.
+   Décisions d'associé unique : même rigueur de forme qu'une AG, aucune
+   présentation propre. SARL et SELARL : approbation en assemblée réellement
+   tenue, pas d'acte unanime.
 4. **Démembrement** : identifier qui vote quoi (affectation des bénéfices,
    autres décisions) selon les statuts et la loi ; qui perçoit le dividende ;
    distribution prélevée sur des réserves → question du quasi-usufruit à
    signaler (renvoi strategie-patrimoniale si enjeu).
+5. **Courriers d'accompagnement** (client et greffe) : toujours sur l'en-tête
+   ECA (modèle « courrier ECA » du dépôt), jamais sur papier libre, dans la
+   mise en forme exacte du registre (§ 5.3), références « LJ/YD » (expert-
+   comptable signataire / Yoann, jamais « YD/YD »).
+6. **Rapport spécial sur les conventions** : produit chaque fois que la forme
+   et le dossier l'exigent ; son absence est une anomalie bloquante.
+7. **Signature électronique** : poser la question à Yoann avant de finaliser ;
+   si oui, mention eIDAS selon le registre (« Forme des PV et décisions »).
 
 ## Phase 4 — Contrôles et suites
 
 - **Contrôle bloquant du tableau comparatif** : avant remise, extraire le contenu de chaque tableau et de chaque objet intégré du rapport et vérifier que la colonne N porte les chiffres de l'exercice traité. Un rapport dont le tableau n'est pas mis à jour n'est pas remis.
 - **Contrôle bloquant 39,4** : la mention des charges non déductibles du PV et du rapport est établie à partir des comptes de l'exercice (Pennylane ou bilan et liasse transmis par Yoann), jamais reprise de N-1.
-- **Mise en page** (rendu PDF page par page avant remise) : aucun saut de page manuel caché dans un paragraphe, aucune série de lignes vides servant de faux saut de page, une ligne vide entre deux puces, titres solidaires de leur texte, signatures sur la page de la clôture, espaces insécables dans les montants ; ne jamais réécrire le texte d'un run qui contient un objet (le tableau intégré serait supprimé).
+- **Mise en page** (rendu PDF page par page avant remise) : aucun saut de page manuel caché dans un paragraphe, aucune série de lignes vides servant de faux saut de page, aucun saut de page avant la première résolution ou décision ; puces Word **collées entre elles**, sans ligne vide (règle du 09/12/2026 ; seule exception : énumération de deux puces longues — rappel 243 bis, conventions, pièces au greffe — séparées par une ligne vide) ; une ligne vide entre la phrase d'introduction et la première puce ; titres solidaires de leur texte ; dernière décision, clôture et signatures sur la même page ; espaces insécables entre un nombre et « % » ou « € », dans les guillemets et avant le « : » des intertitres ; « 1er » en exposant ; ne jamais réécrire le texte d'un run qui contient un objet (le tableau intégré serait supprimé).
+- **Forme d'écriture** : « article 39,4 du CGI » sans espace après la virgule ; montants d'affectation alignés en colonne sur les tabulations (libellé du bénéfice en gras, montant non gras) ; déclaration de confidentialité à la seule dénomination actuelle, sans « anciennement ».
+- **Confrontation au registre** : avant remise, relire REGLES-ET-NOTES.md § 5 et « Forme des PV et décisions » et cocher chaque règle sur les actes et courriers produits ; tout écart est corrigé.
 - **Revue anti-reconduction** : comparer chaque paragraphe du rapport et du PV
   à N-1 ; tout paragraphe inchangé est justifié en une ligne (« toujours exact
   parce que… ») ou réécrit.
-- **Note interne « angles morts »** remise avec les actes, hiérarchisée, limitée
-  aux points significatifs : points à confirmer par le client, conventions à
-  compléter, risques non écrits dans le rapport, questions comptables
-  (provision, classement des réserves), trésorerie du dividende.
+- **Alertes « angles morts »** dans le message de remise à Yoann, jamais dans
+  une note interne jointe aux actes (règle du 16/12/2026, sauf demande de sa
+  part) : hiérarchisées, limitées aux points significatifs — points à
+  confirmer par le client, conventions à compléter, risques non écrits dans
+  le rapport, questions comptables (provision, classement des réserves),
+  trésorerie du dividende.
 
 - Arithmétique de l'affectation recalculée par script.
 - Cohérence entre PV, liasse et Pennylane (résultat, réserves, dividendes).

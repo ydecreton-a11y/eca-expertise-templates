@@ -61,12 +61,16 @@ consécutives, pièces manquantes. **Attendre la validation de Yoann.**
    client.
 2. **Précédents ECA hors dépôt** : dossier client connecté, conversations
    passées (recherche par type d'acte), fiches mémoire.
-3. **Contrôle de niveau** : un précédent daté ou fautif n'est pas recopié
-   aveuglément : références relues et corrigées, coquilles supprimées, délais
-   qualifiés, mentions obligatoires complétées. Sa **forme est en revanche
-   conservée** : un PV, un acte unanime, une décision, des statuts, un rapport
-   de gérance ou un pouvoir ne sont **jamais** reconstruits au standard M&A (socle § 6.0, décision
-   de Yoann du 27/10/2026). Précédents de forme : PV d'AGE de SARL → précédent
+3. **Contrôle de niveau et liberté de rédaction** (REGLES-ET-NOTES.md § 5,
+   02/12/2026) : le modèle du dépôt et les précédents validés (dépôt, mémoire,
+   dossiers comparables) montrent ce que Yoann attend ; ils sont la base de
+   travail, lue en entier, pas un texte intangible. Références relues et
+   corrigées, coquilles supprimées, délais qualifiés, mentions obligatoires
+   complétées ; le texte est amélioré, complété ou allégé librement selon le
+   dossier. Restent impératives : la présentation validée (registre § 5.1 et
+   « Forme des PV et décisions ») et la forme d'acte de la vie sociale : un PV,
+   un acte unanime, une décision, des statuts, un rapport de gérance ou un
+   pouvoir ne sont **jamais** reconstruits au standard M&A (socle § 6.0). Précédents de forme : PV d'AGE de SARL → précédent
    « Glanworth » ; procuration pour formalités → précédent « CELEFI ».
 4. **Aucun modèle pertinent** : construire l'acte à partir des textes en
    vigueur (mentions légales obligatoires d'abord), dans la forme classique
@@ -113,8 +117,8 @@ Toujours vérifier en outre : décisions qui augmentent les engagements
 
 Chaque fiche liste ce qu'il faut **trancher, rédiger et prévenir**. Aucune
 modification n'est rédigée sans que sa fiche ait été parcourue en entier et ses
-points reportés dans le plan (Étape 2) ou dans une note interne séparée
-« Points de vigilance ECA » (jamais annexée à un acte déposé au greffe).
+points reportés dans le plan (Étape 2) ou dans le message de remise à Yoann
+(pas de note interne, règle du 16/12/2026, sauf demande de sa part).
 
 ### F1 — Dénomination sociale
 - **Organe** : modification statutaire (4.1).
@@ -298,8 +302,14 @@ ou le corriger de sa propre initiative, avec l'exigence d'un avocat senior en
 droit des affaires, sans changer sa forme : **pas** d'article
 « Définitions et interprétation », pas de termes définis en majuscules, pas de
 clauses de style ni d'annexe « Points de vigilance » dans l'acte. Mise en forme
-du précédent reprise telle quelle (en-tête de la société, police et
-présentation du précédent).
+du précédent reprise (en-tête de la société, police et présentation), en
+appliquant les règles de forme validées par Yoann : REGLES-ET-NOTES.md § 5.1
+et « Forme des PV et décisions », lus en entier — notamment puces Word
+collées entre elles pour toute énumération (ordre du jour, documents mis à
+disposition), tableau de répartition du capital, aucun saut de page avant la
+première résolution, titres de résolution solidaires de leur texte,
+signatures sur la page de la clôture (un ou plusieurs signataires), SARL :
+signature du président de séance et du ou des gérants, « 1er » en exposant.
 
 Pour un PV d'assemblée (forme « Glanworth ») : numéro RCS ; titre
 « ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DU … » ; « L'an …, Le …, À … heures » ;
@@ -310,7 +320,9 @@ rapport ; résolutions en titre gras souligné (« PREMIÈRE RÉSOLUTION »…),
 résolution par décision, article modifié reproduit en italique entre
 guillemets ; mention « Cette résolution est adoptée à l'unanimité… » ou du
 détail des votes ; levée de séance ; « De tout ce que dessus… » ; mention de
-signature électronique ; blocs de signature. Restent obligatoires : majorité
+signature électronique **si Yoann confirme une signature électronique**
+(toujours lui poser la question ; mention eIDAS selon le registre) ; blocs de
+signature. Restent obligatoires : majorité
 statutaire respectée, renonciation aux délais consignée si l'assemblée se
 tient sans convocation régulière, date d'effet, statuts mis à jour annexés,
 pouvoirs pour formalités, délais qualifiés (jours calendaires, ouvrés,
@@ -319,7 +331,9 @@ ouvrables). Reprendre le texte du précédent quand il est juste.
 Pour une procuration (forme « CELEFI ») : « Je soussigné… agissant en qualité
 de… de la société… », « Donne, par les présentes, pouvoir à… », liste des
 formalités, formule générale de pouvoirs, décharge, « Fait à …, le … »,
-mention « Bon pour pouvoir ».
+mention manuscrite « Bon pour pouvoir » en signature papier ; en signature
+électronique, elle est supprimée et remplacée par la mention eIDAS (registre,
+« Forme des PV et décisions »).
 
 **Prises d'acte de vigilance dans le PV (souhait de Yoann, 27/10/2026).** Pour
 toute modification (objet, siège, dénomination, capital, transformation, date de
@@ -336,8 +350,9 @@ conclusion fiscale non acquise (ne pas écrire qu'une opération « n'entraîne
 pas » cessation si le seuil peut être franchi). Pas de pavé : trois ou quatre
 puces au plus.
 
-L'analyse complète (chiffrage, incertitudes, sources) va dans une **note
-interne séparée « Points de vigilance ECA »**, jamais dans l'acte déposé.
+L'analyse complète (chiffrage, incertitudes, sources) va dans le **message de
+remise à Yoann**, jamais dans l'acte déposé ; pas de note interne jointe,
+sauf demande de sa part (règle du 16/12/2026).
 
 ## Étape 7 — Contrôle de cohérence
 
