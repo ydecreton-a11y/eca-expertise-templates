@@ -1,6 +1,6 @@
 ---
 name: maintenance-skills
-description: "Maintenance des skills ECA EXPERTISE : contrôle à la source de toutes les références citées dans les skills (articles, BOFiP, jurisprudence, textes, pièges datés du socle, échéances), détection des modifications, abrogations, renumérotations et versions à effet différé, mesure de l'effet sur chaque passage, correction dans le dépôt (mécanique directe, fond soumis à validation), cartes de mise à jour, rapport. Exécuté chaque trimestre et après chaque loi de finances (lancé par la veille du mercredi), ou à la demande. Déclencher sur : maintenance des skills, mise à jour des skills, skills à jour, vérifier les références des skills, index des références, impact de la loi de finances sur les skills, contrôle trimestriel. NE PAS utiliser pour vérifier les références d'un livrable (→ legal-hallucination-checker), améliorer la rédaction ou la structure d'un skill (→ darwin-skill) ou analyser un texte nouveau pour les clients (→ veille-juridique)."
+description: "Maintenance des skills ECA EXPERTISE : contrôle à la source des références citées dans les skills (articles, BOFiP, jurisprudence, pièges datés, échéances), effet sur chaque passage, correction dans le dépôt, cartes de mise à jour, rapport ; en mode Règles, intégration mensuelle des règles du second cerveau dans les skills et le contrôleur. Chaque trimestre, après chaque loi de finances, chaque mois (mode Règles) ou à la demande. Déclencher sur : maintenance des skills, skills à jour, vérifier les références des skills, impact de la loi de finances sur les skills, intègre mes règles, aligne les skills sur le second cerveau. NE PAS utiliser pour vérifier un livrable (→ legal-hallucination-checker), améliorer la rédaction d'un skill (→ darwin-skill) ou analyser un texte nouveau (→ veille-juridique)."
 ---
 
 # Maintenance des skills — ECA EXPERTISE
@@ -28,6 +28,7 @@ trouvé ≠ inexistant »).
 | Complet | Tâche trimestrielle ; demande de « maintenance complète » | Toutes les entrées de l'index, pièges datés du socle, échéances du trimestre à venir |
 | Loi de finances | Lancé par la veille du mercredi, texte précisé au lancement ; demande | Dispositions du texte publié au JORF, puis toutes les entrées de l'index qu'elles touchent |
 | Ciblé | Lancé par la veille (textes ou articles précisés) ; demande sur une référence | Références listées et toutes leurs occurrences |
+| Règles | Tâche mensuelle ; demande « intègre mes règles », « aligne les skills sur le second cerveau » | Règles et notes du second cerveau (REGLES-ET-NOTES.md) depuis la dernière passe, confrontées à tous les skills et au contrôleur de livrable (§ 2.8) |
 
 Le message de lancement précise le mode et, le cas échéant, les textes ou
 articles ; à défaut : mode complet. Exécution sans surveillance : ne poser
@@ -129,6 +130,52 @@ Toute échéance de l'index qui tombe avant le prochain contrôle trimestriel
 référence CIBS en regard de l'ancienne référence CGI). Les échéances nouvelles
 repérées (versions différées) sont inscrites à l'index.
 
+### 2.8 Règles du second cerveau (mode Règles)
+
+Objet : qu'une règle donnée par Yoann ne vive pas seulement dans le registre
+et la mémoire, mais qu'aucun skill ne dise le contraire et que les règles
+mécaniques soient contrôlées par l'outil. Le registre REGLES-ET-NOTES.md est
+la source ; les skills y renvoient plutôt que de le recopier.
+
+1. **Périmètre** : lire le registre **en entier** ; repérer dans son journal
+   (§ 8 du registre) et dans le corps toutes les règles datées depuis la
+   dernière passe (dernière ligne « Passe des règles du … » du journal ; à
+   défaut, depuis le 16/12/2026).
+2. **Mémoire** : si les préférences de Yoann sont visibles dans la session,
+   les confronter au registre. Règle présente en mémoire et absente du
+   registre → l'ajouter au registre, anonymisée (dépôt public). Contradiction
+   entre mémoire et registre → la signaler à Yoann, ne jamais modifier la
+   mémoire (consigne permanente).
+3. **Classer chaque règle** :
+
+| Nature | Exemple | Traitement |
+|---|---|---|
+| Règle de forme ou de sortie visant un type de livrable | Puces collées ; courriers sur en-tête ECA | Renvoi au registre et point de contrôle bloquant dans chaque skill qui produit ce livrable |
+| Règle qui **remplace** une règle antérieure | Puces collées (remplace la ligne vide entre puces) | Rechercher l'ancienne règle dans **tous** les skills, le CLAUDE.md du dépôt et le registre ; corriger chaque occurrence contraire |
+| Règle mécanique | « 39,4 » sans espace ; « YD/YD » | Ajouter le contrôle au module H du contrôleur de livrable, avec un cas d'essai fictif qui la viole et un qui la respecte ; relancer le contrôleur sur les .docx du dépôt (aucun échec de lecture admis) |
+| Règle de pratique déduite du dossier | Documents à produire selon la taille de la société | Ni recopie ni contrôle : le registre suffit |
+| Règle de fond juridique ou fiscale | Ventilation 243 bis | Référence relue à la source avant d'entrer dans un skill (checker) ; marquée point d'entrée si elle n'est pas vérifiée |
+
+4. **Contradictions** : en plus des règles nouvelles, rechercher dans tous
+   les skills les formulations contraires à une règle en vigueur du registre
+   (exemples constatés le 16/12/2026 : ligne vide entre puces, note interne
+   jointe aux actes, reprise mot pour mot d'un précédent). Deux règles du
+   registre incompatibles entre elles → arbitrage de Yoann, rien n'est
+   tranché seul.
+5. **Modèles du dépôt** : relancer le contrôleur (module H) sur les modèles
+   de référence (`INDEX-MODELES.md`) ; un modèle qui viole une règle de forme
+   est signalé avec la correction proposée (la correction d'un modèle se fait
+   sur validation de Yoann).
+6. **Écriture** : branche `regles/AAAAMMJJ`, demande de fusion ; une ligne
+   ajoutée au journal du registre : « Passe des règles du JJ/MM/AAAA :
+   [règles intégrées, skills touchés, contrôles ajoutés, points soumis à
+   Yoann] ». Les intégrations de règles déjà validées par Yoann sont
+   fusionnées selon sa consigne du 02/11/2026 (Claude fusionne et le
+   signale), lorsque l'environnement le permet ; sinon, la demande de fusion
+   reste ouverte et le rapport le dit. Cartes de mise à jour : § 6.
+7. **Aucune règle nouvelle** : une ligne au journal (« Passe des règles du … :
+   rien à intégrer ») et une notification, sans branche.
+
 ## 3. Effet sur chaque passage
 
 Pour chaque référence touchée, relire **chaque occurrence** avec son contexte
@@ -203,6 +250,11 @@ Actions demandées à Yoann : cartes à valider, demande de fusion, arbitrages
 Contrôle des références des corrections : [rapport du checker]
 ```
 
+En mode Règles, le rapport porte : règles examinées, classement, skills
+modifiés (passages), contrôles ajoutés au module H, contradictions corrigées,
+modèles non conformes, points soumis à Yoann (arbitrages, écarts mémoire /
+registre).
+
 Livraison, selon les consignes de la tâche programmée :
 - un seul mail à Yoann seul (aucun autre destinataire, ni copie, ni transfert),
   objet « Maintenance des skills ECA – [date] – [n] corrections » : synthèse,
@@ -231,3 +283,6 @@ premier lot non traité ; tout lot non traité est signalé dans le rapport.
   (§ 1.4).
 - Laisser une entrée « à vérifier » au-delà de deux contrôles : la traiter en
   priorité.
+- Mode Règles : recopier le registre dans les skills au lieu d'y renvoyer
+  (deux copies divergent tôt ou tard) ; ajouter une règle sans chercher
+  l'ancienne règle qu'elle remplace.

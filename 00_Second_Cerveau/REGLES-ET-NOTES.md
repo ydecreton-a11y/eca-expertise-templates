@@ -168,6 +168,7 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- Passe des règles du 16/12/2026 (initiale, faite à la main) : skills `juridique-annuel`, `redaction-acte` et `socle-eca` alignés ; module H du contrôleur créé ; tirets tapés remplacés par des puces Word dans les modèles PV d'AGE et procuration de référence. Les passes suivantes sont mensuelles (`maintenance-skills`, mode Règles).
 - 16/12/2026 : alignement des skills `juridique-annuel`, `redaction-acte` et `socle-eca` sur ce registre (puces collées, pas de note interne, courriers sur en-tête ECA, rapport spécial, 243 bis, signature électronique, liberté de rédaction guidée par les précédents) ; règles de pratique du § 5.3 appliquées par déduction dossier, non recopiées dans les skills.
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
