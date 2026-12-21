@@ -50,6 +50,7 @@ Les références marquées « vérifié 28/10/2026 » ont été lues à la sourc
   - cession à un tiers, sortie ou rachat d'un associé, donation / succession, apport, valeur fiscale ;
   - 100 % ou bloc ;
   - paquet majoritaire, minorité de blocage ou minoritaire.
+- **Donation d'une PME dirigée par le donateur :** proposer le rescrit-valeur (LPF L. 18, vérifié 21/12/2026 : silence de six mois valant accord ; réserves dans `strategie-patrimoniale`).
 - **Si la demande émane d'un associé alors qu'ECA est l'expert-comptable de la société :** signaler le risque de conflit d'intérêts (code de déontologie, décret n° 2012-432, art. 145, 5° — vérifié 28/10/2026) et le secret professionnel (ordonnance n° 45-2138, art. 21 — vérifié 28/10/2026), en relisant ces deux textes. Proposer, de la plus sûre à la moins sûre :
   - A. Évaluation neutre commandée par la société ou par tous les associés, avec le même rapport pour tous (recommandée).
   - B. Mission personnelle avec lettre de mission distincte (ECA ne pourra plus être expert au sens de l'art. 1843-4).
