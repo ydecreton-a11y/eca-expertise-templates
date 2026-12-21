@@ -32,11 +32,12 @@
 
 ## 2. Vérification
 
-- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU). Casus est une source primaire au même titre que les autres.
+- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Connecteurs juridiques, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU). Casus est une source primaire au même titre que les autres.
 - Contrôle de 100 % des références en fin de livrable (legal-hallucination-checker), automatiquement, sans exclure un article « stable » ou « connu ». Aucun livrable n'est final avant ce contrôle.
 - Toute référence non lue en entier dans la session est relue à la source avant remise ou marquée « non vérifiée ».
 - Modèles d'actes : vérifier à la source toutes les références du modèle ; signaler tout écart et proposer la clause corrigée.
 - Connecteurs : interroger ceux qui sont pertinents pour la question posée, jamais un seul quand un autre couvre mieux le besoin, mais sans appels redondants ; tenir compte des quotas (Casus, Legal Data Hunter) (harmonisé le 22/11/2026).
+- Recoupement (21/12/2026) : Connecteurs juridiques sert au recoupement des recherches. Tout est lu à la source ; seuls les points décisifs sont contrôlés sur deux connecteurs au moins (définition et méthode : `socle-eca` § 2).
 - Connecteur expiré : passer par un autre connecteur couvrant la même source, sans bloquer.
 - Vérifié ou raisonné (10/12/2026) : ne jamais présenter comme vérifié un point seulement déduit par raisonnement. Dans la restitution, distinguer ce qui a été lu à la source (référence précise) de ce qui est une déduction sans source, signalée comme telle. Un contrôle portant sur un point voisin (ex. la réintégration d'un avantage) ne couvre pas le point suivant (ex. le sort du plafonnement global).
 
@@ -106,7 +107,7 @@
 - Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une activité économique, qualification décidée par Yoann une fois par société (SCI de résidence principale ou de mise à disposition gratuite : non).
 - Sociétés en sommeil : exclues du juridique annuel (pratique du cabinet).
 - Assemblée réellement tenue : convocations des associés et du commissaire aux comptes, procuration (modèle de référence, améliorable selon la liberté de rédaction du § 5), feuille de présence, texte des projets de résolutions (identique mot pour mot aux résolutions du PV), rapport de gestion s'il est obligatoire. Rien de tout cela pour une décision d'associé unique, un acte unanime ou une consultation écrite.
-- Délai d'approbation dépassé : requête en prorogation si le délai court encore, PV de régularisation s'il est expiré, une décision par exercice en cas de retard multiple ; la sanction encourue figure dans la note interne, pas dans l'acte. Choix final : Yoann.
+- Délai d'approbation dépassé : requête en prorogation si le délai court encore, PV de régularisation s'il est expiré, une décision par exercice en cas de retard multiple ; la sanction encourue figure dans le message de remise, pas dans l'acte (aligné le 21/12/2026 sur la règle « pas de note interne » du 16/12/2026). Choix final : Yoann.
 - Capitaux propres inférieurs à la moitié du capital : décision dans le PV, lettre d'information et d'honoraires (honoraires fixes du modèle), rappel des formalités de publicité ; formulation plus ferme si aucune décision n'a été prise depuis plusieurs exercices.
 - Abandon de compte courant : convention non datée, date surlignée en jaune, jamais antidatée ; situation matrimoniale de l'associé demandée (C. civ. 1422) ; clause de retour à meilleure fortune validée par Yoann.
 - Dividendes : tableau par associé (identité, adresse, titres, brut, prélèvement de l'article 117 quater CGI avec ou sans dispense, prélèvements sociaux, net, part soumise à cotisations pour un dirigeant non salarié) ; taux en paramètres datés, jamais en dur.
@@ -168,11 +169,13 @@
 
 > Journal daté des notes, avis et observations de Yoann (anonymisés). Ajouter en tête.
 
+- Audit du 21/12/2026 (passage à Opus 5.6) : consultations et analyses avec la réponse en tête (règle du 02/12/2026, que les gabarits ne suivaient pas) ; positions validées créées en « Active » (règle du 02/11/2026) ; statuts de holding et décisions de dissolution remis dans la forme de la vie sociale ; quotient sur report 150-0 B ter : deux jugements dans le même sens, plus de « jurisprudence divergente » ; TVA 2027 (CIBS L. 211-107 et L. 211-108) ; C. com. L. 823-1 remplacé par L. 821-40 ; réglages propres au modèle dans `socle-eca` § 10. Cet audit ne vaut pas passe mensuelle des règles.
 - Passe des règles du 16/12/2026 (initiale, faite à la main) : skills `juridique-annuel`, `redaction-acte` et `socle-eca` alignés ; module H du contrôleur créé ; tirets tapés remplacés par des puces Word dans les modèles PV d'AGE et procuration de référence. Les passes suivantes sont mensuelles (`maintenance-skills`, mode Règles).
 - 16/12/2026 : alignement des skills `juridique-annuel`, `redaction-acte` et `socle-eca` sur ce registre (puces collées, pas de note interne, courriers sur en-tête ECA, rapport spécial, 243 bis, signature électronique, liberté de rédaction guidée par les précédents) ; règles de pratique du § 5.3 appliquées par déduction dossier, non recopiées dans les skills.
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
 - 16/12/2026 : forme des décisions d'associé unique et du rapport de gestion (§ 5.3).
+- 21/12/2026 : Connecteurs juridiques intégré aux skills pour le recoupement (demande de Yoann). Trois lacunes corrigées à cette occasion : C. civ. art. 1865-1 (forme à peine de nullité des cessions de titres à prépondérance immobilière) absent des skills ; BOFiP Dutreil et BOFiP 150-0 B ter cités sans leurs mises à jour d'août 2026.
 - 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).

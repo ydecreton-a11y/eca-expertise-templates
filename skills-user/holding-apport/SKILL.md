@@ -1,6 +1,6 @@
 ---
 name: holding-apport
-description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, conventions d'animation ou de prestations, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, convention d'animation, management fees, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour un pur chiffrage (→ calcul-plus-value) pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
+description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, conventions d'animation ou de prestations, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, convention d'animation, management fees, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour un pur chiffrage (→ calcul-plus-value), pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
 ---
 
 # Holding et apport — ECA EXPERTISE
@@ -41,11 +41,12 @@ l'apporteur (titres communs → consentement), démembrements, garanties bancair
 
 | Sujet | Contrôle | Points d'entrée |
 |---|---|---|
-| Report d'imposition | Condition de contrôle de la holding, obligations de conservation, cession dans le délai et réinvestissement (quotité, nature, délai), déclarations annuelles | CGI art. 150-0 B ter (version à la date de l'apport, LF récentes) + BOFiP correspondant via Casus ou Legal Data Hunter |
+| Report d'imposition | Condition de contrôle de la holding, obligations de conservation, cession dans le délai et réinvestissement (quotité, nature, délai), déclarations annuelles | CGI art. 150-0 B ter (version à la date de l'apport, LF récentes) + BOI-RPPM-PVBMI-30-10-60-10 à 40 (refondus le 10/08/2026 après la LF 2026, art. 11 ; le -20 modifié à nouveau le 27/08/2026) : lire la version à la date utile, les paragraphes distinguant les cessions selon leur date |
 | Coût global | Purge vs report, CEHR et CDHR des années concernées | Renvoi `calcul-plus-value` ; CGI art. 223 sexies et 224 |
-| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; jurisprudence récente (Légifrance, LibreJustice, Casus) |
+| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article en cause et position de l'administration (Connecteurs juridiques), à distinguer de la jurisprudence ; jurisprudence récente |
 | Valeur d'apport | Méthode, cohérence avec une cession proche, surévaluation | Rapport du commissaire aux apports |
 | Commissaire aux apports | Obligation ou dispense selon la forme et les seuils en vigueur ; responsabilité des associés en cas de dispense | C. com. L. 223-9 (SARL), L. 225-147 (SA, SAS par renvoi), textes réglementaires des seuils |
+| Titres à prépondérance immobilière apportés | Forme à peine de nullité (acte authentique, avocat ou expert-comptable habilité) ; application à l'apport déduite de la réponse ministérielle, non jugée : retenir la forme protectrice | C. civ. art. 1865-1 ; socle § 5 (vérifié 21/12/2026) |
 | Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte | Statuts et pacte de la société apportée |
 | Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |
 | Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une ou plusieurs personnes physiques : une holding ne peut pas en être gérante | C. com. L. 227-7 (SAS) ; L. 223-18 (SARL, vérifié 23/10/2026) |
@@ -67,10 +68,11 @@ formalités ; déclarations du report.
 
 Partir des précédents du dépôt (socle § 4 : traité d'apport, attestation de
 report, nomination du commissaire, statuts de holding) :
-1. Statuts de la holding (ou modification) — standard socle § 6.
+1. Statuts de la holding (ou modification) — forme des actes de la vie
+   sociale (socle § 6.0), sans standard M&A.
 2. Décision de nomination du commissaire aux apports (ou décision de dispense
    motivée, si permise, avec l'avertissement de responsabilité).
-3. **Traité d'apport** : parties, définitions, désignation des titres, origine
+3. **Traité d'apport** (standard M&A, socle § 6) : parties, définitions, désignation des titres, origine
    de propriété, valeur et méthode, rémunération (titres émis, soulte limitée),
    date d'effet, déclarations et garanties de l'apporteur, régime fiscal
    (report, engagements), conditions suspensives, pouvoirs.

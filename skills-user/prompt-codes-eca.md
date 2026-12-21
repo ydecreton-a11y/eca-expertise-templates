@@ -63,7 +63,7 @@ version: 1.0
 ### Contentieux fiscal
 ```
 /steelman La position de l'administration sur les provisions...
-/devil Voici notre argument de défense MISEROLLE — joue l'inspecteur
+/devil Voici notre argument de défense sur les provisions — joue l'inspecteur
 /think Quelle stratégie pour la Commission des impôts ?
 ```
 
@@ -129,5 +129,5 @@ Ces codes **ne suspendent jamais** :
 - La vérification Légifrance/BOFiP avant toute assertion juridique
 - Le legal-hallucination-checker en fin de livrable
 - La règle de troncature (⚠️ si fichier partiel)
-- La règle quotient 163-0 A / 150-0 B ter (inapplicable)
+- La présentation du quotient 163-0 A sur un report 150-0 B ter (socle-eca § 5 : ni « acquis », ni « inapplicable »)
 

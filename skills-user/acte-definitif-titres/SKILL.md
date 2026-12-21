@@ -61,6 +61,7 @@ réalisable : oui / non (motif) ».
 | SAS / SA | Inscription des titres au compte de l'acquéreur | Ordre de mouvement + mise à jour du registre des mouvements et des comptes d'actionnaires ; acte réitératif recommandé pour les remises, le prix et la quittance | C. com. L. 228-1 (dernier alinéa) ; C. mon. fin. L. 211-15 et L. 211-17 |
 | SARL | Écrit ; opposabilité à la société par signification ou par dépôt d'un original au siège contre attestation du gérant ; opposabilité aux tiers après ces formalités et publication des statuts modifiés au RCS | Acte réitératif (ou protocole valant acte) + signification ou dépôt au siège ; dépôt au greffe avec statuts à jour | C. com. L. 223-17 (renvoi) et L. 221-14 ; C. civ. 1690 |
 | Sociétés civiles | Écrit ; opposabilité à la société par signification ou, si les statuts le prévoient, par transfert sur les registres ; opposabilité aux tiers après publication au RCS | Acte réitératif + formalité d'opposabilité statutaire ou légale | C. civ. 1865 |
+| Toute société **à prépondérance immobilière** (parts ou actions) | S'ajoute à la ligne ci-dessus : forme exigée **à peine de nullité** | Acte authentique, acte contresigné par avocat, ou acte rédigé par un expert-comptable légalement habilité (contrôle d'habilitation : socle § 5) | C. civ. 1865-1 (vérifié 21/12/2026) |
 
 ⚠️ Si le protocole stipule déjà le transfert de propriété « à la Date de
 Réalisation » sans exiger d'acte réitératif, l'acte définitif reste utile

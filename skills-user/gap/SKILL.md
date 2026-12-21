@@ -253,7 +253,7 @@ de prescription, lus dans leur version applicable :
 | Matière | Délai de droit commun | Exceptions à vérifier | Texte |
 |---|---|---|---|
 | IR, IS | Fin de la troisième année suivant celle au titre de laquelle l'imposition est due | Dix ans : activité occulte, fausse domiciliation fiscale à l'étranger, manquement à certaines obligations déclaratives (dont comptes et avoirs à l'étranger), flagrance fiscale ; régime propre des déficits de groupe | LPF art. L. 169 (vérifié 26/10/2026) |
-| TVA | Fin de la troisième année suivant celle de l'exigibilité de la taxe | Dix ans : activité occulte, flagrance fiscale | LPF art. L. 176 (vérifié 26/10/2026 ; nouvelle rédaction au 01/01/2027 visant les taxes sur les biens et services, ordonnances n° 2025-1247 et n° 2026-671) |
+| TVA | Fin de la troisième année suivant celle de l'exigibilité de la taxe | Dix ans : activité occulte, flagrance fiscale | LPF art. L. 176 (vérifié 26/10/2026 ; nouvelle rédaction au 01/01/2027 visant les taxes sur les biens et services, ordonnances n° 2025-1247 et n° 2026-671, lue le 21/12/2026 : délais de trois et dix ans inchangés) |
 | Cotisations et contributions sociales | Trois ans à compter de la fin de l'année civile au titre de laquelle elles sont dues (travailleurs indépendants : à compter du 30 juin de l'année suivante) ; suspension pendant la période contradictoire du contrôle | Délais spéciaux éventuels : à lire | CSS art. L. 244-3 (vérifié 26/10/2026) |
 | Autres impôts (enregistrement, impôts locaux…) | Propres à chaque impôt | À lire | LPF |
 
@@ -560,6 +560,7 @@ déraisonnable.
 ```
 0. POSTURE ET CONTEXTE
    Camp défendu, dossier, documents rattachés (LOI, protocole, DD)
+   Avis en tête : signable en l'état ? conditions minimales (motivé au VIII)
 
 I. LECTURE STRATÉGIQUE
    1.1 Qui a tenu la plume et ce que le texte cherche à obtenir

@@ -81,7 +81,7 @@ une erreur répétée.
 | **B — Reprise d'un confrère** | 1. PV antérieurs remis par le client ou par le confrère prédécesseur ; 2. pièces déposées au greffe : avec les comptes annuels sont déposées la proposition d'affectation et la résolution ou décision d'affectation (C. com. L. 232-22 pour les SARL, L. 232-23 pour les sociétés par actions — vérifiés 23/10/2026) ; 3. modèle du dépôt ; 4. précédents ECA anonymisés de même forme | Approbations des exercices antérieurs effectivement décidées ? Comptes déposés ? Registre des décisions tenu et à jour ? Historique des distributions et acomptes ? Conventions réglementées antérieures et leur approbation ? Rémunérations décidées par l'organe compétent ? Toute lacune → alerte et proposition de régularisation (décisions de régularisation par exercice), à valider avec Yoann avant l'acte de l'exercice |
 | **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de même forme ; 4. conversations passées sur des premiers exercices comparables | Durée et dates du premier exercice selon les statuts ; reprise des engagements de la période de formation : à défaut de reprise, les personnes ayant agi en restent tenues solidairement et indéfiniment (C. com. L. 210-6) ; reprise automatique par la signature des statuts pour les actes figurant à l'état annexé, ou par l'immatriculation pour les actes déterminés couverts par un mandat (R. 210-5 pour les SARL, R. 210-6 pour les sociétés par actions — vérifiés 23/10/2026) ; les autres engagements exigent une décision de reprise ; première dotation de la réserve légale ; absence d'historique de distributions ; premières conventions (bail, compte courant d'apport) |
 
-Traçabilité : indiquer dans la note « Trame : [source] » ; si aucune trame
+Traçabilité : indiquer dans le message de remise « Trame : [source] » ; si aucune trame
 n'est trouvée, le dire (« Ressource absente : PV N-1 ») et partir du modèle.
 
 Confidentialité : un précédent d'un autre client ne sert que de structure ;
@@ -130,9 +130,9 @@ Pour chaque société, une ligne ; chaque point se vérifie à la source en vigu
 | Capitaux propres < ½ capital | Décision de dissolution ou non dans le délai légal, publicité, régularisation dans le délai | C. com. L. 223-42 (SARL), L. 225-248 (SA, et SAS par renvoi) |
 | Comptes courants débiteurs | Associé ou dirigeant personne physique : interdiction et sanctions possibles | C. com. L. 223-21 (SARL), L. 225-43 (SA) et L. 227-12 (SAS) ; relier au dossier si déjà identifié |
 | Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation ; option de non-publicité selon la taille et l'appartenance à un groupe. **Recalculer chaque année** les seuils de taille sur les deux derniers exercices et tester l'appartenance à un groupe : une déclaration de confidentialité de N-1 ne se reconduit jamais d'office (déclaration inexacte sinon) | C. com. L. 232-21, L. 232-22 et L. 232-23 (vérifiés 23/10/2026 pour L. 232-22 et L. 232-23), L. 232-25, D. 123-200 et L. 233-16 (vérifiés 09/11/2026) |
-| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 232-1, II (vérifié 09/11/2026 — modification programmée au 01/01/2027 : relire la version applicable à la date du rapport), L. 233-6, L. 441-14 et D. 441-6 (vérifiés 09/11/2026) |
+| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 232-1, II (vérifié 09/11/2026 ; version en vigueur au 01/01/2027 lue le 21/12/2026 : ajoute, au 5° bis, la description des actions de mécénat, dons ouvrant droit à la réduction de l'art. 238 bis CGI, bénéficiaires et contreparties — loi n° 2026-403, art. 6 ; relire son application dans le temps à la date du rapport), L. 233-6, L. 441-14 et D. 441-6 (vérifiés 09/11/2026) |
 | Trésorerie et paiement du dividende | Capacité à payer à la date prévue (trésorerie, BFR, saisonnalité) ; à défaut, fixer une date de mise en paiement dans le délai légal | C. com. L. 232-13 (vérifié 09/11/2026) |
-| Commissaire aux comptes | Rapports à viser ; fin de mandat à renouveler ou non | C. com. L. 823-1 s. |
+| Commissaire aux comptes | Rapports à viser ; fin de mandat à renouveler ou non | C. com. L. 821-40 s. (vérifié 21/12/2026 ; ancien L. 823-1, transféré au 01/01/2024 par l'ordonnance n° 2023-1142) |
 | Historique (situations B et C) | Lacunes des exercices antérieurs, reprise des engagements de la période de formation | Phase 1 bis |
 
 ### ⚠️ MODE DISTRIBUTION — ce qui peut être distribué, et par quel organe
@@ -254,7 +254,7 @@ N-1 n'est reprise que si elle reste exacte.
 - Cohérence entre PV, liasse et Pennylane (résultat, réserves, dividendes).
 - Cohérence entre PV de N et trame N-1 : tout écart (capital, dirigeants,
   mandats, répartition) est justifié ou signalé.
-- `legal-hallucination-checker` sur toute référence citée dans le PV ou la note.
+- `legal-hallucination-checker` sur toute référence citée dans les actes, les courriers ou le message de remise.
 - « Échéances » : dépôt des comptes, paiement des dividendes, déclarations des
   revenus distribués, régularisation des capitaux propres, fin de mandat CAC,
   régularisations d'exercices antérieurs (situation B).

@@ -1,6 +1,6 @@
 ---
 name: legal-hallucination-checker
-description: "Vérification bloquante de 100 % des références juridiques (articles, décisions, BOFiP, textes) en fin de tout livrable juridique ou fiscal ECA EXPERTISE, par recoupement Légifrance, LibreJustice, Casus, Legal Data Hunter, Pourvoi et OpenEU selon la compétence de chaque outil ; contrôle de l'existence, de la version applicable, du contenu, de la fidélité des citations (guillemets, pincites, signaux), de l'adéquation du fondement (l'article de code, le texte ou le BOI pose-t-il bien la règle qu'on lui attribue), de la portée et du sort procédural ; en Phase 0, exécution du contrôleur de livrable sur tout fichier remis. Déclencher automatiquement en fin de livrable, et sur : vérifie les références, checker, hallucination, contrôle des citations, est-ce que cet arrêt existe, cet article est-il en vigueur."
+description: "Vérification bloquante de 100 % des références juridiques (articles, décisions, BOFiP, textes) en fin de tout livrable juridique ou fiscal ECA EXPERTISE, par recoupement Légifrance, LibreJustice, Connecteurs juridiques, Casus, Legal Data Hunter, Pourvoi et OpenEU selon la compétence de chaque outil ; contrôle de l'existence, de la version applicable, du contenu, de la fidélité des citations (guillemets, pincites, signaux), de l'adéquation du fondement (l'article de code, le texte ou le BOI pose-t-il bien la règle qu'on lui attribue), de la portée et du sort procédural ; en Phase 0, exécution du contrôleur de livrable sur tout fichier remis. Déclencher automatiquement en fin de livrable, et sur : vérifie les références, checker, hallucination, contrôle des citations, est-ce que cet arrêt existe, cet article est-il en vigueur."
 ---
 
 # Legal Hallucination Checker — ECA EXPERTISE
@@ -24,7 +24,7 @@ des références du dépôt et `maintenance-skills`).
 
 | Référence | Acquis | À revérifier à chaque usage |
 |-----------|--------|-----------------------------|
-| TA Bordeaux n°2301446 du 19/12/2024 | Existe (LibreJustice ; point 8 lu le 29/10/2026). Jugement inédit, rejet : les plus-values du I de l'art. 150-0 B ter relèvent du taux spécifique du 2 ter de l'art. 200 A et non du barème de l'art. 197, d'où l'exclusion du quotient (III de l'art. 163-0 A) | ⚠️ Décision de TA : application d'espèce, jamais une règle générale. Décision convergente identifiée : TA Paris 17/12/2025 n°2413796 (même raisonnement, quotient écarté). Les deux décisions longtemps citées comme « divergentes » (TA Bordeaux 13/11/2025 n°2304900 ; TA Paris 13/02/2025 n°2212919) portent sur le quotient appliqué aux gains d'acquisition d'actions gratuites imposés au barème (art. 80 quaterdecies) : elles ne statuent pas sur l'art. 150-0 B ter et ne sont pas des décisions contraires (textes lus le 29/10/2026) ; ne pas les présenter comme telles. Rechercher toute décision postérieure (CAA, CE) |
+| TA Bordeaux n°2301446 du 19/12/2024 | Existe (LibreJustice ; point 8 lu le 29/10/2026). Jugement inédit, rejet : les plus-values du I de l'art. 150-0 B ter relèvent du taux spécifique du 2 ter de l'art. 200 A et non du barème de l'art. 197, d'où l'exclusion du quotient (III de l'art. 163-0 A) | ⚠️ Décision de TA : application d'espèce, jamais une règle générale. Décision convergente identifiée : TA Paris 17/12/2025 n°2413796 (même raisonnement, quotient écarté). Les deux décisions longtemps citées comme « divergentes » (TA Bordeaux 13/11/2025 n°2304900 ; TA Paris 13/02/2025 n°2212919) portent sur le quotient appliqué aux gains d'acquisition d'actions gratuites imposés au barème (art. 80 quaterdecies) : elles ne statuent pas sur l'art. 150-0 B ter et ne sont pas des décisions contraires (textes lus le 29/10/2026) ; ne pas les présenter comme telles. À rapprocher, sans l'assimiler : CAA Marseille 01/10/2026 n° 25MA01712 (pt 10, lu le 21/12/2026) écarte le quotient pour une plus-value professionnelle à long terme imposée à taux proportionnel, sur le même critère du III de l'art. 163-0 A. Rechercher toute décision postérieure (CAA, CE) |
 | Cons. const. n°2016-538 QPC 22/04/2016 (Époux M. D.) | Existe (Légifrance CONSTEXT000032453721 ; texte lu le 29/10/2026). Porte sur les 1 ter et 1 quater de l'art. 150-0 D (exclusion de l'abattement pour durée de détention des plus-values mobilières placées en report avant le 01/01/2013) : conformité sous les réserves des cons. 11 et 15. Ne porte ni sur l'art. 150-0 B ter ni sur le 2 ter de l'art. 200 A | Version de l'art. 150-0 D applicable. Citer les réserves (cons. 11 : coefficient d'érosion monétaire ; cons. 15 : règles d'assiette et de taux applicables au fait générateur pour une plus-value en report obligatoire), jamais « conforme » sans réserve ni « régime du report validé » |
 | Art. 150-0 B ter CGI | Existe | Version à la date de l'apport |
 | Art. 200 A, 2 ter CGI | Existe | Version à la date du fait générateur |
@@ -39,17 +39,19 @@ Chaque outil ne couvre qu'une partie des sources. Un échec de recherche
 n'a de valeur probante que sur un outil **compétent** pour le type de
 référence. Interroger Pourvoi sur un arrêt du Conseil d'État ne prouve rien.
 
-| Type de référence | Légifrance | LibreJustice | Legal Data Hunter | Pourvoi | Casus |
-|---|---|---|---|---|---|
-| Article de code, loi, ordonnance, décret | ✅ | ✅ | ✅ | ❌ | ✅ codes (lois et décrets non codifiés : « hors corpus ») |
-| BOFiP (BOI-...) | ❌ | ✅ (`get_norm`, `text_id`) | ✅ (doctrine) | ❌ | ✅ (une seule version par document) |
-| Cass. (toutes chambres) | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Cour d'appel | ✅ (partiel) | ✅ | ✅ | ✅ | ✅ |
-| CJUE / Tribunal de l'Union, actes de l'Union (CELEX) | ❌ (→ OpenEU, compétent) | ✅ | ✅ | ✅ (décisions) | ✅ (couverture plus courte ; actes de l'Union en texte initial non consolidé) |
-| CE, CAA, TA | ✅ (TA partiel) | ✅ | ✅ | ❌ | ✅ (TA depuis 2022) |
-| Cons. const. | ✅ (décisions jointes : voir note) | ✅ | ✅ | ❌ | ✅ |
-| TJ, tribunal de commerce / TAE | ❌ | ✅ | variable | ❌ | TJ ✅ ; tribunal de commerce ❌ |
-| CEDH | ❌ | ✅ | ✅ (CoE) | ❌ | ✅ (couverture plus courte) |
+| Type de référence | Légifrance | LibreJustice | Legal Data Hunter | Pourvoi | Casus | Connecteurs juridiques |
+|---|---|---|---|---|---|---|
+| Article de code, loi, ordonnance, décret | ✅ | ✅ | ✅ | ❌ | ✅ codes (lois et décrets non codifiés : « hors corpus ») | ✅ |
+| BOFiP (BOI-...) | ❌ | ✅ (`get_norm`, `text_id`) | ✅ (doctrine) | ❌ | ✅ (une seule version par document) | ✅ (versions datées et comparaison) |
+| Cass. (toutes chambres) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ (Judilibre ; rapport et avis) |
+| Cour d'appel | ✅ (partiel) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| CJUE / Tribunal de l'Union, actes de l'Union (CELEX) | ❌ (→ OpenEU, compétent) | ✅ | ✅ | ✅ (décisions) | ✅ (couverture plus courte ; actes de l'Union en texte initial non consolidé) | ✅ |
+| CE, CAA, TA | ✅ (TA partiel) | ✅ | ✅ | ❌ | ✅ (TA depuis 2022) | ✅ (décisions depuis 2021 ; avant, fonds Légifrance) |
+| Cons. const. | ✅ (décisions jointes : voir note) | ✅ | ✅ | ❌ | ✅ | ✅ (avec commentaires) |
+| TJ, tribunal de commerce / TAE | ❌ | ✅ | variable | ❌ | TJ ✅ ; tribunal de commerce ❌ | ✅ (Judilibre) |
+| CEDH | ❌ | ✅ | ✅ (CoE) | ❌ | ✅ (couverture plus courte) | ❌ |
+| Réponse ministérielle, travaux parlementaires | ❌ | variable | variable | ❌ | ✅ réponses ministérielles | ✅ |
+| BOSS ; avis du comité de l'abus de droit ; guide DGFiP d'évaluation ; PCG et ANC | ❌ | variable | variable | ❌ | ❌ | ✅ |
 
 **Note — décisions jointes du Conseil constitutionnel :** Légifrance peut ne
 pas retrouver une décision rendue sous plusieurs numéros joints (constaté le
@@ -179,12 +181,36 @@ sans conclure à une hallucination.
 
 ---
 
-### Phase 2bis — Vérification croisée via Casus, LibreJustice, Legal Data Hunter et Pourvoi
+### Phase 2bis — Vérification croisée via Connecteurs juridiques, Casus, LibreJustice, Legal Data Hunter et Pourvoi
 
 **Obligatoire pour toute référence non confirmée en Phase 2, et recommandé
 en confirmation croisée pour toute référence à enjeu (🔴 critique, pièges
 datés du `socle-eca` § 5).** N'interroger que les outils compétents (matrice
 ci-dessus).
+
+**Connecteurs juridiques** (source officielle désignée par `source`) :
+```
+# Article à une date ; versions et texte qui a créé chacune
+lire(source="legifrance", type="article", article="[N]", code="[CGI, LPF, code de commerce…]", date="[AAAA-MM-JJ]")
+versions(source="legifrance", article="[N]", code="[code]")
+
+# BOFiP : TOUJOURS demander les versions avant de valider une date de publication
+versions(source="bofip", identifiant="BOI-[identifiant]", comparer="[AAAA-MM-JJ],[AAAA-MM-JJ]")
+lire(source="bofip", identifiant="BOI-[identifiant]", date="[date des faits]", paragraphes_voulus="[premier],[dernier]")
+
+# Décisions et sort de l'affaire
+lire(source="jadm", numero="[n°]", juridiction="[CE, CAA…, TA…]", date="[AAAA-MM-JJ]")
+lire(source="judilibre", type="decision", identifiant="[n° de pourvoi, RG ou ECLI]")
+affaire(source="judilibre" | "jadm" | "cjue", ...)
+
+# Réponse ministérielle ; exhaustivité sur un article
+rechercher(source="parlement", question="question écrite n° [N]", familles="question")
+sur_article(source="jadm" | "bofip" | "cadf" | "legifrance", article="[N]")
+```
+Pièges constatés le 21/12/2026 : deux numéros dans `paragraphes_voulus` sont
+lus comme une plage, pas comme une liste ; contrôler les paragraphes rendus. Un
+paragraphe entre parenthèses et vide a été supprimé : le texte est ailleurs. Le
+numéro d'une décision et sa date se contrôlent sur le texte rendu.
 
 **Casus :**
 ```
@@ -200,7 +226,7 @@ get_decision(numero="[n° de décision]", juridiction="[juridiction]", date="[JJ
 Statuts à traiter : « trouvée avec écart » → corriger la citation selon la note
 (date, chambre, numéro) ; « ambiguë » → préciser le code ou la juridiction ;
 « non applicable à la date » → l'article était abrogé à cette date ; « indéterminée
-à la date » → ne pas conclure, lire la version datée dans LibreJustice ; « hors
+à la date » → ne pas conclure, lire la version datée dans LibreJustice ou Connecteurs juridiques ; « hors
 corpus » → lire dans Légifrance (JORF). Plusieurs décisions pour un même numéro :
 ne jamais choisir arbitrairement, départager par juridiction et date. Une
 décision se cite après lecture du texte intégral (`get_decision`), pas sur un
@@ -285,7 +311,9 @@ parcours_procedural(id="[id Pourvoi]")
 
 # Toutes juridictions, y compris ordre administratif — confirmation croisée
 get_decision(url="[url LibreJustice]")  → lire case_chronology
+affaire(source="jadm" | "judilibre", ...)  # Connecteurs juridiques
 ```
+Un parcours vide ne prouve pas l'absence de recours : l'écrire « sort non connu ».
 
 **Contrôle de portée :**
 - Une décision de cour d'appel, de TA ou de CAA ne peut pas être présentée

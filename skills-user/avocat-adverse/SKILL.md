@@ -60,7 +60,8 @@ Pour chaque élément porteur, selon le cas :
 - **Texte** : clause ambiguë, définition manquante ou circulaire, renvoi faux,
   délai non qualifié, condition sans sanction, contradiction interne.
 - **Droit** : texte mal lu ou dans une mauvaise version, jurisprudence de portée
-  limitée ou renversée (vérifier — Pourvoi, LibreJustice), règle d'ordre public
+  limitée ou renversée (vérifier — Pourvoi, LibreJustice,
+  Connecteurs juridiques), règle d'ordre public
   écartant la clause.
 - **Exécution** : la clause est-elle exécutable sans juge ? Que se passe-t-il si
   la partie adverse ne fait rien ?

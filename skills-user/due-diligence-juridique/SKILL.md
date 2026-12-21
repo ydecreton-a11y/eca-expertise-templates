@@ -22,7 +22,8 @@ Un seul contrat à analyser ? → analyse-contrat
 
 Carte des connecteurs (socle § 2) : Radar (identité, dirigeants, groupe,
 dépôts des comptes), Pennylane si la cible est cliente, Data.gouv, Légifrance
-(conventions collectives applicables), jurisprudence (Pourvoi, LibreJustice)
+(conventions collectives applicables), jurisprudence (Pourvoi, LibreJustice, Connecteurs
+juridiques)
 sur les litiges identifiés. Chaque constat renvoie à la pièce de la data room
 qui le fonde (référence de la pièce).
 
@@ -144,7 +145,7 @@ demander les compléments avant la signature du protocole ou du compromis.
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées vérifiées à la source primaire en vigueur (socle § 2 et § 3)
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

@@ -135,7 +135,7 @@ protocole ne prévoit pas devra être négocié au closing, au pire moment.
 | SARL | Art. L. 223-14 C. com. — agrément légal pour les cessions à tiers | Écrit ; opposabilité à la société par signification (C. civ. 1690) ou dépôt d'un original au siège contre attestation du gérant ; opposabilité aux tiers après ces formalités et publication des statuts modifiés au RCS (Art. L. 223-17 renvoyant à L. 221-14 C. com. — vérifié 23/10/2026) | CGI Art. 726 — taux et abattement à lire à la source en vigueur |
 | SAS | Art. L. 227-14 C. com. — agrément **statutaire** seulement | Ordre de mouvement, inscription au registre des mouvements et aux comptes d'actionnaires | CGI Art. 726 |
 | SA non cotée | Art. L. 228-23 C. com. — clause statutaire | Ordre de mouvement, registre | CGI Art. 726 |
-| Société à prépondérance immobilière | — | Selon la forme | CGI Art. 726 I 2° — taux majoré |
+| Société à prépondérance immobilière (parts **ou actions**) | Selon la forme et les statuts | **À peine de nullité** : acte authentique, acte contresigné par avocat, ou acte rédigé par un expert-comptable légalement habilité (C. civ. art. 1865-1, vérifié 21/12/2026 ; contrôle d'habilitation d'ECA : socle § 5) ; puis formalités propres à la forme | CGI Art. 726 I 2° — taux majoré |
 
 ⚠️ **Ne jamais présumer les statuts.** Une SAS peut avoir un agrément, un droit
 de préemption, une clause d'inaliénabilité, une clause de sortie conjointe. Les
@@ -379,7 +379,9 @@ silence est une source de discussion au closing.
 
 ⚠️ Vérifier la prépondérance immobilière avant de conclure sur le taux : une
 société d'exploitation propriétaire de ses murs peut y basculer et le
-différentiel de taux est significatif.
+différentiel de taux est significatif. La même qualification commande la
+**forme de l'acte, à peine de nullité** (C. civ. art. 1865-1) : la trancher dès
+la phase 0, sur l'actif actuel et sur celui de l'année précédant la cession.
 
 ⚠️ **Protocole sous conditions et enregistrement (vérifié 23/10/2026)** — les
 actes portant cession d'actions ou de parts sociales s'enregistrent dans le
@@ -455,6 +457,7 @@ signature n'a plus aucun levier de structuration.
 
 ```
 0. POSTURE ET CONTEXTE
+   Avis en tête : signable en l'état ? conditions minimales (motivé au IX)
 I. LECTURE STRATÉGIQUE
    Qui a rédigé, ce que le texte cherche, ce qui est absent
 II. QUALIFICATION

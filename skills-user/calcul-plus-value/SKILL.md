@@ -77,10 +77,10 @@ chiffrer les deux.
 
 | Régime | Textes à lire (version à la date de cession) | Doctrine |
 |---|---|---|
-| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data Hunter) |
+| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date de cession (Connecteurs juridiques) |
 | LMNP | CGI art. 150 VB III (et ses exceptions) | BOFiP correspondant ; module de formation du dépôt sur l'immobilier |
 | PV mobilière PP | CGI art. 150-0 A à 150-0 E, 200 A ; abattements éventuels (dont départ à la retraite art. 150-0 D ter) | BOFiP RPPM-PVBMI |
-| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOFiP RPPM-PVBMI-30 |
+| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOI-RPPM-PVBMI-30-10-60-10 à 40, version à la date utile (refonte du 10/08/2026) |
 | PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |
 | PV à l'IS | CGI art. 219 I a quinquies (titres de participation) ; taux d'IS en vigueur | BOFiP IS-BASE |
 | Non-résidents | CGI art. 244 bis A, 244 bis B ; convention fiscale | Casus (convention fiscale, à contrôler sur le PDF officiel) ; Legal Data Hunter |
@@ -95,8 +95,10 @@ date de lecture. Ces paramètres alimentent le script de calcul.
 1. Écrire un script (Python) dont chaque paramètre est une variable nommée et
    sourcée en commentaire ; l'exécuter ; joindre le détail.
 2. Positions ECA à appliquer (socle § 5 et base Positions) :
-   - report 150-0 B ter et quotient : **deux thèses, deux chiffrages**, rescrit
-     recommandé ; jamais « acquis » ni « inapplicable » ;
+   - report 150-0 B ter et quotient : **deux chiffrages**, sans quotient d'abord
+     (seule thèse retenue par les jugements identifiés, socle § 5), avec quotient
+     en variante argumentable ; rescrit recommandé ; jamais « acquis » ni
+     « inapplicable » ;
    - CDHR chiffrée dans **chaque** scénario comparé.
 3. Comparaison de scénarios si pertinent : cession directe / apport-cession /
    donation avant cession / purge du report — mêmes hypothèses, mêmes années.

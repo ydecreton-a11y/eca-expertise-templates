@@ -82,18 +82,24 @@ change). Si un outil est indisponible, le dire et passer au suivant.
 
 | Besoin | Outil principal | Recoupement |
 |---|---|---|
-| Article de code en vigueur | Légifrance | LibreJustice, Casus |
-| Article **à une date donnée** (fait générateur, cession, donation) | LibreJustice (version à date) | Légifrance, Casus (si la réponse est « indéterminée à la date », LibreJustice prévaut) |
-| Loi, ordonnance, décret, JORF du jour | Légifrance | LibreJustice |
-| Doctrine BOFiP | Casus ou Legal Data Hunter (lecture par identifiant, sommaire, paragraphe exact) | LibreJustice (BOFiP par identifiant) |
-| Jurisprudence administrative fiscale (CE, CAA, TA) | Légifrance, Casus (texte intégral) | LibreJustice, Legal Data Hunter |
-| Jurisprudence judiciaire (Cass., CA) | Pourvoi (portée, parcours procédural) | Légifrance, LibreJustice |
-| Droit de l'Union, CJUE, TVA intracom, mère-fille | OpenEU | Pourvoi (CJUE), LibreJustice |
-| Droit étranger, conventions fiscales, non-résidents | Casus (conventions fiscales de la France) ; Legal Data Hunter (droit étranger) | Texte officiel de la convention (le corpus est issu d'une reconnaissance optique) |
-| Réponses ministérielles (JOAN, JO Sénat) | Casus | — |
+| Article de code en vigueur | Légifrance | LibreJustice, Connecteurs juridiques, Casus |
+| Article **à une date donnée** (fait générateur, cession, donation) | LibreJustice (version à date) | Connecteurs juridiques (version à date et texte modificateur), Légifrance, Casus (si la réponse est « indéterminée à la date », LibreJustice prévaut) |
+| Loi, ordonnance, décret, JORF du jour | Légifrance | Connecteurs juridiques (sommaire du JO), LibreJustice |
+| Décrets d'application attendus, travaux préparatoires, intention du législateur | Connecteurs juridiques (échéancier d'une loi ; navette article par article) | Légifrance |
+| Tout ce qui cite un article ; recensement exhaustif d'une expression | Connecteurs juridiques | LibreJustice (filtre par article cité) |
+| Doctrine BOFiP en vigueur | Connecteurs juridiques (copie quotidienne, paragraphes, actualités liées) | Casus, Legal Data Hunter, LibreJustice |
+| Doctrine BOFiP **à une date donnée** (L. 80 A LPF), comparaison de deux versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice |
+| Jurisprudence administrative fiscale (CE, CAA, TA) | Connecteurs juridiques (décisions depuis 2021, conclusions des rapporteurs publics du CE) ; Légifrance avant 2021 | LibreJustice, Casus, Legal Data Hunter |
+| Jurisprudence judiciaire (Cass., CA) | Pourvoi (portée, parcours procédural) | Connecteurs juridiques (Judilibre, rapport du conseiller et avis de l'avocat général), LibreJustice, Légifrance |
+| Droit de l'Union, CJUE, TVA intracom, mère-fille | OpenEU | Connecteurs juridiques (versions consolidées, CJUE), Pourvoi (CJUE), LibreJustice |
+| Droit étranger, conventions fiscales, non-résidents | Casus (conventions fiscales de la France) ; Legal Data Hunter (droit étranger) | Connecteurs juridiques (conventions, Modèle et doctrine OCDE ; pas de droit étranger). Texte officiel de la convention (le corpus est issu d'une reconnaissance optique) |
+| Réponses ministérielles (JOAN, JO Sénat) | Connecteurs juridiques (texte intégral, dates et pages) | Casus |
+| Abus de droit : avis du comité (CADF) et position de l'administration | Connecteurs juridiques | Jurisprudence à lire séparément |
+| Doctrine sociale (BOSS) | Connecteurs juridiques (par chapitre et paragraphe) | BOSS en ligne |
+| Guide DGFiP d'évaluation (éditions 2006 et 2026) ; PCG, règlements ANC, normes d'exercice des commissaires aux comptes | Connecteurs juridiques | Dépôt GitHub (§ 4 bis) |
 | Recherche ouverte sur une question (articles, BOFiP, jurisprudence, réponses ministérielles classés ensemble) | Casus | Sources primaires du besoin concerné |
 | Contrôle en lot des références d'un passage ou d'un livrable | Casus (existence et écarts de citation) | Lecture à la source primaire (checker) |
-| Conventions collectives | Légifrance | — |
+| Conventions collectives | Légifrance | Connecteurs juridiques |
 | Société du cabinet : capital et répartition (démembrement compris, % de détention et de voix), associés, dirigeants, participations ; siège et exercices par la fiche dossier ; état civil par la fiche personne ; missions, formalités, signatures | Juriacte (données internes du cabinet, lecture seule, décompté du forfait : pages courtes) | Radar (état du registre) ; tout écart signalé avant un acte |
 | Identité d'une société, dirigeants, groupe (registre public, toute société) | Radar | Data.gouv |
 | Valeurs immobilières de marché (DVF) | Data.gouv | — |
@@ -124,15 +130,45 @@ il ne qualifie rien. Cinq limites s'appliquent à tout usage :
    « inexistant »).
 2. **Historique des versions partiel** : pour un fait générateur ancien, une
    réponse « indéterminée à la date » interdit de conclure ; lire la version
-   datée dans LibreJustice.
+   datée dans LibreJustice ou Connecteurs juridiques.
 3. **BOFiP : une seule version par document** : la position opposable à une date
    donnée (art. L. 80 A LPF) se lit dans la version datée du BOFiP, via
-   LibreJustice ou le BOFiP en ligne, pas dans Casus seul.
+   Connecteurs juridiques ou le BOFiP en ligne, pas dans Casus seul.
 4. **Droit de l'Union** : texte initial publié au JO, non consolidé, et
    couverture des juridictions européennes inférieure à celle des juridictions
    françaises ; passer par OpenEU.
 5. **Conventions fiscales** : texte issu d'une reconnaissance optique ; contrôler
    taux, seuils et numéros d'article sur le PDF officiel avant de les citer.
+
+Quota mensuel de Casus épuisé : Connecteurs juridiques et LibreJustice
+prennent le relais, sans attendre ni baisser le niveau de contrôle.
+
+**Connecteurs juridiques : portée et limites** (essais du 21/12/2026). Un seul
+connecteur, dix-sept sources officielles désignées par le paramètre de source.
+1. **Périmètre** : droit français et droit de l'Union. Ni droit étranger, ni
+   CEDH.
+2. **Recherche par mots, inégale** : bonne sur une référence ou une expression
+   exacte, faible sur une question large (essai BOSS : résultats hors sujet).
+   Un résultat pauvre se reprend par expression exacte, liste ou article cité ;
+   « non trouvé » ne vaut jamais « inexistant ».
+3. **BOFiP** : comparer deux versions donne les numéros de paragraphe changés,
+   pas l'effet ; lire les deux textes. Un document peut avoir été éclaté en
+   sous-documents : contrôler les actualités liées et les identifiants voisins.
+4. **Pas une seconde source** : il restitue Légifrance, Judilibre et le BOFiP.
+   Le lire en plus de Légifrance écarte une erreur de restitution, pas une
+   erreur d'interprétation.
+
+**Recoupement : quand et comment** (21/12/2026). Tout est lu à la source ; le
+second contrôle est réservé aux **points décisifs** : ce qui commande la
+conclusion, un taux, un seuil, un délai, une sanction, une condition de
+validité, une décision invoquée comme autorité, un texte de moins de douze mois.
+- Texte : version à la date utile sur deux connecteurs, texte modificateur
+  identifié.
+- Sens d'un texte : une source d'une autre nature (doctrine, décision,
+  réponse ministérielle, travaux préparatoires).
+- Décision : texte intégral, puis sort procédural et décisions postérieures.
+- Divergence : la source officielle datée prévaut ; l'écart est signalé.
+Un point secondaire lu une fois à la source officielle n'est pas relu ailleurs.
 
 
 ---
@@ -268,7 +304,7 @@ celui de l'inventaire du jour) :
 Règles :
 - **Source secondaire** : tout ce qui en est tiré est vérifié à la source
   primaire avant d'être cité ; le corpus ne remplace jamais Légifrance,
-  LibreJustice, Casus, Legal Data Hunter ou Pourvoi.
+  LibreJustice, Connecteurs juridiques, Casus, Legal Data Hunter ou Pourvoi.
 - **Date** : comparer la date du document aux textes en vigueur ; un document
   antérieur à une loi de finances est relu à la lumière de celle-ci.
 - **Écart** entre un document et la source primaire : retenir la source primaire
@@ -295,10 +331,11 @@ l'index des références (`maintenance-skills`).
 | Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 23/10/2026 | CGI art. 669 |
 | Droit de partage | Taux réduit réservé aux partages consécutifs à un divorce, une séparation de corps ou une rupture de PACS ; un changement de régime matrimonial relève du taux normal. | 23/10/2026 | CGI art. 746 |
 | Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile réduite. | 23/10/2026 — loi 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
-| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert au Code des impositions sur les biens et services). Pour tout livrable couvrant une opération à cheval sur 2027 : citer la référence applicable à la date de l'opération, et la nouvelle référence en regard. | 23/10/2026 | Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération |
+| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert au Code des impositions sur les biens et services). Pour tout livrable couvrant une opération à cheval sur 2027 : citer la référence applicable à la date de l'opération, et la nouvelle référence en regard. **257 bis → CIBS L. 211-107 (définition) et L. 211-108 (effets)** : le texte ne parle plus d'« universalité » mais de « transmission d'une activité économique autonome » ; adapter les clauses des actes signés à compter du 01/01/2027. Numérotation à lire dans la rédaction de l'ordonnance n° 2026-671 du 27/07/2026 : une table de concordance antérieure à cette date peut être fausse. | 21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus | Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération |
 | Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dispose d'un délai **égal à celui de l'administration** (R*196-3). | 23/10/2026 | LPF R*196-1 et R*196-3 |
-| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Donation avec réserve d'usufruit : droits de vote de l'usufruitier **statutairement limités à l'affectation des bénéfices**. | 23/10/2026 — version au 21/02/2026 | CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt |
-| Report 150-0 B ter + quotient | Jurisprudence divergente : **présenter les deux thèses**, recommander un rescrit, ne jamais écrire « acquis » ni « inapplicable ». | Position ECA | Base Positions ECA + checker |
+| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Donation avec réserve d'usufruit : droits de vote de l'usufruitier **statutairement limités à l'affectation des bénéfices**. Le BOFiP a été mis à jour le **10/08/2026** : biens dits somptuaires exclus et engagement individuel porté de quatre à six ans, pour les transmissions à compter du 21/02/2026. Une note fondée sur la version du 30/05/2024 est dépassée. | 21/12/2026 — ACTU-2026-00114 lue ; BOI-ENR-DMTG-10-20-40-10 lu aux § 1 à 190 et 300 | CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt |
+| Cession de titres à prépondérance immobilière : **forme à peine de nullité** | Depuis le **27/06/2026**, la cession de parts **ou d'actions** d'une personne morale à prépondérance immobilière (CGI art. 726, I, 2°) est nulle si elle n'est pas constatée par acte authentique, acte contresigné par avocat ou, dans les seuls cas où il y est légalement habilité, acte rédigé par un expert-comptable. Réponse ministérielle du 08/12/2026 : cessions à titre onéreux **et gratuit** ; ni transmission universelle de patrimoine, ni transmission à cause de mort. Elle n'est pas opposable au juge. **Habilitation d'ECA à contrôler et à consigner avant chaque acte** : client pour lequel le cabinet assure une mission comptable ou d'accompagnement déclaratif permanente ou habituelle, ou acte directement lié aux travaux comptables confiés, et acte accessoire à la prestation. Doute → notaire ou avocat. INCERTAIN : mission à apprécier chez la société cédée ou chez le cédant. Déductions non jugées : l'apport de tels titres est visé ; un ordre de mouvement seul ne suffit pas. | 21/12/2026 — textes et réponse lus en entier | C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; ordonnance n° 45-2138, art. 22, 2° ; loi n° 71-1130, art. 59 ; Rép. min. n° 17718, JOAN 08/12/2026, p. 11494 |
+| Report 150-0 B ter + quotient | Deux jugements, dans le même sens, **écartent** le quotient : la plus-value relève du taux spécifique du 2 ter de l'art. 200 A et non du barème de l'art. 197, condition du III de l'art. 163-0 A (TA Bordeaux 19/12/2024 n° 2301446, pt 8 ; TA Paris 17/12/2025 n° 2413796). Aucune décision favorable au contribuable sur ce report n'a été identifiée : TA Bordeaux 13/11/2025 n° 2304900 et TA Paris 13/02/2025 n° 2212919 portent sur des actions gratuites imposées au barème, ne pas les citer comme contraires. Même raisonnement en appel pour une plus-value professionnelle au taux proportionnel (CAA Marseille 01/10/2026 n° 25MA01712, pts 9 et 10). Restent non jugés sur ce report : l'appel, la cassation et l'option globale pour le barème (200 A, 2 ter, a, 3°). Présenter la thèse défavorable comme dominante et la thèse favorable comme argumentable, recommander un rescrit, ne jamais écrire « acquis » ni « inapplicable ». | 21/12/2026 — jugements et art. 200 A lus en entier | Base Positions ECA + checker ; rechercher toute décision de CAA ou du CE |
 | Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. Le texte traite spécifiquement les plus-values 150-0 B ter dont le report expire (II 6° et IV A) et les revenus exceptionnels (« quart »). Chiffrer la CDHR dans chaque scénario comparé (cession directe / apport-cession / purge) avant toute conclusion. | 23/10/2026 — version au 21/02/2026 (LF 2026 art. 2) | CGI art. 224 |
 
 ---
@@ -471,6 +508,9 @@ Claude fusionne lui-même.
   qualifié, renvoi faux, coquille) en le signalant ; tout changement de fond
   ou de solution est soumis à Yoann, qui tranche. Toute modification
   ultérieure relance les points 0 et 1 sur les passages modifiés.
+- **Portée de la relecture** : une attaque du sous-agent est un point à
+  vérifier, pas une règle ni une vérité acquise. Le fil principal la contrôle
+  à la source, la retient ou l'écarte en une ligne motivée.
 - **Sous-agent indisponible** : le dire en une ligne et faire la relecture
   adverse dans le fil principal, en le signalant.
 
@@ -529,3 +569,34 @@ Claude fusionne lui-même.
 4. Si le dossier génère une échéance (délai de recours, engagement Dutreil,
    opposition, déclaration annuelle de suivi) : la signaler en fin de livrable
    sous « Échéances ».
+
+---
+
+## 10. Calibrage selon le modèle — constat daté du 21/12/2026 (Opus 5.6)
+
+Source : guide de rédaction des consignes publié par Anthropic pour Opus 5.6.
+À relire à chaque changement de modèle ; ces réglages complètent les règles
+ECA et ne les assouplissent jamais.
+
+1. **Complétude** (consultation, analyse de contrat, due diligence, défense
+   fiscale, gros actes) : le modèle est plus concis, au risque d'omettre. Ne se
+   fixer aucune cible de longueur ; phrases serrées, mais aucun point écarté
+   pour faire court. Tout élément trouvé en recherche et utile à la décision
+   figure dans le livrable ou dans le message de remise. Ne vise pas les
+   formats bornés (note client, post, mail).
+2. **Recherche ciblée** : requêtes étroites, sorties courtes, élargissement
+   seulement si la première lecture échoue. L'économie porte sur le repérage,
+   jamais sur la lecture intégrale d'un document retenu (§ 3.6 et § 4 bis),
+   ni sur le contrôle de 100 % des références.
+3. **Calculs** : poser le calcul étape par étape ou par script avant d'énoncer
+   un chiffre, même quand seul le résultat est demandé.
+4. **Arrêts obligatoires** : plan à valider (§ 1), camp inconnu, lecture
+   partielle d'une pièce, donnée critique manquante, position ECA contraire au
+   texte en vigueur, contrôle des références en échec, changement de fond issu
+   de la relecture adverse, envoi ou écriture chez un tiers, point de contrôle
+   ou question imposés par un skill ou par le registre. Pour le reste, terminer
+   le travail et signaler les points secondaires à la remise.
+5. **Longueur maximale imposée** : viser environ 70 % du plafond, sans
+   supprimer une réserve ni un délai pour tenir.
+6. **Annonce** : dire en une ou deux phrases ce qui va être fait avant le
+   premier appel d'outil, puis une ligne à chaque nouvelle étape importante.
