@@ -112,6 +112,10 @@ charge de l'impôt de plus-value quand celui qui paie n'est pas celui qui reçoi
 Mise à disposition gratuite : objet social **et** décision des associés ;
 sans eux, la responsabilité du gérant et la validité de l'acte sont en jeu.
 
+**Taxe annuelle de 3 %** sur les immeubles : l'engagement ancien ne suffit
+plus, une déclaration annuelle peut être due par la SCI. Contrôler l'exonération
+et l'échéance (CGI art. 990 E ; socle § 5).
+
 ## Phase 6 — Parts : cession, donation, décès, retrait
 
 1. **Forme de la cession** (société à prépondérance immobilière) : à peine de
