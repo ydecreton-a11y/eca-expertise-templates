@@ -149,10 +149,10 @@ et leur respect érigé en condition suspensive ou en déclaration.
 | Information des salariés | **C. com. Art. L. 23-10-1** | Sociétés sans obligation de CSE à attributions élargies ; vente de plus de 50 % des parts de SARL ou de titres donnant accès à la majorité du capital d'une société par actions | Amende civile ≤ **0,5 %** du montant de la vente, sur action en responsabilité et à la demande du ministère public |
 | Information-consultation du CSE | C. com. Art. L. 23-10-7 ; C. trav. Art. L. 2312-8 | Sociétés dotées d'un CSE à attributions élargies | Délit d'entrave, suspension |
 | Consentement du conjoint | **C. civ. Art. 1424** | Parts sociales (droits sociaux **non négociables**) dépendant d'une communauté | Nullité relative (Art. 1427 C. civ.) |
-| Agrément | Statuts / L. 223-14, L. 227-14, L. 228-23 C. com. | Selon forme et statuts | Nullité de la cession |
-| Droit de préemption | Statuts ou pacte | Clause | Inopposabilité, dommages-intérêts |
-| Contrôle des concentrations | C. com. Art. L. 430-1 s. | Franchissement des seuils — **seuils à lire à la source en vigueur** | Nullité de l'opération, amende |
-| Contrôle des investissements étrangers | CMF Art. L. 151-3 | Investisseur étranger, secteur sensible | Nullité, injonctions |
+| Agrément | Statuts / L. 223-14, L. 227-14 et L. 227-15, L. 228-23 C. com. | Selon forme et statuts | Nullité de la cession |
+| Droit de préemption | Statuts ou pacte | Clause | Clause statutaire de SAS : **nullité** de la cession (C. com. L. 227-15, vérifié 21/12/2026) ; pacte ou autre forme sociale : sanction à déterminer à la source (inopposabilité, dommages-intérêts) |
+| Contrôle des concentrations | C. com. Art. L. 430-1 s. | Franchissement des seuils, relevés en 2026 avec des seuils propres au commerce de détail et à l'outre-mer (L. 430-2, vérifié 21/12/2026, version du 29/11/2026) — **à lire à la source à la date de la notification** | Injonction sous astreinte de notifier, à moins de revenir à l'état antérieur à la concentration ; sanction pécuniaire, y compris si l'opération notifiée est réalisée avant la décision (L. 430-8, I et II, vérifié 21/12/2026). Ces textes ne prévoient pas la nullité |
+| Contrôle des investissements étrangers | CMF Art. L. 151-3 (autorisation préalable) | Investisseur étranger, secteur sensible | Nullité (L. 151-4) ; injonctions et mesures conservatoires (L. 151-3-1) ; sanction pécuniaire (L. 151-3-2) — vérifiés 21/12/2026 |
 
 ### ⚠️ ALERTE — Information des salariés : dispositif modifié en 2026
 
@@ -162,9 +162,12 @@ par la **loi n° 2026-403 du 26 mai 2026** (art. 22) ; ils s'appliquent aux
 **ventes conclues deux mois au moins après la promulgation**. Deux
 changements que les modèles antérieurs ne reflètent pas :
 
-1. **Le champ n'est plus indexé sur le seuil de 50 salariés** mais sur l'absence
-   d'obligation de mettre en place un CSE exerçant les attributions du deuxième
-   alinéa de l'article L. 2312-1 C. trav. Information au plus tard **un mois
+1. **Le champ reste lié au seuil de cinquante salariés, mais par renvoi** :
+   sont visées les sociétés sans obligation de mettre en place un CSE exerçant
+   les attributions du deuxième alinéa de l'article L. 2312-1 C. trav., soit
+   celles du CSE des entreprises d'au moins cinquante salariés (vérifié
+   21/12/2026). Effectif proche du seuil : appliquer les règles de décompte du
+   Code du travail, pas l'effectif du jour. Information au plus tard **un mois
    avant la vente** ; vente possible avant si chaque salarié a fait connaître
    sa décision de ne pas présenter d'offre.
 2. **L'amende civile est ramenée à 0,5 %** du montant de la vente, et son
@@ -241,7 +244,11 @@ l'ajustement.
   la situation d'ajustement**, le cédant disposant d'un droit de contestation.
   Qui tient le stylo tient l'ajustement.
 
-**Tiers estimateur (Art. 1592 C. civ.)** — sa décision s'impose aux parties.
+**Tiers estimateur (Art. 1592 C. civ.)** — sa décision s'impose aux parties,
+sauf erreur grossière (Cass. com. 06/06/2001, n° 98-18.503, inédit). S'il ne veut
+ou ne peut faire l'estimation, il n'y a point de vente, sauf estimation par un
+autre tiers (vérifié 21/12/2026) : désigner d'avance un remplaçant ou son mode de
+désignation.
 Rédiger sa mission avec le même soin que le prix lui-même : périmètre exact,
 méthode comptable imposée, délai, sort des frais, et surtout référentiel
 comptable applicable. Une mission floue transfère le pouvoir de fixation du prix
@@ -286,8 +293,11 @@ Traiter explicitement, en renvoyant à la clause correspondante de la GAP.
 | 14 | Renonciation | Réciproque | Au seul bénéfice de l'acquéreur | Au bénéfice de la partie protégée |
 | 15 | Défaillance | Caducité sans indemnité | Caducité + restitution de l'indemnité d'immobilisation | Caducité, sort des frais réglé |
 
-⚠️ **Art. 1304-2 C. civ.** — la condition dont la réalisation dépend de la seule
-volonté du débiteur est nulle. Une condition suspensive de financement rédigée
+⚠️ **Art. 1304-2 C. civ.** — est nulle **l'obligation** contractée sous une
+condition dont la réalisation dépend de la seule volonté du débiteur : c'est
+l'engagement qui tombe, pas la seule condition ; la nullité ne peut plus être
+invoquée si l'obligation a été exécutée en connaissance de cause (vérifié
+21/12/2026). Une condition suspensive de financement rédigée
 sans aucune obligation de diligence frôle la condition potestative.
 ⚠️ **Art. 1304-3 C. civ.** — la condition est réputée accomplie si celui qui y
 avait intérêt en a empêché l'accomplissement.
@@ -381,7 +391,9 @@ silence est une source de discussion au closing.
 société d'exploitation propriétaire de ses murs peut y basculer et le
 différentiel de taux est significatif. La même qualification commande la
 **forme de l'acte, à peine de nullité** (C. civ. art. 1865-1) : la trancher dès
-la phase 0, sur l'actif actuel et sur celui de l'année précédant la cession.
+la phase 0, sur l'actif actuel et sur celui de l'année précédant la cession. L'enregistrement
+de la cession est subordonné à la présentation de la copie de cet acte (CGI
+art. 635-0 A, vérifié 21/12/2026).
 
 ⚠️ **Protocole sous conditions et enregistrement (vérifié 23/10/2026)** — les
 actes portant cession d'actions ou de parts sociales s'enregistrent dans le
@@ -396,8 +408,8 @@ partie qui accomplit la formalité.
 
 | Point | Règle | Vigilance |
 |---|---|---|
-| Fait générateur | Date de la cession, c'est-à-dire du transfert de propriété. Sous condition suspensive : la doctrine retient la date de réalisation de la condition pour les plus-values immobilières (BOI-RFPI-PVI-20, § 30, repéré le 23/10/2026) ; pour les titres, lire la doctrine BOI-RPPM-PVBMI avant de l'affirmer | ⚠️ **La fraction séquestrée du prix est imposable dès la cession**, même si elle n'est perçue que plus tard. Piège de trésorerie majeur — l'anticiper avec le client ; l'année d'imposition dépend de la date de levée de la dernière condition |
-| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par le cessionnaire en est augmenté (150-0 D, 2) | L'application au complément de l'abattement éventuellement applicable au prix principal (CGI Art. 150-0 D, 1) se vérifie à la source avant de l'affirmer au client ; report possible du complément réinvesti : lire CGI Art. 150-0 B bis |
+| Fait générateur | Date de la cession, c'est-à-dire du transfert de propriété. Sous condition suspensive : la doctrine retient la date de réalisation de la condition pour les plus-values immobilières (BOI-RFPI-PVI-30-10, § 30, vérifié 21/12/2026) ; pour les titres des particuliers, elle retient la date du transfert de propriété (BOI-RPPM-PVBMI-30-10-10, § 60), quelles que soient les modalités de paiement du prix (§ 10) — vérifiés 21/12/2026 | ⚠️ **La fraction séquestrée du prix est imposable dès la cession**, même si elle n'est perçue que plus tard. Piège de trésorerie majeur — l'anticiper avec le client ; l'année d'imposition dépend de la date de levée de la dernière condition |
+| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par le cessionnaire en est augmenté (150-0 D, 2) | L'application au complément de l'abattement éventuellement applicable au prix principal (CGI Art. 150-0 D, 1) se vérifie à la source avant de l'affirmer au client ; report possible, sur option expresse, du gain retiré de l'**apport de la créance** de complément de prix **avant qu'elle ne soit exigible en numéraire** (un complément encaissé puis réinvesti n'y ouvre pas droit), si le cédant a exercé des fonctions de direction dans la société pendant les cinq années précédant la cession : CGI Art. 150-0 B bis (vérifié 21/12/2026) |
 | Crédit-vendeur | **CGI Art. 1681 F, I bis** — plan de règlement échelonné de l'IR sur demande | Conditions cumulatives strictes (voir ci-dessous) |
 | Régimes de faveur | 150-0 D ter, 150-0 B ter, exonérations professionnelles | Vérifier l'antériorité des conditions **avant** de figer le calendrier |
 
@@ -411,8 +423,11 @@ dont deux sont souvent découvertes trop tard :
   au sens du 2° du III de l'Art. 150-0 B ter CGI ;
 - la société emploie moins de cinquante salariés, a un total de bilan ou un
   chiffre d'affaires n'excédant pas dix millions d'euros au titre de l'exercice
-  de la cession, et répond à la définition de petite entreprise du règlement
-  (UE) n° 651/2014 ;
+  de la cession, et répond à la définition de petite entreprise de l'annexe I du
+  règlement (UE) n° 651/2014 (tenir compte des entreprises partenaires et
+  liées). ⚠️ INCERTAIN — ce règlement est applicable jusqu'au 31/12/2026
+  (art. 59, lu le 21/12/2026) : pour une cession postérieure, vérifier sa
+  prolongation ou son remplacement et la rédaction de l'Art. 1681 F ;
 - l'imposition ne résulte ni d'une rectification ni d'une procédure
   d'imposition d'office ;
 - le redevable respecte ses obligations fiscales courantes et **constitue des

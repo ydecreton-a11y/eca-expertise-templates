@@ -216,9 +216,10 @@ II. Problématique : Conditions d'application de l'Art. 150-0 B ter CGI
     (report d'imposition) + analyse de l'intérêt par rapport à une cession
     directe + risques CDHR.
 
-III. Règles : art. 150-0 B ter CGI dans sa version à la date de l'apport
-     (condition de contrôle, quotité, nature et délai du réinvestissement —
-     lus à la source, jamais de mémoire), CDHR (art. 224 CGI), doctrine BOFiP
+III. Règles : art. 150-0 B ter CGI (condition de contrôle appréciée à la date
+     de l'apport ; quotité, nature et délai du réinvestissement, durée de
+     conservation : version à la date de la cession des titres apportés, LF
+     2026, art. 11, III, A — lus à la source, jamais de mémoire), CDHR (art. 224 CGI), doctrine BOFiP
      du report d'imposition (identifiant et paragraphe vérifiés).
 
 [Suite de l'analyse avec chiffrage comparatif et recommandation]

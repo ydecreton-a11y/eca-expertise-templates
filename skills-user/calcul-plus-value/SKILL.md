@@ -61,7 +61,8 @@ Q4 Cédant non-résident ?                               OUI → prélèvement s
                                                             (immobilier / titres) + convention
 Q5 Nature du bien :
    immeuble, droit immobilier, parts de société IR à prépondérance immobilière
-        → PV immobilière des particuliers (+ correctif Quémener sur parts)
+        → PV immobilière des particuliers (+ correctif Quémener sur parts :
+        CE 16/02/2000 n° 133296 ; BOI-RFPI-SPI-20, § 30)
    meublé (LMNP)          → PV immobilière avec minoration du prix d'acquisition
                             par les amortissements, sous réserve des exceptions
                             (socle § 5)
@@ -85,6 +86,7 @@ chiffrer les deux.
 | PV à l'IS | CGI art. 219 I a quinquies (titres de participation) ; taux d'IS en vigueur | BOFiP IS-BASE |
 | Non-résidents | CGI art. 244 bis A, 244 bis B ; convention fiscale | Casus (convention fiscale, à contrôler sur le PDF officiel) ; Legal Data Hunter |
 | Contributions | CEHR art. 223 sexies ; CDHR art. 224 ; prélèvements sociaux CSS L. 136-8 | — |
+| Crypto-actifs | CGI art. 150 VH bis ; crypto-actifs uniques et non fongibles (NFT) : art. 150 VH ter, régime du bien ou droit représenté, cessions à compter du 01/01/2026 (vérifié 21/12/2026) | BOFiP, version à la date de cession |
 | Exit tax | CGI art. 167 bis | BOFiP |
 
 Pour chaque paramètre utilisé (taux, abattement, seuil), noter : texte, version,

@@ -63,6 +63,11 @@ TRANSACTION proposée ?
 - Dates clés : début contrôle, réception proposition, délai de réponse
 - Impôt(s) en cause et années vérifiées
 - Montant total des rectifications proposées (base + pénalités)
+- Délai de reprise prorogé ? (LPF L. 188 A à L. 188 C et L. 188 AA, tableau de
+  `gap` § 2.4) : contrôler les dates de demande, d'information et de réponse
+- Contrôle inopiné de caisse ou de terminaux (LPF L. 80 O, vérifié 21/12/2026) :
+  procédure distincte du contrôle fiscal ; trente jours pour produire le
+  certificat ; amende par appareil non présenté (CGI 1770 quaterdecies)
 
 **Sur les chefs de redressement :**
 - Lister chaque chef séparément avec : montant, fondement légal invoqué par
@@ -192,7 +197,10 @@ Veuillez agréer, Madame, Monsieur, l'expression de nos salutations distinguées
 
 **Délai de forclusion — à calculer à la source, jamais de mémoire :**
 - délai général : LPF R*196-1 (version en vigueur depuis le 30/07/2026,
-  décret n° 2026-692 — l'« événement » ouvrant un nouveau délai a été restreint) ;
+  décret n° 2026-692 du 27/07/2026 — suppression des délais spéciaux expirant
+  le 31 décembre de l'année suivante : nouvel avis d'imposition, retenues à la
+  source, cotisations établies à tort ou en double emploi ; la définition de
+  l'« événement » du c n'a pas changé — vérifié 21/12/2026) ;
 - **après une procédure de reprise ou de rectification : LPF R*196-3**, délai
   égal à celui dont dispose l'administration — souvent plus long, à vérifier
   systématiquement ;
@@ -244,13 +252,14 @@ confirmation des points actés.
   amortissements et des provisions, et la qualification de charge déductible
   ou d'immobilisation
 - Délai : à compter de la réponse aux observations — délai et commission
-  compétente (départementale, nationale) lus dans le LPF en vigueur (L. 59 s., R*59-1)
+  compétente (commission du ressort du tribunal administratif, Commission
+  nationale, commission départementale de conciliation, comité consultatif) lus dans le LPF en vigueur (L. 59 s., R*59-1)
 
 **La Commission rend un avis consultatif** — non contraignant mais
 avec un fort poids pratique. L'administration suit généralement l'avis.
 
 ```
-Madame, Monsieur le Président de la Commission [départementale] des
+Madame, Monsieur le Président de la Commission [nationale] des
 impôts directs et des taxes sur le chiffre d'affaires [sur les biens et
 services à compter du 01/01/2027],
 
@@ -297,6 +306,16 @@ VI. CALENDRIER PROCÉDURAL
 
 ---
 
+## Risque propre du conseil — à vérifier avant toute acceptation de pénalité
+
+Depuis le 27/06/2026, l'amende du professionnel qui a **intentionnellement**
+fourni une prestation permettant directement le manquement peut suivre une
+majoration de **40 %**, et plus seulement de 80 % (CGI art. 1740 A bis, vérifié
+21/12/2026 : moitié des revenus tirés de la prestation, avec un minimum). Avant
+d'accepter une majoration de 40 % ou une transaction qui la maintient, mesurer
+l'exposition du cabinet et signaler tout conflit d'intérêts à Yoann. Délit de
+mise à disposition d'instruments de fraude : CGI art. 1744 (vérifié 21/12/2026).
+
 ## Exemple de défense bien formée (extrait)
 
 **Chef de redressement : provisions pour créances douteuses refusées**
@@ -310,11 +329,15 @@ VI. CALENDRIER PROCÉDURAL
 >
 > Cette position ne saurait être maintenue pour les motifs suivants.
 >
-> En premier lieu, l'article 39, 1-5° du CGI admet la déductibilité des
-> provisions lorsque la perte est probable, résulte d'événements précis
-> survenus avant la clôture, et que la créance est individualisée.
-> Ces trois conditions sont remplies en l'espèce : [développer avec les
-> faits concrets — procédures en cours, historique de défaillance, etc.]
+> En premier lieu, l'article 39, 1, 5° du CGI admet la déductibilité des
+> provisions constituées en vue de faire face à des pertes ou charges
+> « nettement précisées et que des événements en cours rendent probables, à
+> condition qu'elles aient été effectivement constatées dans les écritures de
+> l'exercice ».
+> Ces conditions sont remplies en l'espèce : [développer avec les faits
+> concrets — créance individualisée, événements survenus pendant l'exercice et
+> en cours à la clôture (BOI-BIC-PROV-40-20, § 100), procédures, historique de
+> défaillance, dotation comptabilisée au titre de l'exercice]
 >
 > En second lieu, la doctrine administrative (BOI-BIC-PROV-40-20 pour les
 > créances douteuses ou litigieuses, BOI-BIC-PROV-20-10-30 pour le

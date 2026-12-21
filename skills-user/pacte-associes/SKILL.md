@@ -101,9 +101,23 @@ réponses de Yoann. Ne rien rédiger avant.**
    retenues et les notes d'utilisation.
 2. Appliquer le standard du socle § 6 (définitions, interprétation, délais
    qualifiés, procédure, clauses de style, annexe « Points de vigilance ECA »).
-3. **Prix et valorisation** : si une formule de prix est insérée, la valeur
-   devient déterminable → l'article 1843-4 C. civ. ne joue plus de plein droit :
-   prévoir un renvoi conventionnel exprès dans la clause d'expertise, et
+3. **Prix et valorisation** : l'article 1843-4, II C. civ. ne vise que les
+   cessions ou rachats prévus par **les statuts** sans valeur déterminée ni
+   déterminable. Il ne joue pas de plein droit si une formule rend la valeur
+   déterminable, **ni pour une cession prévue par le seul pacte** ; le I (renvoi
+   de la loi) joue malgré la formule, que l'expert doit appliquer (vérifié
+   21/12/2026). Arbitrage du 21/12/2026 : pour une promesse librement consentie,
+   le texte est sans application « sauf stipulations contractuelles
+   contraires » (Cass. com. 14/11/2018 n° 17-15.828, inédit ; déjà Cass. com.
+   11/03/2014 n° 11-26.915, publié ; arrêts rendus sur la rédaction antérieure à
+   2014). Sur la rédaction actuelle, CA Douai 01/12/2022 n° 20/04891 soumet la
+   cession forcée issue du pacte au pacte et à C. civ. 1592 : faute de mode de
+   désignation du tiers en cas de désaccord, **il n'y a point de vente**.
+   → Un simple renvoi à 1843-4 ne suffit pas à sécuriser la clause : stipuler à
+   la fois la formule de prix, la désignation d'un expert, un remplaçant et, à
+   défaut d'accord, sa désignation par le juge (procédure à préciser). Pour une
+   sortie forcée ou une exclusion en SAS, doubler le pacte d'une clause
+   statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,
    vérifier la cohérence de toutes les clauses qui renvoient au prix (leaver,
    préemption, exclusion, décès).
 4. **Propagation** : toute modification d'un terme ou d'une clause par rapport

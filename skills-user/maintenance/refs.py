@@ -36,7 +36,7 @@ CODES = [
     (r'\bCIBS\b', 'code-des-impositions-sur-les-biens-et-services'),
     (r'\bC\. ?urb\.', 'code-de-l-urbanisme'),
 ]
-ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|duodecies|quindecies)\b(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
+ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:AA|FA|A|B|C|D|E|F|G|H|O|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|duodecies|quaterdecies|quindecies)\b(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
 REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-de-la-securite-sociale', '223 sexies'): (CGI, '223 sexies'),
          ('code-de-la-securite-sociale', '224'): (CGI, '224'),
@@ -46,12 +46,23 @@ REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-civil', '3'): ('code-civil', '1137'),
          ('code-civil', '669'): (CGI, '669'),
          (CGI, '2 ter'): (CGI, '200 A'),
-         ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23')}
+         ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23'),
+         ('code-de-commerce', 'L. 113-15-2-1'): ('code-des-assurances', 'L. 113-15-2-1'),
+         ('code-de-commerce', 'L. 121-18'): ('code-des-assurances', 'L. 121-18'),
+         ('code-de-commerce', 'L. 188 A'): ('livre-des-procedures-fiscales', 'L. 188 A'),
+         ('code-de-commerce', 'L. 188 B'): ('livre-des-procedures-fiscales', 'L. 188 B'),
+         ('code-de-commerce', 'L. 188 AA'): ('livre-des-procedures-fiscales', 'L. 188 AA'),
+         ('code-de-commerce', 'L. 151-4'): ('code-monetaire-et-financier', 'L. 151-4'),
+         (CGI, 'L. 136-7'): ('code-de-la-securite-sociale', 'L. 136-7'),
+         (CGI, 'L. 136-8'): ('code-de-la-securite-sociale', 'L. 136-8')}
 DROP = {('code-de-commerce', '09-13'), ('code-de-commerce', '205'), ('code-civil', '2026-534'), ('code-civil', '68'), ('code-civil', '22'),
         ('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
         ('code-de-la-securite-sociale', '2026-534'), ('code-de-la-securite-sociale', '65'),
         ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2'),
-        (CGI, '2026-403'), (CGI, '6'),
+        (CGI, '2026-403'), (CGI, '6'), (CGI, '3 bis'), (CGI, '2026-534'), (CGI, '102'),
+        ('livre-des-procedures-fiscales', '2026-534'), ('livre-des-procedures-fiscales', '36'),
+        ('code-de-commerce', '2025-229'),
+        ('code-civil', '98-18'), ('code-de-commerce', 'L. 188'),
         ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
         ('code-des-impositions-sur-les-biens-et-services', '2026-671')}
 INEXISTANTS = {(CGI, '150-0 F ter')}

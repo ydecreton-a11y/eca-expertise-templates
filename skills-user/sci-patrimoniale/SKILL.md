@@ -140,7 +140,9 @@ Comparer au moins : vente puis distribution, attribution en liquidation,
 retrait d'associé payé en nature, cession des parts, conservation. Pour chaque
 voie : impôt de la société, impôt des associés, droits et taxe de publicité
 foncière, notaire, trésorerie. À l'IS, la valeur nette comptable commande.
-Associé unique après cession ou décès : C. civ. art. 1844-5.
+Associé unique après cession ou décès : pas de dissolution de plein droit, mais
+elle peut être demandée en justice sans régularisation dans l'année (C. civ.
+art. 1844-5) : prévoir vite un second associé.
 
 ## Phase 8 — Sortie
 

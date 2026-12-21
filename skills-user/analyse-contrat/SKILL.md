@@ -71,8 +71,52 @@ Examiner dans cet ordre :
 6. Force majeure (Art. 1218 C. civ.) et imprévision (Art. 1195 C. civ.)
 7. Confidentialité et non-sollicitation
 8. Non-concurrence (proportionnalité, durée, zone, contrepartie)
-9. Propriété intellectuelle (Art. L131-3 CPI pour cessions écrites)
+9. Propriété intellectuelle (droits d'auteur : écrit, Art. L131-2, al. 2 CPI ;
+   mention distincte de chaque droit cédé, étendue, destination, lieu et durée,
+   Art. L131-3 CPI — vérifiés 21/12/2026)
 10. Attribution de juridiction / arbitrage
+
+**Bail commercial : règles issues de la loi n° 2026-403 (vérifiées 21/12/2026).**
+Le plafond des garanties et le loyer mensuel ne visent que les locaux de commerce
+de détail ou de gros et de prestations de services commerciales ou artisanales
+(C. com. L. 145-32-1).
+- **Garanties** (L. 145-40) : dépôt de garantie, et valeur des autres garanties de
+  toute nature, plafonnés aux loyers d'un trimestre (baux conclus ou renouvelés
+  depuis le 26/05/2026) ; restitution dans les trois mois de la remise des clés,
+  six mois pour les autres garanties (baux en cours : remise des clés à
+  l'expiration de trois mois après la promulgation du 26/05/2026).
+- **Vente ou donation des murs** (L. 145-40, al. 3) : la dette de restitution
+  passe au nouveau bailleur et les autres garanties deviennent caduques de
+  droit : les renégocier avant l'acte.
+- **Loyer mensuel** (L. 145-32-1) : de droit à la demande du preneur à jour, baux
+  en cours compris, dès l'échéance suivante.
+- **Clause résolutoire** (L. 145-41) : délais et suspension supposent un preneur
+  capable de régler la dette et ayant repris le loyer courant intégral avant la
+  première audience.
+- **Clause « tunnel »** (L. 145-38-1) : autorisée si elle encadre dans les mêmes
+  proportions la hausse et la baisse de l'indice des loyers commerciaux ; sort
+  des clauses des baux en cours non réglé par le texte.
+- **Vente du local** (L. 145-46-1) : notification au locataire valant offre, prix
+  et conditions à peine de nullité, un mois pour répondre ; bureaux exclusifs et
+  entrepôts exclus ; exceptions du dernier alinéa (cession globale de l'immeuble,
+  au conjoint, à un ascendant ou descendant…) à lire. Liste des activités
+  artisanales renvoyée à un décret non trouvé : notifier par prudence.
+- Clause contraire à ces règles (hors L. 145-46-1) : réputée non écrite
+  (L. 145-15).
+
+**Sous-traitance acceptée par le maître de l'ouvrage** (opérations engagées à
+compter du 25/12/2026) : le maître de l'ouvrage, hors particulier pour son usage
+personnel, vérifie périodiquement les obligations déclaratives du sous-traitant
+(C. trav. L. 8222-1-1 ; seuil et date : décret n° 2026-1213 du 18/12/2026, à
+lire), sous peine de solidarité (L. 8222-2, version à venir). Prévoir la remise
+et l'authentification des attestations. ⚠️ INCERTAIN — liste des documents non
+trouvée : retenir par prudence celle du donneur d'ordre.
+
+**Assurance professionnelle** : résiliation par l'assureur motivée (C. assur.
+L. 113-12-1) ; information sur le droit à une contre-expertise (L. 113-5-1). La
+résiliation à tout moment après un an (L. 113-15-2-1) et les délais
+d'indemnisation (L. 121-18) ne jouent que pour les contrats conclus ou
+reconduits après des décrets non trouvés au 21/12/2026.
 
 ### 3.3 Détection des déséquilibres
 - Clauses abusives B2C (Art. L212-1 C. conso.)
@@ -150,7 +194,7 @@ sous réserve des cas pour lesquels la loi exclut toute limitation
 (dol, faute lourde, atteinte aux personnes). »
 ```
 
-### 2. Clause de non-concurrence — version sécurisée (Cass. soc. 10/07/2002)
+### 2. Clause de non-concurrence — version sécurisée (Cass. soc. 10/07/2002, n° 00-45.135, publié)
 ```
 « Pendant une durée de [X] mois suivant la cessation du présent contrat, le
 [Salarié/Prestataire] s'interdit, dans la zone géographique de [périmètre
@@ -161,8 +205,13 @@ une indemnité d'un montant égal à [montant conforme à la convention collecti
 applicable et à la jurisprudence en vigueur, vérifiés — pourcentage de la rémunération mensuelle
 moyenne]. »
 ```
-Quatre conditions cumulatives (proportionnalité, limitation espace/temps,
-intérêts légitimes, contrepartie financière) — l'absence d'une seule entraîne nullité.
+Pour un **salarié**, conditions cumulatives posées par cet arrêt (lu le
+21/12/2026) : clause indispensable à la protection des intérêts légitimes de
+l'entreprise, limitée dans le temps et dans l'espace, tenant compte des
+spécificités de l'emploi du salarié, et assortie d'une contrepartie financière ;
+l'absence d'une seule rend la clause illicite. Pour un **prestataire non salarié**,
+cet arrêt n'est pas le fondement : rechercher la jurisprudence applicable avant
+de transposer la liste.
 
 ### 3. Clause de force majeure — version Art. 1218 C. civ. enrichie
 ```
@@ -187,6 +236,9 @@ ou demander d'un commun accord au juge de procéder à son adaptation. »
 ```
 **Vigilance** : l'Art. 1195 C. civ. est supplétif — il peut être écarté par
 les parties. L'absence ou l'aménagement de la clause doit être un choix conscient.
+La clause ci-dessus ne dit rien de la saisine du juge par une seule partie ni de
+la poursuite de l'exécution pendant la renégociation, prévues par le texte : dire
+expressément si elles sont maintenues ou écartées, selon le camp défendu.
 
 ### 5. Clause d'indexation — version sécurisée
 ```
