@@ -63,6 +63,11 @@ TRANSACTION proposée ?
 - Dates clés : début contrôle, réception proposition, délai de réponse
 - Impôt(s) en cause et années vérifiées
 - Montant total des rectifications proposées (base + pénalités)
+- Délai de reprise prorogé ? (LPF L. 188 A à L. 188 C et L. 188 AA, tableau de
+  `gap` § 2.4) : contrôler les dates de demande, d'information et de réponse
+- Contrôle inopiné de caisse ou de terminaux (LPF L. 80 O, vérifié 21/12/2026) :
+  procédure distincte du contrôle fiscal ; trente jours pour produire le
+  certificat ; amende par appareil non présenté (CGI 1770 quaterdecies)
 
 **Sur les chefs de redressement :**
 - Lister chaque chef séparément avec : montant, fondement légal invoqué par
@@ -300,6 +305,16 @@ VI. CALENDRIER PROCÉDURAL
 ```
 
 ---
+
+## Risque propre du conseil — à vérifier avant toute acceptation de pénalité
+
+Depuis le 27/06/2026, l'amende du professionnel qui a **intentionnellement**
+fourni une prestation permettant directement le manquement peut suivre une
+majoration de **40 %**, et plus seulement de 80 % (CGI art. 1740 A bis, vérifié
+21/12/2026 : moitié des revenus tirés de la prestation, avec un minimum). Avant
+d'accepter une majoration de 40 % ou une transaction qui la maintient, mesurer
+l'exposition du cabinet et signaler tout conflit d'intérêts à Yoann. Délit de
+mise à disposition d'instruments de fraude : CGI art. 1744 (vérifié 21/12/2026).
 
 ## Exemple de défense bien formée (extrait)
 

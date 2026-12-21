@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**285 articles** (285 vérifiés, 0 à vérifier) · 13 BOFiP · 31 décisions · 11 textes · 10 pièges datés · 8 échéances
+**316 articles** (316 vérifiés, 0 à vérifier) · 13 BOFiP · 31 décisions · 11 textes · 10 pièges datés · 12 échéances
 
 ## Échéances annoncées
 
@@ -17,6 +17,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | 2027-01-01 | Nouvelle rédaction de C. com. L. 232-1 (mécénat, II, 5° bis — loi n° 2026-403, art. 6) et de CGI 238 bis (6 abrogé) | Relire à la date d'effet ; déjà signalé dans juridique-annuel | juridique-annuel |
 | 2027-01-01 | Nouvelles rédactions de CGI 31, 39, 723, 809, 1651, 1727 et de LPF L. 59, L. 190 (ordonnances n° 2025-1247 et n° 2026-671) | Relire à la date d'effet ; versions futures lues le 21/12/2026 (sauf CGI 31 et 1651, à lire), règle inchangée dans les passages cités | cession-fonds, contentieux-fiscal, juridique-annuel, consultation-juridique |
 | 2027-01 | Loi de finances et loi de financement de la sécurité sociale pour 2027 : non publiées au JO du 20/12/2026 | Maintenance en mode loi de finances dès publication (dont CGI 150-0 B ter, 787 B, 224, 235 ter, 635-0 A ; CSS L. 136-3, L. 136-7, L. 136-8) | tous |
+| 2026-12-25 | C. trav. L. 8222-1-1 et L. 8222-2, CSS L. 243-7-7 : vigilance du maître de l'ouvrage et solidarité (loi n° 2026-534, art. 95 ; décret n° 2026-1213) | Relire les versions entrées en vigueur ; chercher la liste réglementaire des documents | analyse-contrat, due-diligence-juridique |
+| 2027-01-01 | LPF L. 102 B (dix ans), L. 80 O, L. 174, CGI 1744 : nouvelles rédactions | Relire à la date d'effet | socle-eca, gap, contentieux-fiscal |
+| 2027-05-15 | Taxe de 3 % : première déclaration annuelle après la suppression de l'engagement (CGI 990 E et 990 F) | Avant l'échéance : mise à jour du BOFiP, sort des SCI déposant la n° 2072, éventuel report | socle-eca, juridique-annuel |
+| à paraître | Décrets de la loi n° 2026-403 : activités artisanales (C. com. L. 145-46-1), assurances (C. assur. L. 113-15-2-1 et L. 121-18) | Chercher au JO à chaque contrôle | analyse-contrat |
 | à chaque loi de finances | Loi de finances de l'année, loi de finances rectificative, LFSS | Maintenance ciblée sur les articles modifiés (déclenchée par la veille du mercredi) puis contrôle complet au trimestre suivant | tous |
 
 ## Articles
@@ -80,8 +84,14 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 141-23 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention, socle-eca |
 | code-de-commerce | L. 141-27 | 2026-12-21 | VIGUEUR | cession-fonds |
 | code-de-commerce | L. 141-28 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention, protocole-cession |
+| code-de-commerce | L. 145-15 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-commerce | L. 145-16 | 2026-12-21 | VIGUEUR | cession-fonds, dissolution-liquidation-tup, restructurations |
 | code-de-commerce | L. 145-16-2 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-de-commerce | L. 145-32-1 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
+| code-de-commerce | L. 145-38-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-de-commerce | L. 145-40 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
+| code-de-commerce | L. 145-41 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
+| code-de-commerce | L. 145-46-1 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
 | code-de-commerce | L. 145-47 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-de-commerce | L. 210-6 | 2026-12-21 | VIGUEUR | juridique-annuel, lettre-intention, redaction-acte |
 | code-de-commerce | L. 221-14 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
@@ -167,7 +177,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 237-1 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-de-commerce | L. 237-2 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-de-commerce | L. 237-9 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-de-commerce | L. 247-1 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 430-1 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-de-commerce | L. 430-2 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-de-commerce | L. 430-8 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-de-commerce | L. 441-14 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 442-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
@@ -190,10 +202,16 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-propriete-intellectuelle | L. 131-2 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 131-3 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 711-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-la-securite-sociale | L. 133-4-9 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-de-la-securite-sociale | L. 136-3 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-la-securite-sociale | L. 136-7 | 2026-12-21 | VIGUEUR | calcul-plus-value, socle-eca |
 | code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, note-information-client, socle-eca |
+| code-de-la-securite-sociale | L. 243-7-7 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-24 | due-diligence-juridique |
 | code-de-la-securite-sociale | L. 244-3 | 2026-12-21 | VIGUEUR | gap |
+| code-des-assurances | L. 113-12-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-des-assurances | L. 113-15-2-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-des-assurances | L. 113-5-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-des-assurances | L. 121-18 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-des-assurances | L. 132-12 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
 | code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
@@ -202,6 +220,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-du-travail | L. 2312-1 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-du-travail | L. 2312-8 | 2026-12-21 | VIGUEUR | protocole-cession, restructurations |
 | code-du-travail | L. 2314-9 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-du-travail | L. 8222-1-1 | 2026-12-21 | VIGUEUR_DIFF | analyse-contrat, due-diligence-juridique |
 | code-general-des-impots | 111 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | code-general-des-impots | 112 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-general-des-impots | 117 quater | 2026-12-21 | VIGUEUR | juridique-annuel |
@@ -228,6 +247,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 1681 F | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
 | code-general-des-impots | 1684 | 2026-12-21 | VIGUEUR | cession-fonds |
 | code-general-des-impots | 1727 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | consultation-juridique |
+| code-general-des-impots | 1740 A bis | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| code-general-des-impots | 1744 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | contentieux-fiscal |
+| code-general-des-impots | 1770 quaterdecies | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | code-general-des-impots | 200 A | 2026-12-21 | VIGUEUR | calcul-plus-value, legal-hallucination-checker, socle-eca |
 | code-general-des-impots | 201 | 2026-12-21 | VIGUEUR | cession-fonds, restructurations |
 | code-general-des-impots | 206 | 2026-12-21 | VIGUEUR | redaction-acte |
@@ -282,6 +304,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 816 | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 817 | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 964 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 990 D | 2026-12-21 | VIGUEUR | socle-eca |
+| code-general-des-impots | 990 E | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 990 F | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 990 FA | 2026-12-21 | VIGUEUR | socle-eca |
 | code-general-des-impots | 990 I | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-monetaire-et-financier | L. 151-3 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-monetaire-et-financier | L. 151-3-1 | 2026-12-21 | VIGUEUR | protocole-cession |
@@ -293,8 +319,16 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-monetaire-et-financier | L. 561-46 | 2026-12-21 | ABROGE_DIFF jusqu'au 2028-12-31 ; version future au 2029-01-01 | acte-definitif-titres, maintenance-skills, redaction-acte |
 | code-monetaire-et-financier | R. 561-55 | 2026-12-21 | VIGUEUR | redaction-acte |
 | livre-des-procedures-fiscales | L. 10 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 102 B | 2026-12-21 | VIGUEUR_DIFF | socle-eca |
 | livre-des-procedures-fiscales | L. 169 | 2026-12-21 | VIGUEUR | gap |
+| livre-des-procedures-fiscales | L. 173 | 2026-12-21 | ABROGE_DIFF jusqu'au 2030-01-01 | gap |
+| livre-des-procedures-fiscales | L. 174 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | gap |
 | livre-des-procedures-fiscales | L. 176 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | gap |
+| livre-des-procedures-fiscales | L. 18 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, strategie-patrimoniale |
+| livre-des-procedures-fiscales | L. 188 A | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
+| livre-des-procedures-fiscales | L. 188 AA | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
+| livre-des-procedures-fiscales | L. 188 B | 2026-12-21 | VIGUEUR | gap |
+| livre-des-procedures-fiscales | L. 188 C | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
 | livre-des-procedures-fiscales | L. 190 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 57 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
@@ -302,6 +336,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | livre-des-procedures-fiscales | L. 64 | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
 | livre-des-procedures-fiscales | L. 64 A | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
 | livre-des-procedures-fiscales | L. 80 A | 2026-12-21 | VIGUEUR | consultation-juridique, contentieux-fiscal, socle-eca |
+| livre-des-procedures-fiscales | L. 80 O | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | contentieux-fiscal, due-diligence-juridique |
 | livre-des-procedures-fiscales | R*196-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap, socle-eca |
 | livre-des-procedures-fiscales | R*196-2 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | R*196-3 | 2026-12-21 | VIGUEUR | contentieux-fiscal, socle-eca |

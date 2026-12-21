@@ -55,15 +55,25 @@ qui le fonde (référence de la pièce).
 - TVA : régularisations en cours, rappels potentiels
 - Dividendes distribués : régularité, base légale
 - PV latentes sur actifs
+- Taxe de 3 % : déclaration annuelle de toute entité détenant un immeuble
+  (`socle-eca` § 5)
+- Commerce de détail : certificats de caisse et terminaux de paiement, contrôle
+  inopiné (LPF L. 80 O, vérifié 21/12/2026)
 
 ### Social
 - Effectif, contrats atypiques, CDD/intérim en cours
 - Accords collectifs opposables
 - Provisions pour litiges prud'homaux
 - Art. L1224-1 : transfert automatique si cession de fonds
+- Travail dissimulé et sous-traitance : attestations de vigilance, solidarité du
+  donneur d'ordre et, pour les opérations engagées à compter du 25/12/2026, du
+  maître de l'ouvrage (C. trav. L. 8222-1-1, vérifié 21/12/2026) ; majorations de
+  redressement et réitération dans les cinq ans (CSS L. 243-7-7, vérifié
+  21/12/2026 ; nouvelle version au 25/12/2026 à relire)
 
 ### Immobilier / actifs
-- Titres de propriété ou baux : durée résiduelle, loyers, renouvellement
+- Titres de propriété ou baux : durée résiduelle, loyers, renouvellement,
+  garanties, commandements en cours (`analyse-contrat` § 3.2, bail commercial)
 - Actifs incorporels : marques déposées (vérifier INPI), brevets, licences
 
 ---
