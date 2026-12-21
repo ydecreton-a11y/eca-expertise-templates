@@ -17,6 +17,7 @@
 > 02/12/2026 : ajout du § 0 « Exigence », applicable à tous les agents et skills.
 > 03/12/2026 : § 0, règle stricte de vérification de toutes les sources sur tous les connecteurs avant tout retour.
 > 21/12/2026 : connecteur Connecteurs juridiques intégré (carte des connecteurs, matrice du checker) ; règle de recoupement ciblée sur les points décisifs ; calibrage Opus 5.6 (`socle-eca` § 10).
+> 21/12/2026 : ajout de `calcul-ifi`, `sci-patrimoniale`, `remuneration-dirigeant`, `professions-liberales`, `flux-internationaux` et `rdv-client` ; calculateurs `calcul_ifi.py` et `arbitrage_remuneration.py`, avec paramètres datés à relire.
 
 ---
 
@@ -32,7 +33,7 @@ Si l'utilisateur te confie des tâches (importantes), c'est parce qu'il croit en
 
 ---
 
-## 1. Carte de l'écosystème (28 skills)
+## 1. Carte de l'écosystème (34 skills)
 
 | Couche | Skill | Rôle |
 |---|---|---|
@@ -43,6 +44,11 @@ Si l'utilisateur te confie des tâches (importantes), c'est parce qu'il croit en
 | Analyse | `consultation-juridique` | Analyse de fond juridique ou fiscale |
 | Analyse | `strategie-patrimoniale` | Transmission, patrimoine, donation, démembrement, régimes, successions |
 | Analyse | `calcul-plus-value` | Chiffrage des plus-values et contributions, scénarios |
+| Analyse | `calcul-ifi` | Assiette et calcul de l'IFI, parts de sociétés, comptes courants, plafonnement (script testé) |
+| Analyse | `sci-patrimoniale` | Vie des SCI : IR ou IS, démembrement, distributions, comptes courants, décès, retrait |
+| Analyse | `remuneration-dirigeant` | Statut social, arbitrage rémunération / dividendes (script testé), régularité |
+| Analyse | `professions-liberales` | SEL, SPFPL, patientèle, règles ordinales, rémunération technique |
+| Analyse | `flux-internationaux` | Résidence, conventions, retenues, TVA internationale, associés et filiales étrangers |
 | Analyse | `evaluation-titres-fonds` | Évaluation de titres non cotés et de fonds de commerce ; classeur Excel interne |
 | Analyse | `contentieux-fiscal` | Défense fiscale : rectification, recours, réclamation, juridiction |
 | Analyse | `analyse-contrat` | Analyse et sécurisation d'un contrat entre parties |
@@ -58,6 +64,7 @@ Si l'utilisateur te confie des tâches (importantes), c'est parce qu'il croit en
 | Process d'actes | `holding-apport` | Holding, apport de titres par une personne physique, report 150-0 B ter |
 | Process d'actes | `restructurations` | Fusion, fusion simplifiée, scission, apport partiel d'actif, choix TUP ou fusion |
 | Process d'actes | `dissolution-liquidation-tup` | Dissolution, liquidation, exécution d'une TUP |
+| Sortie | `rdv-client` | Préparation de rendez-vous, compte rendu, proposition et devis |
 | Sortie | `note-information-client` | Notes client, courriers, réponses aux collègues |
 | Sortie | `avocat-adverse` | Relecture par le contradicteur le plus compétent |
 | Sortie | `veille-juridique` | Veille ; post LinkedIn du lundi, veille PowerPoint ECA du mercredi |
@@ -100,17 +107,17 @@ Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la p
 
 | Agent | Skills métier (principal en premier) |
 |---|---|
-| Orchestrateur | `router-eca`, `strategie-patrimoniale` (vue d'ensemble), `note-information-client` (assemblage) |
-| Sociétés & Corporate | `redaction-acte`, `juridique-annuel`, `pacte-associes`, `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `due-diligence-juridique`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
+| Orchestrateur | `router-eca`, `rdv-client`, `strategie-patrimoniale` (vue d'ensemble), `note-information-client` (assemblage) |
+| Sociétés & Corporate | `redaction-acte`, `professions-liberales`, `sci-patrimoniale`, `juridique-annuel`, `pacte-associes`, `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `due-diligence-juridique`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
 | Contrats & Commercial | `analyse-contrat`, `cession-fonds`, `lettre-intention` (fonds) |
-| Fiscalité des entreprises & TVA | `consultation-juridique`, `contentieux-fiscal`, `restructurations` (volet fiscal), `holding-apport` (volet fiscal), `dissolution-liquidation-tup` (volet fiscal) |
-| Fiscalité des particuliers & internationale | `consultation-juridique`, `strategie-patrimoniale`, `calcul-plus-value` (régime), `holding-apport` (150-0 B ter) |
-| Fiscalité immobilière, locale & douanière | `consultation-juridique`, `calcul-plus-value` (immobilière), `contentieux-fiscal` |
-| Évaluation & Calculs fiscaux | `evaluation-titres-fonds`, `calcul-plus-value` |
-| Patrimoine & Droit de la famille | `strategie-patrimoniale`, `consultation-juridique` |
+| Fiscalité des entreprises & TVA | `consultation-juridique`, `remuneration-dirigeant`, `flux-internationaux`, `contentieux-fiscal`, `restructurations` (volet fiscal), `holding-apport` (volet fiscal), `dissolution-liquidation-tup` (volet fiscal) |
+| Fiscalité des particuliers & internationale | `consultation-juridique`, `flux-internationaux`, `calcul-ifi`, `strategie-patrimoniale`, `calcul-plus-value` (régime), `holding-apport` (150-0 B ter) |
+| Fiscalité immobilière, locale & douanière | `consultation-juridique`, `sci-patrimoniale`, `calcul-plus-value` (immobilière), `contentieux-fiscal` |
+| Évaluation & Calculs fiscaux | `evaluation-titres-fonds`, `calcul-plus-value`, `calcul-ifi`, `remuneration-dirigeant` (chiffrage) |
+| Patrimoine & Droit de la famille | `strategie-patrimoniale`, `sci-patrimoniale`, `calcul-ifi`, `consultation-juridique` |
 | Immobilier & Baux | `analyse-contrat`, `consultation-juridique`, `cession-fonds` (volet bail) |
 | Banque, Finance & Assurance | `analyse-contrat`, `consultation-juridique` |
-| Droit social & Sécurité sociale | `consultation-juridique`, `due-diligence-juridique` (volet social) |
+| Droit social & Sécurité sociale | `consultation-juridique`, `remuneration-dirigeant` (affiliation), `professions-liberales` (volet social), `due-diligence-juridique` (volet social) |
 | Comptabilité & Audit | `juridique-annuel` (comptes), `due-diligence-juridique` (volet comptable), `dissolution-liquidation-tup` (comptes de liquidation) |
 | Contentieux & Précontentieux | `contentieux-fiscal`, `consultation-juridique` |
 | Concurrence & Distribution, Propriété intellectuelle, Conformité & Réglementaire, Pénal des affaires, Droit public & International | `consultation-juridique`, `analyse-contrat`, `due-diligence-juridique` (volet de la matière) |

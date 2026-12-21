@@ -865,6 +865,11 @@
      "extrait": "| LMNP | CGI art. 150 VB III (et ses exceptions) | BOFiP correspondant ; module de formation du dépôt sur l'immobilier |"
     },
     {
+     "skill": "sci-patrimoniale",
+     "ligne": 81,
+     "extrait": "protège plus. CGI art. 150 VF, II, et doctrine à relire ; ne jamais antidater."
+    },
+    {
      "skill": "socle-eca",
      "ligne": 330,
      "extrait": "| LMNP — réintégration des amortissements | Le prix d'acquisition est minoré des amortissements déduits, **mais** des exceptions ont été ajoutées (résidences ét"
@@ -912,6 +917,11 @@
      "skill": "calcul-plus-value",
      "ligne": 80,
      "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
+    },
+    {
+     "skill": "flux-internationaux",
+     "ligne": 62,
+     "extrait": "| Prélèvements sociaux et affiliation européenne | CSS art. L. 136-6 et L. 136-7 |"
     }
    ]
   },
@@ -944,6 +954,11 @@
      "skill": "note-information-client",
      "ligne": 132,
      "extrait": "> patrimoine est porté à [x] % conformément à l'art. L. 136-8 CSS.\""
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 62,
+     "extrait": "| CSG, CRDS et prélèvements sociaux du capital | CSS art. L. 136-8 ; socle § 5 |"
     },
     {
      "skill": "socle-eca",
@@ -1004,6 +1019,11 @@
      "skill": "legal-hallucination-checker",
      "ligne": 30,
      "extrait": "| Art. 200 A, 2 ter CGI | Existe | Version à la date du fait générateur |"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 63,
+     "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
     },
     {
      "skill": "socle-eca",
@@ -1083,17 +1103,17 @@
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 115,
+     "ligne": 123,
      "extrait": "150-0 B ter CGI pour bénéficier du report d'imposition.\""
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 207,
+     "ligne": 215,
      "extrait": "II. Problématique : Conditions d'application de l'Art. 150-0 B ter CGI"
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 211,
+     "ligne": 219,
      "extrait": "III. Règles : art. 150-0 B ter CGI dans sa version à la date de l'apport"
     },
     {
@@ -1118,7 +1138,7 @@
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 74,
+     "ligne": 75,
      "extrait": "| Cession avant ou après donation | Purge de la plus-value par la donation | Antériorité réelle de la donation, absence de cession déjà engagée | Jurisprudence "
     }
    ]
@@ -1195,6 +1215,11 @@
      "skill": "juridique-annuel",
      "ligne": 241,
      "extrait": "- **Forme d'écriture** : « article 39,4 du CGI » sans espace après la virgule ; montants d'affectation alignés en colonne sur les tabulations (libellé du bénéfi"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 132,
+     "extrait": "| Rémunération excessive | non déductible et distribuée | CGI art. 39, 62 et 111 |"
     }
    ]
   },
@@ -1320,6 +1345,11 @@
      "skill": "redaction-acte",
      "ligne": 186,
      "extrait": "le plafond du taux réduit d'IS (CGI art. 219, I, b) et le calendrier des"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 64,
+     "extrait": "| Impôt sur les sociétés, taux réduit et ses conditions | CGI art. 219 |"
     }
    ]
   },
@@ -1362,7 +1392,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 213,
+     "ligne": 221,
      "extrait": "lus à la source, jamais de mémoire), CDHR (art. 224 CGI), doctrine BOFiP"
     },
     {
@@ -1726,6 +1756,11 @@
      "skill": "cession-fonds",
      "ligne": 66,
      "extrait": "| Solidarité fiscale du cessionnaire | Responsabilité limitée au prix ; délai de mise en cause courant de la déclaration de cession, réduit lorsque le cédant re"
+    },
+    {
+     "skill": "professions-liberales",
+     "ligne": 69,
+     "extrait": "d'apport, droits (CGI art. 720), solidarité (CGI art. 1684)."
     }
    ]
   },
@@ -1927,7 +1962,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 77,
+     "ligne": 85,
      "extrait": "(opposabilité art. L. 80 A LPF)."
     },
     {
@@ -1985,7 +2020,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 149,
+     "ligne": 157,
      "extrait": "— Intérêt de retard et majorations (CGI art. 1727 et s. — taux lus à la source)"
     }
    ]
@@ -2007,8 +2042,13 @@
    },
    "occurrences": [
     {
+     "skill": "calcul-ifi",
+     "ligne": 144,
+     "extrait": "montage dont le seul effet est l'IFI est signalé (LPF art. L. 64 et L. 64 A)."
+    },
+    {
      "skill": "consultation-juridique",
-     "ligne": 150,
+     "ligne": 158,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
@@ -2344,6 +2384,11 @@
      "skill": "restructurations",
      "ligne": 47,
      "extrait": "| Texte (vérifié) | C. civ. 1844-5 | C. com. L. 236-11 | C. com. L. 236-12 | C. com. L. 236-1 s. | C. com. L. 236-18 s. | C. com. L. 236-27 ; L. 236-28 |"
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 143,
+     "extrait": "Associé unique après cession ou décès : C. civ. art. 1844-5."
     }
    ]
   },
@@ -2706,7 +2751,7 @@
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 77,
+     "ligne": 78,
      "extrait": "| Régime matrimonial | Protection du conjoint, avantages matrimoniaux | Procédure de changement (notaire, information, homologation éventuelle) ; coût (droit de"
     }
    ]
@@ -2730,6 +2775,11 @@
      "skill": "dissolution-liquidation-tup",
      "ligne": 55,
      "extrait": "| Associés non-résidents | Retenue à la source, convention fiscale applicable | Casus ou Connecteurs juridiques (convention fiscale, à contrôler sur le PDF offi"
+    },
+    {
+     "skill": "flux-internationaux",
+     "ligne": 56,
+     "extrait": "| Retenue sur dividendes versés à l'étranger, taux | CGI art. 119 bis et 187 |"
     }
    ]
   },
@@ -3132,8 +3182,13 @@
    },
    "occurrences": [
     {
+     "skill": "calcul-ifi",
+     "ligne": 144,
+     "extrait": "montage dont le seul effet est l'IFI est signalé (LPF art. L. 64 et L. 64 A)."
+    },
+    {
      "skill": "consultation-juridique",
-     "ligne": 150,
+     "ligne": 158,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
@@ -3310,6 +3365,11 @@
      "skill": "redaction-acte",
      "ligne": 269,
      "extrait": "impératives, sous réserve de ratification (L. 223-18) ; SA : le conseil, sous"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 128,
+     "extrait": "| SARL, qui décide | rémunération fixée par les statuts ou les associés ; le gérant associé peut voter | C. com. art. L. 223-18 ; Cass. com. 04/05/2010 n° 09-13"
     }
    ]
   },
@@ -3360,6 +3420,11 @@
     "classement": "INCHANGE"
    },
    "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 59,
+     "extrait": "| Prix de transfert | CGI art. 57 |"
+    },
     {
      "skill": "holding-apport",
      "ligne": 55,
@@ -3749,6 +3814,16 @@
      "skill": "juridique-annuel",
      "ligne": 280,
      "extrait": "CSS L. 136-3 dans sa version applicable."
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 59,
+     "extrait": "| Assiette sociale du TNS, abattement forfaitaire, plancher et plafond | CSS art. L. 131-6, L. 136-3 et D. 136-5 |"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 60,
+     "extrait": "| Seuil de 10 % : capital libéré, primes, comptes courants (moyenne annuelle) | CSS art. L. 136-3 et R. 131-7 |"
     }
    ]
   },
@@ -3814,6 +3889,11 @@
      "skill": "juridique-annuel",
      "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 131,
+     "extrait": "| Conventions | avantage consenti hors mandat : contrôle | C. com. art. L. 223-19 et L. 227-10 |"
     }
    ]
   },
@@ -3862,6 +3942,11 @@
      "skill": "juridique-annuel",
      "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 131,
+     "extrait": "| Conventions | avantage consenti hors mandat : contrôle | C. com. art. L. 223-19 et L. 227-10 |"
     }
    ]
   },
@@ -4146,7 +4231,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 234,
+     "ligne": 242,
      "extrait": "> \"L'article 787 B du CGI assimile à une société exerçant une activité"
     },
     {
@@ -4161,7 +4246,7 @@
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 72,
+     "ligne": 73,
      "extrait": "| Pacte Dutreil | Exonération partielle de droits | Engagements (collectif, individuel), direction, activité, holding animatrice, biens exclus — **régime modifi"
     }
    ]
@@ -4191,6 +4276,11 @@
      "skill": "pacte-associes",
      "ligne": 105,
      "extrait": "devient déterminable → l'article 1843-4 C. civ. ne joue plus de plein droit :"
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 130,
+     "extrait": "remboursement en valeur, expert de l'article 1843-4 ; vérifier que la SCI"
     },
     {
      "skill": "socle-eca",
@@ -5181,6 +5271,11 @@
      "skill": "redaction-acte",
      "ligne": 278,
      "extrait": "physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,"
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 45,
+     "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
    ]
   },
@@ -5203,6 +5298,11 @@
      "skill": "redaction-acte",
      "ligne": 278,
      "extrait": "physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,"
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 45,
+     "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
    ]
   },
@@ -5698,6 +5798,11 @@
    },
    "occurrences": [
     {
+     "skill": "flux-internationaux",
+     "ligne": 55,
+     "extrait": "| Territorialité de l'IS | CGI art. 209, I |"
+    },
+    {
      "skill": "restructurations",
      "ligne": 132,
      "extrait": "| Déficits | Transfert des déficits sur agrément : lire CGI art. 209, II |"
@@ -5925,13 +6030,18 @@
    },
    "occurrences": [
     {
+     "skill": "calcul-ifi",
+     "ligne": 54,
+     "extrait": "répartition selon l'article 669 du CGI ; usufruit issu d'une donation entre"
+    },
+    {
      "skill": "socle-eca",
      "ligne": 331,
      "extrait": "| Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 21/12/2026 | CGI"
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
    ]
@@ -5958,7 +6068,7 @@
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 72,
+     "ligne": 73,
      "extrait": "| Pacte Dutreil | Exonération partielle de droits | Engagements (collectif, individuel), direction, activité, holding animatrice, biens exclus — **régime modifi"
     }
    ]
@@ -6001,7 +6111,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
    ]
@@ -6023,7 +6133,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
    ]
@@ -6045,7 +6155,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
    ]
@@ -6067,7 +6177,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
    ]
@@ -6094,7 +6204,7 @@
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
    ]
@@ -6116,7 +6226,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
    ]
@@ -6137,8 +6247,13 @@
    },
    "occurrences": [
     {
+     "skill": "sci-patrimoniale",
+     "ligne": 71,
+     "extrait": "| Bénéfice courant | usufruitier (C. civ. art. 1844, vote sur l'affectation) | convention de vote possible, sans priver le nu-propriétaire du droit de participe"
+    },
+    {
      "skill": "strategie-patrimoniale",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
    ]
@@ -6160,7 +6275,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, garanties, risque fiscal sur la dette "
     }
    ]
@@ -6182,7 +6297,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, garanties, risque fiscal sur la dette "
     }
    ]
@@ -6203,8 +6318,13 @@
    },
    "occurrences": [
     {
+     "skill": "sci-patrimoniale",
+     "ligne": 74,
+     "extrait": "| Dette de restitution | passif successoral sous condition | CGI art. 774 bis (somme d'argent, exceptions du texte) |"
+    },
+    {
      "skill": "strategie-patrimoniale",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, garanties, risque fiscal sur la dette "
     }
    ]
@@ -6226,7 +6346,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives | CGI art. 757 B et 990 I ; C. assur. L. 132-12 s. |"
     }
    ]
@@ -6248,7 +6368,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives | CGI art. 757 B et 990 I ; C. assur. L. 132-12 s. |"
     }
    ]
@@ -6270,7 +6390,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives | CGI art. 757 B et 990 I ; C. assur. L. 132-12 s. |"
     }
    ]
@@ -6293,8 +6413,8 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 76,
-     "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullit"
+     "ligne": 77,
+     "extrait": "| SCI familiale (détail : `sci-patrimoniale`) | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de p"
     }
    ]
   },
@@ -6315,7 +6435,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 77,
+     "ligne": 78,
      "extrait": "| Régime matrimonial | Protection du conjoint, avantages matrimoniaux | Procédure de changement (notaire, information, homologation éventuelle) ; coût (droit de"
     }
    ]
@@ -6337,7 +6457,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 78,
+     "ligne": 79,
      "extrait": "| Pacte successoral (RAAR) | Renonciation anticipée à l'action en réduction | Acte notarié spécifique | C. civ. art. 929 s. |"
     }
    ]
@@ -6359,8 +6479,8 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 79,
-     "extrait": "| IFI | Assiette, dettes déductibles, biens professionnels | Qualification professionnelle, démembrement | CGI art. 964 s. |"
+     "ligne": 80,
+     "extrait": "| IFI | Assiette, dettes déductibles, biens professionnels | Qualification professionnelle, démembrement ; calcul par `calcul-ifi` | CGI art. 964 s. |"
     }
    ]
   },
@@ -6407,6 +6527,11 @@
     "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 61,
+     "extrait": "| Comptes à l'étranger, sanctions, délai de reprise | CGI art. 1649 A et 1736 ; LPF art. L. 169 |"
+    },
     {
      "skill": "gap",
      "ligne": 255,
@@ -6551,7 +6676,7 @@
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 48,
+     "ligne": 49,
      "extrait": "art. 1422) — et, si les deux époux donnent, chacun ouvre ses propres abattements."
     }
    ]
@@ -6605,6 +6730,16 @@
      "skill": "contentieux-fiscal",
      "ligne": 240,
      "extrait": "(CGI art. 39, 1, 1° et 111, d) et les dépenses du relevé de l'article"
+    },
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 132,
+     "extrait": "| Rémunération excessive | non déductible et distribuée | CGI art. 39, 62 et 111 |"
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 98,
+     "extrait": "social, intérêt social, intérêts, et imposition possible à l'IS (CGI art. 111,"
     }
    ]
   },
@@ -7150,14 +7285,19 @@
      "extrait": "**forme de l'acte, à peine de nullité** (C. civ. art. 1865-1) : la trancher dès"
     },
     {
+     "skill": "sci-patrimoniale",
+     "ligne": 120,
+     "extrait": "(C. civ. art. 1865-1, vérifié 21/12/2026 ; socle § 5). Un acte signé entre"
+    },
+    {
      "skill": "socle-eca",
      "ligne": 337,
      "extrait": "| Cession de titres à prépondérance immobilière : **forme à peine de nullité** | Depuis le **27/06/2026**, la cession de parts **ou d'actions** d'une personne m"
     },
     {
      "skill": "strategie-patrimoniale",
-     "ligne": 76,
-     "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullit"
+     "ligne": 77,
+     "extrait": "| SCI familiale (détail : `sci-patrimoniale`) | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de p"
     }
    ]
   },
@@ -7185,6 +7325,951 @@
      "skill": "lettre-intention",
      "ligne": 162,
      "extrait": "- Droit de préemption de la commune (C. urb. L. 214-1, vérifié 23/10/2026) :"
+    }
+   ]
+  },
+  {
+   "id": "code-civil:757",
+   "type": "article",
+   "code": "code-civil",
+   "article": "757",
+   "cle_librejustice": "757",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2002-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 53,
+     "extrait": "- **Usufruit du conjoint survivant** : usufruit **légal** (C. civ. art. 757) ="
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:965",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "965",
+   "cle_librejustice": "965",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 64,
+     "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:973",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "973",
+   "cle_librejustice": "973",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 64,
+     "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:974",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "974",
+   "cle_librejustice": "974",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 111,
+     "extrait": "1. Passif : CGI art. 974 (vérifié 21/12/2026) et BOI-PAT-IFI-20-40-10 : dette"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:977",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "977",
+   "cle_librejustice": "977",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 116,
+     "extrait": "2. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:978",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "978",
+   "cle_librejustice": "978",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 116,
+     "extrait": "2. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:979",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "979",
+   "cle_librejustice": "979",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-12-31",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 117,
+     "extrait": "plafonnement (979) avec sa clause anti-abus sur les revenus logés dans une"
+    }
+   ]
+  },
+  {
+   "id": "livre-des-procedures-fiscales:L. 180",
+   "type": "article",
+   "code": "livre-des-procedures-fiscales",
+   "article": "L. 180",
+   "cle_librejustice": "l180",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 134,
+     "extrait": "- **Reprise** : CGI et LPF art. L. 180 (délai abrégé si l'exigibilité ressort"
+    }
+   ]
+  },
+  {
+   "id": "livre-des-procedures-fiscales:L. 186",
+   "type": "article",
+   "code": "livre-des-procedures-fiscales",
+   "article": "L. 186",
+   "cle_librejustice": "l186",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 135,
+     "extrait": "de la déclaration) et L. 186 (vérifié 21/12/2026). Une rubrique non remplie"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:4 B",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "4 B",
+   "cle_librejustice": "4-b",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 54,
+     "extrait": "| Domicile fiscal, primauté de la résidence conventionnelle | CGI art. 4 B |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:187",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "187",
+   "cle_librejustice": "187",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 56,
+     "extrait": "| Retenue sur dividendes versés à l'étranger, taux | CGI art. 119 bis et 187 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:182 B",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "182 B",
+   "cle_librejustice": "182-b",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2022-05-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 57,
+     "extrait": "| Prestations, redevances, revenus non salariaux payés à l'étranger | CGI art. 182 B |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:155 A",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "155 A",
+   "cle_librejustice": "155-a",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 58,
+     "extrait": "| Rémunération logée dans une société étrangère | CGI art. 155 A |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:238 A",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "238 A",
+   "cle_librejustice": "238-a",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2020-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 60,
+     "extrait": "| Charges vers un régime fiscal privilégié | CGI art. 238 A |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:1649 A",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "1649 A",
+   "cle_librejustice": "1649-a",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2022-05-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 61,
+     "extrait": "| Comptes à l'étranger, sanctions, délai de reprise | CGI art. 1649 A et 1736 ; LPF art. L. 169 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:1736",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "1736",
+   "cle_librejustice": "1736",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 61,
+     "extrait": "| Comptes à l'étranger, sanctions, délai de reprise | CGI art. 1649 A et 1736 ; LPF art. L. 169 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:L. 136-6",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "L. 136-6",
+   "cle_librejustice": "l136-6",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 62,
+     "extrait": "| Prélèvements sociaux et affiliation européenne | CSS art. L. 136-6 et L. 136-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:259",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "259",
+   "cle_librejustice": "259",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2010-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 81,
+     "extrait": "- Opérations jusqu'au 31/12/2026 : CGI art. 259 et suivants, 283."
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:283",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "283",
+   "cle_librejustice": "283",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-03-14",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 81,
+     "extrait": "- Opérations jusqu'au 31/12/2026 : CGI art. 259 et suivants, 283."
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:L. 211-92",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "L. 211-92",
+   "cle_librejustice": "l211-92",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": null,
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 83,
+     "extrait": "notamment CIBS art. L. 211-92 (lieu : établissement destinataire) et"
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:L. 215-5",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "L. 215-5",
+   "cle_librejustice": "l215-5",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "flux-internationaux",
+     "ligne": 84,
+     "extrait": "L. 215-5 (redevable), vérifié 21/12/2026. Mentions de facture à mettre à jour."
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:202",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "202",
+   "cle_librejustice": "202",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 67,
+     "extrait": "2. **Fiscal** : cessation (CGI art. 202 ; régime de date propre aux offices),"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:720",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "720",
+   "cle_librejustice": "720",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1979-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 69,
+     "extrait": "d'apport, droits (CGI art. 720), solidarité (CGI art. 1684)."
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:41",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "41",
+   "cle_librejustice": "41",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-12-29",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 71,
+     "extrait": "3. **Transmission familiale à titre gratuit** : CGI art. 41, donation notariée,"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:L. 311-3",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "L. 311-3",
+   "cle_librejustice": "l311-3",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 36,
+     "extrait": "Textes : CSS art. L. 311-3 (11°, 23°) et L. 611-1 (vérifié 21/12/2026)."
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:L. 611-1",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "L. 611-1",
+   "cle_librejustice": "l611-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 36,
+     "extrait": "Textes : CSS art. L. 311-3 (11°, 23°) et L. 611-1 (vérifié 21/12/2026)."
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:L. 131-6",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "L. 131-6",
+   "cle_librejustice": "l131-6",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-12-28",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 59,
+     "extrait": "| Assiette sociale du TNS, abattement forfaitaire, plancher et plafond | CSS art. L. 131-6, L. 136-3 et D. 136-5 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 136-5",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 136-5",
+   "cle_librejustice": "d136-5",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-07-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 59,
+     "extrait": "| Assiette sociale du TNS, abattement forfaitaire, plancher et plafond | CSS art. L. 131-6, L. 136-3 et D. 136-5 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:R. 131-7",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "R. 131-7",
+   "cle_librejustice": "r131-7",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-07-28",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 60,
+     "extrait": "| Seuil de 10 % : capital libéré, primes, comptes courants (moyenne annuelle) | CSS art. L. 136-3 et R. 131-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 621-1",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 621-1",
+   "cle_librejustice": "d621-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-07-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 61,
+     "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 621-3",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 621-3",
+   "cle_librejustice": "d621-3",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-12-17",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 61,
+     "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 613-1",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 613-1",
+   "cle_librejustice": "d613-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2020-05-25",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 61,
+     "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 633-3",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 633-3",
+   "cle_librejustice": "d633-3",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-07-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 61,
+     "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-securite-sociale:D. 635-7",
+   "type": "article",
+   "code": "code-de-la-securite-sociale",
+   "article": "D. 635-7",
+   "cle_librejustice": "d635-7",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-07-07",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 61,
+     "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:62",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "62",
+   "cle_librejustice": "62",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-08-06",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 63,
+     "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:158",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "158",
+   "cle_librejustice": "158",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 63,
+     "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:197",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "197",
+   "cle_librejustice": "197",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 63,
+     "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:154 bis",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "154 bis",
+   "cle_librejustice": "154-bis",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-03-11",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "remuneration-dirigeant",
+     "ligne": 108,
+     "extrait": "prévoyance (CGI art. 154 bis pour le TNS), épargne salariale, frais réels et"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:239",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "239",
+   "cle_librejustice": "239",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 45,
+     "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:202 ter",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "202 ter",
+   "cle_librejustice": "202-ter",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 45,
+     "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:15",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "15",
+   "cle_librejustice": "15",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": null,
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 108,
+     "extrait": "| Associé logé gratuitement | pas de loyer imposé pour le logement réservé (CGI art. 15, II), charges non déductibles | loyer normal réintégré et avantage distr"
+    }
+   ]
+  },
+  {
+   "id": "code-civil:1832-2",
+   "type": "article",
+   "code": "code-civil",
+   "article": "1832-2",
+   "cle_librejustice": "1832-2",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1982-07-13",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 125,
+     "extrait": "biens (C. civ. art. 1832-2)."
+    }
+   ]
+  },
+  {
+   "id": "code-civil:1870-1",
+   "type": "article",
+   "code": "code-civil",
+   "article": "1870-1",
+   "cle_librejustice": "1870-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 128,
+     "extrait": "décès (C. civ. art. 1870-1). Indivision des parts : mandataire commun."
+    }
+   ]
+  },
+  {
+   "id": "code-civil:1869",
+   "type": "article",
+   "code": "code-civil",
+   "article": "1869",
+   "cle_librejustice": "1869",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 129,
+     "extrait": "4. **Retrait** : statuts, unanimité ou juste motif (C. civ. art. 1869) ;"
+    }
+   ]
+  },
+  {
+   "id": "code-civil:1857",
+   "type": "article",
+   "code": "code-civil",
+   "article": "1857",
+   "cle_librejustice": "1857",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source lors de la création des six skills"
+   },
+   "occurrences": [
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 134,
+     "extrait": "part (C. civ. art. 1857) : à dire avant l'entrée d'un enfant ou d'une"
     }
    ]
   }
@@ -7309,6 +8394,56 @@
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "en vigueur : -10, -30 et -40 du 10/08/2026 ; -20 du 27/08/2026"
+  },
+  {
+   "id": "BOI-PAT-IFI-20-20-20-10",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "note": "§ 80 à 180 lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-PAT-IFI-20-30-30",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "note": "§ 20 à 350 lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-PAT-IFI-20-40-10",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "note": "§ 150 à 200 seulement lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-RES-BNC-000136",
+   "skills": [
+    "professions-liberales"
+   ],
+   "note": "rémunération technique lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-RSA-GER-10-30",
+   "skills": [
+    "professions-liberales"
+   ],
+   "note": "§ 470 à 540 lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
   }
  ],
  "jurisprudence": [
@@ -7536,6 +8671,196 @@
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "existe, inédit, réformation"
+  },
+  {
+   "id": "TJ Bobigny 28/11/2024 n° 22/06875",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "compte courant antérieur à l'IFI admis",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "TJ Compiègne 02/09/2025 n° 24/00911",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "objectif principalement fiscal : balance des avantages",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "TJ Nanterre 29/09/2025 n° 24/01787",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "compte courant assimilé à un prêt sans terme",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "TJ Grasse 06/08/2026 n° 25/05439",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "antériorité à l'IFI insuffisante",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "Cass. 3e civ. 19/09/2024 n° 22-18.687",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "prix de vente de la totalité des actifs : nu-propriétaire, quasi-usufruit sauf convention",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié"
+  },
+  {
+   "id": "Cass. com. 27/05/2015 n° 14-16.246",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "réserves distribuées : quasi-usufruit",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cass. 1re civ. 22/06/2016 n° 15-19.471",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "réserves distribuées : nu-propriétaire en capital",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cass. 3e civ. 16/02/2022 n° 20-15.164",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "l'usufruitier de parts n'est pas associé",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié"
+  },
+  {
+   "id": "Cass. com. 10/05/2011 n° 10-18.749",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "compte courant remboursable à tout moment sauf convention",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié"
+  },
+  {
+   "id": "Cass. com. 12/02/2025 n° 23-17.483",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "même règle",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "TA Nîmes 16/02/2024 n° 2202021",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "SCI à l'IS, logement gratuit d'un associé",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "TA Nice 12/12/2024 n° 2203671",
+   "skills": [
+    "sci-patrimoniale"
+   ],
+   "portee_retenue": "SCI à l'IS, logement gratuit d'un associé",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "premier ressort ; sort en appel à surveiller"
+  },
+  {
+   "id": "Cass. com. 04/05/2010 n° 09-13.205",
+   "skills": [
+    "remuneration-dirigeant"
+   ],
+   "portee_retenue": "le gérant associé peut voter sa rémunération",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié"
+  },
+  {
+   "id": "Cass. com. 15/03/2017 n° 14-17.873",
+   "skills": [
+    "remuneration-dirigeant"
+   ],
+   "portee_retenue": "SARL : rémunération sans décision, restitution",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "inédit, cassation partielle ; arrêt rectificatif du 24/05/2017 sans effet sur le fond"
+  },
+  {
+   "id": "Cass. 2e civ. 04/06/2026 n° 23-20.189",
+   "skills": [
+    "remuneration-dirigeant"
+   ],
+   "portee_retenue": "management fees requalifiés en rémunération",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cass. 2e civ. 12/11/2026 n° 23-14.219",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "dirigeant de SPFPL par actions simplifiée : régime général",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié"
+  },
+  {
+   "id": "Cass. 2e civ. 27/11/2014 n° 13-26.022",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "SELAS : double affiliation",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cass. 2e civ. 24/05/2017 n° 16-18.834",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "avocat directeur général de SELAS",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cass. 2e civ. 19/10/2023 n° 21-20.366",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "bénéfices de SEL distribués à la SPFPL dans l'assiette du TNS",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
   }
  ],
  "textes": [
@@ -7660,6 +8985,16 @@
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "réponse publiée le 08/12/2026, p. 11494 (question au JO du 11/08/2026)"
+  },
+  {
+   "id": "Ordonnance n° 2023-77 du 08/02/2023",
+   "skills": [
+    "professions-liberales"
+   ],
+   "objet": "exercice en société des professions libérales réglementées (art. 42, 44, 46, 47, 56 à 58, 69, 75, 110 lus)",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
   }
  ],
  "pieges_dates_socle": [
@@ -7787,6 +9122,16 @@
    "skills": [
     "tous"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "objet": "Paramètres des calculateurs : plafond de la sécurité sociale 2027, taux de cotisations, barème de l'impôt, IFI 2027",
+   "action": "Relire parametres_remuneration.json et parametres_ifi.json à la source, corriger, relancer --test des deux scripts ; reprendre après la loi de finances et la loi de financement",
+   "skills": [
+    "remuneration-dirigeant",
+    "calcul-ifi"
+   ],
+   "etat": "à faire"
   }
  ]
 }

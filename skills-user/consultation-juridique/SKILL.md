@@ -11,7 +11,11 @@ description: >
   NE PAS utiliser si : un document contractuel est fourni (→ analyse-contrat),
   le client est en phase exploratoire sans opération définie (→ strategie-patrimoniale),
   la demande porte sur un texte nouveau (→ veille-juridique),
-  un acte doit être rédigé sans question de fond (→ redaction-acte).
+  un acte doit être rédigé sans question de fond (→ redaction-acte),
+  ou la demande relève d'un skill spécialisé : IFI (→ calcul-ifi), SCI
+  (→ sci-patrimoniale), rémunération du dirigeant (→ remuneration-dirigeant),
+  profession réglementée (→ professions-liberales), flux avec l'étranger
+  (→ flux-internationaux).
 ---
 
 # Skill : Consultation juridique et fiscale — ECA EXPERTISE
@@ -25,7 +29,11 @@ description: >
 
 ```
 Document contractuel fourni                    → analyse-contrat
-Chiffrage d'abord                              → calcul-plus-value
+Chiffrage d'abord                              → calcul-plus-value ou calcul-ifi
+SCI, société patrimoniale                      → sci-patrimoniale
+Rémunération, salaire ou dividendes            → remuneration-dirigeant
+Profession à ordre, SEL, SPFPL                 → professions-liberales
+Client, associé ou revenu étranger             → flux-internationaux
 Phase exploratoire (transmission, patrimoine)  → strategie-patrimoniale
 Texte nouveau à analyser                       → veille-juridique
 Procédure fiscale en cours                     → contentieux-fiscal

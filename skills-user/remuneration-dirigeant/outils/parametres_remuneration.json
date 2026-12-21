@@ -1,0 +1,35 @@
+{
+ "verifie_le": "21/12/2026",
+ "periode": "cotisations 2026 ; barème de l'impôt sur le revenu applicable aux revenus 2025 (dernier publié)",
+ "avertissement": "Valeurs lues à cette date, données pour l'exécution du script, jamais à citer sans relecture. Plafond 2027 : 48 900 € (arrêté du 18/11/2026). À reprendre après la loi de finances et la LFSS.",
+ "pass": 48060,
+ "smic_horaire": 12.02,
+ "tns": {
+  "abattement": 0.26, "plancher_pass": 0.0176, "plafond_pass": 1.30,
+  "maladie_points": [[0, 0], [0.2, 0], [0.4, 0.015], [0.6, 0.04], [1.1, 0.065], [2.0, 0.077], [3.0, 0.085]],
+  "maladie_au_dela_3pass": 0.065,
+  "ij": {"taux": 0.005, "max_pass": 5, "min_pass": 0.4},
+  "vieillesse_plafonnee": 0.1715, "vieillesse_deplafonnee": 0.0072, "vieillesse_min_heures_smic": 450,
+  "complementaire_t1": 0.081, "complementaire_t2": 0.091, "complementaire_max_pass": 4,
+  "invalidite_deces": 0.013, "invalidite_deces_min_pass": 0.115,
+  "allocations_familiales": {"taux": 0.031, "de_pass": 1.1, "a_pass": 1.4},
+  "csg_crds": 0.097, "csg_crds_non_deductible": 0.029, "cfp": 0.0025
+ },
+ "assimile": {
+  "patronal": {"maladie": 0.13, "csa": 0.003, "vieillesse_plaf": 0.0855, "vieillesse_deplaf": 0.0211, "famille": 0.0525, "fnal_plaf": 0.001, "dialogue_social": 0.00016, "at_mp": 0.0, "agirc_t1": 0.0472, "ceg_t1": 0.0129, "agirc_t2": 0.1295, "ceg_t2": 0.0162, "cet": 0.0021, "apec": 0.00036, "prevoyance_t1": 0.015},
+  "salarial": {"vieillesse_plaf": 0.069, "vieillesse_deplaf": 0.004, "agirc_t1": 0.0315, "ceg_t1": 0.0086, "agirc_t2": 0.0864, "ceg_t2": 0.0108, "cet": 0.0014, "apec": 0.00024},
+  "csg_crds": 0.097, "csg_crds_non_deductible": 0.029, "assiette_csg": 0.9825, "assiette_csg_max_pass": 4
+ },
+ "is": {"taux_reduit": 0.15, "limite": 42500, "taux_normal": 0.25},
+ "dividendes": {"ir_forfaitaire": 0.128, "prelevements_sociaux": 0.186, "abattement_bareme": 0.40, "csg_deductible": 0.068, "seuil_tns": 0.10},
+ "ir": {
+  "tranches": [[11600, 0], [29579, 0.11], [84577, 0.30], [181917, 0.41], [null, 0.45]],
+  "plafond_demi_part": 1807, "decote_seul": 897, "decote_couple": 1483, "decote_taux": 0.4525,
+  "frais_pro": {"taux": 0.10, "min": 509, "max": 14555}
+ },
+ "sources": {
+  "tns": "CSS L. 136-3, D. 136-5, D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7, L. 136-8 : lus sur LibreJustice. Invalidité-décès (1,30 %), assiettes minimales et formation : barèmes publiés 2026 (Weblex, Lefebvre Dalloz), article réglementaire à relire.",
+  "assimile": "Cleiss (taux au 1er janvier 2026) et circulaire Agirc-Arrco 2025-16. Taux réduits maladie et famille : non appliqués (CSS L. 241-2-1 abrogé au 01/01/2026 ; réduction générale L. 241-13 réservée aux salariés visés par son II). AT-MP et prévoyance : propres à chaque société.",
+  "is": "CGI art. 219, I et I b", "dividendes": "CGI art. 200 A, 158, 3, 2° ; CSS L. 136-8, I, 2°", "ir": "CGI art. 197 et 83, 3°"
+ }
+}

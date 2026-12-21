@@ -11,7 +11,8 @@ description: >
   familiale, régime matrimonial, succession, réserve, quotité disponible,
   assurance-vie, RAAR, SCI familiale, IFI. NE PAS utiliser si l'outil est choisi
   et qu'une analyse ciblée suffit (→ consultation-juridique), pour un chiffrage
-  de plus-value (→ calcul-plus-value) ou pour monter la holding (→ holding-apport).
+  de plus-value (→ calcul-plus-value) ou d'IFI (→ calcul-ifi), pour la vie d'une
+  SCI (→ sci-patrimoniale) ou pour monter la holding (→ holding-apport).
 ---
 
 # Stratégie patrimoniale et transmission — ECA EXPERTISE
@@ -73,10 +74,10 @@ Pièce pseudonymisée → demander l'attribut, jamais l'identité (socle § 7.1)
 | Holding familiale / apport | Contrôle, réinvestissement, transmission de titres de holding | Animation, trésorerie excédentaire, abus de droit | → `holding-apport` |
 | Cession avant ou après donation | Purge de la plus-value par la donation | Antériorité réelle de la donation, absence de cession déjà engagée | Jurisprudence abus de droit ; CGI art. 150-0 B ter si apport |
 | Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives | CGI art. 757 B et 990 I ; C. assur. L. 132-12 s. |
-| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullité** depuis le 27/06/2026 | C. civ. art. 1832 s. ; art. 1865-1 (vérifié 21/12/2026, socle § 5) |
+| SCI familiale (détail : `sci-patrimoniale`) | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullité** depuis le 27/06/2026 | C. civ. art. 1832 s. ; art. 1865-1 (vérifié 21/12/2026, socle § 5) |
 | Régime matrimonial | Protection du conjoint, avantages matrimoniaux | Procédure de changement (notaire, information, homologation éventuelle) ; coût (droit de partage au **taux normal** hors divorce) | C. civ. art. 1397 ; CGI art. 746 |
 | Pacte successoral (RAAR) | Renonciation anticipée à l'action en réduction | Acte notarié spécifique | C. civ. art. 929 s. |
-| IFI | Assiette, dettes déductibles, biens professionnels | Qualification professionnelle, démembrement | CGI art. 964 s. |
+| IFI | Assiette, dettes déductibles, biens professionnels | Qualification professionnelle, démembrement ; calcul par `calcul-ifi` | CGI art. 964 s. |
 | Abattement départ à la retraite / exonérations professionnelles | Réduction de la plus-value de cession | Conditions cumulatives | → `calcul-plus-value` |
 
 ## Phase 3 — Scénarios et chiffrage
