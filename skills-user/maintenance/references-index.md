@@ -349,7 +349,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 978 | 2026-12-21 | VIGUEUR | calcul-ifi |
 | code-general-des-impots | 979 | 2026-12-21 | VIGUEUR | calcul-ifi |
 | code-general-des-impots | 990 D | 2026-12-21 | VIGUEUR | socle-eca |
-| code-general-des-impots | 990 E | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 990 E | 2026-12-21 | VIGUEUR | juridique-annuel, sci-patrimoniale |
 | code-general-des-impots | 990 F | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-general-des-impots | 990 FA | 2026-12-21 | VIGUEUR | socle-eca |
 | code-general-des-impots | 990 I | 2026-12-21 | VIGUEUR | strategie-patrimoniale |

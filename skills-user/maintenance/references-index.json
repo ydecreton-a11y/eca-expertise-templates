@@ -2432,7 +2432,7 @@
     },
     {
      "skill": "sci-patrimoniale",
-     "ligne": 145,
+     "ligne": 149,
      "extrait": "art. 1844-5) : prévoir vite un second associé."
     }
    ]
@@ -4324,7 +4324,7 @@
     },
     {
      "skill": "sci-patrimoniale",
-     "ligne": 130,
+     "ligne": 134,
      "extrait": "remboursement en valeur, expert de l'article 1843-4 ; vérifier que la SCI"
     },
     {
@@ -7411,7 +7411,7 @@
     },
     {
      "skill": "sci-patrimoniale",
-     "ligne": 120,
+     "ligne": 124,
      "extrait": "(C. civ. art. 1865-1, vérifié 21/12/2026 ; socle § 5). Un acte signé entre"
     },
     {
@@ -8570,6 +8570,11 @@
      "skill": "juridique-annuel",
      "ligne": 135,
      "extrait": "| Immeuble détenu par la société | Taxe de 3 % : déclaration annuelle avant le 15 mai, l'engagement ne suffit plus | `socle-eca` § 5 ; CGI art. 990 E et 990 F ("
+    },
+    {
+     "skill": "sci-patrimoniale",
+     "ligne": 117,
+     "extrait": "et l'échéance (CGI art. 990 E ; socle § 5)."
     }
    ]
   },
@@ -9567,7 +9572,7 @@
    "occurrences": [
     {
      "skill": "sci-patrimoniale",
-     "ligne": 125,
+     "ligne": 129,
      "extrait": "biens (C. civ. art. 1832-2)."
     }
    ]
@@ -9589,7 +9594,7 @@
    "occurrences": [
     {
      "skill": "sci-patrimoniale",
-     "ligne": 128,
+     "ligne": 132,
      "extrait": "décès (C. civ. art. 1870-1). Indivision des parts : mandataire commun."
     }
    ]
@@ -9611,7 +9616,7 @@
    "occurrences": [
     {
      "skill": "sci-patrimoniale",
-     "ligne": 129,
+     "ligne": 133,
      "extrait": "4. **Retrait** : statuts, unanimité ou juste motif (C. civ. art. 1869) ;"
     }
    ]
@@ -9633,7 +9638,7 @@
    "occurrences": [
     {
      "skill": "sci-patrimoniale",
-     "ligne": 134,
+     "ligne": 138,
      "extrait": "part (C. civ. art. 1857) : à dire avant l'entrée d'un enfant ou d'une"
     }
    ]

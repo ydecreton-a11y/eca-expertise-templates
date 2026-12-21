@@ -6,8 +6,8 @@ description: >
   risque, optimisation, transmission, report d'imposition, droit social, procédure.
   Déclencher sur : "quel est le régime", "comment qualifier", "quelles conséquences",
   "est-il possible de", "quels risques", "comment optimiser", "y a-t-il un risque",
-  "fais un point sur", "analyse fiscalement", "rédige une consultation",
-  consultation, note juridique, note fiscale, analyse fiscale, avis juridique.
+  "fais un point sur", "rédige une consultation", note juridique, note fiscale,
+  avis juridique.
   NE PAS utiliser si : un document contractuel est fourni (→ analyse-contrat),
   le client est en phase exploratoire sans opération définie (→ strategie-patrimoniale),
   la demande porte sur un texte nouveau (→ veille-juridique),
