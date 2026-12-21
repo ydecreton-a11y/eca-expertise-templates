@@ -1,5 +1,7 @@
 # 📋 DUTREIL 2026 - Régime complet & Checklists opérationnelles
 
+> **Mise à jour du 21/12/2026.** Le BOFiP a commenté la LF 2026 le **10/08/2026** (BOI-ENR-DMTG-10-20-40-10 à 40 ; actualité ACTU-2026-00114) : la « circulaire attendue » est parue. Lus à cette date : CGI art. 787 B ; BOI-ENR-DMTG-10-20-40-10, § 1 à 190, 300 et 380 à 580 ; BOI-ENR-DMTG-10-20-40-20, § 150 à 170. Le reste du document n'a pas été recontrôlé : relire chaque point à la source avant usage.
+
 ## 📁 Contenu de ce dossier
 
 Retranscription structurée et complète du **Pacte Dutreil** suite aux modifications **LF 2026** (loi n° 2026-103 du 19/02/2026, art. 8 — applicable aux transmissions ≥ 21/02/2026).
@@ -48,18 +50,8 @@ Retranscription structurée et complète du **Pacte Dutreil** suite aux modifica
 |---|---|---|---|
 | **EIC durée** | 4 ans | **6 ans** | +2 ans d'immobilisation |
 | **Biens somptuaires** | Inclus | **Exclus si non-affectés** | Réduction assiette exonérée |
-| **LMNP** | Dutreil ok | **Exclusion depuis 17/10/2023** | Non-applicable |
+| **Location meublée** | Exclue depuis le 17/10/2023 (loi n° 2023-1322, art. 23) | Inchangé | Non éligible |
 | **Holdings animatrices** | Floue | **Définition légale** | Clarification |
-
----
-
-## ✅ Checklist intégration immédiate
-
-- [ ] Ajouter ce dossier à tes sources d'information client
-- [ ] Mettre à jour skill `consultation-juridique` pour référencer DUTREIL_2026
-- [ ] Intégrer CHECKLIST_ENGAGEMENT.md dans tes modèles d'actes
-- [ ] Ajouter CHECKLIST_TRANSMISSION.md à procédure DMTG
-- [ ] Vérifier SOURCES_LEGIFRANCE.md avant tout citation client
 
 ---
 
@@ -73,7 +65,7 @@ Retranscription structurée et complète du **Pacte Dutreil** suite aux modifica
 
 - 📍 **Skills ECA** :
   - `consultation-juridique` (analyse de fond)
-  - `patrimonial-structuring` (structuration patrimoine)
+  - `strategie-patrimoniale` (structuration du patrimoine)
   - `redaction-acte` (rédaction actes)
   - `legal-hallucination-checker` (vérification références)
 
@@ -83,9 +75,9 @@ Retranscription structurée et complète du **Pacte Dutreil** suite aux modifica
 
 ### Zones d'incertitude (jurisprudence en cours / récente)
 
-1. **Calcul biens somptuaires en groupe** : Circulaire application attendue
+1. **Calcul biens somptuaires en groupe** : réglé par le BOFiP du 10/08/2026 (§ 500 à 520)
 2. **Holdings animatrices** : Critères TA/CAA à observer
-3. **Affectation "exclusive"** : Définition opérationnelle en construction
+3. **Affectation "exclusive"** : définie au § 490 (nécessaire à l'activité et uniquement dédiée à elle) ; appréciation au cas par cas
 4. **LMNP hybrid** : Frontière location meublée vs service
 5. **Trésorerie excédentaire** : Point de bascule non défini (Cass. com. 28/05/2026 n° 25-12612) — seuil d'appréciation au cas par cas, faisceau d'indices
 
@@ -93,7 +85,7 @@ Retranscription structurée et complète du **Pacte Dutreil** suite aux modifica
 
 - Document compilé : **6 mai 2026**
 - À jour des modifications LF 2026
-- À revoir après circulaire admin (Q2/Q3 2026)
+- Revu le 21/12/2026 après le BOFiP du 10/08/2026
 
 ---
 
@@ -104,6 +96,6 @@ Utilise ce dossier dans tes consultations futures et propose améliorations apr�
 ---
 
 **Maintenu par** : Claude-ECA / Yoann Decréton
-**Dernière mise à jour** : 17/06/2026
+**Dernière mise à jour** : 21/12/2026
 
 > Correction du 23/10/2026 : la réforme LF 2026 du Pacte Dutreil résulte de l'**art. 8** de la loi n° 2026-103 du 19/02/2026 (et non de l'« art. 23 » mentionné dans les versions antérieures de ce dossier ; le support Royal Formation cite l'art. 3 quater, numérotation du projet de loi). Vérifié sur Légifrance / LibreJustice (historique des art. 787 B et 787 C CGI).

@@ -3,6 +3,8 @@
 > **Auteur :** Pascal Pineau, Atelier Formation Pascal Pineau, Responsable pédagogique CCE (AUREP)
 > **Parution :** 25/09/2025
 
+> ⚠️ Cours antérieur à la LF 2026 (note du 21/12/2026) : l'engagement individuel Dutreil est de **six ans** et non quatre, et certains biens sont exclus, pour les transmissions à compter du 21/02/2026 ; le BOFiP cité a été remplacé le 10/08/2026. Voir `DUTREIL_2026/`.
+
 ---
 
 ## L'essentiel

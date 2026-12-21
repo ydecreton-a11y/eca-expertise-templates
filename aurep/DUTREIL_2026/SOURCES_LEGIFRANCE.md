@@ -41,7 +41,7 @@ Chaque référence ci-dessous doit être vérifiée sur https://www.legifrance.g
 |---|---|---|---|
 | **LF 2026 (loi n° 2026-103)** | 19/02/2026 | Art. 8 : EIC 4→6 ans ; Biens somptuaires | 🔴 CRITIQUE |
 | **LF 2025** | 2024 | Art. 70 : Abattement retraite 500 k€ | Extension |
-| **LF 2023-1322** | 17/10/2023 | Art. 1/23 : Exclusion LMNP + Holdings | Restriction importante |
+| **LF 2023-1322** | 17/10/2023 | Art. 23 : exclusion de la gestion de son propre patrimoine (dont location meublée) et définition de la holding animatrice | Restriction importante |
 | **LF 2018-1317** | 01/01/2019 | Seuils ECU ; apports à holding | Assouplissement |
 | **LF 2016** | Art. 31/32 | Démembrement + Interposition | Clarification |
 | **LF 2006** | Origine | Création régime Dutreil modernisé | Baseline |
@@ -50,21 +50,18 @@ Chaque référence ci-dessous doit être vérifiée sur https://www.legifrance.g
 
 ## 📋 TEXTES RÉGLEMENTAIRES ET CIRCULAIRES
 
-### BOFiP (Base Officielle de la Fiscalité Professionnelle)
+### BOFiP (Bulletin officiel des finances publiques)
 
-| Référence BOFiP | Lien | Matière | Statut |
-|---|---|---|---|
-| **BOI-DMTG-EXONERATION-60** | [BOFiP](https://bofip.impots.gouv.fr) | Exonérations DMTG - Généralités | Ref admin de base |
-| **BOI-DMTG-30100** | [BOFiP](https://bofip.impots.gouv.fr) | Donation exonération | Complémentaire |
-| **BOI-BIC-CHAMP** | [BOFiP](https://bofip.impots.gouv.fr) | Activité BIC / Définition | Applicable |
-
-### Instructions administratives attendues
-
-| Texte | Sujet | Statut |
+| Référence | Matière | Version |
 |---|---|---|
-| **Circulaire post-LF 2026** | Modalités calcul biens somptuaires (groupe) | ⏳ Attendue |
-| **Instruction biens somptuaires** | Définition "affectation exclusive activité" | ⏳ Attendue |
-| **Ligne directrice Holdings** | Critères holding "animatrice" | ⏳ Attendue |
+| [BOI-ENR-DMTG-10-20-40-10](https://bofip.impots.gouv.fr/bofip/6509-PGP.html/identifiant=BOI-ENR-DMTG-10-20-40-10-20260810) | Sociétés : conditions, biens somptuaires (§ 400 à 520), sociétés interposées (§ 540 à 560) | 10/08/2026 |
+| [BOI-ENR-DMTG-10-20-40-20](https://bofip.impots.gouv.fr/bofip/6510-PGP.html/identifiant=BOI-ENR-DMTG-10-20-40-20-20260810) | Remise en cause, fusion, augmentation de capital | 10/08/2026 |
+| [BOI-ENR-DMTG-10-20-40-30](https://bofip.impots.gouv.fr/bofip/6513-PGP.html/identifiant=BOI-ENR-DMTG-10-20-40-30-20260810) | Obligations déclaratives | 10/08/2026 |
+| [BOI-ENR-DMTG-10-20-40-40](https://bofip.impots.gouv.fr/bofip/6514-PGP.html/identifiant=BOI-ENR-DMTG-10-20-40-40-20260810) | Entreprise individuelle (787 C) | 10/08/2026 |
+
+> Correction du 21/12/2026 : les identifiants « BOI-DMTG-EXONERATION-60 », « BOI-DMTG-30100 » et « DMTG-60 » qui figuraient ici ne suivent pas la nomenclature du BOFiP et n'ont pas été retrouvés. Ne jamais les citer.
+
+Les instructions attendues après la LF 2026 (calcul en présence de filiales, affectation exclusive) sont parues le 10/08/2026. La holding animatrice est définie par la loi (787 B, al. 2) et commentée au § 55.
 
 ---
 
@@ -103,7 +100,7 @@ Chaque référence ci-dessous doit être vérifiée sur https://www.legifrance.g
 - **Art. CGI 787 B** : Exonération sociétés (texte principal)
 - **Art. CGI 787 C** : Exonération EI
 - **LF 2026, art. 8 (loi n° 2026-103 du 19/02/2026)** : Modifications applicables ≥ 21/02/2026
-- **BOFiP DMTG-60** : Commentaires admin
+- **BOI-ENR-DMTG-10-20-40-10 à 40** : commentaires, version du 10/08/2026
 
 ### 🔵 Engagements de conservation
 
@@ -138,7 +135,7 @@ Chaque référence ci-dessous doit être vérifiée sur https://www.legifrance.g
 
 - **Art. CGI 34** : Activités commerciales
 - **Art. CGI 35** : Activités BNC/BA
-- **LF 2023-1322, art. 1** : Exclusion LMNP depuis 17/10/2023
+- **Loi n° 2023-1322, art. 23** : exclusion de la location meublée depuis 17/10/2023
 
 ---
 
@@ -197,4 +194,4 @@ Vérifier transposition CGI 787 B, 787 C
 ---
 
 **Index validé : 17/06/2026**
-**À mettre à jour suite à circulaire admin (attendue Q2/Q3 2026)**
+**Mis à jour le 21/12/2026 (BOFiP du 10/08/2026)**

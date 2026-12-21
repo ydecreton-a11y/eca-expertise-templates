@@ -65,17 +65,18 @@ Inconvénient : ECRA requiert 2 ans détention + fonction direction antérieure
 - [ ] **Société détient des biens somptuaires** ?
   - [ ] Yacht, véhicule de tourisme, aéronef ?
   - [ ] Bijoux, métaux précieux, œuvres d'art ?
-  - [ ] Vins/alcools, chevaux, logements secondaires ?
+  - [ ] Vins/alcools, chevaux, **tout logement ou résidence** (loué ou non) ?
+  - [ ] Mêmes biens dans une filiale contrôlée ?
 
 **Si OUI** :
 - [ ] **Bien exclusivement affecté à l'activité opérationnelle** ?
-  - [ ] Depuis ≥ 3 ans avant transmission ? ✅
+  - [ ] Depuis ≥ 3 ans avant transmission ou, à défaut, depuis l'acquisition ? ✅
   - [ ] Justification documentée (contrats d'exploitation, etc.)
   - [ ] Couverture jusqu'à fin EIC ?
 
 **Si NON (bien non-affecté)** :
 - [ ] **Calculer fraction d'exclusion**
-  - [ ] Valeur vénale bien somptuaire / Actif brut total
+  - [ ] Valeur vénale brute du bien / Actif brut de la société (étage par étage s'il y a des filiales)
   - [ ] Réduction de l'assiette exonérée
   - [ ] Documenté et notifié bénéficiaire
 
