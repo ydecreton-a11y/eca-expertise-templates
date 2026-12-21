@@ -21,7 +21,7 @@ Bibliothèque de modèles d'actes juridiques et fiscaux du cabinet **ECA EXPERTI
 | `10_Operationnel_Immatriculation` | Devis ECA, pouvoirs et attestations, courrier au greffe (registre des mouvements de titres), guide création et chômage |
 | `11_Consultations` | Consultations fiscales et patrimoniales, notes de préparation et de synthèse de rendez-vous |
 | `12_évaluation_entreprise` | Documentation d'évaluation : Mémento (titres non cotés, fonds de commerce, barèmes), guide DGFiP |
-| `aurep`, `sources` | Corpus doctrinal (Dutreil 2026, démembrement de l'immobilier d'entreprise, guide LDI des meublés) |
+| `aurep`, `sources` | Corpus doctrinal (cours AUREP, dont `Formation_AUREP_2027` ; Dutreil 2026, démembrement de l'immobilier d'entreprise, guide LDI des meublés) |
 | `skills-user` | Source des skills (les dossiers numérotés et les noms de fichiers sont cités par les skills : ne pas les renommer) |
 
 **Index des modèles de référence** : `INDEX-MODELES.md` (modèle à suivre par type d'acte, précédents et doublons de version).

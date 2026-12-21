@@ -221,17 +221,21 @@ Vérifier : Application abattements bénéficiaire
 ```
 Valeur assiette = Valeur titres - (Valeur biens somptualres non-affectés / Actif brut × Valeur titres)
 
-DMTG = (Valeur assiette) × 25% × Tarif
+Base taxable = Fraction exclue + (Valeur assiette × 25 %)
+DMTG         = tarif appliqué à (Base taxable − abattement personnel)
 ```
 
-### Démembrement NP + Usufruit
+⚠️ La fraction exclue est taxée **en totalité** : elle s'ajoute à la base, elle n'en disparaît pas (correction du 21/12/2026 ; BOI-ENR-DMTG-10-20-40-10, § 510).
+
+### Donation de la nue-propriété avec réserve d'usufruit
 
 ```
-1. Valorisation NP = Valeur titres × % NP (barème 669, âge usufruitier)
-2. Valorisation Usufruit = Valeur titres × % Usufruit
-3. Chaque fraction → abattement 669 + exonération 75%
-4. DMTG = [NP réduite + Usufruit réduite] × 25% × Tarif
+1. Valeur de la nue-propriété = Valeur titres × % NP (barème 669, âge de l'usufruitier)
+2. Base taxable = Valeur de la NP × 25 % (si aucun bien exclu)
+3. DMTG = tarif appliqué à (Base taxable − abattement personnel)
 ```
+
+Seul le droit transmis est taxé : l'usufruit réservé n'entre pas dans la base. Condition : droits de vote de l'usufruitier limités **par les statuts** à l'affectation des bénéfices (787 B, avant-dernier alinéa ; § 300).
 
 ---
 

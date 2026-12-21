@@ -10,6 +10,8 @@ version: "1.0"
 
 # 📋 Pacte Dutreil 2026 — Régime complet
 
+> **Mise à jour du 21/12/2026.** Le BOFiP a commenté la LF 2026 le **10/08/2026** (BOI-ENR-DMTG-10-20-40-10 à 40 ; actualité ACTU-2026-00114) : la « circulaire attendue » est parue. Lus à cette date : CGI art. 787 B ; BOI-ENR-DMTG-10-20-40-10, § 1 à 190, 300 et 380 à 580 ; BOI-ENR-DMTG-10-20-40-20, § 150 à 170. Le reste du document n'a pas été recontrôlé : relire chaque point à la source avant usage.
+
 ## 🎯 Synthèse exécutive
 
 Le **Pacte Dutreil** (CGI art. 787 B et 787 C) demeure l'outil privilégié de transmission d'entreprises en franchise de droits de mutation à titre gratuit (DMTG). La **loi de finances pour 2026** (loi n°2026-103 du 19 février 2026, JO 20 février 2026) apporte **deux modifications majeures** applicables aux transmissions ≥ 21/02/2026 :
@@ -20,7 +22,7 @@ Le **Pacte Dutreil** (CGI art. 787 B et 787 C) demeure l'outil privilégié de t
 |-----------|---------------|---------|--------|
 | **Engagement individuel de conservation (EIC)** | 4 ans | **6 ans** | +2 ans d'immobilisation |
 | **Biens somptuaires** | Inclus dans assiette | **Exclus si non-affectés** à l'activité | Réduction base taxable |
-| **LMNP** | Régime DUTREIL | Régime DUTREIL | Inchangé (cf. art. 8 de la LF 2026 (loi n° 2026-103 du 19/02/2026)) |
+| **Location meublée** | Exclue depuis le 17/10/2023 | Exclue | Inchangé par la LF 2026 (exclusion issue de la loi n° 2023-1322, art. 23 ; BOI-ENR-DMTG-10-20-40-10, § 15) |
 | **Holdings animatrices** | Éligibles sous conditions | **Éligibles + définition légale** | Clarification bienvenue |
 
 ### ⚠️ Durée totale de conservation
@@ -409,79 +411,66 @@ Fraction exonérée A = 75 % × Valeur B × (B₁/C₁)
 
 **Nouveauté majeure** : Les biens **somptuaires non-affectés à l'activité opérationnelle** sont **exclus** de l'assiette exonérée de 75 %.
 
-**Biens visés** (CGI art. 787 B, modifié LF 2026) :
-- 🎯 Biens de chasse et pêche
-- 🎯 Véhicules de tourisme
-- 🎯 Yachts et aéronefs
-- 🎯 Bijoux, métaux précieux
-- 🎯 Œuvres d'art (exception : œuvres d'artistes vivants, instruments musique CGI art. 238 bis AB)
-- 🎯 Chevaux de course
-- 🎯 Vins et alcools (en tant qu'investissement)
-- 🎯 Logements et résidences (secondaires, non opérationnels)
+**Biens visés** (CGI art. 787 B, al. 3 et s. ; BOI-ENR-DMTG-10-20-40-10, § 420 à 480) :
+- biens affectés à la chasse ou à la pêche ;
+- véhicules de tourisme (CIBS art. L. 421-2), yachts, bateaux de plaisance, aéronefs ;
+- bijoux, métaux précieux, objets d'art, de collection ou d'antiquité, sauf ceux relevant de l'art. 238 bis AB ;
+- chevaux de course ou de concours ;
+- vins et alcools ;
+- **tous les logements et résidences**, nus ou meublés, loués ou non, sans égard au loyer (§ 480), et pas seulement les résidences secondaires.
 
-### 7.2 Exception : Affectation exclusive à l'activité
+### 7.2 Exception : affectation exclusive à l'activité
 
-**Condition d'exclusion de l'exclusion** :
+L'exonération est maintenue si le bien est **exclusivement** affecté à l'activité (§ 490) :
 
-Un bien somptuaire **PEUT rester exonéré** s'il est :
+1. pendant au moins trois ans avant la transmission ou, à défaut, depuis son acquisition ;
+2. et jusqu'à la fin de l'engagement individuel ou, à défaut, jusqu'à la cession du bien.
 
-```
-1. Exclusivement affecté à l'activité opérationnelle
-2. Depuis ≥ 3 ans avant la transmission
-3. Jusqu'à la fin de l'EIC (ou cession du bien si antérieure)
-```
+« Exclusivement » : utilisation nécessaire à l'activité et uniquement dédiée à elle.
 
-**Exemples** :
-- ✅ Voitures de service utilisées par équipes commerciales (affectation opérationnelle)
-- ✅ Bateau utilisé pour activité nautique/tourisme (core business)
-- ✅ Vignoble classé en tant qu'exploitation agricole (activité)
-- ❌ Yacht utilisé pour loisirs/hospitalité clients (non-opérationnel)
-- ❌ Château historique non-exploité à titre touristique (pur patrimoine)
+Cas admis par l'administration, sous ces conditions :
+- véhicule mis à la disposition d'un salarié ou d'un dirigeant à usage mixte, **si l'usage privé est un avantage en nature imposable** (§ 440) ;
+- véhicules, bateaux ou aéronefs destinés à la vente ou à la location selon l'objet (§ 440) ;
+- vins et alcools des négociants, restaurants et débits de boissons (§ 470) ;
+- logements d'hôtellerie, de résidence de services pour personnes âgées ou d'EHPAD, logements des employés de l'exploitation, services sociaux en faveur de tout le personnel (§ 480).
 
-### 7.3 Calcul de la fraction exclue
+À traiter comme exclus, sauf preuve contraire : bateau servant aux loisirs, logement loué à un tiers ou occupé par un associé, château non exploité.
 
-**Formule (à titre de draft, en attente de circulaire)** :
+### 7.3 Calcul de la fraction exclue (BOI-ENR-DMTG-10-20-40-10, § 510)
 
 ```
-Valeur exclue (biens somptuaires) = Valeur vénale biens somptualres
-                                    ────────────────────────────────
-                                     Actif brut total (groupe)
-                                   × Valeur titres transmis
+Fraction exclue = A × (B / C)
+A = valeur vénale des titres transmis
+B = valeur vénale brute des biens somptuaires non exclusivement affectés
+C = valeur vénale brute de l'actif de la société
 ```
 
-**Exemple chiffré** :
-```
-Société cible :
-- Actif opérationnel : 900 k€
-- Biens somptuaires (yacht non-affecté) : 100 k€
-- Total actif : 1 000 k€
-- Valeur de transmission : 800 k€
+Règle pratique admise : C = valeur vénale de toutes les parts + total des dettes au passif à la date de la transmission.
 
-Fraction exclue = (100 / 1 000) × 800 = 80 k€
-Assiette DUTREIL = 800 - 80 = 720 k€ (exonération 75 % sur 720)
-```
-
-### 7.4 Extension aux filiales
-
-**Régime groupe** :
-
-L'exclusion biens somptuaires s'applique en **cascadant à travers les niveaux** :
+**Exemple** : actif brut 1 000 k€, dont yacht non affecté 100 k€ ; titres transmis 800 k€.
 
 ```
-Holding → Filiale A (Actif 500 k€ dont 50 k€ somptuaires)
-       → Filiale B (Actif 300 k€ dont 0 somptualre)
-       
-Total groupe : 800 k€ dont 50 k€ somptualres
-Taux d'exclusion = 50/800 = 6.25%
-Exonération réduite proportionnellement
+Fraction exclue           = 800 × (100 / 1 000)  = 80 k€   → taxée en totalité
+Fraction éligible         = 800 − 80             = 720 k€  → taxée à 25 %
+Base avant abattements    = 80 + (720 × 25 %)    = 260 k€
 ```
 
-### 7.5 Suivi post-transmission
+### 7.4 Biens détenus par les filiales (§ 500 et 520)
 
-**Obligations** :
-- 📝 Documenter l'affectation exclusive au jour de la transmission
-- 📝 Conserver preuves pour ≥ 6 ans (délai prescription)
-- ⚠️ En cas de remise en cause (cession du bien avant fin EIC) : reversal impôt
+L'exclusion s'étend aux biens des filiales contrôlées, directement ou non, au sens du 2° du III de l'art. 150-0 B ter ; l'affectation s'apprécie dans la filiale. Le calcul se fait **étage par étage**, en partant de la société qui détient le bien, et non sur un actif de groupe consolidé :
+
+```
+Sous-filiale : SF = A1 × (B1 / C1)
+Filiale      : F  = A2 × ((B2 + SF) / C2)
+Société transmise : H = A3 × ((B3 + F) / C3)
+A = participation ou titres transmis ; B = biens somptuaires de l'étage ; C = actif de l'étage
+```
+
+### 7.5 Suivi après la transmission (BOI-ENR-DMTG-10-20-40-20, § 150)
+
+- Documenter l'affectation exclusive au jour de la transmission, puis jusqu'à la fin de l'engagement individuel.
+- Si l'affectation exclusive cesse avant ce terme : remise en cause **limitée à la fraction correspondant au bien**, évaluée au jour de la transmission ; complément de droits et intérêt de retard, majoration en cas de manquement délibéré.
+- Une cession du bien met fin à l'exigence d'affectation sans remise en cause par elle-même (787 B, al. 3 : « à défaut, jusqu'à sa cession »).
 
 ---
 
@@ -848,7 +837,7 @@ Attestation confirmant :
 
 ## ⚠️ Zones d'incertitude et points d'attente
 
-1. **Calcul biens somptuaires** : Circulaire d'application attendue (modalités du calcul groupe)
+1. **Calcul biens somptuaires** : réglé par le BOFiP du 10/08/2026 (§ 500 à 520) ; reste l'appréciation de l'affectation exclusive au cas par cas
 2. **Holdings animatrices** : Jurisprudence TA/CAA à observer sur définition légale
 3. **LMNP hybrid** : Si activité service + meublé, frontière à clarifier
 4. **Remise en cause implicite** : TA Bordeaux peut renforcer interprétation stricte
@@ -862,12 +851,12 @@ Attestation confirmant :
 | **CGI art. 787 B** | [Légifrance](https://www.legifrance.gouv.fr) | Sociétés - Exonération 75 % |
 | **CGI art. 787 C** | [Légifrance](https://www.legifrance.gouv.fr) | EI - Exonération 75 % |
 | **LF 2026, art. 8 (loi n° 2026-103 du 19/02/2026)** | [Légifrance](https://www.legifrance.gouv.fr) | Modifications EIC/biens somptuaires |
-| **LF 2023-1322, art. 1** | [Légifrance](https://www.legifrance.gouv.fr) | Exclusion LMNP (17/10/2023) |
-| **CGI art. 669** | [Légifrance](https://www.legifrance.gouv.fr) | Abattement usufruit |
-| **BOFiP-DMTG** | [BOFiP](https://bofip.impots.gouv.fr) | Lignes directrices admin |
+| **Loi n° 2023-1322, art. 23** | [Légifrance](https://www.legifrance.gouv.fr) | Exclusion LMNP (17/10/2023) |
+| **CGI art. 669** | [Légifrance](https://www.legifrance.gouv.fr) | Barème usufruit / nue-propriété |
+| **BOI-ENR-DMTG-10-20-40-10** | [BOFiP](https://bofip.impots.gouv.fr/bofip/6509-PGP.html/identifiant=BOI-ENR-DMTG-10-20-40-10-20260810) | Commentaire du régime, version du 10/08/2026 |
 
 ---
 
 **Document compilé à partir de : Revue Fiduciaire FH 4134 (7 mai 2026)**
 **Statut : MAÎTRE / À JOUR LF 2026**
-**À jour : 06/05/2026**
+**Compilé le 06/05/2026 ; section 7 et références BOFiP mises à jour le 21/12/2026**

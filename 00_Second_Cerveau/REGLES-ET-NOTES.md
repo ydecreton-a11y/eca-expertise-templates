@@ -175,6 +175,7 @@
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
 - 16/12/2026 : forme des décisions d'associé unique et du rapport de gestion (§ 5.3).
+- 21/12/2026 : dossier `aurep/DUTREIL_2026` mis à jour après le BOFiP du 10/08/2026 ; deux erreurs corrigées (base taxable qui oubliait la fraction exclue ; identifiants BOFiP inexistants).
 - 21/12/2026 : Connecteurs juridiques intégré aux skills pour le recoupement (demande de Yoann). Trois lacunes corrigées à cette occasion : C. civ. art. 1865-1 (forme à peine de nullité des cessions de titres à prépondérance immobilière) absent des skills ; BOFiP Dutreil et BOFiP 150-0 B ter cités sans leurs mises à jour d'août 2026.
 - 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).

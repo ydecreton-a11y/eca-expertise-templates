@@ -3,6 +3,8 @@
 > **Auteur :** Maître Hubert Fabre, NCE Notaire Conseil d'entreprise
 > **Parution :** 21/12/2023
 
+> ⚠️ Cours antérieur à la LF 2026 (note du 21/12/2026) : l'engagement individuel Dutreil est de **six ans** et non quatre, et certains biens sont exclus, pour les transmissions à compter du 21/02/2026 ; le BOFiP cité a été remplacé le 10/08/2026. Voir `DUTREIL_2026/`.
+
 ---
 
 ## Rappel du dispositif

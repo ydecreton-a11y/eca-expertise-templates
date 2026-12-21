@@ -2,7 +2,7 @@
 
 > Index de routage. Aucune donnée métier volatile (taux, seuil, délai, chemin) :
 > chaque information vit à un seul endroit, ce manifeste y pointe.
-> Dernière mise à jour : 02/12/2026 — adaptation à l'exécution OpenBot, harmonisation du second cerveau et de la chaîne de contrôle ;
+> Mise à jour du 02/12/2026 (les suivantes figurent plus bas) — adaptation à l'exécution OpenBot, harmonisation du second cerveau et de la chaîne de contrôle ;
 > ajout de `lettre-intention`, `acte-definitif-titres`, `restructurations` et
 > `maintenance-skills` ; index des références et maintenance trimestrielle.
 > 28/10/2026 : ajout de `evaluation-titres-fonds` (documentation dans `12_évaluation_entreprise`).
@@ -124,7 +124,7 @@ Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la p
 | Donnée | Où |
 |---|---|
 | Règles de sortie, workflow, notes et avis de Yoann (second cerveau) | `00_Second_Cerveau/REGLES-ET-NOTES.md` — lu avant tout livrable, enrichi à chaque nouvelle règle |
-| Taux, seuils, délais, articles | À la source primaire au jour du livrable (Légifrance, LibreJustice, Legal Data Hunter, Casus) — jamais dans un skill |
+| Taux, seuils, délais, articles | À la source primaire au jour du livrable (Légifrance, LibreJustice, Connecteurs juridiques, Legal Data Hunter, Casus) — jamais dans un skill |
 | Pièges datés (alarmes) | `socle-eca` § 5 |
 | Carte des connecteurs | `socle-eca` § 2 |
 | Standard de rédaction M&A | `socle-eca` § 6 |
