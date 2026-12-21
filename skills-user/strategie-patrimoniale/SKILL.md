@@ -9,7 +9,7 @@ description: >
   transmission, bilan patrimonial, diagnostic, quel outil, donation,
   donation-partage, nue-propriété, usufruit, quasi-usufruit, Dutreil, holding
   familiale, régime matrimonial, succession, réserve, quotité disponible,
-  assurance-vie, RAAR, SCI familiale, IFI. NE PAS utiliser si l'outil est choisi
+  assurance-vie, RAAR. NE PAS utiliser si l'outil est choisi
   et qu'une analyse ciblée suffit (→ consultation-juridique), pour un chiffrage
   de plus-value (→ calcul-plus-value) ou d'IFI (→ calcul-ifi), pour la vie d'une
   SCI (→ sci-patrimoniale) ou pour monter la holding (→ holding-apport).

@@ -2,20 +2,17 @@
 name: consultation-juridique
 description: >
   Skill central ECA EXPERTISE pour toute question juridique ou fiscale nécessitant
-  une analyse de fond : régime fiscal, qualification juridique, règle applicable,
-  risque, optimisation, transmission, report d'imposition, droit social, procédure.
+  une analyse de fond : régime fiscal, qualification, règle applicable, risque,
+  optimisation, report d'imposition, droit social, procédure.
   Déclencher sur : "quel est le régime", "comment qualifier", "quelles conséquences",
-  "est-il possible de", "quels risques", "comment optimiser", "y a-t-il un risque",
-  "fais un point sur", "rédige une consultation", note juridique, note fiscale,
-  avis juridique.
-  NE PAS utiliser si : un document contractuel est fourni (→ analyse-contrat),
-  le client est en phase exploratoire sans opération définie (→ strategie-patrimoniale),
-  la demande porte sur un texte nouveau (→ veille-juridique),
-  un acte doit être rédigé sans question de fond (→ redaction-acte),
-  ou la demande relève d'un skill spécialisé : IFI (→ calcul-ifi), SCI
-  (→ sci-patrimoniale), rémunération du dirigeant (→ remuneration-dirigeant),
-  profession réglementée (→ professions-liberales), flux avec l'étranger
-  (→ flux-internationaux).
+  "est-il possible de", "quels risques", "comment optimiser", "fais un point sur",
+  "rédige une consultation", note juridique, note fiscale, avis juridique.
+  NE PAS utiliser si : un contrat est fourni (→ analyse-contrat), phase exploratoire
+  sans opération définie (→ strategie-patrimoniale), texte nouveau
+  (→ veille-juridique), acte sans question de fond (→ redaction-acte), ou skill
+  spécialisé : IFI (→ calcul-ifi), SCI (→ sci-patrimoniale), rémunération du
+  dirigeant (→ remuneration-dirigeant), profession réglementée
+  (→ professions-liberales), flux avec l'étranger (→ flux-internationaux).
 ---
 
 # Skill : Consultation juridique et fiscale — ECA EXPERTISE
