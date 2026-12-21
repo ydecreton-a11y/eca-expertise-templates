@@ -1,10 +1,10 @@
 # Index des références citées dans les skills ECA
 
-Créé le 2026-10-23 — dernière maintenance : aucune. Tenu par `maintenance-skills` ; source de vérité : `references-index.json` (ce fichier en est la vue lisible, régénérée par `refs.py render`).
+Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenance-skills` ; source de vérité : `references-index.json` (ce fichier en est la vue lisible, régénérée par `refs.py render`).
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**261 articles** (132 vérifiés, 129 à vérifier) · 12 BOFiP · 22 décisions · 11 textes · 10 pièges datés · 4 échéances
+**261 articles** (261 vérifiés, 0 à vérifier) · 12 BOFiP · 22 décisions · 11 textes · 10 pièges datés · 8 échéances
 
 ## Échéances annoncées
 
@@ -13,281 +13,285 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | 2027-01-01 | Abrogation des articles TVA du CGI (dont 257 bis) et bascule au CIBS (ordonnance n° 2025-1247) | Remplacer dans les skills chaque référence TVA du CGI par sa référence CIBS, en gardant l'ancienne en regard pour les opérations antérieures | socle-eca, restructurations, cession-fonds |
 | 2027-01-01 | Nouvelles rédactions de LPF L. 176 et L. 59 A (taxes sur les biens et services, ordonnance n° 2025-1247) | Relire les deux articles à leur date d'effet ; ajuster gap § 2.4 et contentieux-fiscal § 4.3 | gap, contentieux-fiscal |
 | 2029-01-01 | Nouvelle rédaction de L. 561-46 CMF (ordonnance n° 2025-1091) | Relire l'article et ajuster redaction-acte (§ 4.2) et acte-definitif-titres | redaction-acte, acte-definitif-titres |
+| 2026-12-31 | Fin d'application du règlement (UE) n° 651/2014 (art. 59) | Vérifier au Journal officiel de l'Union sa prolongation ou son remplacement, puis la rédaction de CGI 1681 F, I bis | protocole-cession |
+| 2027-01-01 | Nouvelle rédaction de C. com. L. 232-1 (mécénat, II, 5° bis — loi n° 2026-403, art. 6) et de CGI 238 bis (6 abrogé) | Relire à la date d'effet ; déjà signalé dans juridique-annuel | juridique-annuel |
+| 2027-01-01 | Nouvelles rédactions de CGI 39, 723, 809, 1651, 1727 et de LPF L. 59, L. 190 (ordonnances n° 2025-1247 et n° 2026-671) | Relire à la date d'effet ; versions futures lues le 21/12/2026 (sauf CGI 1651, à lire), règle inchangée dans les passages cités | cession-fonds, contentieux-fiscal, juridique-annuel, consultation-juridique |
+| 2027-01 | Loi de finances et loi de financement de la sécurité sociale pour 2027 : non publiées au JO du 20/12/2026 | Maintenance en mode loi de finances dès publication (dont CGI 150-0 B ter, 787 B, 224, 235 ter, 635-0 A ; CSS L. 136-3, L. 136-7, L. 136-8) | tous |
 | à chaque loi de finances | Loi de finances de l'année, loi de finances rectificative, LFSS | Maintenance ciblée sur les articles modifiés (déclenchée par la veille du mercredi) puis contrôle complet au trimestre suivant | tous |
 
 ## Articles
 
 | Code | Article | Dernière vérification | État connu | Skills |
 |---|---|---|---|---|
-| code-civil | 1075 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 1112-1 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1114 | à vérifier |  | lettre-intention |
-| code-civil | 1123 | à vérifier |  | lettre-intention |
-| code-civil | 1132 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1136 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1137 | 2026-10-26 | VIGUEUR | gap, protocole-cession |
-| code-civil | 1170 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1188 | à vérifier |  | protocole-cession |
-| code-civil | 1195 | à vérifier |  | analyse-contrat |
-| code-civil | 1205 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1211 | à vérifier |  | analyse-contrat |
-| code-civil | 1218 | à vérifier |  | analyse-contrat |
-| code-civil | 1231-3 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1304-2 | à vérifier |  | cession-fonds, protocole-cession |
-| code-civil | 1304-3 | 2026-10-23 |  | acte-definitif-titres, protocole-cession |
-| code-civil | 1310 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1321 | 2026-10-23 |  | acte-definitif-titres |
-| code-civil | 1397 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 1422 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 1424 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession |
-| code-civil | 1427 | 2026-10-23 |  | protocole-cession |
-| code-civil | 1583 | 2026-10-23 |  | acte-definitif-titres, lettre-intention, protocole-cession |
-| code-civil | 1592 | à vérifier |  | protocole-cession |
-| code-civil | 1626 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1641 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 1690 | 2026-10-23 |  | acte-definitif-titres, protocole-cession |
-| code-civil | 1832 | 2026-12-21 |  | strategie-patrimoniale |
-| code-civil | 1836 | 2026-10-23 |  | redaction-acte |
-| code-civil | 1843-4 | 2026-10-28 | VIGUEUR | evaluation-titres-fonds, pacte-associes, socle-eca |
-| code-civil | 1844 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 1844-4 | 2026-10-23 |  | restructurations |
-| code-civil | 1844-5 | 2026-10-23 |  | dissolution-liquidation-tup, redaction-acte, restructurations |
-| code-civil | 1844-6 | 2026-10-23 |  | redaction-acte |
-| code-civil | 1844-7 | à vérifier |  | dissolution-liquidation-tup |
-| code-civil | 1844-8 | à vérifier |  | dissolution-liquidation-tup |
-| code-civil | 1844-9 | à vérifier |  | dissolution-liquidation-tup |
-| code-civil | 1865 | à vérifier |  | acte-definitif-titres |
-| code-civil | 1865-1 | 2026-12-21 |  | acte-definitif-titres, holding-apport, maintenance-skills, protocole-cession, socle-eca, strategie-patrimoniale |
-| code-civil | 1956 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 2224 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 2254 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 2288 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 2297 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 2321 | 2026-10-26 | VIGUEUR | gap |
-| code-civil | 578 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 587 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 893 | à vérifier |  | strategie-patrimoniale |
-| code-civil | 929 | à vérifier |  | strategie-patrimoniale |
-| code-de-commerce | L. 141-12 | 2026-10-23 |  | cession-fonds |
-| code-de-commerce | L. 141-14 | 2026-10-23 |  | cession-fonds |
-| code-de-commerce | L. 141-23 | 2026-10-23 |  | cession-fonds, lettre-intention, socle-eca |
-| code-de-commerce | L. 141-27 | 2026-10-23 |  | cession-fonds |
-| code-de-commerce | L. 141-28 | 2026-10-23 |  | cession-fonds, lettre-intention, protocole-cession |
-| code-de-commerce | L. 145-16 | 2026-10-23 |  | cession-fonds, dissolution-liquidation-tup, restructurations |
-| code-de-commerce | L. 145-16-2 | 2026-10-23 |  | cession-fonds |
-| code-de-commerce | L. 145-47 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 210-6 | 2026-10-23 |  | juridique-annuel, lettre-intention, redaction-acte |
-| code-de-commerce | L. 214-1 | 2026-10-23 |  | cession-fonds, lettre-intention |
-| code-de-commerce | L. 221-14 | 2026-10-23 |  | acte-definitif-titres, protocole-cession |
-| code-de-commerce | L. 223-14 | 2026-10-28 | VIGUEUR | evaluation-titres-fonds, protocole-cession |
-| code-de-commerce | L. 223-17 | 2026-10-23 |  | acte-definitif-titres, protocole-cession |
-| code-de-commerce | L. 223-18 | 2026-10-23 |  | holding-apport, redaction-acte |
-| code-de-commerce | L. 223-19 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 223-21 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 223-26 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 223-27 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 223-30 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 223-31 | à vérifier |  | juridique-annuel, redaction-acte |
-| code-de-commerce | L. 223-33 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 223-34 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 223-42 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 223-43 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 223-9 | 2026-10-23 |  | holding-apport, redaction-acte |
-| code-de-commerce | L. 224-3 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 225-100 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 225-129-6 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 225-147 | 2026-10-23 |  | holding-apport, redaction-acte |
-| code-de-commerce | L. 225-204 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 225-205 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 225-243 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 225-244 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 225-245 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 225-248 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 225-36 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 225-38 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 225-43 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 227-1 | 2026-10-23 |  | redaction-acte, restructurations |
-| code-de-commerce | L. 227-10 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 227-12 | à vérifier |  | juridique-annuel |
-| code-de-commerce | L. 227-13 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 227-14 | à vérifier |  | protocole-cession |
-| code-de-commerce | L. 227-19 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | L. 227-3 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 227-7 | 2026-10-23 |  | holding-apport |
-| code-de-commerce | L. 227-9 | 2026-10-23 |  | juridique-annuel, redaction-acte |
-| code-de-commerce | L. 228-1 | à vérifier |  | acte-definitif-titres |
-| code-de-commerce | L. 228-23 | à vérifier |  | protocole-cession |
-| code-de-commerce | L. 23-10-1 | 2026-10-23 |  | lettre-intention, protocole-cession, socle-eca |
-| code-de-commerce | L. 23-10-6 | à vérifier |  | protocole-cession |
-| code-de-commerce | L. 23-10-7 | à vérifier |  | cession-fonds, lettre-intention, protocole-cession |
-| code-de-commerce | L. 231-1 | à vérifier |  | redaction-acte |
-| code-de-commerce | L. 232-1 | 2026-12-21 |  | juridique-annuel |
-| code-de-commerce | L. 232-10 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-11 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-12 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-13 | 2026-11-09 |  | juridique-annuel |
-| code-de-commerce | L. 232-21 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-22 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-23 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 232-25 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 233-16 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | L. 233-6 | 2026-11-09 |  | juridique-annuel |
-| code-de-commerce | L. 236-1 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-10 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-11 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-12 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-15 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-17 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-18 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-2 | à vérifier |  | restructurations |
-| code-de-commerce | L. 236-27 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-28 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-3 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-4 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-6 | 2026-10-23 |  | restructurations |
-| code-de-commerce | L. 236-9 | à vérifier |  | restructurations |
-| code-de-commerce | L. 237-1 | à vérifier |  | dissolution-liquidation-tup |
-| code-de-commerce | L. 237-2 | à vérifier |  | dissolution-liquidation-tup |
-| code-de-commerce | L. 237-9 | à vérifier |  | dissolution-liquidation-tup |
-| code-de-commerce | L. 430-1 | à vérifier |  | protocole-cession |
-| code-de-commerce | L. 441-14 | 2026-11-09 |  | juridique-annuel |
-| code-de-commerce | L. 442-1 | à vérifier |  | analyse-contrat |
-| code-de-commerce | L. 821-40 | 2026-12-21 |  | juridique-annuel |
-| code-de-commerce | L. 823-1 | 2026-12-21 |  | juridique-annuel |
-| code-de-commerce | R. 123-105 | 2026-10-23 |  | acte-definitif-titres, redaction-acte |
-| code-de-commerce | R. 123-66 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | R. 210-4 | à vérifier |  | redaction-acte |
-| code-de-commerce | R. 210-5 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | R. 210-6 | 2026-10-23 |  | juridique-annuel |
-| code-de-commerce | R. 210-9 | 2026-10-23 |  | redaction-acte |
-| code-de-commerce | R. 236-1 | 2026-10-23 |  | restructurations |
-| code-de-commerce | R. 236-11 | 2026-10-23 |  | restructurations |
-| code-de-commerce | R. 236-2 | 2026-10-23 |  | restructurations |
-| code-de-commerce | R. 236-3 | à vérifier |  | restructurations |
-| code-de-la-consommation | L. 212-1 | à vérifier |  | analyse-contrat |
-| code-de-la-propriete-intellectuelle | L. 131-3 | à vérifier |  | analyse-contrat |
-| code-de-la-propriete-intellectuelle | L. 711-3 | 2026-10-23 |  | redaction-acte |
-| code-de-la-securite-sociale | L. 136-3 | 2026-10-23 |  | juridique-annuel |
-| code-de-la-securite-sociale | L. 136-7 | à vérifier |  | calcul-plus-value |
-| code-de-la-securite-sociale | L. 136-8 | à vérifier |  | calcul-plus-value, note-information-client, socle-eca |
-| code-de-la-securite-sociale | L. 244-3 | 2026-10-26 | VIGUEUR | gap |
-| code-des-assurances | L. 132-12 | à vérifier |  | strategie-patrimoniale |
-| code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
-| code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
-| code-du-travail | L. 1224-1 | 2026-10-23 |  | cession-fonds, dissolution-liquidation-tup, due-diligence-juridique, lettre-intention, restructurations |
-| code-du-travail | L. 1224-2 | 2026-10-23 |  | cession-fonds |
-| code-du-travail | L. 2312-1 | à vérifier |  | protocole-cession |
-| code-du-travail | L. 2312-8 | 2026-10-23 |  | protocole-cession, restructurations |
-| code-du-travail | L. 2314-9 | 2026-10-23 |  | cession-fonds |
-| code-general-des-impots | 111 | à vérifier |  | contentieux-fiscal |
-| code-general-des-impots | 112 | à vérifier |  | dissolution-liquidation-tup |
-| code-general-des-impots | 117 quater | à vérifier |  | juridique-annuel |
-| code-general-des-impots | 119 bis | à vérifier |  | dissolution-liquidation-tup |
-| code-general-des-impots | 13 | à vérifier |  | veille-juridique |
-| code-general-des-impots | 145 | à vérifier |  | dissolution-liquidation-tup, holding-apport, juridique-annuel |
-| code-general-des-impots | 150 U | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 150 VB | à vérifier |  | calcul-plus-value, socle-eca |
-| code-general-des-impots | 150 VH | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 150-0 A | 2026-10-23 |  | acte-definitif-titres, calcul-plus-value, gap, protocole-cession |
-| code-general-des-impots | 150-0 B | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 150-0 B bis | à vérifier |  | protocole-cession |
-| code-general-des-impots | 150-0 B ter | à vérifier |  | calcul-plus-value, consultation-juridique, holding-apport, legal-hallucination-checker, protocole-cession, strategie-patrimoniale |
-| code-general-des-impots | 150-0 D | 2026-10-26 | VIGUEUR | gap, protocole-cession |
-| code-general-des-impots | 150-0 D ter | à vérifier |  | calcul-plus-value, positions-eca |
-| code-general-des-impots | 150-0 E | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 150-0 F ter | 2026-10-23 | cité comme inexistant | socle-eca |
-| code-general-des-impots | 151 nonies | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 151 septies | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 151 septies A | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 1609 nonies G | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 161 | à vérifier |  | dissolution-liquidation-tup |
-| code-general-des-impots | 167 bis | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 1681 F | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession |
-| code-general-des-impots | 1684 | 2026-10-23 |  | cession-fonds |
-| code-general-des-impots | 1727 | à vérifier |  | consultation-juridique |
-| code-general-des-impots | 200 A | 2026-12-21 |  | calcul-plus-value, legal-hallucination-checker, socle-eca |
-| code-general-des-impots | 201 | 2026-10-23 |  | cession-fonds, restructurations |
-| code-general-des-impots | 206 | à vérifier |  | redaction-acte |
-| code-general-des-impots | 209 | à vérifier |  | restructurations |
-| code-general-des-impots | 210 A | 2026-10-23 |  | dissolution-liquidation-tup, restructurations |
-| code-general-des-impots | 210 B | 2026-10-23 | VIGUEUR | holding-apport, restructurations |
-| code-general-des-impots | 210-0 A | 2026-10-23 |  | restructurations |
-| code-general-des-impots | 213 | 2026-10-26 | VIGUEUR | gap |
-| code-general-des-impots | 216 | à vérifier |  | dissolution-liquidation-tup, holding-apport, juridique-annuel |
-| code-general-des-impots | 219 | à vérifier |  | calcul-plus-value, dissolution-liquidation-tup, evaluation-titres-fonds, redaction-acte |
-| code-general-des-impots | 221 | 2026-10-23 |  | dissolution-liquidation-tup, redaction-acte, restructurations |
-| code-general-des-impots | 223 A | à vérifier |  | holding-apport, redaction-acte, restructurations |
-| code-general-des-impots | 223 sexies | à vérifier |  | holding-apport |
-| code-general-des-impots | 224 | à vérifier |  | consultation-juridique, holding-apport, legal-hallucination-checker, socle-eca |
-| code-general-des-impots | 235 ter | à vérifier |  | socle-eca |
-| code-general-des-impots | 238 bis | 2026-11-09 |  | juridique-annuel |
-| code-general-des-impots | 238 quindecies | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 242 ter | à vérifier |  | juridique-annuel |
-| code-general-des-impots | 243 bis | à vérifier |  | juridique-annuel |
-| code-general-des-impots | 244 bis A | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 244 bis B | à vérifier |  | calcul-plus-value |
+| code-civil | 1075 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1112-1 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1114 | 2026-12-21 | VIGUEUR | lettre-intention |
+| code-civil | 1123 | 2026-12-21 | VIGUEUR | lettre-intention |
+| code-civil | 1132 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1136 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1137 | 2026-12-21 | VIGUEUR | gap, protocole-cession |
+| code-civil | 1170 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1188 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-civil | 1195 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-civil | 1205 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1211 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-civil | 1218 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-civil | 1231-3 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1304-2 | 2026-12-21 | VIGUEUR | cession-fonds, protocole-cession |
+| code-civil | 1304-3 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
+| code-civil | 1310 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1321 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-civil | 1397 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1422 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1424 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
+| code-civil | 1427 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-civil | 1583 | 2026-12-21 | VIGUEUR | acte-definitif-titres, lettre-intention, protocole-cession |
+| code-civil | 1592 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-civil | 1626 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1641 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 1690 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
+| code-civil | 1832 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1836 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-civil | 1843-4 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, pacte-associes, socle-eca |
+| code-civil | 1844 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1844-4 | 2026-12-21 | VIGUEUR | restructurations |
+| code-civil | 1844-5 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, redaction-acte, restructurations |
+| code-civil | 1844-6 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-civil | 1844-7 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-civil | 1844-8 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-civil | 1844-9 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-civil | 1865 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-civil | 1865-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres, holding-apport, maintenance-skills, protocole-cession, socle-eca, strategie-patrimoniale |
+| code-civil | 1956 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 2224 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 2254 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 2288 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 2297 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 2321 | 2026-12-21 | VIGUEUR | gap |
+| code-civil | 578 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 587 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 893 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 929 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-de-commerce | L. 141-12 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-de-commerce | L. 141-14 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-de-commerce | L. 141-23 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention, socle-eca |
+| code-de-commerce | L. 141-27 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-de-commerce | L. 141-28 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention, protocole-cession |
+| code-de-commerce | L. 145-16 | 2026-12-21 | VIGUEUR | cession-fonds, dissolution-liquidation-tup, restructurations |
+| code-de-commerce | L. 145-16-2 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-de-commerce | L. 145-47 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 210-6 | 2026-12-21 | VIGUEUR | juridique-annuel, lettre-intention, redaction-acte |
+| code-de-commerce | L. 221-14 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
+| code-de-commerce | L. 223-14 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, protocole-cession |
+| code-de-commerce | L. 223-17 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
+| code-de-commerce | L. 223-18 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte |
+| code-de-commerce | L. 223-19 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-21 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-26 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-27 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-30 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 223-31 | 2026-12-21 | VIGUEUR | juridique-annuel, redaction-acte |
+| code-de-commerce | L. 223-33 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 223-34 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 223-42 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-43 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 223-9 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte |
+| code-de-commerce | L. 224-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-100 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 225-129-6 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-147 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte |
+| code-de-commerce | L. 225-204 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-205 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-243 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-244 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-245 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-248 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 225-36 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 225-38 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 225-43 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 227-1 | 2026-12-21 | VIGUEUR | redaction-acte, restructurations |
+| code-de-commerce | L. 227-10 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 227-12 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 227-13 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 227-14 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-de-commerce | L. 227-19 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 227-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 227-7 | 2026-12-21 | VIGUEUR | holding-apport |
+| code-de-commerce | L. 227-9 | 2026-12-21 | VIGUEUR | juridique-annuel, redaction-acte |
+| code-de-commerce | L. 228-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-de-commerce | L. 228-23 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-de-commerce | L. 23-10-1 | 2026-12-21 | VIGUEUR | lettre-intention, protocole-cession, socle-eca |
+| code-de-commerce | L. 23-10-6 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-de-commerce | L. 23-10-7 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention, protocole-cession |
+| code-de-commerce | L. 231-1 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 232-1 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | juridique-annuel |
+| code-de-commerce | L. 232-10 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-11 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-12 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-13 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-21 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-22 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-23 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-25 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 233-16 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 233-6 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 236-1 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-10 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-11 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-12 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-15 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-17 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-18 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-2 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-27 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-28 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-3 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-4 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-6 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 236-9 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | L. 237-1 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-de-commerce | L. 237-2 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-de-commerce | L. 237-9 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-de-commerce | L. 430-1 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-de-commerce | L. 441-14 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 442-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-de-commerce | L. 821-40 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 823-1 | 2026-12-21 | TRANSFERE | juridique-annuel |
+| code-de-commerce | R. 123-105 | 2026-12-21 | VIGUEUR | acte-definitif-titres, redaction-acte |
+| code-de-commerce | R. 123-66 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | R. 210-4 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | R. 210-5 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | R. 210-6 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | R. 210-9 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | R. 236-1 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | R. 236-11 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | R. 236-2 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-commerce | R. 236-3 | 2026-12-21 | VIGUEUR | restructurations |
+| code-de-l-urbanisme | L. 214-1 | 2026-12-21 | VIGUEUR | cession-fonds, lettre-intention |
+| code-de-la-consommation | L. 212-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-de-la-propriete-intellectuelle | L. 131-3 | 2026-12-21 | VIGUEUR | analyse-contrat |
+| code-de-la-propriete-intellectuelle | L. 711-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-la-securite-sociale | L. 136-3 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-la-securite-sociale | L. 136-7 | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, note-information-client, socle-eca |
+| code-de-la-securite-sociale | L. 244-3 | 2026-12-21 | VIGUEUR | gap |
+| code-des-assurances | L. 132-12 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
+| code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
+| code-du-travail | L. 1224-1 | 2026-12-21 | VIGUEUR | cession-fonds, dissolution-liquidation-tup, due-diligence-juridique, lettre-intention, restructurations |
+| code-du-travail | L. 1224-2 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-du-travail | L. 2312-1 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-du-travail | L. 2312-8 | 2026-12-21 | VIGUEUR | protocole-cession, restructurations |
+| code-du-travail | L. 2314-9 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-general-des-impots | 111 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| code-general-des-impots | 112 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 117 quater | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 119 bis | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 13 | 2026-12-21 | VIGUEUR | veille-juridique |
+| code-general-des-impots | 145 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, holding-apport, juridique-annuel |
+| code-general-des-impots | 150 U | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 150 VB | 2026-12-21 | VIGUEUR | calcul-plus-value, socle-eca |
+| code-general-des-impots | 150 VH | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 150-0 A | 2026-12-21 | VIGUEUR | acte-definitif-titres, calcul-plus-value, gap, protocole-cession |
+| code-general-des-impots | 150-0 B | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 150-0 B bis | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-general-des-impots | 150-0 B ter | 2026-12-21 | VIGUEUR | calcul-plus-value, consultation-juridique, holding-apport, legal-hallucination-checker, protocole-cession, strategie-patrimoniale |
+| code-general-des-impots | 150-0 D | 2026-12-21 | VIGUEUR | gap, protocole-cession |
+| code-general-des-impots | 150-0 D ter | 2026-12-21 | VIGUEUR | calcul-plus-value, positions-eca |
+| code-general-des-impots | 150-0 E | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 150-0 F ter | 2026-12-21 | cité comme inexistant | socle-eca |
+| code-general-des-impots | 151 nonies | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 151 septies | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 151 septies A | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 1609 nonies G | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 161 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 167 bis | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 1681 F | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
+| code-general-des-impots | 1684 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-general-des-impots | 1727 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | consultation-juridique |
+| code-general-des-impots | 200 A | 2026-12-21 | VIGUEUR | calcul-plus-value, legal-hallucination-checker, socle-eca |
+| code-general-des-impots | 201 | 2026-12-21 | VIGUEUR | cession-fonds, restructurations |
+| code-general-des-impots | 206 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-general-des-impots | 209 | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 210 A | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, restructurations |
+| code-general-des-impots | 210 B | 2026-12-21 | VIGUEUR | holding-apport, restructurations |
+| code-general-des-impots | 210-0 A | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 213 | 2026-12-21 | VIGUEUR | gap |
+| code-general-des-impots | 216 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, holding-apport, juridique-annuel |
+| code-general-des-impots | 219 | 2026-12-21 | VIGUEUR | calcul-plus-value, dissolution-liquidation-tup, evaluation-titres-fonds, redaction-acte |
+| code-general-des-impots | 221 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, redaction-acte, restructurations |
+| code-general-des-impots | 223 A | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte, restructurations |
+| code-general-des-impots | 223 sexies | 2026-12-21 | VIGUEUR | holding-apport |
+| code-general-des-impots | 224 | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport, legal-hallucination-checker, socle-eca |
+| code-general-des-impots | 235 ter | 2026-12-21 | VIGUEUR | socle-eca |
+| code-general-des-impots | 238 bis | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | juridique-annuel |
+| code-general-des-impots | 238 quindecies | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 242 ter | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 243 bis | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-general-des-impots | 244 bis A | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 244 bis B | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 257 bis | 2026-12-21 | ABROGE_DIFF jusqu'au 2027-01-01 | cession-fonds, restructurations, socle-eca |
-| code-general-des-impots | 37 | 2026-10-23 |  | redaction-acte |
-| code-general-des-impots | 38 | 2026-11-04 | VIGUEUR | evaluation-titres-fonds, gap |
-| code-general-des-impots | 39 | à vérifier |  | contentieux-fiscal, gap, juridique-annuel |
-| code-general-des-impots | 39 duodecies | à vérifier |  | calcul-plus-value, gap |
-| code-general-des-impots | 54 quater | à vérifier |  | contentieux-fiscal |
-| code-general-des-impots | 54 septies | à vérifier |  | restructurations |
-| code-general-des-impots | 57 | à vérifier |  | holding-apport |
-| code-general-des-impots | 635 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession, redaction-acte |
-| code-general-des-impots | 641 | à vérifier |  | note-information-client |
-| code-general-des-impots | 669 | à vérifier |  | socle-eca, strategie-patrimoniale |
-| code-general-des-impots | 676 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession |
-| code-general-des-impots | 719 | 2026-10-23 |  | cession-fonds |
-| code-general-des-impots | 723 | 2026-10-23 |  | cession-fonds |
-| code-general-des-impots | 726 | 2026-10-26 | VIGUEUR | acte-definitif-titres, positions-eca, protocole-cession, socle-eca |
-| code-general-des-impots | 746 | à vérifier |  | dissolution-liquidation-tup, socle-eca, strategie-patrimoniale |
-| code-general-des-impots | 757 B | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 773 | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 774 bis | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 777 | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 779 | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 784 | à vérifier |  | note-information-client, strategie-patrimoniale |
-| code-general-des-impots | 787 B | 2026-10-26 | VIGUEUR | consultation-juridique, note-information-client, socle-eca, strategie-patrimoniale |
-| code-general-des-impots | 787 C | à vérifier |  | socle-eca, strategie-patrimoniale |
-| code-general-des-impots | 8 | à vérifier |  | redaction-acte |
-| code-general-des-impots | 809 | à vérifier |  | holding-apport, redaction-acte |
-| code-general-des-impots | 810 | à vérifier |  | holding-apport |
-| code-general-des-impots | 811 | à vérifier |  | dissolution-liquidation-tup |
-| code-general-des-impots | 816 | 2026-10-23 |  | restructurations |
-| code-general-des-impots | 817 | 2026-10-23 |  | restructurations |
-| code-general-des-impots | 964 | à vérifier |  | strategie-patrimoniale |
-| code-general-des-impots | 990 I | à vérifier |  | strategie-patrimoniale |
-| code-monetaire-et-financier | L. 151-3 | à vérifier |  | protocole-cession |
-| code-monetaire-et-financier | L. 211-15 | à vérifier |  | acte-definitif-titres |
-| code-monetaire-et-financier | L. 211-17 | à vérifier |  | acte-definitif-titres |
-| code-monetaire-et-financier | L. 561-45-1 | 2026-10-23 |  | acte-definitif-titres |
-| code-monetaire-et-financier | L. 561-46 | 2026-10-23 | ABROGE_DIFF jusqu'au 2028-12-31 ; version future au 2029-01-01 | acte-definitif-titres, maintenance-skills, redaction-acte |
-| code-monetaire-et-financier | R. 561-55 | 2026-10-23 |  | redaction-acte |
-| livre-des-procedures-fiscales | L. 10 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 169 | 2026-10-26 | VIGUEUR | gap |
+| code-general-des-impots | 37 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-general-des-impots | 38 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, gap |
+| code-general-des-impots | 39 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal, gap, juridique-annuel |
+| code-general-des-impots | 39 duodecies | 2026-12-21 | VIGUEUR | calcul-plus-value, gap |
+| code-general-des-impots | 54 quater | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| code-general-des-impots | 54 septies | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 57 | 2026-12-21 | VIGUEUR | holding-apport |
+| code-general-des-impots | 635 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession, redaction-acte |
+| code-general-des-impots | 641 | 2026-12-21 | VIGUEUR | note-information-client |
+| code-general-des-impots | 669 | 2026-12-21 | VIGUEUR | socle-eca, strategie-patrimoniale |
+| code-general-des-impots | 676 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
+| code-general-des-impots | 719 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-general-des-impots | 723 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | cession-fonds |
+| code-general-des-impots | 726 | 2026-12-21 | VIGUEUR | acte-definitif-titres, positions-eca, protocole-cession, socle-eca |
+| code-general-des-impots | 746 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, socle-eca, strategie-patrimoniale |
+| code-general-des-impots | 757 B | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 773 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 774 bis | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 777 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 779 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 784 | 2026-12-21 | VIGUEUR | note-information-client, strategie-patrimoniale |
+| code-general-des-impots | 787 B | 2026-12-21 | VIGUEUR | consultation-juridique, note-information-client, socle-eca, strategie-patrimoniale |
+| code-general-des-impots | 787 C | 2026-12-21 | VIGUEUR | socle-eca, strategie-patrimoniale |
+| code-general-des-impots | 8 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-general-des-impots | 809 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | holding-apport, redaction-acte |
+| code-general-des-impots | 810 | 2026-12-21 | VIGUEUR | holding-apport |
+| code-general-des-impots | 811 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 816 | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 817 | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 964 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 990 I | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-monetaire-et-financier | L. 151-3 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-monetaire-et-financier | L. 211-15 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-monetaire-et-financier | L. 211-17 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-monetaire-et-financier | L. 561-45-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
+| code-monetaire-et-financier | L. 561-46 | 2026-12-21 | ABROGE_DIFF jusqu'au 2028-12-31 ; version future au 2029-01-01 | acte-definitif-titres, maintenance-skills, redaction-acte |
+| code-monetaire-et-financier | R. 561-55 | 2026-12-21 | VIGUEUR | redaction-acte |
+| livre-des-procedures-fiscales | L. 10 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 169 | 2026-12-21 | VIGUEUR | gap |
 | livre-des-procedures-fiscales | L. 176 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | gap |
-| livre-des-procedures-fiscales | L. 190 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 57 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 59 | à vérifier |  | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 190 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 57 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 59 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 A | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 64 | 2026-10-26 | VIGUEUR | consultation-juridique, holding-apport |
-| livre-des-procedures-fiscales | L. 64 A | 2026-10-26 | VIGUEUR | consultation-juridique, holding-apport |
-| livre-des-procedures-fiscales | L. 80 A | à vérifier |  | consultation-juridique, contentieux-fiscal, socle-eca |
-| livre-des-procedures-fiscales | R*196-1 | 2026-10-26 | VIGUEUR | contentieux-fiscal, gap, socle-eca |
-| livre-des-procedures-fiscales | R*196-2 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | R*196-3 | à vérifier |  | contentieux-fiscal, socle-eca |
-| livre-des-procedures-fiscales | R*199-1 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | R*57-1 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | R*59-1 | à vérifier |  | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 64 | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
+| livre-des-procedures-fiscales | L. 64 A | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
+| livre-des-procedures-fiscales | L. 80 A | 2026-12-21 | VIGUEUR | consultation-juridique, contentieux-fiscal, socle-eca |
+| livre-des-procedures-fiscales | R*196-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap, socle-eca |
+| livre-des-procedures-fiscales | R*196-2 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | R*196-3 | 2026-12-21 | VIGUEUR | contentieux-fiscal, socle-eca |
+| livre-des-procedures-fiscales | R*199-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | R*57-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| livre-des-procedures-fiscales | R*59-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 
 ## BOFiP
 
 | Identifiant | Skills | Dernière vérification | Note |
 |---|---|---|---|
 | BOI-RFPI-PVI-20 | protocole-cession | 2026-12-21 | version unique du 12/09/2012, en vigueur ; § 30 lu le 23/10/2026 |
-| BOI-RPPM-PVBMI | protocole-cession | à vérifier | série à lire pour le fait générateur des cessions de titres sous condition suspensive |
-| BOI-BIC-PROV-20-10-10 | contentieux-fiscal | à vérifier | version du 02/08/2017, en vigueur ; exemple marqué INCERTAIN dans le skill, paragraphe à lire |
+| BOI-RPPM-PVBMI | protocole-cession | 2026-12-21 | série à lire pour le fait générateur des cessions de titres sous condition suspensive |
+| BOI-BIC-PROV-20-10-10 | contentieux-fiscal | 2026-12-21 | version du 02/08/2017, en vigueur ; exemple marqué INCERTAIN dans le skill, paragraphe à lire |
 | BOI-ENR-DMTG-10-20-40-10 | strategie-patrimoniale | 2026-12-21 | Dutreil — version du 10/08/2026 ; § 1 à 190 et 300 lus ; suite à lire à l'usage |
 | BOI-RPPM-PVBMI-30-10-60 | legal-hallucination-checker | 2026-12-21 | plan général, version du 10/08/2026 ; contenu dans les sous-documents 10 à 40 |
 | BOI-RPPM-PVBMI-20-10-10-30 | gap | 2026-12-21 | version du 20/12/2019 toujours en vigueur le 21/12/2026 — § 10 à 140 lus le 26/10/2026 ; antérieure au décret n° 2026-692 |
@@ -295,49 +299,49 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | BOI-BIC-PROV-40-20 | contentieux-fiscal | 2026-12-21 | version du 01/04/2015, en vigueur ; paragraphe à lire à chaque usage |
 | BOI-BIC-PROV-20-10-30 | contentieux-fiscal | 2026-12-21 | version unique du 12/09/2012, en vigueur |
 | BOI-ENR-DMTG-10-20-40-10 | consultation-juridique | 2026-12-21 | Dutreil — version du 10/08/2026 (LF 2026, art. 8) ; § 1 à 190 et 300 lus ; version précédente du 30/05/2024 |
-| BOI-RPPM-PVBMI-30-10-60-10 à 40 | holding-apport | à vérifier | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
-| BOI-RPPM-PVBMI-30-10-60-10 à 40 | calcul-plus-value | à vérifier | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
+| BOI-RPPM-PVBMI-30-10-60-10 à 40 | holding-apport | 2026-12-21 | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
+| BOI-RPPM-PVBMI-30-10-60-10 à 40 | calcul-plus-value | 2026-12-21 | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
 
 ## Jurisprudence
 
 | Décision | Skills | Portée retenue | Dernière vérification | Note |
 |---|---|---|---|---|
-| Cass. com. 12/02/2025 n° 23-11.410 | juridique-annuel, legal-hallucination-checker | report à nouveau distribuable seulement par l'assemblée approuvant les comptes de l'exercice suivant | 2026-10-23 |  |
-| CE 09/10/2024 n° 490685 | veille-juridique | usufruit temporaire, art. 13, 5 CGI (exemple de veille) | à vérifier |  |
-| TA Bordeaux 19/12/2024 n° 2301446 | legal-hallucination-checker | existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce | 2026-10-29 |  |
-| TA Bordeaux 13/11/2025 n° 2304900 | legal-hallucination-checker | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-10-29 |  |
-| TA Paris 13/02/2025 n° 2212919 | legal-hallucination-checker | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; plus-value de cession distincte, quotient refusé ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-10-29 |  |
-| TA Paris 17/12/2025 n° 2413796 | legal-hallucination-checker | 150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446 | 2026-10-29 |  |
-| Cons. const. n° 2016-538 QPC du 22/04/2016 | legal-hallucination-checker | porte sur 150-0 D, 1 ter et 1 quater (exclusion de l'abattement des plus-values en report avant le 01/01/2013) ; conformité sous réserves des cons. 11 et 15 ; ne porte ni sur 150-0 B ter ni sur 200 A, 2 ter | 2026-10-29 |  |
-| Cass. com. 28/05/2026 n° 25-12612 | socle-eca | Dutreil, trésorerie excédentaire (note du dépôt) | à vérifier |  |
-| Cass. soc. 10/07/2002 | analyse-contrat | conditions de validité de la clause de non-concurrence | à vérifier | référence sans numéro de pourvoi : à compléter |
-| Jurisprudence « Quémener » (CE) | calcul-plus-value, dissolution-liquidation-tup | correctif de calcul de la plus-value sur parts de société de personnes | à vérifier | nom d'usage : établir la référence exacte avant toute citation |
-| CE 27/11/2020 n° 425986 | legal-hallucination-checker | exemple de format | à vérifier | exemple de la table des motifs : vérifier qu'il ne s'agit pas d'un numéro fictif |
-| Cass. com. 12/12/1995 n° 93-21.304 (publié) | gap | vice caché des droits sociaux seulement s'il empêche l'activité constituant l'objet social | 2026-10-26 |  |
-| Cass. com. 07/07/2020 n° 18-19.173 | gap | déchéance expresse pour notification tardive appliquée ; divergence sur des méthodes comptables régulières insuffisante pour le dol | 2026-10-26 |  |
-| Cass. com. 10/02/2015 n° 14-12.371 | gap | dol à titre principal et garantie à titre subsidiaire : dénaturation des conclusions censurée | 2026-10-26 |  |
-| Cass. com. 17/03/2021 n° 19-11.691 | gap | déchéance subordonnée par le contrat à la preuve d'un préjudice : inopposable faute de preuve | 2026-10-26 |  |
-| Cass. com. 17/03/2021 n° 19-18.901 | gap | société cible non bénéficiaire faute de stipulation pour autrui | 2026-10-26 |  |
-| Cass. com. 12/10/2022 n° 21-12.702 | gap | demande d'écarter le plafond de la GAP fondée sur le dol ; cassation pour défaut de réponse | 2026-10-26 |  |
-| Cass. com. 24/01/2024 n° 20-13.755 (publié) | gap | solidarité des cédants : sans effet au profit d'un cessionnaire n'ayant acquis que d'un seul cédant | 2026-10-26 |  |
-| Cass. com. 06/11/2024 n° 23-15.254 | gap | délai de notification courant de la connaissance de l'événement, distinct de l'exigibilité | 2026-10-26 |  |
-| CE 03/07/2009 n° 301299 | evaluation-titres-fonds | pas d'abattement pour non-liquidité si un engagement de rachat à dire d'expert garantit une liquidité permanente ; décote de minorité non étayée écartée | 2026-10-28 |  |
-| Cass. com. 01/04/1997 n° 95-12.723 | evaluation-titres-fonds | incidence d'une clause d'agrément appréciée au regard de ses avantages et inconvénients (10 % retenus par les juges du fond) | 2026-10-28 |  |
-| CAA Bordeaux 22/11/2016 n° 14BX03020 | evaluation-titres-fonds | clause d'agrément n'affectant pas la cessibilité : pas d'abattement ; minorité prise en compte par la pondération ; décote générale portée de 30 à 40 % pour un homme-clé | 2026-10-28 |  |
+| Cass. com. 12/02/2025 n° 23-11.410 | juridique-annuel, legal-hallucination-checker | report à nouveau distribuable seulement par l'assemblée approuvant les comptes de l'exercice suivant | 2026-12-21 |  |
+| CE 09/10/2024 n° 490685 | veille-juridique | usufruit temporaire, art. 13, 5 CGI (exemple de veille) | 2026-12-21 |  |
+| TA Bordeaux 19/12/2024 n° 2301446 | legal-hallucination-checker | existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce | 2026-12-21 |  |
+| TA Bordeaux 13/11/2025 n° 2304900 | legal-hallucination-checker | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-12-21 |  |
+| TA Paris 13/02/2025 n° 2212919 | legal-hallucination-checker | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; plus-value de cession distincte, quotient refusé ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-12-21 |  |
+| TA Paris 17/12/2025 n° 2413796 | legal-hallucination-checker | 150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446 | 2026-12-21 |  |
+| Cons. const. n° 2016-538 QPC du 22/04/2016 | legal-hallucination-checker | porte sur 150-0 D, 1 ter et 1 quater (exclusion de l'abattement des plus-values en report avant le 01/01/2013) ; conformité sous réserves des cons. 11 et 15 ; ne porte ni sur 150-0 B ter ni sur 200 A, 2 ter | 2026-12-21 |  |
+| Cass. com. 28/05/2026 n° 25-12612 | socle-eca | Dutreil, trésorerie excédentaire (note du dépôt) | 2026-12-21 |  |
+| Cass. soc. 10/07/2002 | analyse-contrat | conditions de validité de la clause de non-concurrence | 2026-12-21 | référence sans numéro de pourvoi : à compléter |
+| Jurisprudence « Quémener » (CE) | calcul-plus-value, dissolution-liquidation-tup | correctif de calcul de la plus-value sur parts de société de personnes | 2026-12-21 | nom d'usage : établir la référence exacte avant toute citation |
+| CE 27/11/2020 n° 425986 | legal-hallucination-checker | exemple de format | 2026-12-21 | exemple de la table des motifs : vérifier qu'il ne s'agit pas d'un numéro fictif |
+| Cass. com. 12/12/1995 n° 93-21.304 (publié) | gap | vice caché des droits sociaux seulement s'il empêche l'activité constituant l'objet social | 2026-12-21 |  |
+| Cass. com. 07/07/2020 n° 18-19.173 | gap | déchéance expresse pour notification tardive appliquée ; divergence sur des méthodes comptables régulières insuffisante pour le dol | 2026-12-21 |  |
+| Cass. com. 10/02/2015 n° 14-12.371 | gap | dol à titre principal et garantie à titre subsidiaire : dénaturation des conclusions censurée | 2026-12-21 |  |
+| Cass. com. 17/03/2021 n° 19-11.691 | gap | déchéance subordonnée par le contrat à la preuve d'un préjudice : inopposable faute de preuve | 2026-12-21 |  |
+| Cass. com. 17/03/2021 n° 19-18.901 | gap | société cible non bénéficiaire faute de stipulation pour autrui | 2026-12-21 |  |
+| Cass. com. 12/10/2022 n° 21-12.702 | gap | demande d'écarter le plafond de la GAP fondée sur le dol ; cassation pour défaut de réponse | 2026-12-21 |  |
+| Cass. com. 24/01/2024 n° 20-13.755 (publié) | gap | solidarité des cédants : sans effet au profit d'un cessionnaire n'ayant acquis que d'un seul cédant | 2026-12-21 |  |
+| Cass. com. 06/11/2024 n° 23-15.254 | gap | délai de notification courant de la connaissance de l'événement, distinct de l'exigibilité | 2026-12-21 |  |
+| CE 03/07/2009 n° 301299 | evaluation-titres-fonds | pas d'abattement pour non-liquidité si un engagement de rachat à dire d'expert garantit une liquidité permanente ; décote de minorité non étayée écartée | 2026-12-21 |  |
+| Cass. com. 01/04/1997 n° 95-12.723 | evaluation-titres-fonds | incidence d'une clause d'agrément appréciée au regard de ses avantages et inconvénients (10 % retenus par les juges du fond) | 2026-12-21 |  |
+| CAA Bordeaux 22/11/2016 n° 14BX03020 | evaluation-titres-fonds | clause d'agrément n'affectant pas la cessibilité : pas d'abattement ; minorité prise en compte par la pondération ; décote générale portée de 30 à 40 % pour un homme-clé | 2026-12-21 |  |
 
 ## Textes
 
 | Texte | Objet | Skills | Dernière vérification |
 |---|---|---|---|
-| Loi n° 2026-403 du 26/05/2026, art. 22 | information des salariés (L. 23-10-1 s., L. 141-23 s. C. com.) | protocole-cession, cession-fonds, lettre-intention, socle-eca | 2026-10-23 |
-| Ordonnance n° 2025-1247 du 17/12/2025 | recodification de la TVA dans le CIBS, effet au 01/01/2027 | socle-eca, restructurations, cession-fonds | 2026-10-23 |
-| Ordonnance n° 2025-1091 du 19/11/2025, art. 28 | nouvelle rédaction de L. 561-46 CMF au 01/01/2029 | redaction-acte, acte-definitif-titres | 2026-10-23 |
-| Ordonnance n° 2023-393 du 24/05/2023 et décret n° 2023-430 du 02/06/2023 | réforme des fusions, scissions et APA (projets déposés à compter du 01/07/2023) | restructurations | 2026-10-23 |
-| Décret n° 2026-692 | LPF R*196-1 (en vigueur au 30/07/2026) | socle-eca, contentieux-fiscal | à vérifier |
-| Loi n° 2026-534 | CSG (CSS L. 136-8), version au 27/06/2026 | socle-eca | à vérifier |
-| Règlement (UE) n° 651/2014 | définition de la petite entreprise (CGI 1681 F, I bis) | protocole-cession | à vérifier |
-| Décret n° 2012-432 du 30/03/2012, art. 145 | devoirs généraux des experts-comptables, dont 5° : jamais en situation de conflit d'intérêts | evaluation-titres-fonds | 2026-10-28 |
-| Ordonnance n° 45-2138 du 19/09/1945, art. 21 | secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13) | evaluation-titres-fonds | 2026-10-28 |
+| Loi n° 2026-403 du 26/05/2026, art. 22 | information des salariés (L. 23-10-1 s., L. 141-23 s. C. com.) | protocole-cession, cession-fonds, lettre-intention, socle-eca | 2026-12-21 |
+| Ordonnance n° 2025-1247 du 17/12/2025 | recodification de la TVA dans le CIBS, effet au 01/01/2027 | socle-eca, restructurations, cession-fonds | 2026-12-21 |
+| Ordonnance n° 2025-1091 du 19/11/2025, art. 28 | nouvelle rédaction de L. 561-46 CMF au 01/01/2029 | redaction-acte, acte-definitif-titres | 2026-12-21 |
+| Ordonnance n° 2023-393 du 24/05/2023 et décret n° 2023-430 du 02/06/2023 | réforme des fusions, scissions et APA (projets déposés à compter du 01/07/2023) | restructurations | 2026-12-21 |
+| Décret n° 2026-692 | LPF R*196-1 (en vigueur au 30/07/2026) | socle-eca, contentieux-fiscal | 2026-12-21 |
+| Loi n° 2026-534 | CSG (CSS L. 136-8), version au 27/06/2026 | socle-eca | 2026-12-21 |
+| Règlement (UE) n° 651/2014 | définition de la petite entreprise (CGI 1681 F, I bis) | protocole-cession | 2026-12-21 |
+| Décret n° 2012-432 du 30/03/2012, art. 145 | devoirs généraux des experts-comptables, dont 5° : jamais en situation de conflit d'intérêts | evaluation-titres-fonds | 2026-12-21 |
+| Ordonnance n° 45-2138 du 19/09/1945, art. 21 | secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13) | evaluation-titres-fonds | 2026-12-21 |
 | Loi n° 2026-534 du 25/06/2026, art. 68 | création de C. civ. art. 1865-1 : forme à peine de nullité des cessions de titres à prépondérance immobilière | socle-eca, protocole-cession, acte-definitif-titres, holding-apport, strategie-patrimoniale | 2026-12-21 |
 | Rép. min. n° 17718 (Labaronne), JOAN 08/12/2026, p. 11494 | 1865-1 : cessions à titre onéreux et gratuit ; TUP et transmission à cause de mort exclues | socle-eca, holding-apport | 2026-12-21 |
 
@@ -345,13 +349,13 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 
 | Piège | Vérifié | Sources |
 |---|---|---|
-| Prélèvements sociaux du patrimoine | 23/10/2026 — version en vigueur au 27/06/2026 (loi 2026-534) | CSS art. L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
-| LMNP — réintégration des amortissements | 23/10/2026 — version au 21/02/2026 | CGI art. 150 VB III, version à la date de cession |
-| Barème usufruit / nue-propriété | 23/10/2026 | CGI art. 669 |
-| Droit de partage | 23/10/2026 | CGI art. 746 |
-| Information des salariés (cession titres / fonds) | 23/10/2026 — loi 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
-| Recodification de la TVA | 23/10/2026 | Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération |
-| Délais de réclamation fiscale | 23/10/2026 | LPF R*196-1 et R*196-3 |
-| Pacte Dutreil | 23/10/2026 — version au 21/02/2026 | CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt |
-| Report 150-0 B ter + quotient | Position ECA | Base Positions ECA + checker |
-| Contribution différentielle (CDHR) | 23/10/2026 — version au 21/02/2026 (LF 2026 art. 2) | CGI art. 224 |
+| Prélèvements sociaux du patrimoine | 21/12/2026 — version en vigueur au 27/06/2026 (loi 2026-534) | CSS art. L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
+| LMNP — réintégration des amortissements | 21/12/2026 — version au 21/02/2026 | CGI art. 150 VB III, version à la date de cession |
+| Barème usufruit / nue-propriété | 21/12/2026 | CGI art. 669 |
+| Droit de partage | 21/12/2026 | CGI art. 746 |
+| Information des salariés (cession titres / fonds) | 21/12/2026 — loi 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
+| Recodification de la TVA | 21/12/2026 | Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération |
+| Délais de réclamation fiscale | 21/12/2026 | LPF R*196-1 et R*196-3 |
+| Pacte Dutreil | 21/12/2026 — version au 21/02/2026 | CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt |
+| Report 150-0 B ter + quotient | 21/12/2026 — position ECA ; jurisprudence relue | Base Positions ECA + checker |
+| Contribution différentielle (CDHR) | 21/12/2026 — version au 21/02/2026 (LF 2026 art. 2) | CGI art. 224 |

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date_creation": "2026-10-23",
- "derniere_maintenance": null,
+ "derniere_maintenance": "2026-12-21",
  "regle": "Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.",
  "references": [
   {
@@ -11,8 +11,14 @@
    "article": "1583",
    "cle_librejustice": "1583",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1804-03-21",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -38,8 +44,14 @@
    "article": "1304-3",
    "cle_librejustice": "1304-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -59,9 +71,14 @@
    "code": "code-de-commerce",
    "article": "L. 228-1",
    "cle_librejustice": "l228-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-06-10",
+    "dernier_texte_modificateur": "LOI n° 2019-486 du 22 mai 2019, art. 198",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -76,9 +93,14 @@
    "code": "code-monetaire-et-financier",
    "article": "L. 211-15",
    "cle_librejustice": "l211-15",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-12-30",
+    "dernier_texte_modificateur": "Ordonnance n°2024-936 du 15 octobre 2024 - art. 5",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -93,9 +115,14 @@
    "code": "code-monetaire-et-financier",
    "article": "L. 211-17",
    "cle_librejustice": "l211-17",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-12-30",
+    "dernier_texte_modificateur": "Ordonnance n°2024-936 du 15 octobre 2024 - art. 5",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -111,8 +138,13 @@
    "article": "L. 223-17",
    "cle_librejustice": "l223-17",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -133,8 +165,14 @@
    "article": "L. 221-14",
    "cle_librejustice": "l221-14",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-08-03",
+    "dernier_texte_modificateur": "Ord. 2014-863 art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -155,8 +193,14 @@
    "article": "1690",
    "cle_librejustice": "1690",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1804-03-21",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -176,9 +220,14 @@
    "code": "code-civil",
    "article": "1865",
    "cle_librejustice": "1865",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi n° 2019-744 du 19/07/2019, art. 7",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -194,8 +243,14 @@
    "article": "1424",
    "cle_librejustice": "1424",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2009-02-01",
+    "dernier_texte_modificateur": "Loi n° 2008-776 du 04/08/2008, art. 18",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -241,8 +296,14 @@
    "article": "1321",
    "cle_librejustice": "1321",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -263,8 +324,13 @@
    "article": "635",
    "cle_librejustice": "635",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2021-01-01",
+    "dernier_texte_modificateur": "LOI n° 2020-1721 du 29/12/2020, art. 67",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -310,12 +376,13 @@
    "article": "726",
    "cle_librejustice": "726",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2024-01-01",
-    "dernier_texte_modificateur": "Loi n° 2023-1322 du 29/12/2023 (LF 2024), art. 21 et 119",
-    "lecture": "I, 1° (actions), 1° bis (parts sociales, abattement par part), 2° (prépondérance immobilière)"
+    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 21 et 119",
+    "lecture": "I, 1° (actions), 1° bis (parts sociales, abattement par part), 2° (prépondérance immobilière)",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -372,8 +439,12 @@
    "article": "676",
    "cle_librejustice": "676",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1979-07-01",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -404,8 +475,14 @@
    "article": "R. 123-105",
    "cle_librejustice": "r123-105",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2012-09-01",
+    "dernier_texte_modificateur": "Décret n° 2012-928 du 31 juillet 2012, art. 10",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -426,8 +503,14 @@
    "article": "L. 561-45-1",
    "cle_librejustice": "l561-45-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-04-24",
+    "dernier_texte_modificateur": "LOI n°2024-364 du 22 avril 2024 - art. 7",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -443,19 +526,20 @@
    "article": "L. 561-46",
    "cle_librejustice": "l561-46",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2025-05-03",
     "version_jusqu_a": "2028-12-31",
-    "dernier_texte_modificateur": "Ordonnance n° 2025-1091 du 19/11/2025, art. 28",
+    "dernier_texte_modificateur": "LOI n°2025-391 du 30 avril 2025 - art. 4 (V)",
     "versions_futures": [
      {
       "statut": "VIGUEUR_DIFF",
       "depuis": "2029-01-01"
      }
     ],
-    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2029 (renvois au code de procédure pénale réécrit)"
+    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2029 (renvois au code de procédure pénale réécrit)",
+    "classement": "MODIFICATION_DIFFEREE"
    },
    "occurrences": [
     {
@@ -482,8 +566,13 @@
    "article": "150-0 A",
    "cle_librejustice": "150-0-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 24 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -514,8 +603,13 @@
    "article": "1681 F",
    "cle_librejustice": "1681-f",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 77 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -550,9 +644,14 @@
    "code": "code-civil",
    "article": "1211",
    "cle_librejustice": "1211",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -567,9 +666,14 @@
    "code": "code-civil",
    "article": "1218",
    "cle_librejustice": "1218",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -594,9 +698,14 @@
    "code": "code-civil",
    "article": "1195",
    "cle_librejustice": "1195",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -621,9 +730,14 @@
    "code": "code-de-la-propriete-intellectuelle",
    "article": "L. 131-3",
    "cle_librejustice": "l131-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1992-07-03",
+    "dernier_texte_modificateur": "Loi 92-597 1992-07-01 annexe JORF 3 juillet 1992",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -638,9 +752,14 @@
    "code": "code-de-la-consommation",
    "article": "L. 212-1",
    "cle_librejustice": "l212-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n°2016-131 du 10 février 2016 - art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -655,9 +774,14 @@
    "code": "code-de-commerce",
    "article": "L. 442-1",
    "cle_librejustice": "l442-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-08-20",
+    "dernier_texte_modificateur": "Loi n° 2026-796 du 18 août 2026, art. 54",
+    "classement": "MODIFIE"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -672,9 +796,14 @@
    "code": "code-general-des-impots",
    "article": "150 U",
    "cle_librejustice": "150-u",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 52",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -694,9 +823,14 @@
    "code": "code-general-des-impots",
    "article": "150 VH",
    "cle_librejustice": "150-vh",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2010-05-01",
+    "dernier_texte_modificateur": "Ordonnance n°2010-420 du 27 avril 2010 - art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -716,9 +850,14 @@
    "code": "code-general-des-impots",
    "article": "150 VB",
    "cle_librejustice": "150-vb",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 47 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -738,9 +877,14 @@
    "code": "code-general-des-impots",
    "article": "1609 nonies G",
    "cle_librejustice": "1609-nonies-g",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 9 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -755,9 +899,14 @@
    "code": "code-de-la-securite-sociale",
    "article": "L. 136-7",
    "cle_librejustice": "l136-7",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 24 (V)",
+    "classement": "MODIFIE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -772,9 +921,14 @@
    "code": "code-de-la-securite-sociale",
    "article": "L. 136-8",
    "cle_librejustice": "l136-8",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-06-27",
+    "dernier_texte_modificateur": "LOI n°2026-534 du 25 juin 2026 - art. 65 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -804,9 +958,14 @@
    "code": "code-general-des-impots",
    "article": "150-0 E",
    "cle_librejustice": "150-0-e",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-01-01",
+    "dernier_texte_modificateur": "LOI n°2013-1278 du 29 décembre 2013 - art. 17",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -823,7 +982,13 @@
    "cle_librejustice": "200-a",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 126",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -853,9 +1018,14 @@
    "code": "code-general-des-impots",
    "article": "150-0 D ter",
    "cle_librejustice": "150-0-d-ter",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 70 (V) ; LOI n°2026-103 du 19 février 2026 - art. 11 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -875,9 +1045,14 @@
    "code": "code-general-des-impots",
    "article": "150-0 B",
    "cle_librejustice": "150-0-b",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2017-01-01",
+    "dernier_texte_modificateur": "LOI n°2016-1918 du 29 décembre 2016 - art. 32",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -892,9 +1067,14 @@
    "code": "code-general-des-impots",
    "article": "150-0 B ter",
    "cle_librejustice": "150-0-b-ter",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 11 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -949,9 +1129,14 @@
    "code": "code-general-des-impots",
    "article": "39 duodecies",
    "cle_librejustice": "39-duodecies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n° 2025-127 du 14/02/2025, art. 65",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -971,9 +1156,20 @@
    "code": "code-general-des-impots",
    "article": "39",
    "cle_librejustice": "39",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n° 2026-103 du 19/02/2026, art. 7 et 13 ; version future : ordonnance n° 2025-1247, art. 8",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1008,9 +1204,14 @@
    "code": "code-general-des-impots",
    "article": "151 septies",
    "cle_librejustice": "151-septies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 94 (V) ; LOI n°2025-127 du 14 février 2025 - art. 70 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1025,9 +1226,14 @@
    "code": "code-general-des-impots",
    "article": "151 septies A",
    "cle_librejustice": "151-septies-a",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 70 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1042,9 +1248,14 @@
    "code": "code-general-des-impots",
    "article": "238 quindecies",
    "cle_librejustice": "238-quindecies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n° 2025-127 du 14/02/2025, art. 70 et 77",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1059,9 +1270,14 @@
    "code": "code-general-des-impots",
    "article": "151 nonies",
    "cle_librejustice": "151-nonies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-06-23",
+    "dernier_texte_modificateur": "Décret n°2018-500 du 20 juin 2018 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1076,9 +1292,14 @@
    "code": "code-general-des-impots",
    "article": "219",
    "cle_librejustice": "219",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 15 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1108,9 +1329,14 @@
    "code": "code-general-des-impots",
    "article": "223 sexies",
    "cle_librejustice": "223-sexies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -1125,9 +1351,14 @@
    "code": "code-general-des-impots",
    "article": "224",
    "cle_librejustice": "224",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 10 (V) ; LOI n°2026-103 du 19 février 2026 - art. 2 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "consultation-juridique",
@@ -1162,9 +1393,14 @@
    "code": "code-general-des-impots",
    "article": "167 bis",
    "cle_librejustice": "167-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 11 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -1180,8 +1416,14 @@
    "article": "L. 141-23",
    "cle_librejustice": "l141-23",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "Loi 2026-403 art. 22",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1217,8 +1459,14 @@
    "article": "L. 141-27",
    "cle_librejustice": "l141-27",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "Loi 2026-403 art. 22",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1234,8 +1482,14 @@
    "article": "L. 2314-9",
    "cle_librejustice": "l2314-9",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "Ordonnance n°2017-1386 du 22 septembre 2017 - art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1251,8 +1505,14 @@
    "article": "L. 141-28",
    "cle_librejustice": "l141-28",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "Loi 2026-403 art. 22",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1283,8 +1543,13 @@
    "article": "L. 1224-1",
    "cle_librejustice": "l1224-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-05-01",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1325,8 +1590,13 @@
    "article": "L. 1224-2",
    "cle_librejustice": "l1224-2",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-05-01",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1342,8 +1612,14 @@
    "article": "L. 145-16",
    "cle_librejustice": "l145-16",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ord. 2023-393 art. 12",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1369,35 +1645,19 @@
    "article": "L. 145-16-2",
    "cle_librejustice": "l145-16-2",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-06-20",
+    "dernier_texte_modificateur": "Loi 2014-626 art. 8",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
      "ligne": 62,
      "extrait": "| Bail commercial | Clauses de cession, intervention du bailleur ; la garantie du cédant au profit du bailleur n'est invocable que pendant trois ans à compter d"
-    }
-   ]
-  },
-  {
-   "id": "code-de-commerce:L. 214-1",
-   "type": "article",
-   "code": "code-de-commerce",
-   "article": "L. 214-1",
-   "cle_librejustice": "l214-1",
-   "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
-   "occurrences": [
-    {
-     "skill": "cession-fonds",
-     "ligne": 63,
-     "extrait": "| Droit de préemption de la commune | Dans un périmètre de sauvegarde : déclaration préalable du cédant **à peine de nullité** (prix, activité de l'acquéreur pr"
-    },
-    {
-     "skill": "lettre-intention",
-     "ligne": 162,
-     "extrait": "- Droit de préemption de la commune (C. urb. L. 214-1, vérifié 23/10/2026) :"
     }
    ]
   },
@@ -1408,8 +1668,14 @@
    "article": "L. 141-12",
    "cle_librejustice": "l141-12",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-05-24",
+    "dernier_texte_modificateur": "Loi 2019-486 art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1425,8 +1691,14 @@
    "article": "L. 141-14",
    "cle_librejustice": "l141-14",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-11-16",
+    "dernier_texte_modificateur": "Loi 2016-1524 art. 21",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1442,8 +1714,13 @@
    "article": "1684",
    "cle_librejustice": "1684",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n°2016-1918 du 29 décembre 2016 - art. 25 (V) ; LOI n°2016-1918 du 29 décembre 2016 - art. 26 (V) ; LOI n°2016-1917 du 29 décembre 2016 - art. 60 (VD)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1459,8 +1736,14 @@
    "article": "201",
    "cle_librejustice": "201",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-05-24",
+    "dernier_texte_modificateur": "LOI n°2016-1917 du 29 décembre 2016 - art. 60 (VD) ; LOI n°2019-486 du 22 mai 2019 - art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1481,8 +1764,13 @@
    "article": "719",
    "cle_librejustice": "719",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-08-06",
+    "dernier_texte_modificateur": "LOI n° 2008-776 du 04/08/2008, art. 64",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1498,8 +1786,19 @@
    "article": "723",
    "cle_librejustice": "723",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2005-12-31",
+    "dernier_texte_modificateur": "Loi n° 2005-1720 du 30/12/2005, art. 89 ; version future : ordonnance n° 2026-671 du 27/07/2026, art. 2",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1520,9 +1819,9 @@
     "statut": "ABROGE_DIFF",
     "version_depuis": "2023-01-01",
     "version_jusqu_a": "2027-01-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2025-1247 du 17/12/2025, art. 9",
-    "versions_futures": [],
-    "lecture": "abrogation au 01/01/2027 sans version future : transfert au CIBS"
+    "dernier_texte_modificateur": "Ordonnance n° 2025-1247 du 17/12/2025, art. 9 (abrogation)",
+    "lecture": "abrogation au 01/01/2027 sans version future : transfert au CIBS",
+    "classement": "ABROGATION_DIFFEREE"
    },
    "occurrences": [
     {
@@ -1548,9 +1847,14 @@
    "code": "code-de-commerce",
    "article": "L. 23-10-7",
    "cle_librejustice": "l23-10-7",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "LOI n° 2026-403 du 26 mai 2026, art. 22",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1585,9 +1889,14 @@
    "code": "code-civil",
    "article": "1304-2",
    "cle_librejustice": "1304-2",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -1607,9 +1916,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "L. 80 A",
    "cle_librejustice": "l80-a",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-08-12",
+    "dernier_texte_modificateur": "LOI n°2018-727 du 10 août 2018 - art. 9 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "consultation-juridique",
@@ -1654,9 +1968,20 @@
    "code": "code-general-des-impots",
    "article": "1727",
    "cle_librejustice": "1727",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 11",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "consultation-juridique",
@@ -1672,12 +1997,13 @@
    "article": "L. 64",
    "cle_librejustice": "l64",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2019-01-01",
-    "dernier_texte_modificateur": "Loi n° 2018-1317 du 28/12/2018, art. 202",
-    "lecture": "abus de droit : actes fictifs ou à but exclusivement fiscal"
+    "dernier_texte_modificateur": "LOI n°2018-1317 du 28 décembre 2018 - art. 202 (V)",
+    "lecture": "abus de droit : actes fictifs ou à but exclusivement fiscal",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -1698,9 +2024,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "L. 57",
    "cle_librejustice": "l57",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2010-05-01",
+    "dernier_texte_modificateur": "Décret n°2010-422 du 27 avril 2010 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1715,9 +2046,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "R*57-1",
    "cle_librejustice": "r57-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-08-01",
+    "dernier_texte_modificateur": "Décret n°2008-749 du 29 juillet 2008 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1732,9 +2068,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "L. 10",
    "cle_librejustice": "l10",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-01-01",
+    "dernier_texte_modificateur": "LOI n°2015-1785 du 29 décembre 2015 - art. 86 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1749,9 +2090,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "R*199-1",
    "cle_librejustice": "r199-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1984-07-24",
+    "dernier_texte_modificateur": "Décret 84-686 1984-07-17 art. 7",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1766,9 +2112,20 @@
    "code": "livre-des-procedures-fiscales",
    "article": "L. 190",
    "cle_librejustice": "l190",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2022-09-01",
+    "dernier_texte_modificateur": "Ordonnance n°2022-883 du 14 juin 2022 - art. 6",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1789,11 +2146,12 @@
    "article": "R*196-1",
    "cle_librejustice": "r196-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-07-30",
-    "dernier_texte_modificateur": "Décret n° 2026-692 du 27/07/2026, art. 1"
+    "dernier_texte_modificateur": "Décret n°2026-692 du 27 juillet 2026 - art. 1",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -1844,9 +2202,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "R*196-2",
    "cle_librejustice": "r196-2",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-07-30",
+    "dernier_texte_modificateur": "Décret n°2026-692 du 27 juillet 2026 - art. 1",
+    "classement": "MODIFIE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1861,9 +2224,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "R*196-3",
    "cle_librejustice": "r196-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2004-06-01",
+    "dernier_texte_modificateur": "Décret n°2004-282 du 25 mars 2004 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1888,9 +2256,20 @@
    "code": "livre-des-procedures-fiscales",
    "article": "L. 59",
    "cle_librejustice": "l59",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2022-05-07",
+    "dernier_texte_modificateur": "Décret n°2022-783 du 4 mai 2022 - art. 1",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1915,9 +2294,14 @@
    "code": "livre-des-procedures-fiscales",
    "article": "R*59-1",
    "cle_librejustice": "r59-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2022-07-17",
+    "dernier_texte_modificateur": "Décret n°2022-1005 du 15 juillet 2022 - art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -1933,8 +2317,13 @@
    "article": "1844-5",
    "cle_librejustice": "1844-5",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2001-05-16",
+    "dernier_texte_modificateur": "Loi n° 2001-420 du 15/05/2001, art. 103",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -1965,8 +2354,14 @@
    "article": "210 A",
    "cle_librejustice": "210-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2022-08-18",
+    "dernier_texte_modificateur": "LOI n°2022-1157 du 16 août 2022 - art. 7 (V)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -1986,9 +2381,14 @@
    "code": "code-civil",
    "article": "1844-7",
    "cle_librejustice": "1844-7",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-07-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2014-326 du 12/03/2014, art. 100",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2003,9 +2403,13 @@
    "code": "code-de-commerce",
    "article": "L. 237-1",
    "cle_librejustice": "l237-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2020,9 +2424,13 @@
    "code": "code-de-commerce",
    "article": "L. 237-2",
    "cle_librejustice": "l237-2",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2037,9 +2445,14 @@
    "code": "code-civil",
    "article": "1844-8",
    "cle_librejustice": "1844-8",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1988-01-06",
+    "dernier_texte_modificateur": "Loi n° 88-15 du 05/01/1988, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2054,9 +2467,13 @@
    "code": "code-de-commerce",
    "article": "L. 237-9",
    "cle_librejustice": "l237-9",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2071,9 +2488,14 @@
    "code": "code-civil",
    "article": "1844-9",
    "cle_librejustice": "1844-9",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "dernier_texte_modificateur": "Loi n° 78-9 du 04/01/1978",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2088,9 +2510,14 @@
    "code": "code-general-des-impots",
    "article": "112",
    "cle_librejustice": "112",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 65 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2105,9 +2532,14 @@
    "code": "code-general-des-impots",
    "article": "161",
    "cle_librejustice": "161",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2017-01-01",
+    "dernier_texte_modificateur": "LOI n°2016-1918 du 29 décembre 2016 - art. 32",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2122,9 +2554,14 @@
    "code": "code-general-des-impots",
    "article": "145",
    "cle_librejustice": "145",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 65 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2149,9 +2586,14 @@
    "code": "code-general-des-impots",
    "article": "216",
    "cle_librejustice": "216",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-12-31",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 52",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2177,8 +2619,13 @@
    "article": "221",
    "cle_librejustice": "221",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-06-19",
+    "dernier_texte_modificateur": "Décret n°2025-547 du 17 juin 2025 - art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2233,9 +2680,14 @@
    "code": "code-general-des-impots",
    "article": "746",
    "cle_librejustice": "746",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2021-01-01",
+    "dernier_texte_modificateur": "LOI n° 2019-1479 du 28/12/2019, art. 108",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2265,9 +2717,14 @@
    "code": "code-general-des-impots",
    "article": "119 bis",
    "cle_librejustice": "119-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 96 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2282,9 +2739,14 @@
    "code": "code-general-des-impots",
    "article": "811",
    "cle_librejustice": "811",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n° 2018-1317 du 28/12/2018, art. 26",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "dissolution-liquidation-tup",
@@ -2300,12 +2762,14 @@
    "article": "1137",
    "cle_librejustice": "1137",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2018-10-01",
     "dernier_texte_modificateur": "Loi n° 2018-287 du 20/04/2018, art. 5",
-    "lecture": "al. 3 applicable aux actes conclus à compter du 01/10/2018"
+    "lecture": "al. 3 applicable aux actes conclus à compter du 01/10/2018",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2337,10 +2801,13 @@
    "article": "1626",
    "cle_librejustice": "1626",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
-    "version_depuis": "1804-03-21"
+    "version_depuis": "1804-03-21",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2362,10 +2829,13 @@
    "article": "1641",
    "cle_librejustice": "1641",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
-    "version_depuis": "1804-03-16"
+    "version_depuis": "1804-03-16",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2387,11 +2857,13 @@
    "article": "1112-1",
    "cle_librejustice": "1112-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2418,11 +2890,13 @@
    "article": "1132",
    "cle_librejustice": "1132",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2439,11 +2913,13 @@
    "article": "1170",
    "cle_librejustice": "1170",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2460,11 +2936,12 @@
    "article": "150-0 D",
    "cle_librejustice": "150-0-d",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "Loi n° 2026-103 du 19/02/2026 (LF 2026), art. 16 et 24"
+    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 16 (V) ; LOI n°2026-103 du 19 février 2026 - art. 24 (V)",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -2511,11 +2988,13 @@
    "article": "2224",
    "cle_librejustice": "2224",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2008-06-19",
-    "dernier_texte_modificateur": "Loi n° 2008-561 du 17/06/2008, art. 1"
+    "dernier_texte_modificateur": "Loi n° 2008-561 du 17/06/2008, art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2537,11 +3016,13 @@
    "article": "2321",
    "cle_librejustice": "2321",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2006-03-24",
-    "dernier_texte_modificateur": "Ordonnance n° 2006-346 du 23/03/2006"
+    "dernier_texte_modificateur": "Ordonnance n° 2006-346 du 23/03/2006",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2558,11 +3039,13 @@
    "article": "2288",
    "cle_librejustice": "2288",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2022-01-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2021-1192 du 15/09/2021, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2021-1192 du 15/09/2021, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2584,10 +3067,13 @@
    "article": "1956",
    "cle_librejustice": "1956",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
-    "version_depuis": "1804-03-21"
+    "version_depuis": "1804-03-21",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -2604,12 +3090,12 @@
    "article": "210 B",
    "cle_librejustice": "210-b",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2018-12-31",
-    "dernier_texte_modificateur": "Loi n° 2018-1317 du 28/12/2018, art. 35",
-    "versions_futures": []
+    "dernier_texte_modificateur": "LOI n°2018-1317 du 28 décembre 2018 - art. 35",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -2636,12 +3122,13 @@
    "article": "L. 64 A",
    "cle_librejustice": "l64-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2021-01-01",
-    "dernier_texte_modificateur": "Loi n° 2018-1317 du 28/12/2018, art. 109",
-    "lecture": "motif principalement fiscal ; rectifications notifiées depuis le 01/01/2021 sur des actes passés ou réalisés depuis le 01/01/2020"
+    "dernier_texte_modificateur": "LOI n°2018-1317 du 28 décembre 2018 - art. 109 (V)",
+    "lecture": "motif principalement fiscal ; rectifications notifiées depuis le 01/01/2021 sur des actes passés ou réalisés depuis le 01/01/2020",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -2663,8 +3150,14 @@
    "article": "L. 223-9",
    "cle_librejustice": "l223-9",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-12-11",
+    "dernier_texte_modificateur": "Loi 2016-1691 art. 130",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2685,8 +3178,13 @@
    "article": "L. 225-147",
    "cle_librejustice": "l225-147",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "Ord. 2023-1142 art. 31",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2706,9 +3204,20 @@
    "code": "code-general-des-impots",
    "article": "809",
    "cle_librejustice": "809",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n° 2018-1317 du 28/12/2018, art. 26 ; version future : ordonnance n° 2025-1247, art. 9",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2728,9 +3237,14 @@
    "code": "code-general-des-impots",
    "article": "810",
    "cle_librejustice": "810",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n° 2018-1317 du 28/12/2018, art. 26",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2746,8 +3260,13 @@
    "article": "L. 227-7",
    "cle_librejustice": "l227-7",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2763,8 +3282,14 @@
    "article": "L. 223-18",
    "cle_librejustice": "l223-18",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2015-08-08",
+    "dernier_texte_modificateur": "Loi 2015-990 art. 212",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2794,9 +3319,14 @@
    "code": "code-general-des-impots",
    "article": "223 A",
    "cle_librejustice": "223-a",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-12-31",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 62",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2821,9 +3351,14 @@
    "code": "code-general-des-impots",
    "article": "57",
    "cle_librejustice": "57",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 116",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "holding-apport",
@@ -2839,8 +3374,13 @@
    "article": "L. 232-22",
    "cle_librejustice": "l232-22",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-1142 du 6 décembre 2023, art. 8",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2866,8 +3406,13 @@
    "article": "L. 232-23",
    "cle_librejustice": "l232-23",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-05-03",
+    "dernier_texte_modificateur": "LOI n° 2025-391 du 30 avril 2025, art. 7",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2893,8 +3438,13 @@
    "article": "L. 210-6",
    "cle_librejustice": "l210-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2920,8 +3470,13 @@
    "article": "R. 210-5",
    "cle_librejustice": "r210-5",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-03-27",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2937,8 +3492,14 @@
    "article": "R. 210-6",
    "cle_librejustice": "r210-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-10-31",
+    "dernier_texte_modificateur": "Décret n° 2019-1097 du 28 octobre 2019, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2953,9 +3514,14 @@
    "code": "code-de-commerce",
    "article": "L. 223-26",
    "cle_librejustice": "l223-26",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-01-01",
+    "dernier_texte_modificateur": "Ord. 2023-1142 art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2970,9 +3536,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-100",
    "cle_librejustice": "l225-100",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-01-01",
+    "dernier_texte_modificateur": "Ord. 2023-1142 art. 4",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -2988,8 +3559,13 @@
    "article": "L. 227-9",
    "cle_librejustice": "l227-9",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2025-229 du 12 mars 2025, art. 42",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3019,9 +3595,14 @@
    "code": "code-de-commerce",
    "article": "L. 223-27",
    "cle_librejustice": "l223-27",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-09-14",
+    "dernier_texte_modificateur": "Loi 2024-537 art. 18",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3036,9 +3617,14 @@
    "code": "code-de-commerce",
    "article": "L. 223-31",
    "cle_librejustice": "l223-31",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-08-06",
+    "dernier_texte_modificateur": "Loi 2008-776 art. 56",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3059,8 +3645,13 @@
    "article": "L. 232-10",
    "cle_librejustice": "l232-10",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2025-229 du 12 mars 2025, art. 62",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3076,8 +3667,13 @@
    "article": "L. 232-11",
    "cle_librejustice": "l232-11",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2003-01-04",
+    "dernier_texte_modificateur": "Loi n° 2003-7 du 3 janvier 2003, art. 50",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3103,8 +3699,13 @@
    "article": "L. 232-12",
    "cle_librejustice": "l232-12",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3130,8 +3731,14 @@
    "article": "L. 136-3",
    "cle_librejustice": "l136-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-28",
+    "dernier_texte_modificateur": "LOI n°2025-199 du 28 février 2025 - art. 13 (V)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3151,9 +3758,14 @@
    "code": "code-general-des-impots",
    "article": "117 quater",
    "cle_librejustice": "117-quater",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3168,9 +3780,14 @@
    "code": "code-general-des-impots",
    "article": "242 ter",
    "cle_librejustice": "242-ter",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-06-03",
+    "dernier_texte_modificateur": "Décret n° 2023-422 du 31/05/2023",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3185,9 +3802,13 @@
    "code": "code-de-commerce",
    "article": "L. 223-19",
    "cle_librejustice": "l223-19",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3202,9 +3823,13 @@
    "code": "code-de-commerce",
    "article": "L. 223-21",
    "cle_librejustice": "l223-21",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3224,9 +3849,14 @@
    "code": "code-de-commerce",
    "article": "L. 227-10",
    "cle_librejustice": "l227-10",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2017-05-06",
+    "dernier_texte_modificateur": "Ordonnance n° 2017-747 du 4 mai 2017, art. 4",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3241,9 +3871,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-38",
    "cle_librejustice": "l225-38",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-08-03",
+    "dernier_texte_modificateur": "Ordonnance n° 2014-863 du 31 juillet 2014, art. 5",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3258,9 +3893,14 @@
    "code": "code-de-commerce",
    "article": "L. 223-42",
    "cle_librejustice": "l223-42",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-03-11",
+    "dernier_texte_modificateur": "Loi 2023-171 art. 14",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3275,9 +3915,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-248",
    "cle_librejustice": "l225-248",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-03-11",
+    "dernier_texte_modificateur": "LOI n° 2023-171 du 9 mars 2023, art. 14",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3292,9 +3937,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-43",
    "cle_librejustice": "l225-43",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2009-03-28",
+    "dernier_texte_modificateur": "LOI n° 2009-323 du 25 mars 2009, art. 8",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3309,9 +3959,14 @@
    "code": "code-de-commerce",
    "article": "L. 227-12",
    "cle_librejustice": "l227-12",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3327,8 +3982,13 @@
    "article": "L. 232-21",
    "cle_librejustice": "l232-21",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-1142 du 6 décembre 2023, art. 8",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3344,8 +4004,13 @@
    "article": "L. 232-25",
    "cle_librejustice": "l232-25",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-05-24",
+    "dernier_texte_modificateur": "LOI n° 2019-486 du 22 mai 2019, art. 47",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3362,7 +4027,13 @@
    "cle_librejustice": "l823-1",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "TRANSFERE",
+    "version_depuis": "2016-12-11",
+    "dernier_texte_modificateur": "Loi n° 2016-1691 du 9 décembre 2016, art. 140 (dernière version avant transfert)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -3377,9 +4048,14 @@
    "code": "code-civil",
    "article": "1123",
    "cle_librejustice": "1123",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "lettre-intention",
@@ -3394,9 +4070,14 @@
    "code": "code-civil",
    "article": "1114",
    "cle_librejustice": "1114",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "lettre-intention",
@@ -3412,8 +4093,13 @@
    "article": "L. 23-10-1",
    "cle_librejustice": "l23-10-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "LOI n° 2026-403 du 26 mai 2026, art. 22",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "lettre-intention",
@@ -3449,12 +4135,13 @@
    "article": "787 B",
    "cle_librejustice": "787-b",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "Loi n° 2026-103 du 19/02/2026, art. 8",
-    "lecture": "exclusion des actifs non affectés à l'activité ; engagement individuel porté à six ans"
+    "dernier_texte_modificateur": "LOI n° 2026-103 du 19/02/2026, art. 8",
+    "lecture": "exclusion des actifs non affectés à l'activité ; engagement individuel porté à six ans",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -3486,12 +4173,13 @@
    "article": "1843-4",
    "cle_librejustice": "1843-4",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-28",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2020-01-01",
     "dernier_texte_modificateur": "Ordonnance n° 2019-738 du 17/07/2019, art. 2",
-    "lecture": "I (renvoi légal) et II (cession statutaire, valeur ni déterminée ni déterminable) ; l'expert applique les règles statutaires ou conventionnelles de valorisation"
+    "lecture": "I (renvoi légal) et II (cession statutaire, valeur ni déterminée ni déterminable) ; l'expert applique les règles statutaires ou conventionnelles de valorisation",
+    "classement": "INCHANGE"
    },
    "occurrences": [
     {
@@ -3518,12 +4206,14 @@
    "article": "L. 223-14",
    "cle_librejustice": "l223-14",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-28",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2004-03-27",
-    "dernier_texte_modificateur": "Ordonnance n° 2004-274 du 25/03/2004, art. 14",
-    "lecture": "agrément des tiers ; refus → rachat au prix de l'art. 1843-4 dans les trois mois ; détention d'au moins deux ans exigée du cédant (hors exceptions)"
+    "dernier_texte_modificateur": "Ord. 2004-274 art. 14",
+    "lecture": "agrément des tiers ; refus → rachat au prix de l'art. 1843-4 dans les trois mois ; détention d'au moins deux ans exigée du cédant (hors exceptions)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -3549,9 +4239,14 @@
    "code": "code-de-commerce",
    "article": "L. 227-14",
    "cle_librejustice": "l227-14",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3571,9 +4266,14 @@
    "code": "code-de-commerce",
    "article": "L. 228-23",
    "cle_librejustice": "l228-23",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2009-04-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2009-80 du 22 janvier 2009, art. 7",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3594,8 +4294,14 @@
    "article": "L. 2312-8",
    "cle_librejustice": "l2312-8",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2021-08-25",
+    "dernier_texte_modificateur": "LOI n°2021-1104 du 22 août 2021 - art. 40",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3616,8 +4322,14 @@
    "article": "1427",
    "cle_librejustice": "1427",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1986-07-01",
+    "dernier_texte_modificateur": "Loi n° 85-1372 du 23/12/1985, art. 15",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3637,9 +4349,14 @@
    "code": "code-de-commerce",
    "article": "L. 430-1",
    "cle_librejustice": "l430-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2001-05-16",
+    "dernier_texte_modificateur": "Loi n° 2001-420 du 15 mai 2001, art. 86",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3654,9 +4371,14 @@
    "code": "code-monetaire-et-financier",
    "article": "L. 151-3",
    "cle_librejustice": "l151-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-05-24",
+    "dernier_texte_modificateur": "LOI n°2019-486 du 22 mai 2019 - art. 152",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3671,9 +4393,14 @@
    "code": "code-du-travail",
    "article": "L. 2312-1",
    "cle_librejustice": "l2312-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "Ordonnance n°2017-1718 du 20 décembre 2017 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3688,9 +4415,14 @@
    "code": "code-de-commerce",
    "article": "L. 23-10-6",
    "cle_librejustice": "l23-10-6",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-05-28",
+    "dernier_texte_modificateur": "LOI n° 2026-403 du 26 mai 2026, art. 22",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3710,9 +4442,14 @@
    "code": "code-civil",
    "article": "1592",
    "cle_librejustice": "1592",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi n° 2019-744 du 19/07/2019, art. 37",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3732,9 +4469,14 @@
    "code": "code-general-des-impots",
    "article": "150-0 B bis",
    "cle_librejustice": "150-0-b-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "LOI n°2017-1837 du 30 décembre 2017 - art. 31 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3750,9 +4492,14 @@
    "code": "code-civil",
    "article": "1188",
    "cle_librejustice": "1188",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "protocole-cession",
@@ -3768,8 +4515,14 @@
    "article": "L. 223-30",
    "cle_librejustice": "l223-30",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi 2019-744 art. 12",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3795,8 +4548,13 @@
    "article": "L. 227-19",
    "cle_librejustice": "l227-19",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "LOI n° 2019-744 du 19 juillet 2019, art. 29",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3817,8 +4575,13 @@
    "article": "L. 225-36",
    "cle_librejustice": "l225-36",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-06-15",
+    "dernier_texte_modificateur": "LOI n° 2024-537 du 13 juin 2024, art. 21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3844,8 +4607,14 @@
    "article": "1836",
    "cle_librejustice": "1836",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "dernier_texte_modificateur": "Loi n° 78-9 du 04/01/1978",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3861,8 +4630,14 @@
    "article": "R. 210-9",
    "cle_librejustice": "r210-9",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-05-10",
+    "dernier_texte_modificateur": "Décret n° 2007-750 du 9 mai 2007, art. 32",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3887,9 +4662,13 @@
    "code": "code-de-commerce",
    "article": "R. 210-4",
    "cle_librejustice": "r210-4",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-03-27",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3905,8 +4684,14 @@
    "article": "R. 123-66",
    "cle_librejustice": "r123-66",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-01-01",
+    "dernier_texte_modificateur": "Décret n° 2021-300 du 18 mars 2021, art. 23",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3927,8 +4712,14 @@
    "article": "R. 561-55",
    "cle_librejustice": "r561-55",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-04-26",
+    "dernier_texte_modificateur": "Décret n°2026-310 du 24 avril 2026 - art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3949,8 +4740,14 @@
    "article": "L. 711-3",
    "cle_librejustice": "l711-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-12-15",
+    "dernier_texte_modificateur": "Ordonnance n°2019-1169 du 13 novembre 2019 - art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3966,8 +4763,14 @@
    "article": "L. 145-47",
    "cle_librejustice": "l145-47",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2020-01-01",
+    "dernier_texte_modificateur": "Ord. 2019-964 art. 35",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -3988,8 +4791,13 @@
    "article": "37",
    "cle_librejustice": "37",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1950-04-30",
+    "dernier_texte_modificateur": "Décret n° 50-478 du 06/04/1950",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4010,8 +4818,14 @@
    "article": "1844-6",
    "cle_librejustice": "1844-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi n° 2019-744 du 19/07/2019, art. 4",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4027,8 +4841,14 @@
    "article": "L. 225-129-6",
    "cle_librejustice": "l225-129-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi 2019-744 art. 20",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4044,8 +4864,13 @@
    "article": "L. 227-1",
    "cle_librejustice": "l227-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-1142 du 6 décembre 2023, art. 5",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4071,8 +4896,13 @@
    "article": "L. 223-33",
    "cle_librejustice": "l223-33",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-12-11",
+    "dernier_texte_modificateur": "Loi 2016-1691 art. 144",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4088,8 +4918,13 @@
    "article": "L. 223-34",
    "cle_librejustice": "l223-34",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4110,8 +4945,13 @@
    "article": "L. 225-205",
    "cle_librejustice": "l225-205",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2004-06-26",
+    "dernier_texte_modificateur": "Ord. 2004-604 art. 51",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4126,9 +4966,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-204",
    "cle_librejustice": "l225-204",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-09-01",
+    "dernier_texte_modificateur": "Loi 2019-486 art. 20",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4143,9 +4988,14 @@
    "code": "code-de-commerce",
    "article": "L. 231-1",
    "cle_librejustice": "l231-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2003-01-04",
+    "dernier_texte_modificateur": "Loi n° 2003-7 du 3 janvier 2003, art. 50",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4160,9 +5010,14 @@
    "code": "code-de-commerce",
    "article": "L. 227-3",
    "cle_librejustice": "l227-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4177,9 +5032,14 @@
    "code": "code-de-commerce",
    "article": "L. 223-43",
    "cle_librejustice": "l223-43",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-10-01",
+    "dernier_texte_modificateur": "Ord. 2025-229 art. 10",
+    "classement": "MODIFIE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4199,9 +5059,14 @@
    "code": "code-de-commerce",
    "article": "L. 224-3",
    "cle_librejustice": "l224-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-10-01",
+    "dernier_texte_modificateur": "Ord. 2025-229 art. 11",
+    "classement": "MODIFIE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4216,9 +5081,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-244",
    "cle_librejustice": "l225-244",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-09-01",
+    "dernier_texte_modificateur": "LOI n° 2019-486 du 22 mai 2019, art. 20",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4233,9 +5103,14 @@
    "code": "code-de-commerce",
    "article": "L. 225-245",
    "cle_librejustice": "l225-245",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4250,9 +5125,13 @@
    "code": "code-de-commerce",
    "article": "L. 225-243",
    "cle_librejustice": "l225-243",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4267,9 +5146,14 @@
    "code": "code-de-commerce",
    "article": "L. 227-13",
    "cle_librejustice": "l227-13",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4284,9 +5168,14 @@
    "code": "code-general-des-impots",
    "article": "8",
    "cle_librejustice": "8",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2012-05-07",
+    "dernier_texte_modificateur": "Décret n° 2012-653 du 04/05/2012",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4301,9 +5190,14 @@
    "code": "code-general-des-impots",
    "article": "206",
    "cle_librejustice": "206",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-07-01",
+    "dernier_texte_modificateur": "Décret n°2026-562 du 29 juin 2026 - art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "redaction-acte",
@@ -4319,8 +5213,13 @@
    "article": "210-0 A",
    "cle_librejustice": "210-0-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 65 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4341,8 +5240,14 @@
    "article": "L. 236-11",
    "cle_librejustice": "l236-11",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4363,8 +5268,14 @@
    "article": "L. 236-12",
    "cle_librejustice": "l236-12",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4380,8 +5291,14 @@
    "article": "L. 236-1",
    "cle_librejustice": "l236-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4402,8 +5319,14 @@
    "article": "L. 236-18",
    "cle_librejustice": "l236-18",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 4",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4424,8 +5347,14 @@
    "article": "L. 236-27",
    "cle_librejustice": "l236-27",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 5",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4456,8 +5385,13 @@
    "article": "L. 236-28",
    "cle_librejustice": "l236-28",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-04-24",
+    "dernier_texte_modificateur": "Loi n° 2024-364 du 22 avril 2024, art. 4",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4472,9 +5406,14 @@
    "code": "code-de-commerce",
    "article": "L. 236-2",
    "cle_librejustice": "l236-2",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4490,8 +5429,13 @@
    "article": "R. 236-2",
    "cle_librejustice": "r236-2",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-06-04",
+    "dernier_texte_modificateur": "Décret n° 2023-430 du 2 juin 2023, art. 4",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4527,8 +5471,14 @@
    "article": "R. 236-11",
    "cle_librejustice": "r236-11",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-06-04",
+    "dernier_texte_modificateur": "Décret n° 2023-430 du 2 juin 2023, art. 4",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4549,8 +5499,14 @@
    "article": "L. 236-15",
    "cle_librejustice": "l236-15",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4581,8 +5537,14 @@
    "article": "L. 236-4",
    "cle_librejustice": "l236-4",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4623,8 +5585,14 @@
    "article": "L. 236-3",
    "cle_librejustice": "l236-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4655,8 +5623,14 @@
    "article": "R. 236-1",
    "cle_librejustice": "r236-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-06-04",
+    "dernier_texte_modificateur": "Décret n° 2023-430 du 2 juin 2023, art. 4",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4692,8 +5666,14 @@
    "article": "1844-4",
    "cle_librejustice": "1844-4",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1978-07-01",
+    "dernier_texte_modificateur": "Loi n° 78-9 du 04/01/1978",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4708,9 +5688,14 @@
    "code": "code-general-des-impots",
    "article": "209",
    "cle_librejustice": "209",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-12-31",
+    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 110",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4726,8 +5711,13 @@
    "article": "816",
    "cle_librejustice": "816",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n° 2018-1317 du 28/12/2018, art. 26",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4743,8 +5733,13 @@
    "article": "817",
    "cle_librejustice": "817",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1994-09-02",
+    "dernier_texte_modificateur": "Loi n° 93-1352 du 30/12/1993, art. 17",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4759,9 +5754,14 @@
    "code": "code-general-des-impots",
    "article": "54 septies",
    "cle_librejustice": "54-septies",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2022-01-01",
+    "dernier_texte_modificateur": "LOI n° 2021-1900 du 30/12/2021, art. 21",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4777,8 +5777,14 @@
    "article": "L. 236-10",
    "cle_librejustice": "l236-10",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-1142 du 6 décembre 2023, art. 31",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4799,8 +5805,14 @@
    "article": "L. 236-6",
    "cle_librejustice": "l236-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4815,9 +5827,14 @@
    "code": "code-de-commerce",
    "article": "R. 236-3",
    "cle_librejustice": "r236-3",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-06-04",
+    "dernier_texte_modificateur": "Décret n° 2023-430 du 2 juin 2023, art. 4",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4833,8 +5850,13 @@
    "article": "L. 236-17",
    "cle_librejustice": "l236-17",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-10-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2025-229 du 12 mars 2025, art. 65",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4849,9 +5871,14 @@
    "code": "code-de-commerce",
    "article": "L. 236-9",
    "cle_librejustice": "l236-9",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-05-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-393 du 24 mai 2023, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "restructurations",
@@ -4866,9 +5893,14 @@
    "code": "code-general-des-impots",
    "article": "235 ter",
    "cle_librejustice": "235-ter",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-01-01",
+    "dernier_texte_modificateur": "LOI n° 2018-1203 du 22/12/2018, art. 26",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "socle-eca",
@@ -4883,14 +5915,19 @@
    "code": "code-general-des-impots",
    "article": "669",
    "cle_librejustice": "669",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2003-12-31",
+    "dernier_texte_modificateur": "Loi n° 2003-1311 du 30/12/2003, art. 19",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "socle-eca",
      "ligne": 331,
-     "extrait": "| Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 23/10/2026 | CGI"
+     "extrait": "| Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 21/12/2026 | CGI"
     },
     {
      "skill": "strategie-patrimoniale",
@@ -4905,9 +5942,14 @@
    "code": "code-general-des-impots",
    "article": "787 C",
    "cle_librejustice": "787-c",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-02-21",
+    "dernier_texte_modificateur": "LOI n° 2026-103 du 19/02/2026, art. 8",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "socle-eca",
@@ -4928,8 +5970,11 @@
    "article": "150-0 F ter",
    "cle_librejustice": "150-0-f-ter",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "INEXISTANT",
+    "classement": "INTROUVABLE"
+   },
    "occurrences": [
     {
      "skill": "socle-eca",
@@ -4945,9 +5990,14 @@
    "code": "code-civil",
    "article": "893",
    "cle_librejustice": "893",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-01-01",
+    "dernier_texte_modificateur": "Loi n° 2006-728 du 23/06/2006",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -4962,9 +6012,14 @@
    "code": "code-civil",
    "article": "1075",
    "cle_librejustice": "1075",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-01-01",
+    "dernier_texte_modificateur": "Loi n° 2006-728 du 23/06/2006",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -4979,9 +6034,14 @@
    "code": "code-general-des-impots",
    "article": "777",
    "cle_librejustice": "777",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-12-30",
+    "dernier_texte_modificateur": "LOI n° 2014-1655 du 29/12/2014, art. 61",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -4996,9 +6056,14 @@
    "code": "code-general-des-impots",
    "article": "779",
    "cle_librejustice": "779",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2013-01-01",
+    "dernier_texte_modificateur": "LOI n° 2012-958 du 16/08/2012, art. 5",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5013,9 +6078,14 @@
    "code": "code-general-des-impots",
    "article": "784",
    "cle_librejustice": "784",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2017-01-01",
+    "dernier_texte_modificateur": "LOI n° 2016-1917 du 29/12/2016, art. 32",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "note-information-client",
@@ -5035,9 +6105,14 @@
    "code": "code-civil",
    "article": "578",
    "cle_librejustice": "578",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1804-03-21",
+    "dernier_texte_modificateur": "Texte de 1804",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5052,9 +6127,14 @@
    "code": "code-civil",
    "article": "1844",
    "cle_librejustice": "1844",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-07-21",
+    "dernier_texte_modificateur": "Loi n° 2019-744 du 19/07/2019, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5069,9 +6149,14 @@
    "code": "code-civil",
    "article": "587",
    "cle_librejustice": "587",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1960-05-18",
+    "dernier_texte_modificateur": "Loi n° 60-464 du 17/05/1960, art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5086,9 +6171,14 @@
    "code": "code-general-des-impots",
    "article": "773",
    "cle_librejustice": "773",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2013-06-07",
+    "dernier_texte_modificateur": "Décret n° 2013-463 du 03/06/2013",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5103,9 +6193,14 @@
    "code": "code-general-des-impots",
    "article": "774 bis",
    "cle_librejustice": "774-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-12-31",
+    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 26",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5120,9 +6215,14 @@
    "code": "code-general-des-impots",
    "article": "757 B",
    "cle_librejustice": "757-b",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-03-11",
+    "dernier_texte_modificateur": "LOI n° 2023-171 du 09/03/2023, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5137,9 +6237,14 @@
    "code": "code-general-des-impots",
    "article": "990 I",
    "cle_librejustice": "990-i",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-03-11",
+    "dernier_texte_modificateur": "LOI n° 2023-171 du 09/03/2023, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5154,9 +6259,14 @@
    "code": "code-des-assurances",
    "article": "L. 132-12",
    "cle_librejustice": "l132-12",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1992-07-17",
+    "dernier_texte_modificateur": "Loi n°81-5 du 7 janvier 1981 - art. 9 () JORF 8 janvier 1981 rectificatif JORF 8 février 1981 ; Loi n°92-665 du 16 juillet 1992 - art. 21 () JORF 17 juillet 1992 ; Loi n°92-665 du 16 juillet 1992 - art. 24 () JORF 17 juillet 1992",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5173,7 +6283,13 @@
    "cle_librejustice": "1832",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1985-07-13",
+    "dernier_texte_modificateur": "Loi n° 85-697 du 11/07/1985, art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5188,9 +6304,14 @@
    "code": "code-civil",
    "article": "1397",
    "cle_librejustice": "1397",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-05-24",
+    "dernier_texte_modificateur": "Loi n° 2019-486 du 22/05/2019, art. 3",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5205,9 +6326,14 @@
    "code": "code-civil",
    "article": "929",
    "cle_librejustice": "929",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-01-01",
+    "dernier_texte_modificateur": "Loi n° 2006-728 du 23/06/2006",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5222,9 +6348,14 @@
    "code": "code-general-des-impots",
    "article": "964",
    "cle_librejustice": "964",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-01-01",
+    "dernier_texte_modificateur": "LOI n° 2017-1837 du 30/12/2017, art. 31",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5239,9 +6370,14 @@
    "code": "code-general-des-impots",
    "article": "13",
    "cle_librejustice": "13",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2023-01-01",
+    "dernier_texte_modificateur": "LOI n°2021-1900 du 30 décembre 2021 - art. 79 (V)",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "veille-juridique",
@@ -5262,11 +6398,13 @@
    "article": "L. 169",
    "cle_librejustice": "l169",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-07-01",
-    "dernier_texte_modificateur": "Décret n° 2026-563 du 29/06/2026, art. 1"
+    "dernier_texte_modificateur": "Décret n°2026-563 du 29 juin 2026 - art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5294,8 +6432,9 @@
       "depuis": "2027-01-01"
      }
     ],
-    "dernier_texte_modificateur": "Ordonnance n° 2026-671 du 27/07/2026, art. 2 (rédaction issue de l'ordonnance n° 2025-1247)",
-    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2027 (taxes sur les biens et services)"
+    "dernier_texte_modificateur": "LOI n°2019-486 du 22 mai 2019 - art. 1 (V) ; LOI n° 2019-1479 du 28 décembre 2019 - art. 30 (V)",
+    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2027 (taxes sur les biens et services)",
+    "classement": "MODIFICATION_DIFFEREE"
    },
    "occurrences": [
     {
@@ -5312,11 +6451,13 @@
    "article": "L. 244-3",
    "cle_librejustice": "l244-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2017-01-01",
-    "dernier_texte_modificateur": "Loi n° 2016-1827 du 23/12/2016 (LFSS 2017), art. 24"
+    "dernier_texte_modificateur": "LOI n°2016-1827 du 23 décembre 2016 - art. 24 (V)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5332,9 +6473,14 @@
    "code": "code-general-des-impots",
    "article": "244 bis A",
    "cle_librejustice": "244-bis-a",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 9",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -5349,9 +6495,14 @@
    "code": "code-general-des-impots",
    "article": "244 bis B",
    "cle_librejustice": "244-bis-b",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2025-02-16",
+    "dernier_texte_modificateur": "LOI n° 2025-127 du 14/02/2025, art. 16",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "calcul-plus-value",
@@ -5367,11 +6518,13 @@
    "article": "1231-3",
    "cle_librejustice": "1231-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5387,9 +6540,14 @@
    "code": "code-civil",
    "article": "1422",
    "cle_librejustice": "1422",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2006-03-24",
+    "dernier_texte_modificateur": "Ordonnance n° 2006-346 du 23/03/2006, art. 50",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
@@ -5416,8 +6574,9 @@
       "depuis": "2027-01-01"
      }
     ],
-    "dernier_texte_modificateur": "Ordonnance n° 2025-1247 du 17/12/2025, art. 12",
-    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2027 (commission des impôts directs et des taxes sur les biens et services)"
+    "dernier_texte_modificateur": "LOI n°2021-1900 du 30 décembre 2021 - art. 69 (V)",
+    "lecture": "pas une abrogation : nouvelle rédaction au 01/01/2027 (commission des impôts directs et des taxes sur les biens et services)",
+    "classement": "MODIFICATION_DIFFEREE"
    },
    "occurrences": [
     {
@@ -5433,9 +6592,14 @@
    "code": "code-general-des-impots",
    "article": "111",
    "cle_librejustice": "111",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2021-06-12",
+    "dernier_texte_modificateur": "Décret n°2021-744 du 9 juin 2021 - art. 1",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -5450,9 +6614,14 @@
    "code": "code-general-des-impots",
    "article": "54 quater",
    "cle_librejustice": "54-quater",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2011-01-01",
+    "dernier_texte_modificateur": "LOI n° 2009-1674 du 30/12/2009, art. 22",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
@@ -5468,11 +6637,13 @@
    "article": "1136",
    "cle_librejustice": "1136",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5489,12 +6660,14 @@
    "article": "38",
    "cle_librejustice": "38",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-11-04",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2025-02-16",
-    "dernier_texte_modificateur": "Loi n° 2025-127 du 14/02/2025 (LF 2025), art. 65",
-    "lecture": "2 (bénéfice net = variation de l'actif net) ; 2 bis (produits reçus d'avance rattachés à l'achèvement de la prestation) ; 3 (stocks au prix de revient ou au cours du jour s'il est inférieur)"
+    "dernier_texte_modificateur": "LOI n° 2025-127 du 14/02/2025, art. 65",
+    "lecture": "2 (bénéfice net = variation de l'actif net) ; 2 bis (produits reçus d'avance rattachés à l'achèvement de la prestation) ; 3 (stocks au prix de revient ou au cours du jour s'il est inférieur)",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5521,11 +6694,13 @@
    "article": "213",
    "cle_librejustice": "213",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-07-01",
-    "dernier_texte_modificateur": "Décret n° 2026-562 du 29/06/2026, art. 2"
+    "dernier_texte_modificateur": "Décret n°2026-562 du 29 juin 2026 - art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5542,11 +6717,13 @@
    "article": "1205",
    "cle_librejustice": "1205",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 2",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5563,11 +6740,13 @@
    "article": "2254",
    "cle_librejustice": "2254",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2008-06-19",
-    "dernier_texte_modificateur": "Loi n° 2008-561 du 17/06/2008, art. 1"
+    "dernier_texte_modificateur": "Loi n° 2008-561 du 17/06/2008, art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5584,11 +6763,13 @@
    "article": "2297",
    "cle_librejustice": "2297",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2022-01-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2021-1192 du 15/09/2021, art. 3"
+    "dernier_texte_modificateur": "Ordonnance n° 2021-1192 du 15/09/2021, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5610,11 +6791,13 @@
    "article": "1310",
    "cle_librejustice": "1310",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2016-10-01",
-    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 3"
+    "dernier_texte_modificateur": "Ordonnance n° 2016-131 du 10/02/2016, art. 3",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
     {
@@ -5630,9 +6813,13 @@
    "code": "code-general-des-impots",
    "article": "641",
    "cle_librejustice": "641",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "1979-07-01",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "note-information-client",
@@ -5649,7 +6836,18 @@
    "cle_librejustice": "l211-107",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR_DIFF",
+    "version_depuis": "2027-01-01",
+    "dernier_texte_modificateur": "Ordonnance n°2026-671 du 27 juillet 2026 (art. 19)",
+    "classement": "INCHANGE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -5681,7 +6879,18 @@
    "cle_librejustice": "l211-108",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR_DIFF",
+    "version_depuis": "2027-01-01",
+    "dernier_texte_modificateur": "Ordonnance n°2026-671 du 27 juillet 2026 (art. 19)",
+    "classement": "INCHANGE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "cession-fonds",
@@ -5712,8 +6921,13 @@
    "article": "L. 233-16",
    "cle_librejustice": "l233-16",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2015-900 du 23 juillet 2015, art. 2",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5735,7 +6949,18 @@
    "cle_librejustice": "l232-1",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2025-05-03",
+    "dernier_texte_modificateur": "LOI n° 2025-391 du 30 avril 2025, art. 8 ; version future : LOI n° 2026-403 du 26 mai 2026, art. 6",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5751,8 +6976,19 @@
    "article": "238 bis",
    "cle_librejustice": "238-bis",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "ABROGE_DIFF",
+    "version_depuis": "2026-07-10",
+    "dernier_texte_modificateur": "LOI n° 2026-602 du 08/07/2026, art. 3 ; version future : LOI n° 2026-403 du 26/05/2026, art. 6",
+    "classement": "MODIFICATION_DIFFEREE",
+    "versions_futures": [
+     {
+      "statut": "VIGUEUR_DIFF",
+      "depuis": "2027-01-01"
+     }
+    ]
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5768,8 +7004,13 @@
    "article": "L. 233-6",
    "cle_librejustice": "l233-6",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5785,8 +7026,14 @@
    "article": "L. 441-14",
    "cle_librejustice": "l441-14",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2019-04-26",
+    "dernier_texte_modificateur": "Ordonnance n° 2019-359 du 24 avril 2019, art. 1",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5802,8 +7049,13 @@
    "article": "L. 232-13",
    "cle_librejustice": "l232-13",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21",
+    "dernier_texte_modificateur": "aucun signalé depuis la codification",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5820,7 +7072,13 @@
    "cle_librejustice": "l821-40",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2024-01-01",
+    "dernier_texte_modificateur": "Ordonnance n° 2023-1142 du 6 décembre 2023, art. 17",
+    "classement": "INCHANGE",
+    "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5835,9 +7093,14 @@
    "code": "code-general-des-impots",
    "article": "243 bis",
    "cle_librejustice": "243-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2007-01-01",
+    "dernier_texte_modificateur": "Loi n° 2005-1719 du 30/12/2005, art. 76 ; décret n° 2007-484",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "juridique-annuel",
@@ -5854,7 +7117,12 @@
    "cle_librejustice": "1865-1",
    "statut_verification": "verifie",
    "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-06-27",
+    "dernier_texte_modificateur": "Loi n° 2026-534 du 25/06/2026, art. 68",
+    "classement": "INCHANGE"
+   },
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
@@ -5892,6 +7160,33 @@
      "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullit"
     }
    ]
+  },
+  {
+   "id": "code-de-l-urbanisme:L. 214-1",
+   "type": "article",
+   "code": "code-de-l-urbanisme",
+   "article": "L. 214-1",
+   "cle_librejustice": "l214-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2014-06-20",
+    "dernier_texte_modificateur": "Loi 2014-626 art. 17",
+    "classement": "INCHANGE"
+   },
+   "occurrences": [
+    {
+     "skill": "cession-fonds",
+     "ligne": 63,
+     "extrait": "| Droit de préemption de la commune | Dans un périmètre de sauvegarde : déclaration préalable du cédant **à peine de nullité** (prix, activité de l'acquéreur pr"
+    },
+    {
+     "skill": "lettre-intention",
+     "ligne": 162,
+     "extrait": "- Droit de préemption de la commune (C. urb. L. 214-1, vérifié 23/10/2026) :"
+    }
+   ]
   }
  ],
  "bofip": [
@@ -5902,7 +7197,8 @@
    ],
    "note": "version unique du 12/09/2012, en vigueur ; § 30 lu le 23/10/2026",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version unique du 12/09/2012"
   },
   {
    "id": "BOI-RPPM-PVBMI",
@@ -5910,8 +7206,9 @@
     "protocole-cession"
    ],
    "note": "série à lire pour le fait générateur des cessions de titres sous condition suspensive",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "série ; document utile BOI-RPPM-PVBMI-30-10-10, en vigueur depuis le 20/12/2019"
   },
   {
    "id": "BOI-BIC-PROV-20-10-10",
@@ -5919,8 +7216,9 @@
     "contentieux-fiscal"
    ],
    "note": "version du 02/08/2017, en vigueur ; exemple marqué INCERTAIN dans le skill, paragraphe à lire",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 02/08/2017"
   },
   {
    "id": "BOI-ENR-DMTG-10-20-40-10",
@@ -5929,7 +7227,8 @@
    ],
    "note": "Dutreil — version du 10/08/2026 ; § 1 à 190 et 300 lus ; suite à lire à l'usage",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 10/08/2026 (9 versions)"
   },
   {
    "id": "BOI-RPPM-PVBMI-30-10-60",
@@ -5938,7 +7237,8 @@
    ],
    "note": "plan général, version du 10/08/2026 ; contenu dans les sous-documents 10 à 40",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 10/08/2026"
   },
   {
    "id": "BOI-RPPM-PVBMI-20-10-10-30",
@@ -5947,7 +7247,8 @@
    ],
    "note": "version du 20/12/2019 toujours en vigueur le 21/12/2026 — § 10 à 140 lus le 26/10/2026 ; antérieure au décret n° 2026-692",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 20/12/2019"
   },
   {
    "id": "BOI-BIC-PVMV-40-40",
@@ -5956,7 +7257,8 @@
    ],
    "note": "version unique du 12/09/2012, en vigueur ; § 1 lu le 26/10/2026",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version unique du 12/09/2012"
   },
   {
    "id": "BOI-BIC-PROV-40-20",
@@ -5965,7 +7267,8 @@
    ],
    "note": "version du 01/04/2015, en vigueur ; paragraphe à lire à chaque usage",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 01/04/2015"
   },
   {
    "id": "BOI-BIC-PROV-20-10-30",
@@ -5974,7 +7277,8 @@
    ],
    "note": "version unique du 12/09/2012, en vigueur",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version unique du 12/09/2012"
   },
   {
    "id": "BOI-ENR-DMTG-10-20-40-10",
@@ -5983,7 +7287,8 @@
    ],
    "note": "Dutreil — version du 10/08/2026 (LF 2026, art. 8) ; § 1 à 190 et 300 lus ; version précédente du 30/05/2024",
    "derniere_verification": "2026-12-21",
-   "statut_verification": "verifie"
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 10/08/2026 ; version précédente du 30/05/2024"
   },
   {
    "id": "BOI-RPPM-PVBMI-30-10-60-10 à 40",
@@ -5991,8 +7296,9 @@
     "holding-apport"
    ],
    "note": "refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur : -10, -30 et -40 du 10/08/2026 ; -20 du 27/08/2026"
   },
   {
    "id": "BOI-RPPM-PVBMI-30-10-60-10 à 40",
@@ -6000,8 +7306,9 @@
     "calcul-plus-value"
    ],
    "note": "refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur : -10, -30 et -40 du 10/08/2026 ; -20 du 27/08/2026"
   }
  ],
  "jurisprudence": [
@@ -6012,8 +7319,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "report à nouveau distribuable seulement par l'assemblée approuvant les comptes de l'exercice suivant",
-   "derniere_verification": "2026-10-23",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "publié, cassation partielle ; sur renvoi, CA Montpellier 28/10/2025 n° 25/01720 (dividendes dus)"
   },
   {
    "id": "CE 09/10/2024 n° 490685",
@@ -6021,8 +7329,9 @@
     "veille-juridique"
    ],
    "portee_retenue": "usufruit temporaire, art. 13, 5 CGI (exemple de veille)",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, mentionné aux tables, rejet"
   },
   {
    "id": "TA Bordeaux 19/12/2024 n° 2301446",
@@ -6030,8 +7339,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce",
-   "derniere_verification": "2026-10-29",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet ; aucun appel trouvé"
   },
   {
    "id": "TA Bordeaux 13/11/2025 n° 2304900",
@@ -6039,8 +7349,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446",
-   "derniere_verification": "2026-10-29",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, satisfaction partielle ; aucun appel trouvé"
   },
   {
    "id": "TA Paris 13/02/2025 n° 2212919",
@@ -6048,8 +7359,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; plus-value de cession distincte, quotient refusé ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446",
-   "derniere_verification": "2026-10-29",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, satisfaction partielle ; aucun appel trouvé"
   },
   {
    "id": "TA Paris 17/12/2025 n° 2413796",
@@ -6057,8 +7369,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446",
-   "derniere_verification": "2026-10-29",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet ; aucun appel trouvé"
   },
   {
    "id": "Cons. const. n° 2016-538 QPC du 22/04/2016",
@@ -6066,8 +7379,9 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "porte sur 150-0 D, 1 ter et 1 quater (exclusion de l'abattement des plus-values en report avant le 01/01/2013) ; conformité sous réserves des cons. 11 et 15 ; ne porte ni sur 150-0 B ter ni sur 200 A, 2 ter",
-   "derniere_verification": "2026-10-29",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, conformité sous réserves"
   },
   {
    "id": "Cass. com. 28/05/2026 n° 25-12612",
@@ -6075,8 +7389,9 @@
     "socle-eca"
    ],
    "portee_retenue": "Dutreil, trésorerie excédentaire (note du dépôt)",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe (n° 25-12.612), inédit, rejet"
   },
   {
    "id": "Cass. soc. 10/07/2002",
@@ -6084,9 +7399,10 @@
     "analyse-contrat"
    ],
    "portee_retenue": "conditions de validité de la clause de non-concurrence",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier",
-   "note": "référence sans numéro de pourvoi : à compléter"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "note": "référence sans numéro de pourvoi : à compléter",
+   "etat": "trois arrêts publiés (Bull. n° 239) : n° 00-45.135, n° 00-45.387, n° 99-43.334 à 99-43.336"
   },
   {
    "id": "Jurisprudence « Quémener » (CE)",
@@ -6095,9 +7411,10 @@
     "dissolution-liquidation-tup"
    ],
    "portee_retenue": "correctif de calcul de la plus-value sur parts de société de personnes",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier",
-   "note": "nom d'usage : établir la référence exacte avant toute citation"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "note": "nom d'usage : établir la référence exacte avant toute citation",
+   "etat": "CE 16/02/2000 n° 133296, SA Établissements Quemener, publié au Lebon"
   },
   {
    "id": "CE 27/11/2020 n° 425986",
@@ -6105,9 +7422,10 @@
     "legal-hallucination-checker"
    ],
    "portee_retenue": "exemple de format",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier",
-   "note": "exemple de la table des motifs : vérifier qu'il ne s'agit pas d'un numéro fictif"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "note": "exemple de la table des motifs : vérifier qu'il ne s'agit pas d'un numéro fictif",
+   "etat": "existe, inédit, cassation et règlement au fond"
   },
   {
    "id": "Cass. com. 12/12/1995 n° 93-21.304 (publié)",
@@ -6115,8 +7433,9 @@
     "gap"
    ],
    "portee_retenue": "vice caché des droits sociaux seulement s'il empêche l'activité constituant l'objet social",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, publié (Bull. n° 302), cassation"
   },
   {
    "id": "Cass. com. 07/07/2020 n° 18-19.173",
@@ -6124,8 +7443,9 @@
     "gap"
    ],
    "portee_retenue": "déchéance expresse pour notification tardive appliquée ; divergence sur des méthodes comptables régulières insuffisante pour le dol",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet"
   },
   {
    "id": "Cass. com. 10/02/2015 n° 14-12.371",
@@ -6133,8 +7453,9 @@
     "gap"
    ],
    "portee_retenue": "dol à titre principal et garantie à titre subsidiaire : dénaturation des conclusions censurée",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, cassation partielle, renvoi CA Nancy"
   },
   {
    "id": "Cass. com. 17/03/2021 n° 19-11.691",
@@ -6142,8 +7463,9 @@
     "gap"
    ],
    "portee_retenue": "déchéance subordonnée par le contrat à la preuve d'un préjudice : inopposable faute de preuve",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet"
   },
   {
    "id": "Cass. com. 17/03/2021 n° 19-18.901",
@@ -6151,8 +7473,9 @@
     "gap"
    ],
    "portee_retenue": "société cible non bénéficiaire faute de stipulation pour autrui",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet"
   },
   {
    "id": "Cass. com. 12/10/2022 n° 21-12.702",
@@ -6160,8 +7483,9 @@
     "gap"
    ],
    "portee_retenue": "demande d'écarter le plafond de la GAP fondée sur le dol ; cassation pour défaut de réponse",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, cassation partielle"
   },
   {
    "id": "Cass. com. 24/01/2024 n° 20-13.755 (publié)",
@@ -6169,8 +7493,9 @@
     "gap"
    ],
    "portee_retenue": "solidarité des cédants : sans effet au profit d'un cessionnaire n'ayant acquis que d'un seul cédant",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, publié, cassation partielle"
   },
   {
    "id": "Cass. com. 06/11/2024 n° 23-15.254",
@@ -6178,8 +7503,9 @@
     "gap"
    ],
    "portee_retenue": "délai de notification courant de la connaissance de l'événement, distinct de l'exigibilité",
-   "derniere_verification": "2026-10-26",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet"
   },
   {
    "id": "CE 03/07/2009 n° 301299",
@@ -6187,8 +7513,9 @@
     "evaluation-titres-fonds"
    ],
    "portee_retenue": "pas d'abattement pour non-liquidité si un engagement de rachat à dire d'expert garantit une liquidité permanente ; décote de minorité non étayée écartée",
-   "derniere_verification": "2026-10-28",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, mentionné aux tables, cassation et règlement au fond"
   },
   {
    "id": "Cass. com. 01/04/1997 n° 95-12.723",
@@ -6196,8 +7523,9 @@
     "evaluation-titres-fonds"
    ],
    "portee_retenue": "incidence d'une clause d'agrément appréciée au regard de ses avantages et inconvénients (10 % retenus par les juges du fond)",
-   "derniere_verification": "2026-10-28",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, rejet"
   },
   {
    "id": "CAA Bordeaux 22/11/2016 n° 14BX03020",
@@ -6205,8 +7533,9 @@
     "evaluation-titres-fonds"
    ],
    "portee_retenue": "clause d'agrément n'affectant pas la cessibilité : pas d'abattement ; minorité prise en compte par la pondération ; décote générale portée de 30 à 40 % pour un homme-clé",
-   "derniere_verification": "2026-10-28",
-   "statut_verification": "verifie"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "existe, inédit, réformation"
   }
  ],
  "textes": [
@@ -6219,7 +7548,9 @@
     "socle-eca"
    ],
    "objet": "information des salariés (L. 23-10-1 s., L. 141-23 s. C. com.)",
-   "derniere_verification": "2026-10-23"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur au 28/05/2026 ; ventes conclues deux mois au moins après la promulgation"
   },
   {
    "id": "Ordonnance n° 2025-1247 du 17/12/2025",
@@ -6229,7 +7560,9 @@
     "cession-fonds"
    ],
    "objet": "recodification de la TVA dans le CIBS, effet au 01/01/2027",
-   "derniere_verification": "2026-10-23"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur ; effet au 01/01/2027 (art. 49, modifié par l'ordonnance n° 2026-671)"
   },
   {
    "id": "Ordonnance n° 2025-1091 du 19/11/2025, art. 28",
@@ -6238,7 +7571,9 @@
     "acte-definitif-titres"
    ],
    "objet": "nouvelle rédaction de L. 561-46 CMF au 01/01/2029",
-   "derniere_verification": "2026-10-23"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "entrée en vigueur le 01/01/2029 (art. 57)"
   },
   {
    "id": "Ordonnance n° 2023-393 du 24/05/2023 et décret n° 2023-430 du 02/06/2023",
@@ -6246,7 +7581,9 @@
     "restructurations"
    ],
    "objet": "réforme des fusions, scissions et APA (projets déposés à compter du 01/07/2023)",
-   "derniere_verification": "2026-10-23"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur ; projets déposés au greffe à compter du 01/07/2023 (ordonnance, art. 13 ; notice du décret)"
   },
   {
    "id": "Décret n° 2026-692",
@@ -6255,7 +7592,9 @@
     "contentieux-fiscal"
    ],
    "objet": "LPF R*196-1 (en vigueur au 30/07/2026)",
-   "derniere_verification": null
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "décret du 27/07/2026, JO du 29/07/2026, en vigueur le 30/07/2026"
   },
   {
    "id": "Loi n° 2026-534",
@@ -6263,7 +7602,9 @@
     "socle-eca"
    ],
    "objet": "CSG (CSS L. 136-8), version au 27/06/2026",
-   "derniere_verification": null
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "loi du 25/06/2026, JO du 26/06/2026 ; art. 65 modifie CSS L. 136-8, version au 27/06/2026"
   },
   {
    "id": "Règlement (UE) n° 651/2014",
@@ -6271,7 +7612,9 @@
     "protocole-cession"
    ],
    "objet": "définition de la petite entreprise (CGI 1681 F, I bis)",
-   "derniere_verification": null
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur, consolidé au 01/07/2023 ; art. 59 : « Il est applicable jusqu'au 31 décembre 2026. »"
   },
   {
    "id": "Décret n° 2012-432 du 30/03/2012, art. 145",
@@ -6279,7 +7622,9 @@
     "evaluation-titres-fonds"
    ],
    "objet": "devoirs généraux des experts-comptables, dont 5° : jamais en situation de conflit d'intérêts",
-   "derniere_verification": "2026-10-28"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 01/04/2012"
   },
   {
    "id": "Ordonnance n° 45-2138 du 19/09/1945, art. 21",
@@ -6287,7 +7632,9 @@
     "evaluation-titres-fonds"
    ],
    "objet": "secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13)",
-   "derniere_verification": "2026-10-28"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur, version du 24/12/2016"
   },
   {
    "id": "Loi n° 2026-534 du 25/06/2026, art. 68",
@@ -6299,7 +7646,9 @@
     "strategie-patrimoniale"
    ],
    "objet": "création de C. civ. art. 1865-1 : forme à peine de nullité des cessions de titres à prépondérance immobilière",
-   "derniere_verification": "2026-12-21"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "C. civ. 1865-1 en vigueur au 27/06/2026"
   },
   {
    "id": "Rép. min. n° 17718 (Labaronne), JOAN 08/12/2026, p. 11494",
@@ -6308,58 +7657,60 @@
     "holding-apport"
    ],
    "objet": "1865-1 : cessions à titre onéreux et gratuit ; TUP et transmission à cause de mort exclues",
-   "derniere_verification": "2026-12-21"
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "réponse publiée le 08/12/2026, p. 11494 (question au JO du 11/08/2026)"
   }
  ],
  "pieges_dates_socle": [
   {
    "piege": "Prélèvements sociaux du patrimoine",
-   "verifie": "23/10/2026 — version en vigueur au 27/06/2026 (loi 2026-534)",
+   "verifie": "21/12/2026 — version en vigueur au 27/06/2026 (loi 2026-534)",
    "sources": "CSS art. L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter"
   },
   {
    "piege": "LMNP — réintégration des amortissements",
-   "verifie": "23/10/2026 — version au 21/02/2026",
+   "verifie": "21/12/2026 — version au 21/02/2026",
    "sources": "CGI art. 150 VB III, version à la date de cession"
   },
   {
    "piege": "Barème usufruit / nue-propriété",
-   "verifie": "23/10/2026",
+   "verifie": "21/12/2026",
    "sources": "CGI art. 669"
   },
   {
    "piege": "Droit de partage",
-   "verifie": "23/10/2026",
+   "verifie": "21/12/2026",
    "sources": "CGI art. 746"
   },
   {
    "piege": "Information des salariés (cession titres / fonds)",
-   "verifie": "23/10/2026 — loi 2026-403",
+   "verifie": "21/12/2026 — loi 2026-403",
    "sources": "C. com. art. L. 23-10-1 et L. 141-23"
   },
   {
    "piege": "Recodification de la TVA",
-   "verifie": "23/10/2026",
+   "verifie": "21/12/2026",
    "sources": "Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération"
   },
   {
    "piege": "Délais de réclamation fiscale",
-   "verifie": "23/10/2026",
+   "verifie": "21/12/2026",
    "sources": "LPF R*196-1 et R*196-3"
   },
   {
    "piege": "Pacte Dutreil",
-   "verifie": "23/10/2026 — version au 21/02/2026",
+   "verifie": "21/12/2026 — version au 21/02/2026",
    "sources": "CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt"
   },
   {
    "piege": "Report 150-0 B ter + quotient",
-   "verifie": "Position ECA",
+   "verifie": "21/12/2026 — position ECA ; jurisprudence relue",
    "sources": "Base Positions ECA + checker"
   },
   {
    "piege": "Contribution différentielle (CDHR)",
-   "verifie": "23/10/2026 — version au 21/02/2026 (LF 2026 art. 2)",
+   "verifie": "21/12/2026 — version au 21/02/2026 (LF 2026 art. 2)",
    "sources": "CGI art. 224"
   }
  ],
@@ -6392,6 +7743,41 @@
    "skills": [
     "redaction-acte",
     "acte-definitif-titres"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "objet": "Fin d'application du règlement (UE) n° 651/2014 (art. 59)",
+   "action": "Vérifier au Journal officiel de l'Union sa prolongation ou son remplacement, puis la rédaction de CGI 1681 F, I bis",
+   "skills": [
+    "protocole-cession"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "objet": "Nouvelle rédaction de C. com. L. 232-1 (mécénat, II, 5° bis — loi n° 2026-403, art. 6) et de CGI 238 bis (6 abrogé)",
+   "action": "Relire à la date d'effet ; déjà signalé dans juridique-annuel",
+   "skills": [
+    "juridique-annuel"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "objet": "Nouvelles rédactions de CGI 39, 723, 809, 1651, 1727 et de LPF L. 59, L. 190 (ordonnances n° 2025-1247 et n° 2026-671)",
+   "action": "Relire à la date d'effet ; versions futures lues le 21/12/2026 (sauf CGI 1651, à lire), règle inchangée dans les passages cités",
+   "skills": [
+    "cession-fonds",
+    "contentieux-fiscal",
+    "juridique-annuel",
+    "consultation-juridique"
+   ]
+  },
+  {
+   "date": "2027-01",
+   "objet": "Loi de finances et loi de financement de la sécurité sociale pour 2027 : non publiées au JO du 20/12/2026",
+   "action": "Maintenance en mode loi de finances dès publication (dont CGI 150-0 B ter, 787 B, 224, 235 ter, 635-0 A ; CSS L. 136-3, L. 136-7, L. 136-8)",
+   "skills": [
+    "tous"
    ]
   },
   {

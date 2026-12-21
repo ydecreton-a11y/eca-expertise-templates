@@ -34,6 +34,7 @@ CODES = [
     (r'\bC\. ?conso\.', 'code-de-la-consommation'),
     (r'\bC\. ?assur\.', 'code-des-assurances'),
     (r'\bCIBS\b', 'code-des-impositions-sur-les-biens-et-services'),
+    (r'\bC\. ?urb\.', 'code-de-l-urbanisme'),
 ]
 ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|duodecies|quindecies)\b(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
 REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
@@ -47,7 +48,7 @@ REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23')}
 DROP = {('code-civil', '2026-534'), ('code-civil', '68'), ('code-civil', '22'),
         ('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
-        ('code-de-la-securite-sociale', '2026-534'),
+        ('code-de-la-securite-sociale', '2026-534'), ('code-de-la-securite-sociale', '65'),
         ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2'),
         (CGI, '2026-403'), (CGI, '6'),
         ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
