@@ -453,7 +453,8 @@ notaire.
 - **Couleurs (décision de Yoann, en vigueur)** : corps de texte **noir** pour
   tous les livrables ; titres et titres d'articles des **actes** en **noir gras**
   (le rouge charte est réservé aux courriers et consultations) ; bleu-gris
-  #495864 pour le bloc destinataire et la signature des courriers.
+  #495864 pour le seul bloc destinataire des courriers ; signature des
+  courriers en noir, centrée (16/12/2026, confirmé le 21/12/2026).
 - Police Raleway sur 100 % des runs ; contrôle par inspection du XML (l'aperçu
   de rendu n'a pas la police et ne prouve rien). Exception : les actes de la vie
   sociale repris dans la forme d'un précédent (PV « Glanworth », procuration
