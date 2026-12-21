@@ -29,8 +29,14 @@ dossier.json
  "autres_dettes": 0,                                # CGI 974, I, admises
  "dettes_hors_plafond_IV": 0,                       # CGI 974, IV, al. 2 (preuve faite)
  "dons_eligibles": 0,
+ "impot_etranger": 0,                               # impôt sur la fortune étranger imputable (980)
+ "deduire_ifi": true,                               # l'IFI est une dette de sa propre base
+                                                    # (BOI-PAT-IFI-20-40-10 § 80) ; true par défaut
  "plafonnement": {"impots_revenus_n1": 0, "revenus_n1": 0}
 }
+Bien partiellement exonéré (bois, parts de groupement forestier, bail rural) :
+porter la seule fraction imposable de l'actif ET de la dette qui le finance
+(CGI 974, I ; BOI-PAT-IFI-20-40-10 § 160). Taxes foncières : dans autres_dettes.
 """
 import json, os, sys
 
@@ -128,14 +134,23 @@ def calcule(D, P):
         raise SystemExit("Une seule résidence principale (CGI 973, I)")
     brut += float(D.get("autres_actifs_imposables", 0) or 0)
     net_dettes += float(D.get("autres_dettes", 0) or 0)
-    ecartees = 0.0
     p4 = P["plafond_dettes"]
-    if brut > p4["seuil_actif"]:
-        visees = net_dettes - float(D.get("dettes_hors_plafond_IV", 0) or 0)
-        ecartees = max(0.0, visees - p4["ratio"] * brut) * p4["part_ecartee"]
-    base = max(0.0, brut - net_dettes + ecartees)
+    etr = float(D.get("impot_etranger", 0) or 0)
+
+    def nette(dettes):
+        e = 0.0
+        if brut > p4["seuil_actif"]:
+            visees = dettes - float(D.get("dettes_hors_plafond_IV", 0) or 0)
+            e = max(0.0, visees - p4["ratio"] * brut) * p4["part_ecartee"]
+        return max(0.0, brut - dettes + e), e
+    base, ecartees = nette(net_dettes)
+    avant, theorique = base, 0.0
+    if D.get("deduire_ifi", True):
+        i, d = bareme(base, P)
+        theorique = max(0.0, i - d - etr)
+        base, ecartees = nette(net_dettes + theorique)
     impot, dec = bareme(base, P)
-    apres = impot - dec
+    apres = max(0.0, impot - dec - etr)
     pl, red = D.get("plafonnement"), 0.0
     dons = min(P["dons"]["plafond"], P["dons"]["taux"] * float(D.get("dons_eligibles", 0) or 0))
     dons = min(dons, max(0.0, apres))
@@ -143,7 +158,8 @@ def calcule(D, P):
         red = max(0.0, apres + pl["impots_revenus_n1"] - P["plafonnement"] * pl["revenus_n1"])
         red = min(red, apres)
     return {"lignes": L, "societes": memo, "actif_brut": brut, "dettes": net_dettes,
-            "dettes_ecartees_974_IV": ecartees, "base": base, "impot_bareme": impot, "decote": dec,
+            "dettes_ecartees_974_IV": ecartees, "base_avant_ifi": avant, "ifi_theorique_deduit": theorique,
+            "base": base, "impot_bareme": impot, "decote": dec,
             "reduction_plafonnement": red, "reduction_dons": min(dons, apres - red),
             "ifi": round(max(0.0, apres - red - min(dons, apres - red)))}
 
@@ -194,9 +210,15 @@ def test():
     v("20-30-30 § 350 (dettes II, III et IV)", societe("A", a)["imposable"] * .6 +
       societe("B", a)["imposable"] * .2, 253600)
     P = json.load(open(os.path.join(ICI, "parametres_ifi.json")))
-    v("Barème : 1 300 000 €", calcule({"immeubles_directs": [{"valeur": 1300000}]}, P)["ifi"], 0)
-    v("Barème : 1 350 000 € (décote)", calcule({"immeubles_directs": [{"valeur": 1350000}]}, P)["ifi"], 2225)
-    v("Barème : 2 000 000 €", calcule({"immeubles_directs": [{"valeur": 2000000}]}, P)["ifi"], 7400)
+    v("Barème : 1 300 000 €", calcule({"deduire_ifi": False, "immeubles_directs": [{"valeur": 1300000}]}, P)["ifi"], 0)
+    v("Barème : 1 350 000 € (décote)", calcule({"deduire_ifi": False, "immeubles_directs": [{"valeur": 1350000}]}, P)["ifi"], 2225)
+    v("Barème : 2 000 000 €", calcule({"deduire_ifi": False, "immeubles_directs": [{"valeur": 2000000}]}, P)["ifi"], 7400)
+    e = calcule({"immeubles_directs": [{"valeur": 8000000}], "impot_etranger": 5000}, P)
+    v("20-40-10 § 80 (IFI déduit, impôt étranger)", e["ifi"], 67338)
+    v("20-40-10 § 80, base nette", e["base"], 7931810)
+    e = calcule({"deduire_ifi": False, "immeubles_directs": [{"valeur": 6000000, "dettes": 5500000}]}, P)
+    v("20-40-10 § 300 (plafond des dettes)", e["base"], 6000000 - 4550000)
+    v("20-40-20 § 30 (prêt in fine, 1 an sur 15)", 1000000 - in_fine(1000000, 1, 15), 933333)
     print("TOUS LES TESTS SONT BONS" if ok else "ÉCHEC")
     return 0 if ok else 1
 
@@ -219,7 +241,8 @@ def main():
     print()
     for nom, val, note in R["lignes"]:
         print("%-44s %16s  %s" % (nom, f(val), note))
-    for k in ("actif_brut", "dettes", "dettes_ecartees_974_IV", "base", "impot_bareme", "decote",
+    for k in ("actif_brut", "dettes", "dettes_ecartees_974_IV", "base_avant_ifi", "ifi_theorique_deduit",
+              "base", "impot_bareme", "decote",
               "reduction_plafonnement", "reduction_dons", "ifi"):
         print("%-44s %16s" % (k, f(R[k])))
 
