@@ -45,12 +45,16 @@ REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          (CGI, '1075'): ('code-civil', '1075'),
          ('code-civil', '3'): ('code-civil', '1137'),
          (CGI, '2 ter'): (CGI, '200 A'),
-         ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23')}
+         ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23'),
+         ('code-de-commerce', 'L. 151-4'): ('code-monetaire-et-financier', 'L. 151-4'),
+         (CGI, 'L. 136-7'): ('code-de-la-securite-sociale', 'L. 136-7'),
+         (CGI, 'L. 136-8'): ('code-de-la-securite-sociale', 'L. 136-8')}
 DROP = {('code-civil', '2026-534'), ('code-civil', '68'), ('code-civil', '22'),
         ('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
         ('code-de-la-securite-sociale', '2026-534'), ('code-de-la-securite-sociale', '65'),
         ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2'),
-        (CGI, '2026-403'), (CGI, '6'),
+        (CGI, '2026-403'), (CGI, '6'), (CGI, '3 bis'), ('code-de-commerce', '2025-229'),
+        ('code-civil', '98-18'),
         ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
         ('code-des-impositions-sur-les-biens-et-services', '2026-671')}
 INEXISTANTS = {(CGI, '150-0 F ter')}

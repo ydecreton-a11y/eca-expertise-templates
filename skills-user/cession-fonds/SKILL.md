@@ -63,9 +63,9 @@ Données financières : chiffre d'affaires et résultats des derniers exercices
 | Droit de préemption de la commune | Dans un périmètre de sauvegarde : déclaration préalable du cédant **à peine de nullité** (prix, activité de l'acquéreur pressenti, salariés, conditions, bail, chiffre d'affaires) ; silence de deux mois à compter de la réception = renonciation | C. urb. L. 214-1 — vérifié 23/10/2026 |
 | Publicité de la vente | Publication dans la quinzaine de sa date, à la diligence de l'acquéreur, sur un support d'annonces légales et au BODACC ; le texte vise toute vente « consentie même sous condition » | C. com. L. 141-12 — vérifié 23/10/2026 |
 | Oppositions des créanciers | Délai courant de la dernière publication, forme à peine de nullité, inopposabilité de tout transport du prix aux opposants → séquestre | C. com. L. 141-14 (vérifié 23/10/2026) s. |
-| Solidarité fiscale du cessionnaire | Responsabilité limitée au prix ; délai de mise en cause courant de la déclaration de cession, réduit lorsque le cédant remplit des conditions cumulatives (obligations déclaratives et de paiement à jour) | CGI art. 1684, 1 (vérifié 23/10/2026) et art. 201 |
+| Solidarité fiscale du cessionnaire | Responsabilité limitée au prix ; délai de mise en cause courant, pour un fonds de commerce, du **dépôt de la déclaration de résultat** du cédant (CGI art. 201, 3 et 3 bis), et non de l'avis de cession ; réduit lorsque trois conditions cumulatives sont réunies (avis de cession régulier, déclaration de résultat déposée dans le délai, obligations déclaratives et de paiement à jour) ; à défaut, délai plein courant de l'expiration du délai de dépôt de cette déclaration. Ne pas libérer le séquestre sans preuve du dépôt | CGI art. 1684, 1 (vérifié 21/12/2026) et art. 201 |
 | Enregistrement | Actes portant transmission de propriété de fonds de commerce ou de clientèles : enregistrement dans le délai d'un mois à compter de leur date ; mutation sous condition suspensive : régime fiscal et valeurs imposables appréciés à la date de réalisation de la condition | CGI art. 635, 2, 5° et art. 676 — vérifiés 23/10/2026 |
-| Droits d'enregistrement | Barème par fractions, assiette (achalandage, droit au bail, objets mobiliers ; inventaire détaillé et estimatif) ; marchandises neuves : régime propre | CGI art. 719 (vérifié 23/10/2026) ; art. 723 (rédaction en vigueur depuis le 01/09/2026, renvoi au CIBS — relire à la date de la vente) |
+| Droits d'enregistrement | Barème par fractions, assiette (achalandage, droit au bail, objets mobiliers ; inventaire détaillé et estimatif) ; marchandises neuves : régime propre | CGI art. 719 (vérifié 23/10/2026) ; art. 723 (vérifié 21/12/2026 : renvoi à l'art. 257 bis CGI jusqu'au 31/12/2026, au CIBS à compter du 01/01/2027, ordonnance n° 2026-671 — relire à la date de la vente) |
 | TVA | Dispense de taxation en cas de transmission d'universalité ; le bénéficiaire continue la personne du cédant pour les régularisations | Jusqu'au 31/12/2026 : CGI art. 257 bis. À compter du 01/01/2027 : CIBS L. 211-107 et L. 211-108, « transmission d'une activité économique autonome » (vérifiés 21/12/2026 ; socle § 5) |
 | Imposition du cédant | Plus-value professionnelle, exonérations éventuelles selon la taille et l'activité | Renvoi `calcul-plus-value` |
 | Crédit-vendeur consenti par un cédant entreprise individuelle | Plan de règlement échelonné de l'impôt sur le revenu afférent aux plus-values à long terme, lorsque le prix est différé ou échelonné ; conditions cumulatives (petite entreprise, absence de rectification ou d'imposition d'office, obligations fiscales courantes respectées, garanties) ; demande au plus tard à la date limite de paiement de l'avis d'imposition ; durée plafonnée au 31 décembre de la cinquième année qui suit la cession ; soumis aux règlements de minimis | CGI art. 1681 F, I, II, III, IV et VIII — vérifié 23/10/2026 |
@@ -143,9 +143,10 @@ curseur structurant par inadvertance rédactionnelle.
     restitution ; défaillance fautive : acquisition au cédant)
 8.  Conditions suspensives — liste, bénéficiaire, pièce de levée, forme de
     la renonciation ; financement assorti d'obligations de diligence précises
-    (C. civ. 1304-2 : nullité de la condition dépendant de la seule volonté
-    du débiteur ; 1304-3 : condition réputée accomplie si la partie
-    intéressée en a empêché l'accomplissement — vérifiés 23/10/2026) ;
+    (C. civ. 1304-2 : nullité de l'obligation contractée sous une condition
+    dépendant de la seule volonté du débiteur, vérifié 21/12/2026 ; 1304-3 :
+    condition réputée accomplie si la partie intéressée en a empêché
+    l'accomplissement, vérifié 23/10/2026) ;
     accord du bailleur ; absence d'exercice de la préemption de la commune ;
     état des inscriptions ; transfert des contrats et autorisations
 9.  Date butoir de réalisation (date certaine) et caducité ; prorogation par

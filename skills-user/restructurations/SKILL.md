@@ -34,8 +34,8 @@ d'entrée à lire avant d'être citée.
    entrée d'un investisseur), remonter de la trésorerie, utiliser ou préserver
    des déficits, préparer une transmission. Un objectif fiscal principal est
    un risque (CGI art. 210-0 A, III, vérifié : exclusion des régimes de faveur
-   des opérations ayant pour objectif principal la fraude ou l'évasion
-   fiscales ; présomption en l'absence de motifs économiques valables).
+   des opérations ayant comme objectif principal **ou comme un de leurs
+   objectifs principaux** la fraude ou l'évasion fiscales ; présomption en l'absence de motifs économiques valables).
 3. **Organigramme avant / après** avec pourcentages de capital et de droits de
    vote, nature des titres, démembrements, régime fiscal de chaque entité.
 
@@ -45,11 +45,11 @@ d'entrée à lire avant d'être citée.
 |---|---|---|---|---|---|---|
 | Condition de détention | Associé unique personne morale (inapplicable à un associé personne physique) | 100 % détenu en permanence, du dépôt du projet à la réalisation, par l'absorbante, ou absorbante et absorbées détenues à 100 % par une même société | 90 % au moins des droits de vote détenus en permanence, sans la totalité | Aucune | Aucune | Aucune ; régime simplifié si 100 % (mère, fille ou sœurs) |
 | Texte (vérifié) | C. civ. 1844-5 | C. com. L. 236-11 | C. com. L. 236-12 | C. com. L. 236-1 s. | C. com. L. 236-18 s. | C. com. L. 236-27 ; L. 236-28 |
-| Décision des associés | Décision de dissolution de l'associé unique | Pas d'AGE des sociétés participantes (sauf demande d'associés de l'absorbante détenant 5 %) | Pas d'AGE de l'absorbante (même réserve) | Chaque société, aux conditions de modification des statuts (L. 236-2) | Idem | Option commune des sociétés ; pas d'AGE en régime simplifié (même réserve) |
-| Rapports | Aucun | Ni rapport des dirigeants ni commissaire à la fusion | Dispense si rachat des minoritaires offert à la valeur | Rapport des dirigeants (SA) et commissaire à la fusion, sauf renonciation unanime ; commissaire aux apports si apports en nature | Idem fusion | Idem ; dispense en régime simplifié |
+| Décision des associés | Décision de dissolution de l'associé unique | Pas d'AGE des sociétés participantes (sauf demande d'associés de l'absorbante détenant 5 %) | Pas d'AGE de l'absorbante (même réserve) | Chaque société, aux conditions de modification des statuts (L. 236-2) | Idem | Option commune des sociétés ; pas d'AGE en régime simplifié (sauf demande en justice d'associés de l'**apporteuse** détenant 5 %, L. 236-28, al. 2) |
+| Rapports | Aucun | Ni rapport des dirigeants ni commissaire à la fusion | Dispense si rachat des minoritaires offert à la valeur | Rapport des dirigeants (fusion entre sociétés par actions uniquement, **SAS comprises** ; non requis par L. 236-9 si une SARL participe, L. 236-8) et commissaire à la fusion, sauf renonciation unanime ; commissaire aux apports si apports en nature | Idem fusion | Idem ; dispense en régime simplifié |
 | Publicité, dépôt | Publication de la dissolution | Projet déposé et publié trente jours au moins avant la prise d'effet (R. 236-2) | Projet déposé et publié selon R. 236-2 | Trente jours au moins avant la première assemblée (R. 236-2) | Idem | Idem |
 | Créanciers | Opposition dans les trente jours de la publication ; la transmission n'a lieu qu'à l'issue du délai ou après rejet, remboursement ou garanties | Opposition (R. 236-11 : trente jours à compter de la dernière insertion) ; ne bloque pas l'opération ; à défaut de remboursement ou de garanties ordonnés, opération inopposable au créancier (L. 236-15) | Idem | Idem | Idem (règles propres de la scission à lire) | Idem |
-| Date d'effet | Fin du délai d'opposition ou issue des oppositions : pas de date choisie | Date fixée par le traité, au plus tôt trente jours après dépôt et publicité (R. 236-2) ; rétroactivité comptable et fiscale dans les bornes de L. 236-4 | Idem | Dernière assemblée, ou date du traité dans les bornes de L. 236-4 | Idem | Idem |
+| Date d'effet | Fin du délai d'opposition ou issue des oppositions : pas de date choisie | Date fixée par le traité, au plus tôt trente jours après dépôt et publicité (R. 236-2) ; rétroactivité comptable et fiscale dans les bornes de L. 236-4 | Assemblée de l'absorbée, qui reste requise (dépôt et publicité trente jours au moins avant, R. 236-2), ou date du traité dans les bornes de L. 236-4 | Dernière assemblée, ou date du traité dans les bornes de L. 236-4 | Idem | Idem |
 | Rémunération | Aucune | Aucun échange de titres (L. 236-3, II) | Échange pour les minoritaires | Échange, soulte limitée à 10 % du nominal (L. 236-1) | Échange (L. 236-18) | Titres à l'apporteuse ou, sur option, directement à ses associés (L. 236-27) |
 | Exécution | `dissolution-liquidation-tup` | Ce skill | Ce skill | Ce skill | Ce skill | Ce skill |
 
@@ -125,11 +125,11 @@ risque) :
 | Sujet | Règle et point d'entrée |
 |---|---|
 | Définitions des opérations éligibles | Fusion, scission, APA d'une ou plusieurs branches complètes, opérations sans échange de titres (CGI art. 210-0 A, I, vérifié) |
-| Clause anti-abus | Exclusion des opérations à objectif principal de fraude ou d'évasion ; motifs économiques valables à documenter dans le traité et la note (210-0 A, III, vérifié) |
+| Clause anti-abus | Exclusion des opérations dont la fraude ou l'évasion fiscales est l'objectif principal ou l'un des objectifs principaux ; motifs économiques valables à documenter dans le traité et la note (210-0 A, III, vérifié) |
 | Régime de faveur | CGI art. 210 A : engagements de l'absorbante ou de la bénéficiaire, à reproduire intégralement dans le traité (lire le texte en vigueur avant rédaction) |
 | APA et scission (vérifié) | 210 A s'applique de plein droit à l'APA d'une ou plusieurs branches complètes d'activité ou d'éléments assimilés (participations de plus de 50 %, ou de plus de 30 % sans associé supérieur) et à la scission d'au moins deux branches complètes réparties entre les bénéficiaires ; à défaut, **agrément** (motif économique, activité autonome, engagement de conservation de trois ans des titres reçus, respect de 210-0 A, imposition future des plus-values) ; scission : conservation exigée des associés détenant 5 % au moins des droits de vote ou dirigeants détenant 0,1 % au moins (CGI art. 210 B) |
 | Titres reçus en contrepartie d'un APA | Plus-value future calculée par référence à la valeur fiscale des biens apportés dans les écritures de l'apporteuse (CGI art. 210 B, 2, vérifié) : la plus-value latente est transférée sur les titres |
-| Déficits | Transfert des déficits sur agrément : lire CGI art. 209, II |
+| Déficits | Transfert des déficits sur agrément ; dispense d'agrément possible pour une fusion si trois conditions sont réunies (montant cumulé sous le plafond, origine des déficits, absence de cession ou de cessation d'un fonds ou d'un établissement pendant la période), jamais pour une scission ni un APA : lire CGI art. 209, II, 1 et 2 (vérifié 21/12/2026) |
 | Intégration fiscale | Incidences sur le périmètre et la neutralisation : lire CGI art. 223 A s. |
 | Droits d'enregistrement | Fusion entre personnes morales passibles de l'IS : enregistrement gratuit, y compris la prise en charge du passif (CGI art. 816) ; étendu aux scissions et APA (CGI art. 817) — vérifiés ; immeubles : contribution de sécurité immobilière et publicité foncière à lire |
 | TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211-108, « transmission d'une activité économique autonome » — vérifiés 21/12/2026, socle § 5) |
@@ -237,8 +237,9 @@ Annexes     Comptes de référence ; état détaillé de l'actif et du passif ;
 
 ### 5.2 Actes d'accompagnement
 
-- Décisions des dirigeants arrêtant le projet ; rapport des dirigeants (SA,
-  L. 236-9, sauf dispense) ; requête ou décision unanime relative au
+- Décisions des dirigeants arrêtant le projet ; rapport des dirigeants (fusion
+  entre sociétés par actions uniquement, SAS comprises : L. 236-8 et L. 236-9 ;
+  sauf renonciation unanime ou régime simplifié — vérifiés 21/12/2026) ; requête ou décision unanime relative au
   commissaire (L. 236-10).
 - Décisions d'approbation (ou constat de leur absence en régime simplifié) ;
   augmentation de capital de la bénéficiaire ; modification des statuts

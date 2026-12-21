@@ -262,8 +262,10 @@ La veille n'est pas limitée aux textes législatifs. Une jurisprudence majeure
 > même si elle suit une cession antérieure et que les parties la qualifient de
 > « prorogation ».
 > **Impact :** la « prorogation » onéreuse d'un usufruit temporaire ne fait pas
-> échapper au régime de l'art. 13, 5 ; le prix est imposé dans la catégorie du
-> revenu du bien.
+> échapper au régime de l'art. 13, 5 ; le prix ou, si elle est supérieure, la
+> valeur vénale de l'usufruit est imposé dans la catégorie du revenu du bien.
+> À rapprocher : CE, 30 mars 2026, n° 502243 (mentionné aux tables), même régime
+> lorsque la cession est rémunérée par des titres de sociétés.
 > **Applicable :** contentieux en cours et opérations futures. »
 
 > **Impact par profil ECA :**

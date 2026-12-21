@@ -215,8 +215,9 @@ net, elle est fiscalement différée.
    celle de l'événement qui la motive (LPF art. R*196-1, c, vérifié 26/10/2026),
    événement fixé par la doctrine à la date à laquelle le versement devient
    définitif (§ 110) ; joindre la clause et la preuve du versement (§ 120).
-   Cette doctrine est antérieure au décret n° 2026-692, qui a modifié R*196-1 :
-   vérifier, au jour du livrable, qu'elle n'a pas été mise à jour.
+   Le décret n° 2026-692, postérieur à cette doctrine, n'a pas modifié le c de
+   R*196-1 (vérifié 21/12/2026) ; vérifier, au jour du livrable, que la doctrine
+   n'a pas été mise à jour.
    → Clause d'information et de coopération : le cessionnaire informe le cédant
    de tout événement rendant le versement définitif et lui remet les pièces.
 

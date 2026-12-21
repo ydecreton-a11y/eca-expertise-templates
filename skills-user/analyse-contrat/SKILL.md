@@ -71,7 +71,9 @@ Examiner dans cet ordre :
 6. Force majeure (Art. 1218 C. civ.) et imprévision (Art. 1195 C. civ.)
 7. Confidentialité et non-sollicitation
 8. Non-concurrence (proportionnalité, durée, zone, contrepartie)
-9. Propriété intellectuelle (Art. L131-3 CPI pour cessions écrites)
+9. Propriété intellectuelle (droits d'auteur : écrit, Art. L131-2, al. 2 CPI ;
+   mention distincte de chaque droit cédé, étendue, destination, lieu et durée,
+   Art. L131-3 CPI — vérifiés 21/12/2026)
 10. Attribution de juridiction / arbitrage
 
 ### 3.3 Détection des déséquilibres
@@ -150,7 +152,7 @@ sous réserve des cas pour lesquels la loi exclut toute limitation
 (dol, faute lourde, atteinte aux personnes). »
 ```
 
-### 2. Clause de non-concurrence — version sécurisée (Cass. soc. 10/07/2002)
+### 2. Clause de non-concurrence — version sécurisée (Cass. soc. 10/07/2002, n° 00-45.135, publié)
 ```
 « Pendant une durée de [X] mois suivant la cessation du présent contrat, le
 [Salarié/Prestataire] s'interdit, dans la zone géographique de [périmètre
@@ -161,8 +163,13 @@ une indemnité d'un montant égal à [montant conforme à la convention collecti
 applicable et à la jurisprudence en vigueur, vérifiés — pourcentage de la rémunération mensuelle
 moyenne]. »
 ```
-Quatre conditions cumulatives (proportionnalité, limitation espace/temps,
-intérêts légitimes, contrepartie financière) — l'absence d'une seule entraîne nullité.
+Pour un **salarié**, conditions cumulatives posées par cet arrêt (lu le
+21/12/2026) : clause indispensable à la protection des intérêts légitimes de
+l'entreprise, limitée dans le temps et dans l'espace, tenant compte des
+spécificités de l'emploi du salarié, et assortie d'une contrepartie financière ;
+l'absence d'une seule rend la clause illicite. Pour un **prestataire non salarié**,
+cet arrêt n'est pas le fondement : rechercher la jurisprudence applicable avant
+de transposer la liste.
 
 ### 3. Clause de force majeure — version Art. 1218 C. civ. enrichie
 ```
@@ -187,6 +194,9 @@ ou demander d'un commun accord au juge de procéder à son adaptation. »
 ```
 **Vigilance** : l'Art. 1195 C. civ. est supplétif — il peut être écarté par
 les parties. L'absence ou l'aménagement de la clause doit être un choix conscient.
+La clause ci-dessus ne dit rien de la saisine du juge par une seule partie ni de
+la poursuite de l'exécution pendant la renégociation, prévues par le texte : dire
+expressément si elles sont maintenues ou écartées, selon le camp défendu.
 
 ### 5. Clause d'indexation — version sécurisée
 ```

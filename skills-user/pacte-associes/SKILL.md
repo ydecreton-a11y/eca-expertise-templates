@@ -101,9 +101,12 @@ réponses de Yoann. Ne rien rédiger avant.**
    retenues et les notes d'utilisation.
 2. Appliquer le standard du socle § 6 (définitions, interprétation, délais
    qualifiés, procédure, clauses de style, annexe « Points de vigilance ECA »).
-3. **Prix et valorisation** : si une formule de prix est insérée, la valeur
-   devient déterminable → l'article 1843-4 C. civ. ne joue plus de plein droit :
-   prévoir un renvoi conventionnel exprès dans la clause d'expertise, et
+3. **Prix et valorisation** : l'article 1843-4, II C. civ. ne vise que les
+   cessions ou rachats prévus par **les statuts** sans valeur déterminée ni
+   déterminable. À la lettre du texte, il ne joue donc ni si une formule rend la
+   valeur déterminable, ni pour une cession prévue par le seul pacte ; le I
+   (renvoi de la loi) joue malgré la formule, que l'expert doit appliquer
+   (vérifié 21/12/2026). En conséquence, prévoir un renvoi conventionnel exprès dans la clause d'expertise, et
    vérifier la cohérence de toutes les clauses qui renvoient au prix (leaver,
    préemption, exclusion, décès).
 4. **Propagation** : toute modification d'un terme ou d'une clause par rapport
