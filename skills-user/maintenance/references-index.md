@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**316 articles** (316 vérifiés, 0 à vérifier) · 13 BOFiP · 31 décisions · 11 textes · 10 pièges datés · 12 échéances
+**361 articles** (361 vérifiés, 0 à vérifier) · 20 BOFiP · 53 décisions · 12 textes · 10 pièges datés · 13 échéances
 
 ## Échéances annoncées
 
@@ -22,6 +22,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | 2027-05-15 | Taxe de 3 % : première déclaration annuelle après la suppression de l'engagement (CGI 990 E et 990 F) | Avant l'échéance : mise à jour du BOFiP, sort des SCI déposant la n° 2072, éventuel report | socle-eca, juridique-annuel |
 | à paraître | Décrets de la loi n° 2026-403 : activités artisanales (C. com. L. 145-46-1), assurances (C. assur. L. 113-15-2-1 et L. 121-18) | Chercher au JO à chaque contrôle | analyse-contrat |
 | à chaque loi de finances | Loi de finances de l'année, loi de finances rectificative, LFSS | Maintenance ciblée sur les articles modifiés (déclenchée par la veille du mercredi) puis contrôle complet au trimestre suivant | tous |
+| 2027-01-01 | Paramètres des calculateurs : plafond de la sécurité sociale 2027, taux de cotisations, barème de l'impôt, IFI 2027 | Relire parametres_remuneration.json et parametres_ifi.json à la source, corriger, relancer --test des deux scripts ; reprendre après la loi de finances et la loi de financement | remuneration-dirigeant, calcul-ifi |
 
 ## Articles
 
@@ -55,18 +56,22 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1641 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 1690 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
 | code-civil | 1832 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1832-2 | 2026-12-21 | VIGUEUR | sci-patrimoniale |
 | code-civil | 1836 | 2026-12-21 | VIGUEUR | redaction-acte |
-| code-civil | 1843-4 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, pacte-associes, socle-eca |
-| code-civil | 1844 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1843-4 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, pacte-associes, sci-patrimoniale, socle-eca |
+| code-civil | 1844 | 2026-12-21 | VIGUEUR | sci-patrimoniale, strategie-patrimoniale |
 | code-civil | 1844-10 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-civil | 1844-4 | 2026-12-21 | VIGUEUR | restructurations |
-| code-civil | 1844-5 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, redaction-acte, restructurations |
+| code-civil | 1844-5 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, redaction-acte, restructurations, sci-patrimoniale |
 | code-civil | 1844-6 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-civil | 1844-7 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-civil | 1844-8 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-civil | 1844-9 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-civil | 1857 | 2026-12-21 | VIGUEUR | sci-patrimoniale |
 | code-civil | 1865 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
-| code-civil | 1865-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres, holding-apport, maintenance-skills, protocole-cession, socle-eca, strategie-patrimoniale |
+| code-civil | 1865-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres, holding-apport, maintenance-skills, protocole-cession, sci-patrimoniale, socle-eca, strategie-patrimoniale |
+| code-civil | 1869 | 2026-12-21 | VIGUEUR | sci-patrimoniale |
+| code-civil | 1870-1 | 2026-12-21 | VIGUEUR | sci-patrimoniale |
 | code-civil | 1956 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 2224 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 2254 | 2026-12-21 | VIGUEUR | gap |
@@ -75,6 +80,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 2321 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 578 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-civil | 587 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 757 | 2026-12-21 | VIGUEUR | calcul-ifi |
 | code-civil | 893 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-civil | 929 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-civil | 930 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
@@ -97,8 +103,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 221-14 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
 | code-de-commerce | L. 223-14 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, protocole-cession |
 | code-de-commerce | L. 223-17 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
-| code-de-commerce | L. 223-18 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte |
-| code-de-commerce | L. 223-19 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 223-18 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte, remuneration-dirigeant |
+| code-de-commerce | L. 223-19 | 2026-12-21 | VIGUEUR | juridique-annuel, remuneration-dirigeant |
 | code-de-commerce | L. 223-21 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 223-26 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 223-27 | 2026-12-21 | VIGUEUR | juridique-annuel |
@@ -127,7 +133,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 225-38 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 225-43 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 227-1 | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte, restructurations |
-| code-de-commerce | L. 227-10 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 227-10 | 2026-12-21 | VIGUEUR | juridique-annuel, remuneration-dirigeant |
 | code-de-commerce | L. 227-12 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 227-13 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-de-commerce | L. 227-14 | 2026-12-21 | VIGUEUR | protocole-cession, redaction-acte |
@@ -202,12 +208,23 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-propriete-intellectuelle | L. 131-2 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 131-3 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 711-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-la-securite-sociale | D. 136-5 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 613-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 621-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 621-3 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 633-3 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 635-7 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | L. 131-6 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | L. 133-4-9 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
-| code-de-la-securite-sociale | L. 136-3 | 2026-12-21 | VIGUEUR | juridique-annuel |
-| code-de-la-securite-sociale | L. 136-7 | 2026-12-21 | VIGUEUR | calcul-plus-value, socle-eca |
-| code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, note-information-client, socle-eca |
+| code-de-la-securite-sociale | L. 136-3 | 2026-12-21 | VIGUEUR | juridique-annuel, remuneration-dirigeant |
+| code-de-la-securite-sociale | L. 136-6 | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-de-la-securite-sociale | L. 136-7 | 2026-12-21 | VIGUEUR | calcul-plus-value, flux-internationaux, socle-eca |
+| code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, note-information-client, remuneration-dirigeant, socle-eca |
 | code-de-la-securite-sociale | L. 243-7-7 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-24 | due-diligence-juridique |
 | code-de-la-securite-sociale | L. 244-3 | 2026-12-21 | VIGUEUR | gap |
+| code-de-la-securite-sociale | L. 311-3 | 2026-12-21 |  | remuneration-dirigeant |
+| code-de-la-securite-sociale | L. 611-1 | 2026-12-21 |  | remuneration-dirigeant |
+| code-de-la-securite-sociale | R. 131-7 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-des-assurances | L. 113-12-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-des-assurances | L. 113-15-2-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-des-assurances | L. 113-5-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
@@ -215,20 +232,23 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-des-assurances | L. 132-12 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
 | code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 | VIGUEUR_DIFF ; version future au 2027-01-01 | cession-fonds, restructurations, socle-eca |
+| code-des-impositions-sur-les-biens-et-services | L. 211-92 | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-des-impositions-sur-les-biens-et-services | L. 215-5 | 2026-12-21 |  | flux-internationaux |
 | code-du-travail | L. 1224-1 | 2026-12-21 | VIGUEUR | cession-fonds, dissolution-liquidation-tup, due-diligence-juridique, lettre-intention, restructurations |
 | code-du-travail | L. 1224-2 | 2026-12-21 | VIGUEUR | cession-fonds |
 | code-du-travail | L. 2312-1 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-du-travail | L. 2312-8 | 2026-12-21 | VIGUEUR | protocole-cession, restructurations |
 | code-du-travail | L. 2314-9 | 2026-12-21 | VIGUEUR | cession-fonds |
 | code-du-travail | L. 8222-1-1 | 2026-12-21 | VIGUEUR_DIFF | analyse-contrat, due-diligence-juridique |
-| code-general-des-impots | 111 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
+| code-general-des-impots | 111 | 2026-12-21 | VIGUEUR | contentieux-fiscal, remuneration-dirigeant, sci-patrimoniale |
 | code-general-des-impots | 112 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-general-des-impots | 117 quater | 2026-12-21 | VIGUEUR | juridique-annuel |
-| code-general-des-impots | 119 bis | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 119 bis | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, flux-internationaux |
 | code-general-des-impots | 13 | 2026-12-21 | VIGUEUR | veille-juridique |
 | code-general-des-impots | 145 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, holding-apport, juridique-annuel |
+| code-general-des-impots | 15 | 2026-12-21 | VIGUEUR | sci-patrimoniale |
 | code-general-des-impots | 150 U | 2026-12-21 | VIGUEUR | calcul-plus-value |
-| code-general-des-impots | 150 VB | 2026-12-21 | VIGUEUR | calcul-plus-value, socle-eca |
+| code-general-des-impots | 150 VB | 2026-12-21 | VIGUEUR | calcul-plus-value, sci-patrimoniale, socle-eca |
 | code-general-des-impots | 150 VH | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 150-0 A | 2026-12-21 | VIGUEUR | acte-definitif-titres, calcul-plus-value, gap, protocole-cession |
 | code-general-des-impots | 150-0 B | 2026-12-21 | VIGUEUR | calcul-plus-value |
@@ -241,69 +261,93 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 151 nonies | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 151 septies | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 151 septies A | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 154 bis | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-general-des-impots | 155 A | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-general-des-impots | 158 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-general-des-impots | 1609 nonies G | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 161 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
+| code-general-des-impots | 1649 A | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 167 bis | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 1681 F | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
-| code-general-des-impots | 1684 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-general-des-impots | 1684 | 2026-12-21 | VIGUEUR | cession-fonds, professions-liberales |
 | code-general-des-impots | 1727 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | consultation-juridique |
+| code-general-des-impots | 1736 | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 1740 A bis | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | code-general-des-impots | 1744 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | contentieux-fiscal |
 | code-general-des-impots | 1770 quaterdecies | 2026-12-21 | VIGUEUR | contentieux-fiscal |
-| code-general-des-impots | 200 A | 2026-12-21 | VIGUEUR | calcul-plus-value, legal-hallucination-checker, socle-eca |
+| code-general-des-impots | 182 B | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-general-des-impots | 187 | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-general-des-impots | 197 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-general-des-impots | 200 A | 2026-12-21 | VIGUEUR | calcul-plus-value, legal-hallucination-checker, remuneration-dirigeant, socle-eca |
 | code-general-des-impots | 201 | 2026-12-21 | VIGUEUR | cession-fonds, restructurations |
-| code-general-des-impots | 206 | 2026-12-21 | VIGUEUR | redaction-acte |
-| code-general-des-impots | 209 | 2026-12-21 | VIGUEUR | restructurations |
+| code-general-des-impots | 202 | 2026-12-21 | VIGUEUR | professions-liberales |
+| code-general-des-impots | 202 ter | 2026-12-21 |  | sci-patrimoniale |
+| code-general-des-impots | 206 | 2026-12-21 | VIGUEUR | redaction-acte, sci-patrimoniale |
+| code-general-des-impots | 209 | 2026-12-21 | VIGUEUR | flux-internationaux, restructurations |
 | code-general-des-impots | 210 A | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, restructurations |
 | code-general-des-impots | 210 B | 2026-12-21 | VIGUEUR | holding-apport, restructurations |
 | code-general-des-impots | 210-0 A | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 213 | 2026-12-21 | VIGUEUR | gap |
 | code-general-des-impots | 216 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, holding-apport, juridique-annuel |
-| code-general-des-impots | 219 | 2026-12-21 | VIGUEUR | calcul-plus-value, dissolution-liquidation-tup, evaluation-titres-fonds, redaction-acte |
+| code-general-des-impots | 219 | 2026-12-21 | VIGUEUR | calcul-plus-value, dissolution-liquidation-tup, evaluation-titres-fonds, redaction-acte, remuneration-dirigeant |
 | code-general-des-impots | 221 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, redaction-acte, restructurations |
 | code-general-des-impots | 223 A | 2026-12-21 | VIGUEUR | holding-apport, redaction-acte, restructurations |
 | code-general-des-impots | 223 sexies | 2026-12-21 | VIGUEUR | holding-apport |
 | code-general-des-impots | 224 | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport, legal-hallucination-checker, socle-eca |
 | code-general-des-impots | 235 ter | 2026-12-21 | VIGUEUR | socle-eca |
+| code-general-des-impots | 238 A | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 238 bis | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | juridique-annuel |
 | code-general-des-impots | 238 quindecies | 2026-12-21 | VIGUEUR | calcul-plus-value |
+| code-general-des-impots | 239 | 2026-12-21 |  | sci-patrimoniale |
 | code-general-des-impots | 242 ter | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-general-des-impots | 243 bis | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-general-des-impots | 244 bis A | 2026-12-21 | VIGUEUR | calcul-plus-value, socle-eca |
 | code-general-des-impots | 244 bis B | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 257 bis | 2026-12-21 | ABROGE_DIFF jusqu'au 2027-01-01 | cession-fonds, restructurations, socle-eca |
+| code-general-des-impots | 259 | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-general-des-impots | 283 | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 31 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | socle-eca |
 | code-general-des-impots | 37 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-general-des-impots | 38 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, gap |
-| code-general-des-impots | 39 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal, gap, juridique-annuel |
+| code-general-des-impots | 39 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal, gap, juridique-annuel, remuneration-dirigeant |
 | code-general-des-impots | 39 duodecies | 2026-12-21 | VIGUEUR | calcul-plus-value, gap |
+| code-general-des-impots | 4 B | 2026-12-21 | VIGUEUR | flux-internationaux |
+| code-general-des-impots | 41 | 2026-12-21 | VIGUEUR | professions-liberales |
 | code-general-des-impots | 54 quater | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | code-general-des-impots | 54 septies | 2026-12-21 | VIGUEUR | restructurations |
-| code-general-des-impots | 57 | 2026-12-21 | VIGUEUR | holding-apport |
+| code-general-des-impots | 57 | 2026-12-21 | VIGUEUR | flux-internationaux, holding-apport |
+| code-general-des-impots | 62 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-general-des-impots | 635 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession, redaction-acte |
 | code-general-des-impots | 635-0 A | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-general-des-impots | 641 | 2026-12-21 | VIGUEUR | note-information-client |
-| code-general-des-impots | 669 | 2026-12-21 | VIGUEUR | socle-eca, strategie-patrimoniale |
+| code-general-des-impots | 669 | 2026-12-21 | VIGUEUR | calcul-ifi, socle-eca, strategie-patrimoniale |
 | code-general-des-impots | 676 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
 | code-general-des-impots | 719 | 2026-12-21 | VIGUEUR | cession-fonds |
+| code-general-des-impots | 720 | 2026-12-21 | VIGUEUR | professions-liberales |
 | code-general-des-impots | 723 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | cession-fonds |
 | code-general-des-impots | 726 | 2026-12-21 | VIGUEUR | acte-definitif-titres, positions-eca, protocole-cession, socle-eca |
 | code-general-des-impots | 746 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup, socle-eca, strategie-patrimoniale |
 | code-general-des-impots | 757 B | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-general-des-impots | 773 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
-| code-general-des-impots | 774 bis | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 774 bis | 2026-12-21 | VIGUEUR | sci-patrimoniale, strategie-patrimoniale |
 | code-general-des-impots | 777 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-general-des-impots | 779 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-general-des-impots | 784 | 2026-12-21 | VIGUEUR | note-information-client, strategie-patrimoniale |
 | code-general-des-impots | 787 B | 2026-12-21 | VIGUEUR | consultation-juridique, note-information-client, socle-eca, strategie-patrimoniale |
 | code-general-des-impots | 787 C | 2026-12-21 | VIGUEUR | socle-eca, strategie-patrimoniale |
-| code-general-des-impots | 8 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-general-des-impots | 8 | 2026-12-21 | VIGUEUR | redaction-acte, sci-patrimoniale |
 | code-general-des-impots | 809 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | holding-apport, redaction-acte |
 | code-general-des-impots | 810 | 2026-12-21 | VIGUEUR | holding-apport |
 | code-general-des-impots | 811 | 2026-12-21 | VIGUEUR | dissolution-liquidation-tup |
 | code-general-des-impots | 816 | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 817 | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 964 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-general-des-impots | 965 | 2026-12-21 |  | calcul-ifi |
+| code-general-des-impots | 973 | 2026-12-21 |  | calcul-ifi |
+| code-general-des-impots | 974 | 2026-12-21 |  | calcul-ifi |
+| code-general-des-impots | 977 | 2026-12-21 | VIGUEUR | calcul-ifi |
+| code-general-des-impots | 978 | 2026-12-21 | VIGUEUR | calcul-ifi |
+| code-general-des-impots | 979 | 2026-12-21 | VIGUEUR | calcul-ifi |
 | code-general-des-impots | 990 D | 2026-12-21 | VIGUEUR | socle-eca |
 | code-general-des-impots | 990 E | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-general-des-impots | 990 F | 2026-12-21 | VIGUEUR | juridique-annuel |
@@ -320,11 +364,13 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-monetaire-et-financier | R. 561-55 | 2026-12-21 | VIGUEUR | redaction-acte |
 | livre-des-procedures-fiscales | L. 10 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 102 B | 2026-12-21 | VIGUEUR_DIFF | socle-eca |
-| livre-des-procedures-fiscales | L. 169 | 2026-12-21 | VIGUEUR | gap |
+| livre-des-procedures-fiscales | L. 169 | 2026-12-21 | VIGUEUR | flux-internationaux, gap |
 | livre-des-procedures-fiscales | L. 173 | 2026-12-21 | ABROGE_DIFF jusqu'au 2030-01-01 | gap |
 | livre-des-procedures-fiscales | L. 174 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | gap |
 | livre-des-procedures-fiscales | L. 176 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | gap |
 | livre-des-procedures-fiscales | L. 18 | 2026-12-21 | VIGUEUR | evaluation-titres-fonds, strategie-patrimoniale |
+| livre-des-procedures-fiscales | L. 180 | 2026-12-21 | VIGUEUR | calcul-ifi |
+| livre-des-procedures-fiscales | L. 186 | 2026-12-21 |  | calcul-ifi |
 | livre-des-procedures-fiscales | L. 188 A | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
 | livre-des-procedures-fiscales | L. 188 AA | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
 | livre-des-procedures-fiscales | L. 188 B | 2026-12-21 | VIGUEUR | gap |
@@ -333,8 +379,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | livre-des-procedures-fiscales | L. 57 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 A | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 64 | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
-| livre-des-procedures-fiscales | L. 64 A | 2026-12-21 | VIGUEUR | consultation-juridique, holding-apport |
+| livre-des-procedures-fiscales | L. 64 | 2026-12-21 | VIGUEUR | calcul-ifi, consultation-juridique, holding-apport |
+| livre-des-procedures-fiscales | L. 64 A | 2026-12-21 | VIGUEUR | calcul-ifi, consultation-juridique, holding-apport |
 | livre-des-procedures-fiscales | L. 80 A | 2026-12-21 | VIGUEUR | consultation-juridique, contentieux-fiscal, socle-eca |
 | livre-des-procedures-fiscales | L. 80 O | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 | contentieux-fiscal, due-diligence-juridique |
 | livre-des-procedures-fiscales | R*196-1 | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap, socle-eca |
@@ -361,6 +407,13 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | BOI-RPPM-PVBMI-30-10-60-10 à 40 | holding-apport | 2026-12-21 | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
 | BOI-RPPM-PVBMI-30-10-60-10 à 40 | calcul-plus-value | 2026-12-21 | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
 | BOI-RFPI-SPI-20 | dissolution-liquidation-tup, calcul-plus-value | 2026-12-21 | § 30 lu le 21/12/2026 (correctif Quémener, extension aux particuliers) |
+| BOI-RFPI-PVI-20 | protocole-cession | 2026-12-21 | version unique du 12/09/2012, en vigueur ; § 30 lu le 23/10/2026 |
+| BOI-RPPM-PVBMI | protocole-cession | 2026-12-21 | série à lire pour le fait générateur des cessions de titres sous condition suspensive |
+| BOI-PAT-IFI-20-20-20-10 | calcul-ifi | 2026-12-21 | § 80 à 180 lus le 21/12/2026 |
+| BOI-PAT-IFI-20-30-30 | calcul-ifi | 2026-12-21 | § 20 à 350 lus le 21/12/2026 |
+| BOI-PAT-IFI-20-40-10 | calcul-ifi | 2026-12-21 | § 150 à 200 seulement lus le 21/12/2026 |
+| BOI-RES-BNC-000136 | professions-liberales | 2026-12-21 | rémunération technique lus le 21/12/2026 |
+| BOI-RSA-GER-10-30 | professions-liberales | 2026-12-21 | § 470 à 540 lus le 21/12/2026 |
 
 ## Jurisprudence
 
@@ -397,6 +450,28 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Cass. com. 14/11/2018 n° 17-15.828 (inédit) | pacte-associes | 1843-4 (rédaction antérieure à 2014) sans application à une promesse librement consentie, sauf stipulations contraires | 2026-12-21 |  |
 | Cass. com. 11/03/2014 n° 11-26.915 (publié) | pacte-associes | même solution, promesse unilatérale de vente | 2026-12-21 |  |
 | CA Douai 01/12/2022 n° 20/04891 | pacte-associes | cession forcée issue du seul pacte : pacte et 1592, non 1843-4 ; aucun pourvoi trouvé | 2026-12-21 | application d'espèce |
+| Cass. com. 28/05/2026 n° 25-12612 | socle-eca | Dutreil, trésorerie excédentaire (note du dépôt) | 2026-12-21 |  |
+| Cass. soc. 10/07/2002 | analyse-contrat | conditions de validité de la clause de non-concurrence | 2026-12-21 | référence sans numéro de pourvoi : à compléter |
+| Jurisprudence « Quémener » (CE) | calcul-plus-value, dissolution-liquidation-tup | correctif de calcul de la plus-value sur parts de société de personnes | 2026-12-21 | nom d'usage : établir la référence exacte avant toute citation |
+| TJ Bobigny 28/11/2024 n° 22/06875 | calcul-ifi | compte courant antérieur à l'IFI admis | 2026-12-21 |  |
+| TJ Compiègne 02/09/2025 n° 24/00911 | calcul-ifi | objectif principalement fiscal : balance des avantages | 2026-12-21 |  |
+| TJ Nanterre 29/09/2025 n° 24/01787 | calcul-ifi | compte courant assimilé à un prêt sans terme | 2026-12-21 |  |
+| TJ Grasse 06/08/2026 n° 25/05439 | calcul-ifi | antériorité à l'IFI insuffisante | 2026-12-21 |  |
+| Cass. 3e civ. 19/09/2024 n° 22-18.687 | sci-patrimoniale | prix de vente de la totalité des actifs : nu-propriétaire, quasi-usufruit sauf convention | 2026-12-21 |  |
+| Cass. com. 27/05/2015 n° 14-16.246 | sci-patrimoniale | réserves distribuées : quasi-usufruit | 2026-12-21 |  |
+| Cass. 1re civ. 22/06/2016 n° 15-19.471 | sci-patrimoniale | réserves distribuées : nu-propriétaire en capital | 2026-12-21 |  |
+| Cass. 3e civ. 16/02/2022 n° 20-15.164 | sci-patrimoniale | l'usufruitier de parts n'est pas associé | 2026-12-21 |  |
+| Cass. com. 10/05/2011 n° 10-18.749 | sci-patrimoniale | compte courant remboursable à tout moment sauf convention | 2026-12-21 |  |
+| Cass. com. 12/02/2025 n° 23-17.483 | sci-patrimoniale | même règle | 2026-12-21 |  |
+| TA Nîmes 16/02/2024 n° 2202021 | sci-patrimoniale | SCI à l'IS, logement gratuit d'un associé | 2026-12-21 |  |
+| TA Nice 12/12/2024 n° 2203671 | sci-patrimoniale | SCI à l'IS, logement gratuit d'un associé | 2026-12-21 |  |
+| Cass. com. 04/05/2010 n° 09-13.205 | remuneration-dirigeant | le gérant associé peut voter sa rémunération | 2026-12-21 |  |
+| Cass. com. 15/03/2017 n° 14-17.873 | remuneration-dirigeant | SARL : rémunération sans décision, restitution | 2026-12-21 |  |
+| Cass. 2e civ. 04/06/2026 n° 23-20.189 | remuneration-dirigeant | management fees requalifiés en rémunération | 2026-12-21 |  |
+| Cass. 2e civ. 12/11/2026 n° 23-14.219 | professions-liberales | dirigeant de SPFPL par actions simplifiée : régime général | 2026-12-21 |  |
+| Cass. 2e civ. 27/11/2014 n° 13-26.022 | professions-liberales | SELAS : double affiliation | 2026-12-21 |  |
+| Cass. 2e civ. 24/05/2017 n° 16-18.834 | professions-liberales | avocat directeur général de SELAS | 2026-12-21 |  |
+| Cass. 2e civ. 19/10/2023 n° 21-20.366 | professions-liberales | bénéfices de SEL distribués à la SPFPL dans l'assiette du TNS | 2026-12-21 |  |
 
 ## Textes
 
@@ -413,6 +488,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Ordonnance n° 45-2138 du 19/09/1945, art. 21 | secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13) | evaluation-titres-fonds | 2026-12-21 |
 | Loi n° 2026-534 du 25/06/2026, art. 68 | création de C. civ. art. 1865-1 : forme à peine de nullité des cessions de titres à prépondérance immobilière | socle-eca, protocole-cession, acte-definitif-titres, holding-apport, strategie-patrimoniale | 2026-12-21 |
 | Rép. min. n° 17718 (Labaronne), JOAN 08/12/2026, p. 11494 | 1865-1 : cessions à titre onéreux et gratuit ; TUP et transmission à cause de mort exclues | socle-eca, holding-apport | 2026-12-21 |
+| Ordonnance n° 2023-77 du 08/02/2023 | exercice en société des professions libérales réglementées (art. 42, 44, 46, 47, 56 à 58, 69, 75, 110 lus) | professions-liberales | 2026-12-21 |
 
 ## Pièges datés du socle (§ 5)
 

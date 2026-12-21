@@ -483,14 +483,16 @@ Claude fusionne lui-même.
 - **Livrables concernés** : tout livrable écrit destiné à être remis (fichier
   ou texte rédigé : consultation, analyse, rapport, chiffrage, évaluation,
   acte, défense) produit par `consultation-juridique`, `analyse-contrat`,
-  `strategie-patrimoniale`, `calcul-plus-value`, `evaluation-titres-fonds`,
+  `strategie-patrimoniale`, `calcul-plus-value`, `calcul-ifi`,
+  `sci-patrimoniale`, `remuneration-dirigeant`, `professions-liberales`,
+  `flux-internationaux`, `evaluation-titres-fonds`,
   `holding-apport`, `restructurations`, `dissolution-liquidation-tup`,
   `due-diligence-juridique`, `lettre-intention`, `protocole-cession`, `gap`,
   `acte-definitif-titres`, `cession-fonds`, `pacte-associes`,
   `contentieux-fiscal`.
 - **Exclus** : les réponses conversationnelles, sauf demande expresse de Yoann
   (/devil, « relecture adverse ») ; `veille-juridique`,
-  `note-information-client`, `redaction-acte`, `juridique-annuel` et les
+  `note-information-client`, `rdv-client`, `redaction-acte`, `juridique-annuel` et les
   skills d'outillage. Pour eux, `avocat-adverse` reste disponible à la
   demande, en fil unique.
 - **Seul sous-agent du livrable** : recherche, analyse, rédaction et contrôle

@@ -1,0 +1,12 @@
+{
+ "verifie_le": "21/12/2026",
+ "avertissement": "Valeurs lues à la source à cette date, données pour l'exécution du script. À relire pour chaque année d'imposition, notamment après la loi de finances.",
+ "seuil": 1300000,
+ "bareme": [[800000, 0], [1300000, 0.005], [2570000, 0.007], [5000000, 0.01], [10000000, 0.0125], [null, 0.015]],
+ "decote": {"de": 1300000, "a": 1400000, "forfait": 17500, "taux": 0.0125},
+ "abattement_residence_principale": 0.30,
+ "plafond_dettes": {"seuil_actif": 5000000, "ratio": 0.60, "part_ecartee": 0.50},
+ "dons": {"taux": 0.75, "plafond": 50000},
+ "plafonnement": 0.75,
+ "sources": {"seuil": "CGI art. 964", "bareme et décote": "CGI art. 977", "abattement": "CGI art. 973, I", "plafond_dettes": "CGI art. 974, IV", "dons": "CGI art. 978", "plafonnement": "CGI art. 979"}
+}

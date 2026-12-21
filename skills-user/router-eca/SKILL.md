@@ -1,6 +1,6 @@
 ---
 name: router-eca
-description: "Point d'entrée de l'écosystème ECA EXPERTISE quand la demande est floue, mélange plusieurs sujets ou peut relever de plusieurs skills : reformule l'intention, choisit le ou les skills et leur ordre, applique les codes de prompt. Déclencher sur : « j'ai un client qui… », « que faire dans ce cas », « comment traiter », faits bruts sans question, plusieurs opérations mélangées, message commençant par un code (/think, /critique, /gaps…). NE PAS utiliser quand la demande désigne clairement un skill (mot-clé en tête, document joint, livrable précisé) : appeler ce skill directement."
+description: "Point d'entrée de l'écosystème ECA EXPERTISE quand la demande est floue, mélange plusieurs sujets ou peut relever de plusieurs skills : reformule l'intention, choisit le ou les skills et leur ordre, applique les codes de prompt. Déclencher sur : « j'ai un client qui… », « que faire dans ce cas », « comment traiter », « quel skill utiliser », « je ne sais pas quel skill », faits bruts sans question, plusieurs opérations mélangées, message commençant par un code (/think, /critique, /gaps…). NE PAS utiliser quand la demande désigne clairement un skill (mot-clé en tête, document joint, livrable précisé) : appeler ce skill directement."
 ---
 
 # Router ECA
@@ -62,6 +62,12 @@ changement de sujet → ne rien exécuter.
 | Statuts, PV, nomination, dénomination, siège, objet, date de clôture, prorogation, capital, transformation | redaction-acte |
 | Question de droit ou de fiscalité, consultation | consultation-juridique |
 | Transmission, patrimoine, donation, succession, régime matrimonial | strategie-patrimoniale |
+| SCI ou société civile : IR ou IS, démembrement des parts, distribution, comptes courants, décès, retrait | sci-patrimoniale |
+| IFI : assiette, valeur imposable des parts, dettes, calcul, rappel | calcul-ifi |
+| Combien et comment rémunérer le dirigeant, salaire ou dividendes, TNS ou assimilé salarié | remuneration-dirigeant |
+| Profession à ordre ou office : SEL, SPFPL, patientèle, rémunération technique, cessation BNC | professions-liberales |
+| Élément étranger : client, associé, filiale, convention fiscale, retenue à la source, TVA internationale | flux-internationaux |
+| Rendez-vous à préparer, compte rendu, proposition de mission, devis | rdv-client |
 | Évaluation de titres ou d'un fonds, sortie ou rachat d'un associé, valeur d'un bloc, barème | evaluation-titres-fonds |
 | Chiffrage d'impôt sur une cession | calcul-plus-value |
 | Contrôle fiscal, rectification, réclamation | contentieux-fiscal |
@@ -87,9 +93,21 @@ Transverses toujours actifs : `socle-eca`, `positions-eca`,
 | Entrée d'un associé ou d'un salarié | consultation-juridique (mécanisme) → protocole-cession (cession simple) ou redaction-acte (augmentation) → pacte-associes |
 | Simplification d'un groupe | restructurations (Phase 1 : TUP, fusion simplifiée ou APA) → dissolution-liquidation-tup si TUP retenue → redaction-acte (statuts de la bénéficiaire) |
 | Filialisation d'une activité exploitée par une société | restructurations (APA) → pacte-associes si entrée d'un tiers |
-| Clôture d'exercice avec distribution | juridique-annuel (→ calcul si arbitrage rémunération / dividendes) |
+| Clôture d'exercice avec distribution | remuneration-dirigeant (si arbitrage rémunération / dividendes) → juridique-annuel (actes) |
+| SCI qui vend un immeuble, parts démembrées | sci-patrimoniale (qui reçoit, acte avant la vente) → calcul-plus-value → redaction-acte → calcul-ifi si foyer redevable |
+| Création ou changement de forme pour le statut du dirigeant | remuneration-dirigeant → redaction-acte (statuts, transformation) |
+| Holding envisagée pour remonter la trésorerie | remuneration-dirigeant → holding-apport → calcul-ifi si immobilier logé dans le groupe |
+| Professionnel libéral qui passe en société | professions-liberales → evaluation-titres-fonds (patientèle) → calcul-plus-value → remuneration-dirigeant → redaction-acte |
+| Patrimoine immobilier à transmettre | strategie-patrimoniale → sci-patrimoniale → calcul-ifi |
+| Dossier avec un élément étranger | flux-internationaux d'abord, puis le skill de l'opération |
+| Rendez-vous client | rdv-client (préparation) → skill métier (analyse) → rdv-client (compte rendu, devis) |
 | Réforme et clients concernés | veille-juridique → note-information-client |
 | Contrôle fiscal | contentieux-fiscal → note-information-client (client) |
+
+**Skill inconnu ou hésitation de Yoann** : ce router choisit à sa place, dit en
+une ligne pourquoi, et charge le skill retenu avec `socle-eca`. Un skill de la
+table absent de l'environnement se lit dans le dépôt
+(`skills-user/<nom>/SKILL.md`) ; ne jamais conclure qu'il n'existe pas.
 
 Annoncer l'enchaînement en une ligne : « Cette demande active [A] pour [x],
 puis [B] pour [y]. » Ne jamais fusionner deux cadres en silence.
