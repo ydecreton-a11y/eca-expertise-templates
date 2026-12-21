@@ -22,19 +22,22 @@ Tâche programmée du mercredi                      → VEILLE INTERNE + POWERPO
 
 Un texte récent peut avoir été corrigé par erratum, différé, ou attendre ses
 décrets. Ordre de consultation (socle § 2) :
-1. **JORF** : derniers journaux officiels (Légifrance) ; texte intégral, date
-   d'entrée en vigueur, dispositions transitoires.
+1. **JORF** : sommaire de chaque numéro de la période, toutes pages
+   (Connecteurs juridiques), puis texte intégral (Légifrance), date d'entrée en
+   vigueur, dispositions transitoires ; décrets encore attendus d'une loi :
+   échéancier d'application.
 2. **Textes consolidés à date** (LibreJustice) : droit antérieur vs droit
    nouveau, article par article.
-3. **Doctrine** : BOFiP (Casus pour la liste des publications et actualités
-   récentes par série, en contrôlant sa date d'intégration ; Legal Data Hunter)
-   — instruction publiée ou attendue ; au-delà de la date d'intégration de
-   Casus, BOFiP en ligne.
-4. **Jurisprudence** : CE, CAA, TA (Légifrance, LibreJustice, Casus) ; Cass. et CA
+3. **Doctrine** : actualités du BOFiP de la période, une par une, et version
+   comparée du document touché (Connecteurs juridiques, copie quotidienne ;
+   Legal Data Hunter ou Casus en repli) ; doctrine sociale : actualités du BOSS.
+4. **Jurisprudence** : CE, CAA, TA (nouveautés de Connecteurs juridiques ;
+   Légifrance, LibreJustice) ; Cass. et CA
    (Pourvoi, avec portée et parcours procédural) ; CJUE (OpenEU).
 5. **Union** : directives, règlements, procédures législatives (OpenEU).
 6. **Réponses ministérielles** publiées sur la période (JO Assemblée nationale
-   et JO Sénat) : texte intégral de la réponse lu avant reprise ; assemblée,
+   et JO Sénat ; Connecteurs juridiques, source parlementaire, question par
+   question) : texte intégral de la réponse lu avant reprise ; assemblée,
    législature, numéro, date et page.
 7. **Base Notion Veille** : vérifier que le sujet n'a pas déjà été traité.
 

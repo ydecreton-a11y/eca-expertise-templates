@@ -199,7 +199,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 80,
+     "ligne": 81,
      "extrait": "pour la perception du prix (C. civ. 1424, vérifié 23/10/2026)."
     },
     {
@@ -224,12 +224,12 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 482,
+     "ligne": 484,
      "extrait": "1.  Comparution et qualités (⚠️ conjoint, Art. 1424 C. civ. si parts communes)"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 583,
+     "ligne": 585,
      "extrait": "- [ ] Consentement du conjoint traité si parts communes (Art. 1424 C. civ.),"
     }
    ]
@@ -246,12 +246,12 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 98,
+     "ligne": 99,
      "extrait": "C. civ. 1321 s., vérifié 23/10/2026 pour 1321 : consentement du débiteur"
     },
     {
      "skill": "acte-definitif-titres",
-     "ligne": 98,
+     "ligne": 99,
      "extrait": "C. civ. 1321 s., vérifié 23/10/2026 pour 1321 : consentement du débiteur"
     }
    ]
@@ -268,7 +268,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 162,
+     "ligne": 163,
      "extrait": "| Enregistrement | Les actes portant cession d'actions ou de parts sociales s'enregistrent dans le délai d'un mois à compter de leur date (CGI art. 635, 2, 7°) "
     },
     {
@@ -283,7 +283,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 386,
+     "ligne": 388,
      "extrait": "délai d'un mois à compter de leur date (CGI art. 635, 2, 7°) ; pour une mutation"
     },
     {
@@ -320,7 +320,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 162,
+     "ligne": 163,
      "extrait": "| Enregistrement | Les actes portant cession d'actions ou de parts sociales s'enregistrent dans le délai d'un mois à compter de leur date (CGI art. 635, 2, 7°) "
     },
     {
@@ -351,12 +351,17 @@
     {
      "skill": "protocole-cession",
      "ligne": 138,
-     "extrait": "| Société à prépondérance immobilière | — | Selon la forme | CGI Art. 726 I 2° — taux majoré |"
+     "extrait": "| Société à prépondérance immobilière (parts **ou actions**) | Selon la forme et les statuts | **À peine de nullité** : acte authentique, acte contresigné par a"
     },
     {
      "skill": "protocole-cession",
      "ligne": 374,
      "extrait": "CGI Art. 726 — taux différenciés selon la forme sociale et le caractère de"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 337,
+     "extrait": "| Cession de titres à prépondérance immobilière : **forme à peine de nullité** | Depuis le **27/06/2026**, la cession de parts **ou d'actions** d'une personne m"
     }
    ]
   },
@@ -372,7 +377,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 163,
+     "ligne": 164,
      "extrait": "| Mutation sous condition suspensive | Le régime fiscal et les valeurs imposables s'apprécient à la date de réalisation de la condition (CGI art. 676) : calcule"
     },
     {
@@ -387,7 +392,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 388,
+     "ligne": 390,
      "extrait": "s'apprécient à la date de réalisation de la condition (CGI art. 676). Prévoir"
     }
    ]
@@ -404,7 +409,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 164,
+     "ligne": 165,
      "extrait": "| Dépôt au greffe (parts sociales, statuts modifiés) | Actes modificatifs déposés dans le délai d'un mois à compter de leur date, avec un exemplaire des statuts"
     },
     {
@@ -426,7 +431,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 165,
+     "ligne": 166,
      "extrait": "| Bénéficiaires effectifs | Obligation d'obtenir et de conserver des informations à jour (C. mon. fin. L. 561-45-1) ; déclaration au RCS (L. 561-46 ; version en"
     }
    ]
@@ -455,12 +460,12 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 165,
+     "ligne": 166,
      "extrait": "| Bénéficiaires effectifs | Obligation d'obtenir et de conserver des informations à jour (C. mon. fin. L. 561-45-1) ; déclaration au RCS (L. 561-46 ; version en"
     },
     {
      "skill": "maintenance-skills",
-     "ligne": 79,
+     "ligne": 80,
      "extrait": "⚠️ **Piège constaté le 23/10/2026 (C. mon. fin. L. 561-46).** Une version"
     },
     {
@@ -482,7 +487,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 166,
+     "ligne": 167,
      "extrait": "| Plus-value du cédant | CGI art. 150-0 A s. ; formulaire en vigueur ; renvoi `calcul-plus-value` |"
     },
     {
@@ -497,7 +502,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 398,
+     "ligne": 400,
      "extrait": "| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par l"
     }
    ]
@@ -514,7 +519,7 @@
    "occurrences": [
     {
      "skill": "acte-definitif-titres",
-     "ligne": 167,
+     "ligne": 168,
      "extrait": "| Crédit-vendeur | Demande de paiement échelonné de l'impôt : CGI art. 1681 F, I bis — conditions et date limite de demande (voir `protocole-cession` § 4.2) |"
     },
     {
@@ -524,17 +529,17 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 399,
+     "ligne": 401,
      "extrait": "| Crédit-vendeur | **CGI Art. 1681 F, I bis** — plan de règlement échelonné de l'IR sur demande | Conditions cumulatives strictes (voir ci-dessous) |"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 402,
+     "ligne": 404,
      "extrait": "**Crédit-vendeur — CGI Art. 1681 F, I bis (vérifié 23/10/2026).** Le plan de"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 587,
+     "ligne": 589,
      "extrait": "- [ ] Crédit-vendeur : compatibilité avec CGI Art. 1681 F, I bis vérifiée"
     }
    ]
@@ -674,12 +679,12 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     },
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     }
    ]
   },
@@ -696,12 +701,12 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     },
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     }
    ]
   },
@@ -722,7 +727,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 294,
+     "ligne": 330,
      "extrait": "| LMNP — réintégration des amortissements | Le prix d'acquisition est minoré des amortissements déduits, **mais** des exceptions ont été ajoutées (résidences ét"
     }
    ]
@@ -740,7 +745,7 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     }
    ]
   },
@@ -757,7 +762,7 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     }
    ]
   },
@@ -774,7 +779,7 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 80,
-     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI (Casus, Legal Data H"
+     "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     },
     {
      "skill": "calcul-plus-value",
@@ -788,7 +793,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 293,
+     "ligne": 329,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -837,7 +842,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 293,
+     "ligne": 329,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -877,7 +882,7 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 83,
-     "extrait": "| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOFiP RPPM-PVBMI-30 |"
+     "extrait": "| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOI-RPPM-PVBMI-30-10-60-10 à 40, version à la date utile (refonte du 10/08/2026) |"
     }
    ]
   },
@@ -894,21 +899,21 @@
     {
      "skill": "calcul-plus-value",
      "ligne": 83,
-     "extrait": "| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOFiP RPPM-PVBMI-30 |"
+     "extrait": "| Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOI-RPPM-PVBMI-30-10-60-10 à 40, version à la date utile (refonte du 10/08/2026) |"
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 107,
+     "ligne": 115,
      "extrait": "150-0 B ter CGI pour bénéficier du report d'imposition.\""
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 199,
+     "ligne": 207,
      "extrait": "II. Problématique : Conditions d'application de l'Art. 150-0 B ter CGI"
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 203,
+     "ligne": 211,
      "extrait": "III. Règles : art. 150-0 B ter CGI dans sa version à la date de l'apport"
     },
     {
@@ -923,12 +928,12 @@
     },
     {
      "skill": "legal-hallucination-checker",
-     "ligne": 105,
+     "ligne": 107,
      "extrait": "| `Art. [N] CGI` / `Art. [N] C. civ.` / `Art. L[N] LPF` | Article de code | Art. 150-0 B ter CGI |"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 409,
+     "ligne": 411,
      "extrait": "au sens du 2° du III de l'Art. 150-0 B ter CGI ;"
     },
     {
@@ -972,12 +977,12 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 235,
+     "ligne": 240,
      "extrait": "(CGI art. 39, 1, 1° et 111, d) et les dépenses du relevé de l'article"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 308,
+     "ligne": 313,
      "extrait": "> En premier lieu, l'article 39, 1-5° du CGI admet la déductibilité des"
     },
     {
@@ -1087,7 +1092,7 @@
     },
     {
      "skill": "evaluation-titres-fonds",
-     "ligne": 150,
+     "ligne": 151,
      "extrait": "- **IS normatif :** relire l'art. 219 du CGI en vigueur (taux réduit PME, plafond, conditions)."
     },
     {
@@ -1126,7 +1131,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 205,
+     "ligne": 213,
      "extrait": "lus à la source, jamais de mémoire), CDHR (art. 224 CGI), doctrine BOFiP"
     },
     {
@@ -1136,17 +1141,17 @@
     },
     {
      "skill": "legal-hallucination-checker",
-     "ligne": 487,
+     "ligne": 515,
      "extrait": "l'art. 224 CGI)."
     },
     {
      "skill": "socle-eca",
-     "ligne": 302,
+     "ligne": 339,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     },
     {
      "skill": "socle-eca",
-     "ligne": 302,
+     "ligne": 339,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     }
    ]
@@ -1200,7 +1205,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 297,
+     "ligne": 333,
      "extrait": "| Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile"
     }
    ]
@@ -1293,12 +1298,12 @@
     },
     {
      "skill": "due-diligence-juridique",
-     "ligne": 34,
+     "ligne": 35,
      "extrait": "| Cession de fonds | Baux commerciaux, contrats de travail L1224-1, licences, marques |"
     },
     {
      "skill": "due-diligence-juridique",
-     "ligne": 62,
+     "ligne": 63,
      "extrait": "- Art. L1224-1 : transfert automatique si cession de fonds"
     },
     {
@@ -1532,7 +1537,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 298,
+     "ligne": 334,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
@@ -1569,7 +1574,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 582,
+     "ligne": 584,
      "extrait": "discordance L. 23-10-7 traitée par prudence"
     }
    ]
@@ -1608,8 +1613,8 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 75,
-     "extrait": "paragraphe et sa date de publication (opposabilité art. L. 80 A LPF)."
+     "ligne": 77,
+     "extrait": "(opposabilité art. L. 80 A LPF)."
     },
     {
      "skill": "contentieux-fiscal",
@@ -1619,21 +1624,26 @@
     {
      "skill": "contentieux-fiscal",
      "ligne": 90,
-     "extrait": "Hunter, avec le paragraphe exact. La position opposable (L. 80 A) s'apprécie"
+     "extrait": "exact. La position opposable (L. 80 A) s'apprécie dans la version du BOFiP en"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 115,
+     "ligne": 120,
      "extrait": "| **BOFiP** | Existe-t-il une position administrative plus favorable ? (Art. L80 A LPF) |"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 347,
+     "ligne": 352,
      "extrait": "- [ ] Position BOFiP opposable (Art. L80 A LPF) recherchée"
     },
     {
      "skill": "socle-eca",
-     "ligne": 129,
+     "ligne": 91,
+     "extrait": "| Doctrine BOFiP **à une date donnée** (L. 80 A LPF), comparaison de deux versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice |"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 135,
      "extrait": "donnée (art. L. 80 A LPF) se lit dans la version datée du BOFiP, via"
     }
    ]
@@ -1650,7 +1660,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 141,
+     "ligne": 149,
      "extrait": "— Intérêt de retard et majorations (CGI art. 1727 et s. — taux lus à la source)"
     }
    ]
@@ -1672,13 +1682,13 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 142,
+     "ligne": 150,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
      "skill": "holding-apport",
      "ligne": 46,
-     "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; jurisprudence récente (Légifrance, LibreJustice, Cas"
+     "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
    ]
   },
@@ -1762,12 +1772,12 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 186,
+     "ligne": 191,
      "extrait": "### 4.2 Réclamation préalable (LPF L. 190 et R*196-1 s.)"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 203,
+     "ligne": 208,
      "extrait": "En application des articles L. 190 et R*196-1 [ou R*196-3] du LPF, [contribuable]"
     }
    ]
@@ -1788,17 +1798,17 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 186,
+     "ligne": 191,
      "extrait": "### 4.2 Réclamation préalable (LPF L. 190 et R*196-1 s.)"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 189,
+     "ligne": 194,
      "extrait": "- délai général : LPF R*196-1 (version en vigueur depuis le 30/07/2026,"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 203,
+     "ligne": 208,
      "extrait": "En application des articles L. 190 et R*196-1 [ou R*196-3] du LPF, [contribuable]"
     },
     {
@@ -1818,12 +1828,12 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 299,
+     "ligne": 335,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     },
     {
      "skill": "socle-eca",
-     "ligne": 299,
+     "ligne": 335,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     }
    ]
@@ -1840,7 +1850,7 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 194,
+     "ligne": 199,
      "extrait": "- autres délais spéciaux (R*196-2 et suivants) selon l'impôt."
     }
    ]
@@ -1857,17 +1867,17 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 203,
+     "ligne": 208,
      "extrait": "En application des articles L. 190 et R*196-1 [ou R*196-3] du LPF, [contribuable]"
     },
     {
      "skill": "socle-eca",
-     "ligne": 299,
+     "ligne": 335,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     },
     {
      "skill": "socle-eca",
-     "ligne": 299,
+     "ligne": 335,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     }
    ]
@@ -1884,17 +1894,17 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 225,
+     "ligne": 230,
      "extrait": "### 4.3 Saisine de la commission (LPF L. 59 s.)"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 242,
+     "ligne": 247,
      "extrait": "compétente (départementale, nationale) lus dans le LPF en vigueur (L. 59 s., R*59-1)"
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 256,
+     "ligne": 261,
      "extrait": "application de l'article L. 59 du LPF, eu égard au désaccord persistant"
     }
    ]
@@ -1911,7 +1921,7 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 242,
+     "ligne": 247,
      "extrait": "compétente (départementale, nationale) lus dans le LPF en vigueur (L. 59 s., R*59-1)"
     }
    ]
@@ -2123,7 +2133,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 52,
+     "ligne": 53,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -2150,7 +2160,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 52,
+     "ligne": 53,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -2239,7 +2249,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 296,
+     "ligne": 332,
      "extrait": "| Droit de partage | Taux réduit réservé aux partages consécutifs à un divorce, une séparation de corps ou une rupture de PACS ; un changement de régime matrimo"
     },
     {
@@ -2262,7 +2272,7 @@
     {
      "skill": "dissolution-liquidation-tup",
      "ligne": 55,
-     "extrait": "| Associés non-résidents | Retenue à la source, convention fiscale applicable | Casus (convention fiscale, à contrôler sur le PDF officiel) ; CGI art. 119 bis |"
+     "extrait": "| Associés non-résidents | Retenue à la source, convention fiscale applicable | Casus ou Connecteurs juridiques (convention fiscale, à contrôler sur le PDF offi"
     }
    ]
   },
@@ -2484,12 +2494,12 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 398,
+     "ligne": 400,
      "extrait": "| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par l"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 437,
+     "ligne": 439,
      "extrait": "échéant des sommes reçues au titre de la GAP (CGI Art. 150-0 D, 14)"
     }
    ]
@@ -2636,13 +2646,13 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 142,
+     "ligne": 150,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
      "skill": "holding-apport",
      "ligne": 46,
-     "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; jurisprudence récente (Légifrance, LibreJustice, Cas"
+     "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
    ]
   },
@@ -2702,7 +2712,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |"
     },
     {
@@ -2724,7 +2734,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |"
     }
    ]
@@ -2741,7 +2751,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une"
     }
    ]
@@ -2758,7 +2768,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une"
     },
     {
@@ -2790,7 +2800,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 52,
+     "ligne": 53,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -2817,7 +2827,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 54,
+     "ligne": 55,
      "extrait": "| Conventions intragroupe | Prix de marché, conventions réglementées, TVA des prestations | C. com. conventions réglementées ; CGI art. 57 si international |"
     }
    ]
@@ -3427,7 +3437,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 297,
+     "ligne": 333,
      "extrait": "| Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile"
     }
    ]
@@ -3449,13 +3459,8 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 225,
+     "ligne": 234,
      "extrait": "> \"L'article 787 B du CGI assimile à une société exerçant une activité"
-    },
-    {
-     "skill": "consultation-juridique",
-     "ligne": 235,
-     "extrait": "> l'engagement individuel de conservation (CGI art. 787 B, version en vigueur"
     },
     {
      "skill": "note-information-client",
@@ -3464,7 +3469,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 300,
+     "ligne": 336,
      "extrait": "| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Don"
     },
     {
@@ -3491,7 +3496,7 @@
    "occurrences": [
     {
      "skill": "evaluation-titres-fonds",
-     "ligne": 160,
+     "ligne": 161,
      "extrait": "- **Position à motiver :** la procédure légale de la SARL (C. com. art. L. 223-14 — vérifié 28/10/2026 ; prix fixé selon C. civ. art. 1843-4 — vérifié 28/10/202"
     },
     {
@@ -3501,7 +3506,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 374,
+     "ligne": 411,
      "extrait": "conventionnel exprès à l'art. 1843-4 C. civ. dans la clause d'expertise)."
     }
    ]
@@ -3523,7 +3528,7 @@
    "occurrences": [
     {
      "skill": "evaluation-titres-fonds",
-     "ligne": 160,
+     "ligne": 161,
      "extrait": "- **Position à motiver :** la procédure légale de la SARL (C. com. art. L. 223-14 — vérifié 28/10/2026 ; prix fixé selon C. civ. art. 1843-4 — vérifié 28/10/202"
     },
     {
@@ -3733,7 +3738,7 @@
    "occurrences": [
     {
      "skill": "protocole-cession",
-     "ligne": 398,
+     "ligne": 400,
      "extrait": "| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par l"
     }
    ],
@@ -3751,7 +3756,7 @@
    "occurrences": [
     {
      "skill": "protocole-cession",
-     "ligne": 483,
+     "ligne": 485,
      "extrait": "2.  Exposé préalable (valeur interprétative — Art. 1188 C. civ. ; y consigner"
     }
    ]
@@ -4867,7 +4872,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 293,
+     "ligne": 329,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -4884,7 +4889,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 295,
+     "ligne": 331,
      "extrait": "| Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 23/10/2026 | CGI"
     },
     {
@@ -4906,7 +4911,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 300,
+     "ligne": 336,
      "extrait": "| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Don"
     },
     {
@@ -4928,7 +4933,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 302,
+     "ligne": 339,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     }
    ],
@@ -5166,14 +5171,14 @@
    "code": "code-civil",
    "article": "1832",
    "cle_librejustice": "1832",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
    "etat_source": null,
    "occurrences": [
     {
      "skill": "strategie-patrimoniale",
      "ligne": 76,
-     "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément | C. civ. art. 1832 s. |"
+     "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullit"
     }
    ]
   },
@@ -5240,12 +5245,12 @@
    "occurrences": [
     {
      "skill": "veille-juridique",
-     "ligne": 252,
+     "ligne": 255,
      "extrait": "**CE, 9 octobre 2024, n° 490685 (mentionné aux tables) — usufruit temporaire, art. 13, 5 CGI**"
     },
     {
      "skill": "veille-juridique",
-     "ligne": 256,
+     "ligne": 259,
      "extrait": "> dérogatoires de l'art. 13, 5 CGI, s'entend de la constitution initiale à titre"
     }
    ]
@@ -5417,7 +5422,7 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 229,
+     "ligne": 234,
      "extrait": "- Compétence de la commission (LPF L. 59 A, vérifié 26/10/2026 ; nouvelle"
     }
    ]
@@ -5434,7 +5439,7 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 235,
+     "ligne": 240,
      "extrait": "(CGI art. 39, 1, 1° et 111, d) et les dépenses du relevé de l'article"
     }
    ]
@@ -5451,7 +5456,7 @@
    "occurrences": [
     {
      "skill": "contentieux-fiscal",
-     "ligne": 236,
+     "ligne": 241,
      "extrait": "54 quater ; sur la valeur vénale servant de base à la TVA immobilière."
     }
    ]
@@ -5494,12 +5499,12 @@
    "occurrences": [
     {
      "skill": "evaluation-titres-fonds",
-     "ligne": 109,
+     "ligne": 110,
      "extrait": "- stock à sa valeur comptable (prix de revient), sans décote forfaitaire : Mémento, rubrique « Stocks et valeurs réalisables à court terme » de l'actif net (val"
     },
     {
      "skill": "evaluation-titres-fonds",
-     "ligne": 137,
+     "ligne": 138,
      "extrait": "- **Produits liés au fonctionnement normal de l'activité** (ex. cartes cadeaux non utilisées à leur expiration, rattachées en produit selon CGI art. 38, 2 bis —"
     },
     {
@@ -5658,12 +5663,12 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 298,
+     "ligne": 334,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     },
     {
      "skill": "socle-eca",
-     "ligne": 298,
+     "ligne": 334,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
@@ -5690,12 +5695,12 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 298,
+     "ligne": 334,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     },
     {
      "skill": "socle-eca",
-     "ligne": 298,
+     "ligne": 334,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
@@ -5840,6 +5845,53 @@
      "extrait": "morale ventilés en « éligibles » (cohérence avec l'IFU) — CGI art. 243 bis,"
     }
    ]
+  },
+  {
+   "id": "code-civil:1865-1",
+   "type": "article",
+   "code": "code-civil",
+   "article": "1865-1",
+   "cle_librejustice": "1865-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "acte-definitif-titres",
+     "ligne": 64,
+     "extrait": "| Toute société **à prépondérance immobilière** (parts ou actions) | S'ajoute à la ligne ci-dessus : forme exigée **à peine de nullité** | Acte authentique, act"
+    },
+    {
+     "skill": "holding-apport",
+     "ligne": 49,
+     "extrait": "| Titres à prépondérance immobilière apportés | Forme à peine de nullité (acte authentique, avocat ou expert-comptable habilité) ; application à l'apport déduit"
+    },
+    {
+     "skill": "maintenance-skills",
+     "ligne": 129,
+     "extrait": "devrait les citer (précédent : C. civ. art. 1865-1, créé le 27/06/2026 et"
+    },
+    {
+     "skill": "protocole-cession",
+     "ligne": 138,
+     "extrait": "| Société à prépondérance immobilière (parts **ou actions**) | Selon la forme et les statuts | **À peine de nullité** : acte authentique, acte contresigné par a"
+    },
+    {
+     "skill": "protocole-cession",
+     "ligne": 383,
+     "extrait": "**forme de l'acte, à peine de nullité** (C. civ. art. 1865-1) : la trancher dès"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 337,
+     "extrait": "| Cession de titres à prépondérance immobilière : **forme à peine de nullité** | Depuis le **27/06/2026**, la cession de parts **ou d'actions** d'une personne m"
+    },
+    {
+     "skill": "strategie-patrimoniale",
+     "ligne": 76,
+     "extrait": "| SCI familiale | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de parts : forme à peine de nullit"
+    }
+   ]
   }
  ],
  "bofip": [
@@ -5848,8 +5900,8 @@
    "skills": [
     "protocole-cession"
    ],
-   "note": "§ 30 — date de la cession sous condition suspensive (PV immobilières) ; repéré le 23/10/2026",
-   "derniere_verification": "2026-10-23",
+   "note": "version unique du 12/09/2012, en vigueur ; § 30 lu le 23/10/2026",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
   },
   {
@@ -5866,7 +5918,7 @@
    "skills": [
     "contentieux-fiscal"
    ],
-   "note": "exemple de rédaction (§ X) marqué INCERTAIN dans le skill",
+   "note": "version du 02/08/2017, en vigueur ; exemple marqué INCERTAIN dans le skill, paragraphe à lire",
    "derniere_verification": null,
    "statut_verification": "a_verifier"
   },
@@ -5875,26 +5927,26 @@
    "skills": [
     "strategie-patrimoniale"
    ],
-   "note": "",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "note": "Dutreil — version du 10/08/2026 ; § 1 à 190 et 300 lus ; suite à lire à l'usage",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie"
   },
   {
    "id": "BOI-RPPM-PVBMI-30-10-60",
    "skills": [
     "legal-hallucination-checker"
    ],
-   "note": "exemple de format dans la table des motifs",
-   "derniere_verification": null,
-   "statut_verification": "a_verifier"
+   "note": "plan général, version du 10/08/2026 ; contenu dans les sous-documents 10 à 40",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie"
   },
   {
    "id": "BOI-RPPM-PVBMI-20-10-10-30",
    "skills": [
     "gap"
    ],
-   "note": "version du 20/12/2019 — § 10 à 140 : clause de garantie de passif (versement à la société § 30, convention contemporaine § 50, caractère définitif § 60-70, limite § 80, réclamation R*196-1 c § 110, pièces § 120-130) ; antérieure au décret n° 2026-692",
-   "derniere_verification": "2026-10-26",
+   "note": "version du 20/12/2019 toujours en vigueur le 21/12/2026 — § 10 à 140 lus le 26/10/2026 ; antérieure au décret n° 2026-692",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
   },
   {
@@ -5902,8 +5954,8 @@
    "skills": [
     "gap"
    ],
-   "note": "§ 1 — réduction du prix de cession d'un élément de l'actif immobilisé au cours d'un exercice postérieur (CGI art. 39 duodecies, 9)",
-   "derniere_verification": "2026-10-26",
+   "note": "version unique du 12/09/2012, en vigueur ; § 1 lu le 26/10/2026",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
   },
   {
@@ -5911,8 +5963,8 @@
    "skills": [
     "contentieux-fiscal"
    ],
-   "note": "provisions pour dépréciation des stocks et des créances douteuses ou litigieuses (version du 01/04/2015) ; identifiant vérifié, paragraphe à lire à chaque usage",
-   "derniere_verification": "2026-10-26",
+   "note": "version du 01/04/2015, en vigueur ; paragraphe à lire à chaque usage",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
   },
   {
@@ -5920,8 +5972,8 @@
    "skills": [
     "contentieux-fiscal"
    ],
-   "note": "caractère probable de la perte ou de la charge (version du 12/09/2012) ; identifiant vérifié",
-   "derniere_verification": "2026-10-26",
+   "note": "version unique du 12/09/2012, en vigueur",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
   },
   {
@@ -5929,9 +5981,27 @@
    "skills": [
     "consultation-juridique"
    ],
-   "note": "Dutreil — transmission de parts ou actions ; B : cas particulier des sociétés holdings ; identifiant vérifié",
-   "derniere_verification": "2026-10-26",
+   "note": "Dutreil — version du 10/08/2026 (LF 2026, art. 8) ; § 1 à 190 et 300 lus ; version précédente du 30/05/2024",
+   "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
+  },
+  {
+   "id": "BOI-RPPM-PVBMI-30-10-60-10 à 40",
+   "skills": [
+    "holding-apport"
+   ],
+   "note": "refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage",
+   "derniere_verification": null,
+   "statut_verification": "a_verifier"
+  },
+  {
+   "id": "BOI-RPPM-PVBMI-30-10-60-10 à 40",
+   "skills": [
+    "calcul-plus-value"
+   ],
+   "note": "refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage",
+   "derniere_verification": null,
+   "statut_verification": "a_verifier"
   }
  ],
  "jurisprudence": [
@@ -6218,6 +6288,27 @@
    ],
    "objet": "secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13)",
    "derniere_verification": "2026-10-28"
+  },
+  {
+   "id": "Loi n° 2026-534 du 25/06/2026, art. 68",
+   "skills": [
+    "socle-eca",
+    "protocole-cession",
+    "acte-definitif-titres",
+    "holding-apport",
+    "strategie-patrimoniale"
+   ],
+   "objet": "création de C. civ. art. 1865-1 : forme à peine de nullité des cessions de titres à prépondérance immobilière",
+   "derniere_verification": "2026-12-21"
+  },
+  {
+   "id": "Rép. min. n° 17718 (Labaronne), JOAN 08/12/2026, p. 11494",
+   "skills": [
+    "socle-eca",
+    "holding-apport"
+   ],
+   "objet": "1865-1 : cessions à titre onéreux et gratuit ; TUP et transmission à cause de mort exclues",
+   "derniere_verification": "2026-12-21"
   }
  ],
  "pieges_dates_socle": [

@@ -66,16 +66,24 @@ ce qui manque et le demander avant de continuer.
 ## PHASE 2 — Recherche et vérification des sources
 
 Suivre la carte des connecteurs (socle § 2) et les règles du socle § 3 :
-- **Balayage initial** : recherche ouverte Casus sur la question de droit, pour
-  repérer ensemble articles, BOFiP, jurisprudence et réponses ministérielles ;
-  chaque résultat retenu se lit ensuite en texte intégral.
-- **Textes** : version en vigueur à la date du fait générateur (LibreJustice
-  pour la lecture à date, Légifrance et Casus en recoupement).
-- **Doctrine fiscale** : BOFiP via Casus ou Legal Data Hunter ; noter le
-  paragraphe et sa date de publication (opposabilité art. L. 80 A LPF).
-- **Jurisprudence** : administrative (Légifrance, LibreJustice, Casus) ; judiciaire
+- **Balayage initial** : recherche ouverte (Casus ; quota épuisé :
+  LibreJustice) sur la question de droit, pour repérer ensemble articles, BOFiP,
+  jurisprudence et réponses ministérielles ; chaque résultat retenu se lit
+  ensuite en texte intégral.
+- **Textes** : version en vigueur à la date du fait générateur (LibreJustice ou
+  Connecteurs juridiques pour la lecture à date, Légifrance en recoupement).
+- **Doctrine fiscale** : version du BOFiP applicable à la date des faits
+  (Connecteurs juridiques) ; noter le paragraphe et la date de la version
+  (opposabilité art. L. 80 A LPF).
+- **Jurisprudence** : administrative (Connecteurs juridiques, avec les
+  conclusions du rapporteur public ; LibreJustice, Légifrance) ; judiciaire
   (Pourvoi, avec parcours procédural) ; Union (OpenEU). Lire la décision, pas
   son résumé ; qualifier sa portée (principe / espèce, publiée ou non).
+- **Exhaustivité, sur le point qui commande la conclusion** : tout ce qui cite
+  l'article en cause et toute réponse ministérielle récente (Connecteurs
+  juridiques), y compris les décisions défavorables.
+- **Texte ambigu ou récent** : travaux préparatoires de l'article, puis
+  échéancier des décrets d'application.
 - **Positions ECA** et **modules de formation du dépôt** couvrant le sujet
   (socle § 4) : compléments, jamais substituts.
 - Une recherche qui n'aboutit pas est consignée (outil, requête) et le point
@@ -109,7 +117,7 @@ II. PROBLÉMATIQUE(S) JURIDIQUE(S)
 III. RÈGLES DE DROIT APPLICABLES
    Textes, articles, principes généraux, jurisprudence.
    [Références lues et vérifiées à la source : Légifrance, LibreJustice,
-    Casus, Legal Data Hunter (BOFiP), Pourvoi]
+    Connecteurs juridiques, Casus, Legal Data Hunter (BOFiP), Pourvoi]
    Distinguer : droit positif / doctrine administrative / jurisprudence
 
 IV. ANALYSE
@@ -219,7 +227,8 @@ III. Règles : art. 150-0 B ter CGI dans sa version à la date de l'apport
 ### Exemple 2 — Signal ⚠️ INCERTAIN correctement utilisé
 
 **Situation :** Pacte Dutreil sur les titres d'une holding animatrice ; régime
-modifié par la loi de finances pour 2026, doctrine BOFiP antérieure à cette loi.
+modifié par la loi de finances pour 2026 ; transmission du 15/04/2026, doctrine
+publiée seulement le 10/08/2026.
 
 **Formulation correcte :**
 > "L'article 787 B du CGI assimile à une société exerçant une activité
@@ -228,12 +237,12 @@ modifié par la loi de finances pour 2026, doctrine BOFiP antérieure à cette l
 > date de la transmission]. En matière de droits de mutation à titre gratuit, la
 > qualification relève du juge judiciaire [arrêts de la chambre commerciale lus
 > et vérifiés]. Toutefois :
-> ⚠️ INCERTAIN — Le commentaire administratif du régime (BOI-ENR-DMTG-10-20-40-10,
-> § 50 et 55 sur les holdings, version du 30/05/2024, vérifié 26/10/2026) est
-> antérieur à la loi n° 2026-103 du 19 février 2026 (art. 8), qui a notamment
-> exclu de l'exonération les actifs non affectés à l'activité et allongé
-> l'engagement individuel de conservation (CGI art. 787 B, version en vigueur
-> depuis le 21/02/2026, vérifié 26/10/2026) : il ne commente pas ces règles.
-> Rechercher une mise à jour avant de structurer le Dutreil."
+> ⚠️ INCERTAIN — À la date de la transmission, le commentaire en ligne
+> (BOI-ENR-DMTG-10-20-40-10, version du 30/05/2024) ne traitait pas des règles
+> issues de la loi n° 2026-103 du 19 février 2026 (art. 8). La version du
+> 10/08/2026 les commente pour les transmissions à compter du 21/02/2026 :
+> exclusion de certains biens dits somptuaires, engagement individuel porté de
+> quatre à six ans. Appliquer la loi ; ne pas présenter la version du
+> 30/05/2024 comme une garantie sur ces deux points."
 
 ---

@@ -41,11 +41,12 @@ l'apporteur (titres communs → consentement), démembrements, garanties bancair
 
 | Sujet | Contrôle | Points d'entrée |
 |---|---|---|
-| Report d'imposition | Condition de contrôle de la holding, obligations de conservation, cession dans le délai et réinvestissement (quotité, nature, délai), déclarations annuelles | CGI art. 150-0 B ter (version à la date de l'apport, LF récentes) + BOFiP correspondant via Casus ou Legal Data Hunter |
+| Report d'imposition | Condition de contrôle de la holding, obligations de conservation, cession dans le délai et réinvestissement (quotité, nature, délai), déclarations annuelles | CGI art. 150-0 B ter (version à la date de l'apport, LF récentes) + BOI-RPPM-PVBMI-30-10-60-10 à 40 (refondus le 10/08/2026 après la LF 2026, art. 11 ; le -20 modifié à nouveau le 27/08/2026) : lire la version à la date utile, les paragraphes distinguant les cessions selon leur date |
 | Coût global | Purge vs report, CEHR et CDHR des années concernées | Renvoi `calcul-plus-value` ; CGI art. 223 sexies et 224 |
-| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; jurisprudence récente (Légifrance, LibreJustice, Casus) |
+| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article en cause et position de l'administration (Connecteurs juridiques), à distinguer de la jurisprudence ; jurisprudence récente |
 | Valeur d'apport | Méthode, cohérence avec une cession proche, surévaluation | Rapport du commissaire aux apports |
 | Commissaire aux apports | Obligation ou dispense selon la forme et les seuils en vigueur ; responsabilité des associés en cas de dispense | C. com. L. 223-9 (SARL), L. 225-147 (SA, SAS par renvoi), textes réglementaires des seuils |
+| Titres à prépondérance immobilière apportés | Forme à peine de nullité (acte authentique, avocat ou expert-comptable habilité) ; application à l'apport déduite de la réponse ministérielle, non jugée : retenir la forme protectrice | C. civ. art. 1865-1 ; socle § 5 (vérifié 21/12/2026) |
 | Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte | Statuts et pacte de la société apportée |
 | Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |
 | Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une ou plusieurs personnes physiques : une holding ne peut pas en être gérante | C. com. L. 227-7 (SAS) ; L. 223-18 (SARL, vérifié 23/10/2026) |

@@ -74,8 +74,8 @@ TRANSACTION proposée ?
 - Éléments factuels contradictoires à l'argumentaire de l'administration
 - Pièces justificatives disponibles
 - Positions BOFiP favorables applicables (Art. L80 A LPF)
-- Jurisprudence récente favorable (recherchée et lue à la source : Légifrance,
-  LibreJustice, Casus, Pourvoi)
+- Jurisprudence récente favorable (recherchée et lue à la source : Connecteurs
+  juridiques, Légifrance, LibreJustice, Casus, Pourvoi)
 
 ---
 
@@ -86,14 +86,19 @@ Carte des connecteurs (socle § 2) :
   à date) — garanties, délais, motivation, débat oral et contradictoire.
 - **Charte du contribuable vérifié** : version remise au contribuable ; ses
   garanties sont opposables.
-- **Fond** : CGI à la date du fait générateur ; BOFiP via Casus ou Legal Data
-  Hunter, avec le paragraphe exact. La position opposable (L. 80 A) s'apprécie
-  dans la version du BOFiP en vigueur à la date des faits : la lire datée
-  (LibreJustice ou BOFiP en ligne), Casus ne conservant qu'une version.
-- **Réponses ministérielles** : Casus ; citer l'assemblée (JOAN ou JO Sénat), la
+- **Fond** : CGI à la date du fait générateur ; BOFiP avec le paragraphe
+  exact. La position opposable (L. 80 A) s'apprécie dans la version du BOFiP en
+  vigueur à la date des faits : la lire datée dans Connecteurs juridiques et la
+  comparer à la version que cite le vérificateur ; Casus ne conserve qu'une
+  version.
+- **Réponses ministérielles** : Connecteurs juridiques, Casus ; citer l'assemblée (JOAN ou JO Sénat), la
   législature, la date et la page.
-- **Jurisprudence** : CE, CAA, TA (Légifrance, LibreJustice, Casus en texte
-  intégral) ; Pourvoi seulement pour le contentieux judiciaire (enregistrement,
+- **Jurisprudence** : CE, CAA, TA depuis 2021 par article cité et par
+  expression exacte (Connecteurs juridiques), avant 2021 dans Légifrance ;
+  LibreJustice et Casus en recoupement ; conclusions du rapporteur public pour
+  toute décision du CE qui fonde un moyen. Chercher aussi les décisions
+  défavorables : l'administration les citera. Abus de droit : avis du comité
+  sur le même montage ; Pourvoi seulement pour le contentieux judiciaire (enregistrement,
   IFI, DMTG).
 - **Pièces comptables** : Pennylane (comptes concernés par chaque chef :
   provisions, charges, TVA) pour reconstituer les faits.
@@ -318,7 +323,7 @@ VI. CALENDRIER PROCÉDURAL
 > la source avant citation].
 >
 > ⚠️ INCERTAIN — Identifiants BOFiP vérifiés le 26/10/2026 ; lire le paragraphe
-> applicable (Casus ou Legal Data Hunter), dans sa version à la date de clôture, avant
+> applicable (Connecteurs juridiques, version datée), dans sa version à la date de clôture, avant
 > intégration dans la réponse définitive.
 >
 > En conséquence, nous demandons l'abandon de ce chef de rectification."

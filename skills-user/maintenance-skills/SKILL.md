@@ -58,7 +58,8 @@ rapport.
 ### 2.1 Articles de code
 
 Outil : LibreJustice (statut, chronologie des versions, textes modificateurs) ;
-recoupement Légifrance et Casus (contrôle en lot des références d'un skill,
+recoupement Connecteurs juridiques (versions et texte qui a créé chacune),
+Légifrance et Casus (contrôle en lot des références d'un skill,
 frise des versions ; une réponse « indéterminée à la date » se tranche dans
 LibreJustice). Pour chaque entrée, lire la fiche de l'article et la
 classer par comparaison avec sa date de dernière vérification :
@@ -99,9 +100,13 @@ En mode loi de finances :
 
 ### 2.3 BOFiP
 
-Lire la publication par son identifiant (LibreJustice ; Casus ; Legal Data
-Hunter, doctrine). Casus liste aussi les publications récentes d'une série,
-jusqu'à sa date d'intégration. Publication de la série postérieure à la dernière vérification →
+Demander d'abord la **liste des versions** du document (Connecteurs
+juridiques) : une version postérieure à la dernière vérification impose la
+comparaison puis la lecture des deux textes. Contrôler aussi les sous-documents
+et les actualités liées. Le 21/12/2026, ce contrôle a révélé deux documents
+remplacés le 10/08/2026 et cités dans leur ancienne version, dont un pourtant
+marqué « vérifié » le 26/10/2026. Repli : LibreJustice, Casus, Legal Data
+Hunter. Publication de la série postérieure à la dernière vérification →
 relire le paragraphe cité ; § 3.
 
 ### 2.4 Jurisprudence
@@ -115,7 +120,14 @@ skill.
 ### 2.5 Textes cités
 
 Lois, ordonnances, décrets, actes de l'Union (OpenEU) : existence, erratum,
-censure, dates d'entrée en vigueur, décrets d'application attendus.
+censure, dates d'entrée en vigueur, décrets d'application attendus
+(échéancier : Connecteurs juridiques).
+
+**Articles nouveaux** : l'index ne contrôle que ce que les skills citent déjà.
+Pour chaque loi publiée depuis la dernière maintenance et touchant les matières
+du cabinet, relever aussi les articles **créés** et chercher le skill qui
+devrait les citer (précédent : C. civ. art. 1865-1, créé le 27/06/2026 et
+absent de tous les skills jusqu'au 21/12/2026).
 
 ### 2.6 Pièges datés du socle (§ 5)
 
@@ -272,8 +284,8 @@ contrôle ; 2. entrées jamais vérifiées, code par code, en commençant par ce
 citées dans le plus de skills ; 3. pièges datés du socle ; 4. entrées déjà
 vérifiées. Lots de 20 références au plus, enregistrés un par un. Un article
 transféré ou renuméroté se reconnaît au statut et à la rubrique « ancien
-article » de LibreJustice. Quota Casus épuisé : continuer sur LibreJustice et
-Légifrance, sans attendre.
+article » de LibreJustice. Quota Casus épuisé : continuer sur LibreJustice,
+Connecteurs juridiques et Légifrance, sans attendre.
 
 Le mode complet représente plusieurs centaines de lectures. Enregistrer l'index
 après chaque lot (commit sur `main`) : une exécution interrompue reprend au

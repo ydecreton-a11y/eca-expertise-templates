@@ -79,7 +79,7 @@ Après avoir livré une consultation, un calcul, ou une analyse, **proposer l'aj
 
 - **Ne jamais ignorer une position active** qui est pertinente pour le sujet
 - **Ne jamais contredire silencieusement** une position active sans signaler le conflit
-- **Toujours relire la source** (Légifrance, LibreJustice, Casus, Legal Data Hunter, Pourvoi) si le conflit est détecté (la position est peut-être obsolète)
+- **Toujours relire la source** (Légifrance, LibreJustice, Connecteurs juridiques, Casus, Legal Data Hunter, Pourvoi) si le conflit est détecté (la position est peut-être obsolète)
 - **Lecture sans plafond, mention sobre** : aucune limite au nombre de positions pertinentes lues. Le plafond de 3 à 5 ne vise que les positions mentionnées dans le livrable, qui reste sobre. La liste des positions lues n'est donnée que sur demande de Yoann (« Positions lues intégralement : [titres] »).
 
 ---
@@ -149,7 +149,7 @@ Après avoir livré une consultation, un calcul, ou une analyse, **proposer l'aj
 **NE PAS PROPOSER** si :
 - La position est un calcul spécifique au dossier (montant, date)
 - La position est déjà couverte par une entrée existante
-- La source n'a pas pu être lue et vérifiée (Légifrance, LibreJustice, Casus, Legal Data Hunter, Pourvoi)
+- La source n'a pas pu être lue et vérifiée (Légifrance, LibreJustice, Connecteurs juridiques, Casus, Legal Data Hunter, Pourvoi)
 - Le sujet est en zone d'incertitude totale sans aucune source
 
 ---

@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : aucune. Tenu par `maintenance-s
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**260 articles** (130 vérifiés, 130 à vérifier) · 10 BOFiP · 22 décisions · 9 textes · 10 pièges datés · 4 échéances
+**261 articles** (132 vérifiés, 129 à vérifier) · 12 BOFiP · 22 décisions · 11 textes · 10 pièges datés · 4 échéances
 
 ## Échéances annoncées
 
@@ -46,7 +46,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1626 | 2026-10-26 | VIGUEUR | gap |
 | code-civil | 1641 | 2026-10-26 | VIGUEUR | gap |
 | code-civil | 1690 | 2026-10-23 |  | acte-definitif-titres, protocole-cession |
-| code-civil | 1832 | à vérifier |  | strategie-patrimoniale |
+| code-civil | 1832 | 2026-12-21 |  | strategie-patrimoniale |
 | code-civil | 1836 | 2026-10-23 |  | redaction-acte |
 | code-civil | 1843-4 | 2026-10-28 | VIGUEUR | evaluation-titres-fonds, pacte-associes, socle-eca |
 | code-civil | 1844 | à vérifier |  | strategie-patrimoniale |
@@ -57,6 +57,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1844-8 | à vérifier |  | dissolution-liquidation-tup |
 | code-civil | 1844-9 | à vérifier |  | dissolution-liquidation-tup |
 | code-civil | 1865 | à vérifier |  | acte-definitif-titres |
+| code-civil | 1865-1 | 2026-12-21 |  | acte-definitif-titres, holding-apport, maintenance-skills, protocole-cession, socle-eca, strategie-patrimoniale |
 | code-civil | 1956 | 2026-10-26 | VIGUEUR | gap |
 | code-civil | 2224 | 2026-10-26 | VIGUEUR | gap |
 | code-civil | 2254 | 2026-10-26 | VIGUEUR | gap |
@@ -239,7 +240,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 676 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession |
 | code-general-des-impots | 719 | 2026-10-23 |  | cession-fonds |
 | code-general-des-impots | 723 | 2026-10-23 |  | cession-fonds |
-| code-general-des-impots | 726 | 2026-10-26 | VIGUEUR | acte-definitif-titres, positions-eca, protocole-cession |
+| code-general-des-impots | 726 | 2026-10-26 | VIGUEUR | acte-definitif-titres, positions-eca, protocole-cession, socle-eca |
 | code-general-des-impots | 746 | à vérifier |  | dissolution-liquidation-tup, socle-eca, strategie-patrimoniale |
 | code-general-des-impots | 757 B | à vérifier |  | strategie-patrimoniale |
 | code-general-des-impots | 773 | à vérifier |  | strategie-patrimoniale |
@@ -284,16 +285,18 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 
 | Identifiant | Skills | Dernière vérification | Note |
 |---|---|---|---|
-| BOI-RFPI-PVI-20 | protocole-cession | 2026-10-23 | § 30 — date de la cession sous condition suspensive (PV immobilières) ; repéré le 23/10/2026 |
+| BOI-RFPI-PVI-20 | protocole-cession | 2026-12-21 | version unique du 12/09/2012, en vigueur ; § 30 lu le 23/10/2026 |
 | BOI-RPPM-PVBMI | protocole-cession | à vérifier | série à lire pour le fait générateur des cessions de titres sous condition suspensive |
-| BOI-BIC-PROV-20-10-10 | contentieux-fiscal | à vérifier | exemple de rédaction (§ X) marqué INCERTAIN dans le skill |
-| BOI-ENR-DMTG-10-20-40-10 | strategie-patrimoniale | à vérifier |  |
-| BOI-RPPM-PVBMI-30-10-60 | legal-hallucination-checker | à vérifier | exemple de format dans la table des motifs |
-| BOI-RPPM-PVBMI-20-10-10-30 | gap | 2026-10-26 | version du 20/12/2019 — § 10 à 140 : clause de garantie de passif (versement à la société § 30, convention contemporaine § 50, caractère définitif § 60-70, limite § 80, réclamation R*196-1 c § 110, pièces § 120-130) ; antérieure au décret n° 2026-692 |
-| BOI-BIC-PVMV-40-40 | gap | 2026-10-26 | § 1 — réduction du prix de cession d'un élément de l'actif immobilisé au cours d'un exercice postérieur (CGI art. 39 duodecies, 9) |
-| BOI-BIC-PROV-40-20 | contentieux-fiscal | 2026-10-26 | provisions pour dépréciation des stocks et des créances douteuses ou litigieuses (version du 01/04/2015) ; identifiant vérifié, paragraphe à lire à chaque usage |
-| BOI-BIC-PROV-20-10-30 | contentieux-fiscal | 2026-10-26 | caractère probable de la perte ou de la charge (version du 12/09/2012) ; identifiant vérifié |
-| BOI-ENR-DMTG-10-20-40-10 | consultation-juridique | 2026-10-26 | Dutreil — transmission de parts ou actions ; B : cas particulier des sociétés holdings ; identifiant vérifié |
+| BOI-BIC-PROV-20-10-10 | contentieux-fiscal | à vérifier | version du 02/08/2017, en vigueur ; exemple marqué INCERTAIN dans le skill, paragraphe à lire |
+| BOI-ENR-DMTG-10-20-40-10 | strategie-patrimoniale | 2026-12-21 | Dutreil — version du 10/08/2026 ; § 1 à 190 et 300 lus ; suite à lire à l'usage |
+| BOI-RPPM-PVBMI-30-10-60 | legal-hallucination-checker | 2026-12-21 | plan général, version du 10/08/2026 ; contenu dans les sous-documents 10 à 40 |
+| BOI-RPPM-PVBMI-20-10-10-30 | gap | 2026-12-21 | version du 20/12/2019 toujours en vigueur le 21/12/2026 — § 10 à 140 lus le 26/10/2026 ; antérieure au décret n° 2026-692 |
+| BOI-BIC-PVMV-40-40 | gap | 2026-12-21 | version unique du 12/09/2012, en vigueur ; § 1 lu le 26/10/2026 |
+| BOI-BIC-PROV-40-20 | contentieux-fiscal | 2026-12-21 | version du 01/04/2015, en vigueur ; paragraphe à lire à chaque usage |
+| BOI-BIC-PROV-20-10-30 | contentieux-fiscal | 2026-12-21 | version unique du 12/09/2012, en vigueur |
+| BOI-ENR-DMTG-10-20-40-10 | consultation-juridique | 2026-12-21 | Dutreil — version du 10/08/2026 (LF 2026, art. 8) ; § 1 à 190 et 300 lus ; version précédente du 30/05/2024 |
+| BOI-RPPM-PVBMI-30-10-60-10 à 40 | holding-apport | à vérifier | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
+| BOI-RPPM-PVBMI-30-10-60-10 à 40 | calcul-plus-value | à vérifier | refonte du 10/08/2026 (LF 2026, art. 11) ; -20 en version du 27/08/2026 ; dates de version vérifiées, contenu à lire à l'usage |
 
 ## Jurisprudence
 
@@ -335,6 +338,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Règlement (UE) n° 651/2014 | définition de la petite entreprise (CGI 1681 F, I bis) | protocole-cession | à vérifier |
 | Décret n° 2012-432 du 30/03/2012, art. 145 | devoirs généraux des experts-comptables, dont 5° : jamais en situation de conflit d'intérêts | evaluation-titres-fonds | 2026-10-28 |
 | Ordonnance n° 45-2138 du 19/09/1945, art. 21 | secret professionnel de l'expert-comptable et de ses salariés (C. pén. 226-13) | evaluation-titres-fonds | 2026-10-28 |
+| Loi n° 2026-534 du 25/06/2026, art. 68 | création de C. civ. art. 1865-1 : forme à peine de nullité des cessions de titres à prépondérance immobilière | socle-eca, protocole-cession, acte-definitif-titres, holding-apport, strategie-patrimoniale | 2026-12-21 |
+| Rép. min. n° 17718 (Labaronne), JOAN 08/12/2026, p. 11494 | 1865-1 : cessions à titre onéreux et gratuit ; TUP et transmission à cause de mort exclues | socle-eca, holding-apport | 2026-12-21 |
 
 ## Pièges datés du socle (§ 5)
 

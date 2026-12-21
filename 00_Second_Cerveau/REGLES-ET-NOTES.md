@@ -32,11 +32,12 @@
 
 ## 2. Vérification
 
-- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU). Casus est une source primaire au même titre que les autres.
+- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Connecteurs juridiques, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU). Casus est une source primaire au même titre que les autres.
 - Contrôle de 100 % des références en fin de livrable (legal-hallucination-checker), automatiquement, sans exclure un article « stable » ou « connu ». Aucun livrable n'est final avant ce contrôle.
 - Toute référence non lue en entier dans la session est relue à la source avant remise ou marquée « non vérifiée ».
 - Modèles d'actes : vérifier à la source toutes les références du modèle ; signaler tout écart et proposer la clause corrigée.
 - Connecteurs : interroger ceux qui sont pertinents pour la question posée, jamais un seul quand un autre couvre mieux le besoin, mais sans appels redondants ; tenir compte des quotas (Casus, Legal Data Hunter) (harmonisé le 22/11/2026).
+- Recoupement (21/12/2026) : Connecteurs juridiques sert au recoupement des recherches. Tout est lu à la source ; seuls les points décisifs sont contrôlés sur deux connecteurs au moins (définition et méthode : `socle-eca` § 2).
 - Connecteur expiré : passer par un autre connecteur couvrant la même source, sans bloquer.
 - Vérifié ou raisonné (10/12/2026) : ne jamais présenter comme vérifié un point seulement déduit par raisonnement. Dans la restitution, distinguer ce qui a été lu à la source (référence précise) de ce qui est une déduction sans source, signalée comme telle. Un contrôle portant sur un point voisin (ex. la réintégration d'un avantage) ne couvre pas le point suivant (ex. le sort du plafonnement global).
 
@@ -174,6 +175,7 @@
 - 16/12/2026 : juridique annuel, courriers client et greffe toujours sur en-tête ECA ; rapport spécial jamais oublié ; pas de note interne par défaut (§ 5.3).
 - 16/12/2026 : mise en forme exacte des courriers client et greffe, références « LJ/YD » (§ 5.3).
 - 16/12/2026 : forme des décisions d'associé unique et du rapport de gestion (§ 5.3).
+- 21/12/2026 : Connecteurs juridiques intégré aux skills pour le recoupement (demande de Yoann). Trois lacunes corrigées à cette occasion : C. civ. art. 1865-1 (forme à peine de nullité des cessions de titres à prépondérance immobilière) absent des skills ; BOFiP Dutreil et BOFiP 150-0 B ter cités sans leurs mises à jour d'août 2026.
 - 10/12/2026 : CDHR, le complément de plafonnement des niches issu des avantages réintégrés n'entre pas dans l'impôt retenu (§ 2.1) ; erreur sans incidence sur le résultat du dossier, mais à retenir. Ne plus présenter comme vérifié un point seulement raisonné (§ 2).
 - 09/12/2026 : PV, décisions et procurations, question systématique sur la signature électronique et mention eIDAS (C. civ. 1366 et 1367) ; énumérations toujours en puces Word (« Forme des PV et décisions »).
 - 09/12/2026 : PV et procurations, les puces restent toujours collées entre elles, sans ligne vide (§ 5.1 et § 5.2).

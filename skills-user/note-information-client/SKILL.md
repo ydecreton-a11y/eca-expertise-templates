@@ -247,7 +247,7 @@ Yoann Decreton — 03 27 72 00 10 — accueilcambrai@eca-groupe.com
 
 Contrôler chaque point sur le livrable final, pas de mémoire :
 
-- [ ] Toutes les références citées lues et vérifiées à la source (Légifrance, LibreJustice, Casus, Legal Data Hunter, Pourvoi) — voir legal-hallucination-checker
+- [ ] Toutes les références citées lues et vérifiées à la source (Légifrance, LibreJustice, Connecteurs juridiques, Casus, Legal Data Hunter, Pourvoi) — voir legal-hallucination-checker
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN
 - [ ] La conclusion répond directement et précisément à la question posée
 - [ ] Niveau de risque justifié par un argumentaire (pas seulement affiché)
