@@ -61,7 +61,8 @@ Q4 Cédant non-résident ?                               OUI → prélèvement s
                                                             (immobilier / titres) + convention
 Q5 Nature du bien :
    immeuble, droit immobilier, parts de société IR à prépondérance immobilière
-        → PV immobilière des particuliers (+ correctif Quémener sur parts)
+        → PV immobilière des particuliers (+ correctif Quémener sur parts :
+        CE 16/02/2000 n° 133296 ; BOI-RFPI-SPI-20, § 30)
    meublé (LMNP)          → PV immobilière avec minoration du prix d'acquisition
                             par les amortissements, sous réserve des exceptions
                             (socle § 5)

@@ -93,10 +93,10 @@ consécutives, pièces manquantes. **Attendre la validation de Yoann.**
 | Forme | Règle | Texte |
 |---|---|---|
 | SARL | Changement de nationalité : unanimité. Siège : associés représentant plus de la moitié des parts. Autres modifications : trois quarts des parts (SARL constituées avant la loi du 2 août 2005) ; deux tiers des parts des présents ou représentés, avec quorum du quart puis du cinquième (SARL constituées après, ou ayant opté à l'unanimité), statuts pouvant renforcer sans exiger l'unanimité. Incorporation de bénéfices ou de réserves : moitié des parts. Aucune augmentation des engagements d'un associé sans son accord | C. com. L. 223-30 |
-| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital, fusion, scission, dissolution, transformation, CAC, comptes et bénéfices). Clauses d'inaliénabilité et d'exclusion : adoption ou modification à l'unanimité ; agrément et cession forcée : décision collective selon les statuts | C. com. L. 227-9 ; L. 227-19 |
+| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital, fusion, scission, dissolution, transformation, CAC, comptes et bénéfices). Clauses d'inaliénabilité (L. 227-13) et clause visant la société associée dont le contrôle est modifié (suspension des droits, exclusion ; L. 227-17) : adoption ou modification à l'unanimité ; agrément (L. 227-14) et exclusion ordinaire par cession forcée (L. 227-16) : décision collective selon les statuts | C. com. L. 227-9 ; L. 227-19 (vérifié 21/12/2026) |
 | SA | AGE ; le conseil peut transférer le siège sur le territoire français et mettre les statuts en harmonie avec la loi, sous réserve de ratification | C. com. L. 225-36 |
 | Sociétés civiles | Unanimité à défaut de clause contraire ; jamais d'augmentation des engagements sans consentement | C. civ. 1836 |
-| Associé unique | Décision consignée au registre ; pas de délégation (SAS) | C. com. L. 227-9 (SAS) ; L. 223-31 (EURL, à lire) |
+| Associé unique | Décision consignée au registre ; pas de délégation (SASU et EURL) | C. com. L. 227-9, al. 3 (SASU) ; L. 223-31, al. 3 (EURL) — vérifiés 21/12/2026 |
 
 Toujours vérifier en outre : décisions qui augmentent les engagements
 (unanimité), droits de vote en cas de **démembrement** (statuts), clauses du
@@ -211,13 +211,19 @@ points reportés dans le plan (Étape 2) ou dans le message de remise à Yoann
 - **Augmentation en nature** : commissaire aux apports, désigné à l'unanimité
   ou par décision de justice (SARL : L. 223-33 renvoyant à L. 223-9 ; SA et
   SAS : L. 225-147 — vérifiés) ; cas de dispense et seuils réglementaires à
-  lire ; responsabilité des associés en cas de dispense.
+  lire. En SARL, sans commissaire ou si la valeur retenue diffère de la
+  sienne : responsabilité solidaire **des gérants et des souscripteurs à
+  l'augmentation**, pendant cinq ans, à l'égard des tiers (L. 223-33, al. 2,
+  vérifié 21/12/2026) ; la règle visant les associés est celle de la
+  constitution.
 - **Incorporation de réserves** : SARL, moitié des parts (L. 223-30).
 - **Réduction non motivée par des pertes** : opposition des créanciers
   antérieurs au dépôt du PV, dans le délai réglementaire ; les opérations ne
-  peuvent commencer pendant ce délai ; rachat de parts autorisé pour
-  annulation ; égalité des associés (SARL L. 223-34 ; SA et SAS L. 225-205 —
-  vérifiés). Rédiger sous **condition suspensive** d'absence d'opposition et
+  peuvent commencer pendant ce délai ni, en SA et SAS, avant qu'il ait été
+  statué en première instance sur l'opposition ; rachat de parts ou d'actions
+  autorisé pour annulation ; égalité des associés (SARL : L. 223-34 ; SA et
+  SAS : L. 225-205 pour l'opposition, L. 225-204 pour l'égalité, L. 225-207
+  pour le rachat — vérifiés 21/12/2026). Rédiger sous **condition suspensive** d'absence d'opposition et
   prévoir l'acte constatant la réalisation.
 - **Réduction motivée par des pertes**, coup d'accordéon, capital variable :
   points d'entrée à lire (C. com. L. 223-34, L. 225-204, L. 231-1 s.).
@@ -229,13 +235,18 @@ points reportés dans le plan (Étape 2) ou dans le message de remise à Yoann
 - **Principe** : la transformation régulière n'entraîne pas la création d'une
   personne morale nouvelle (C. com. L. 210-6, vérifié).
 - **SARL → SAS** : unanimité (L. 227-3). **SARL → SA** : majorité de
-  modification des statuts, rapport d'un commissaire aux comptes inscrit sur
-  la situation de la société (L. 223-43). **SARL → SNC ou commandite** :
-  unanimité (L. 223-43).
+  modification des statuts, ou majorité des parts sociales si les capitaux
+  propres du dernier bilan excèdent le seuil de l'al. 2 ; rapport préalable
+  d'un commissaire aux comptes inscrit sur la situation de la société ; à
+  défaut, transformation annulable (L. 223-43, al. 2 à 4, vérifié 21/12/2026). **SARL → SNC ou commandite** :
+  unanimité, à peine de nullité (L. 223-43, al. 1).
 - **Société sans CAC → société par actions** : commissaire à la transformation
   désigné à l'unanimité ou, à défaut, en justice ; il apprécie la valeur des
   biens et les avantages particuliers ; les associés statuent sur
-  l'évaluation, à peine de nullité (L. 224-3).
+  l'évaluation et les avantages particuliers par une **approbation expresse,
+  mentionnée au procès-verbal** ; à défaut, la transformation peut être annulée
+  (L. 224-3, al. 3, rédaction en vigueur depuis le 01/10/2025, vérifié
+  21/12/2026).
 - **SAS → autre forme** : règles des SA par renvoi de L. 227-1, **à
   l'exclusion de L. 225-243** (la condition de deux ans d'existence et de deux
   bilans approuvés ne s'applique pas à la SAS). Décision sur le rapport du CAC
@@ -260,9 +271,11 @@ points reportés dans le plan (Étape 2) ou dans le message de remise à Yoann
   suppléance ou de succession si utile (précédent du dépôt).
 
 ### F9 — Clauses statutaires et gouvernance (SAS)
-- Inaliénabilité (dix ans au plus, L. 227-13) et exclusion : unanimité pour
-  adopter ou modifier ; agrément et cession forcée : décision collective
-  (L. 227-19, vérifié). Cohérence obligatoire avec le pacte → pacte-associes.
+- Inaliénabilité (dix ans au plus, L. 227-13) et clause visant la société
+  associée dont le contrôle est modifié (L. 227-17) : unanimité pour adopter
+  ou modifier ; agrément (L. 227-14) et exclusion ordinaire par cession forcée
+  (L. 227-16) : décision collective dans les conditions des statuts
+  (L. 227-19, vérifié 21/12/2026). Cohérence obligatoire avec le pacte → pacte-associes.
 
 ### F10 — Mise en harmonie et toilettage
 - SARL : le gérant peut mettre les statuts en harmonie avec les dispositions
@@ -272,8 +285,12 @@ points reportés dans le plan (Étape 2) ou dans le message de remise à Yoann
   en résolutions distinctes.
 
 ### F11 — Associé unique et pluralité d'associés
-- Réunion de toutes les parts en une main : pas de dissolution de plein droit
-  (C. civ. 1844-5, vérifié) ; adapter la gouvernance (registre, décisions).
+- Réunion de toutes les parts en une main : pas de dissolution de plein droit,
+  mais tout intéressé peut demander la dissolution en justice si la situation
+  n'est pas régularisée dans le délai d'un an (C. civ. 1844-5, al. 1) : risque
+  réel en société civile, écarté pour la SARL (C. com. L. 223-4) et la SAS
+  (C. com. L. 227-4) — vérifiés 21/12/2026. Adapter la gouvernance (registre,
+  décisions).
 - Régime fiscal : une SARL devenue unipersonnelle avec un associé personne
   physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,
   3 et sécuriser l'option à l'IS si elle doit être maintenue. Retour à la

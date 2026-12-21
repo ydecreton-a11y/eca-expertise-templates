@@ -192,7 +192,10 @@ Veuillez agréer, Madame, Monsieur, l'expression de nos salutations distinguées
 
 **Délai de forclusion — à calculer à la source, jamais de mémoire :**
 - délai général : LPF R*196-1 (version en vigueur depuis le 30/07/2026,
-  décret n° 2026-692 — l'« événement » ouvrant un nouveau délai a été restreint) ;
+  décret n° 2026-692 du 27/07/2026 — suppression des délais spéciaux expirant
+  le 31 décembre de l'année suivante : nouvel avis d'imposition, retenues à la
+  source, cotisations établies à tort ou en double emploi ; la définition de
+  l'« événement » du c n'a pas changé — vérifié 21/12/2026) ;
 - **après une procédure de reprise ou de rectification : LPF R*196-3**, délai
   égal à celui dont dispose l'administration — souvent plus long, à vérifier
   systématiquement ;
@@ -244,13 +247,14 @@ confirmation des points actés.
   amortissements et des provisions, et la qualification de charge déductible
   ou d'immobilisation
 - Délai : à compter de la réponse aux observations — délai et commission
-  compétente (départementale, nationale) lus dans le LPF en vigueur (L. 59 s., R*59-1)
+  compétente (commission du ressort du tribunal administratif, Commission
+  nationale, commission départementale de conciliation, comité consultatif) lus dans le LPF en vigueur (L. 59 s., R*59-1)
 
 **La Commission rend un avis consultatif** — non contraignant mais
 avec un fort poids pratique. L'administration suit généralement l'avis.
 
 ```
-Madame, Monsieur le Président de la Commission [départementale] des
+Madame, Monsieur le Président de la Commission [nationale] des
 impôts directs et des taxes sur le chiffre d'affaires [sur les biens et
 services à compter du 01/01/2027],
 
@@ -310,11 +314,15 @@ VI. CALENDRIER PROCÉDURAL
 >
 > Cette position ne saurait être maintenue pour les motifs suivants.
 >
-> En premier lieu, l'article 39, 1-5° du CGI admet la déductibilité des
-> provisions lorsque la perte est probable, résulte d'événements précis
-> survenus avant la clôture, et que la créance est individualisée.
-> Ces trois conditions sont remplies en l'espèce : [développer avec les
-> faits concrets — procédures en cours, historique de défaillance, etc.]
+> En premier lieu, l'article 39, 1, 5° du CGI admet la déductibilité des
+> provisions constituées en vue de faire face à des pertes ou charges
+> « nettement précisées et que des événements en cours rendent probables, à
+> condition qu'elles aient été effectivement constatées dans les écritures de
+> l'exercice ».
+> Ces conditions sont remplies en l'espèce : [développer avec les faits
+> concrets — créance individualisée, événements survenus pendant l'exercice et
+> en cours à la clôture (BOI-BIC-PROV-40-20, § 100), procédures, historique de
+> défaillance, dotation comptabilisée au titre de l'exercice]
 >
 > En second lieu, la doctrine administrative (BOI-BIC-PROV-40-20 pour les
 > créances douteuses ou litigieuses, BOI-BIC-PROV-20-10-30 pour le

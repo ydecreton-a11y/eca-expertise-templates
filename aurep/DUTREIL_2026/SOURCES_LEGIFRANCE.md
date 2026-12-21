@@ -74,7 +74,8 @@ Les instructions attendues après la LF 2026 (calcul en présence de filiales, a
 | **Cass. com. 16/04/2013** | 2013 | EIC non-rétroactif | EIC **doit être dans acte** (principe immuable) |
 | **Cass. com. 01/12/2021** | 2021 | Usufruit droits sociaux NP | Associé seul peut être NP de droits sociaux |
 | **Cass. com. 12/02/2025** | 2025 | Distribution RAN hors AGOA | RAN non-distribuable = null |
-| **Cass. com. 28/05/2026 n° 25-12612** | 2026 | Trésorerie excédentaire Dutreil | Trésorerie 90% actif = activité civile prépondérante, exonération refusée. Faisceau d'indices : ratio tréso/CA, destination fonds, projets investissement. Peu importe origine fonds ni répartition revenus. |
+| **Cass. com. 28/05/2026 n° 25-12612** (inédit) | 2026 | Trésorerie excédentaire, ISF (CGI 885 I bis) | Exonération refusée après appréciation d'un faisceau d'indices : trésorerie **et investissements** ayant pu représenter 90 % de l'actif brut, trésorerie de sept à neuf fois le CA, fonds non destinés à l'activité. **Le pourcentage est un fait de l'espèce, pas un seuil.** Raisonnement transposable à 787 B, sans que l'arrêt le juge. |
+| **Cass. com. 04/11/2026 n° 25-17110** (publié) | 2026 | Dutreil, 787 B, activité mixte | Prépondérance appréciée « au jour du fait générateur de l'imposition, en considération d'un faisceau d'indices déterminés d'après la nature de l'activité et les conditions de son exercice ». |
 | **Cass. com. 28/05/2026 n° 25-12610** | 2026 | Trésorerie excédentaire (renvoi) | Même argumentaire, exercices antérieurs |
 
 ### Tribunaux Administratifs (Contentieux DMTG)
@@ -165,7 +166,7 @@ Les instructions attendues après la LF 2026 (calcul en présence de filiales, a
 2. **Holdings animatrices** : Critères précis de "participation active"
 3. **Affectation "exclusive"** : Durée 3 ans, test continu jusqu'à fin EIC
 4. **LMNP hybrid** : Frontière entre location meublée + service (hôtel)
-5. **Trésorerie excédentaire** : Point de bascule non défini — Cass. com. 28/05/2026 n° 25-12612 confirme refus Dutreil si tréso ≥ 90% actif sans projet d'emploi, mais reconnaît que constituer/faire fructifier trésorerie ≠ en soi activité civile distincte
+5. **Trésorerie excédentaire** : Point de bascule non défini — Cass. com. 28/05/2026 n° 25-12612 confirme un refus d'exonération en matière d'ISF au vu d'un faisceau d'indices, **sans fixer de seuil** (90 % est un constat d'espèce), et reconnaît que constituer/faire fructifier trésorerie ≠ en soi activité civile distincte
 
 ---
 
