@@ -228,7 +228,7 @@ confirmation des points actés.
 - Désaccord persistant après réponse de l'administration
 - Compétence de la commission (LPF L. 59 A, vérifié 26/10/2026 ; nouvelle
   rédaction au 01/01/2027, « taxes sur les biens et services », issue de
-  l'ordonnance n° 2025-1247) : désaccord sur le montant du résultat BIC, BNC,
+  l'ordonnance n° 2025-1247, lue le 21/12/2026 : mêmes cas de compétence) : désaccord sur le montant du résultat BIC, BNC,
   BA ou du chiffre d'affaires déterminé selon un régime réel ; sur les régimes
   d'exonération ou d'allégement des entreprises nouvelles (hors qualification
   des dépenses de recherche) ; sur les rémunérations non déductibles
@@ -330,7 +330,7 @@ VI. CALENDRIER PROCÉDURAL
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées vérifiées à la source primaire en vigueur (socle § 2 et § 3)
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

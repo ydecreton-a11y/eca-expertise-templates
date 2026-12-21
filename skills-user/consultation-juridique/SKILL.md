@@ -83,9 +83,18 @@ Suivre la carte des connecteurs (socle § 2) et les règles du socle § 3 :
 
 ## PHASE 3 — Rédaction de la consultation
 
+Suivre la trame de réflexion du second cerveau (REGLES-ET-NOTES.md § 1 :
+niveau de restitution du 02/12/2026 et degré de réflexion du 03/12/2026) :
+position tranchée d'abord, puis fondements, risques cotés avec les arguments
+contraires, enfin actions et options de repli.
+
 ### Format standard
 
 ```
+RÉPONSE EN TÊTE (5 à 10 lignes)
+   Position retenue, niveau de risque, condition de fait qui la commande,
+   action recommandée et échéance éventuelle.
+
 I. RAPPEL DES FAITS PERTINENTS
    Synthèse neutre et précise. Mentionner les éléments déterminants
    pour la qualification : forme sociale, régime fiscal, dates, montants,
@@ -110,8 +119,10 @@ IV. ANALYSE
    4.3 Points d'incertitude, risques d'interprétation, positions contraires
        [Utiliser la balise ⚠️ INCERTAIN pour chaque zone grise]
 
-V. CONCLUSION OPÉRATIONNELLE
+V. CONCLUSION OPÉRATIONNELLE (développe la réponse en tête, sans la contredire)
    — Position principale retenue (argumentée, pas affirmée)
+   — Arguments contraires sérieux et parade
+   — Options de repli
    — Niveau de risque : 🔴 Élevé / 🟠 Modéré / 🟢 Faible
      (avec justification en une ligne)
    — Recommandations pratiques et points de vigilance
@@ -158,11 +169,11 @@ une note via `note-information-client`.
 
 ## PHASE 6 — Contrôle qualité avant remise
 
-Avant de finaliser la réponse, vérifier mentalement :
+Contrôler sur le texte final, point par point :
 
 - [ ] Toutes les références citées ont été lues et vérifiées à la source
 - [ ] Les zones d'incertitude sont signalées avec la balise ⚠️ INCERTAIN
-- [ ] La conclusion répond directement à la question posée au §II
+- [ ] La réponse en tête répond à la question du § II et concorde avec le § V
 - [ ] Le niveau de risque est justifié, pas seulement affiché
 - [ ] Aucune position incertaine n'est présentée comme certaine
 - [ ] La dimension fiscale d'une opération impliquant des flux est traitée

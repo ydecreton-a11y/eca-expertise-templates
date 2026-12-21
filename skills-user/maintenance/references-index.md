@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : aucune. Tenu par `maintenance-s
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**250 articles** (119 vérifiés, 131 à vérifier) · 10 BOFiP · 22 décisions · 9 textes · 10 pièges datés · 4 échéances
+**264 articles** (132 vérifiés, 132 à vérifier) · 10 BOFiP · 22 décisions · 9 textes · 10 pièges datés · 4 échéances
 
 ## Échéances annoncées
 
@@ -120,13 +120,17 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 23-10-6 | à vérifier |  | protocole-cession |
 | code-de-commerce | L. 23-10-7 | à vérifier |  | cession-fonds, lettre-intention, protocole-cession |
 | code-de-commerce | L. 231-1 | à vérifier |  | redaction-acte |
+| code-de-commerce | L. 232-1 | 2026-12-21 |  | juridique-annuel |
 | code-de-commerce | L. 232-10 | 2026-10-23 |  | juridique-annuel |
 | code-de-commerce | L. 232-11 | 2026-10-23 |  | juridique-annuel |
 | code-de-commerce | L. 232-12 | 2026-10-23 |  | juridique-annuel |
+| code-de-commerce | L. 232-13 | 2026-11-09 |  | juridique-annuel |
 | code-de-commerce | L. 232-21 | 2026-10-23 |  | juridique-annuel |
 | code-de-commerce | L. 232-22 | 2026-10-23 |  | juridique-annuel |
 | code-de-commerce | L. 232-23 | 2026-10-23 |  | juridique-annuel |
 | code-de-commerce | L. 232-25 | 2026-10-23 |  | juridique-annuel |
+| code-de-commerce | L. 233-16 | 2026-10-23 |  | juridique-annuel |
+| code-de-commerce | L. 233-6 | 2026-11-09 |  | juridique-annuel |
 | code-de-commerce | L. 236-1 | 2026-10-23 |  | restructurations |
 | code-de-commerce | L. 236-10 | 2026-10-23 |  | restructurations |
 | code-de-commerce | L. 236-11 | 2026-10-23 |  | restructurations |
@@ -145,8 +149,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 237-2 | à vérifier |  | dissolution-liquidation-tup |
 | code-de-commerce | L. 237-9 | à vérifier |  | dissolution-liquidation-tup |
 | code-de-commerce | L. 430-1 | à vérifier |  | protocole-cession |
+| code-de-commerce | L. 441-14 | 2026-11-09 |  | juridique-annuel |
 | code-de-commerce | L. 442-1 | à vérifier |  | analyse-contrat |
-| code-de-commerce | L. 823-1 | à vérifier |  | juridique-annuel |
+| code-de-commerce | L. 821-40 | 2026-12-21 |  | juridique-annuel |
+| code-de-commerce | L. 823-1 | 2026-12-21 |  | juridique-annuel |
 | code-de-commerce | R. 123-105 | 2026-10-23 |  | acte-definitif-titres, redaction-acte |
 | code-de-commerce | R. 123-66 | 2026-10-23 |  | redaction-acte |
 | code-de-commerce | R. 210-4 | à vérifier |  | redaction-acte |
@@ -165,6 +171,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-securite-sociale | L. 136-8 | à vérifier |  | calcul-plus-value, note-information-client, socle-eca |
 | code-de-la-securite-sociale | L. 244-3 | 2026-10-26 | VIGUEUR | gap |
 | code-des-assurances | L. 132-12 | à vérifier |  | strategie-patrimoniale |
+| code-des-impositions-sur-les-biens-et-services | 2026-671 | à vérifier |  | socle-eca |
+| code-des-impositions-sur-les-biens-et-services | 257 bis | à vérifier |  | socle-eca |
+| code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
+| code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
 | code-du-travail | L. 1224-1 | 2026-10-23 |  | cession-fonds, dissolution-liquidation-tup, due-diligence-juridique, lettre-intention, restructurations |
 | code-du-travail | L. 1224-2 | 2026-10-23 |  | cession-fonds |
 | code-du-travail | L. 2312-1 | à vérifier |  | protocole-cession |
@@ -196,8 +206,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 1681 F | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession |
 | code-general-des-impots | 1684 | 2026-10-23 |  | cession-fonds |
 | code-general-des-impots | 1727 | à vérifier |  | consultation-juridique |
-| code-general-des-impots | 200 A | à vérifier |  | calcul-plus-value, legal-hallucination-checker, socle-eca |
+| code-general-des-impots | 200 A | 2026-12-21 |  | calcul-plus-value, legal-hallucination-checker, socle-eca |
 | code-general-des-impots | 201 | 2026-10-23 |  | cession-fonds, restructurations |
+| code-general-des-impots | 2026-403 | 2026-11-09 |  | juridique-annuel |
 | code-general-des-impots | 206 | à vérifier |  | redaction-acte |
 | code-general-des-impots | 209 | à vérifier |  | restructurations |
 | code-general-des-impots | 210 A | 2026-10-23 |  | dissolution-liquidation-tup, restructurations |
@@ -211,18 +222,21 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 223 sexies | à vérifier |  | holding-apport |
 | code-general-des-impots | 224 | à vérifier |  | consultation-juridique, holding-apport, legal-hallucination-checker, socle-eca |
 | code-general-des-impots | 235 ter | à vérifier |  | socle-eca |
+| code-general-des-impots | 238 bis | 2026-11-09 |  | juridique-annuel |
 | code-general-des-impots | 238 quindecies | à vérifier |  | calcul-plus-value |
 | code-general-des-impots | 242 ter | à vérifier |  | juridique-annuel |
+| code-general-des-impots | 243 bis | à vérifier |  | juridique-annuel |
 | code-general-des-impots | 244 bis A | à vérifier |  | calcul-plus-value |
 | code-general-des-impots | 244 bis B | à vérifier |  | calcul-plus-value |
-| code-general-des-impots | 257 bis | 2026-10-23 | ABROGE_DIFF jusqu'au 2027-01-01 | cession-fonds, restructurations, socle-eca |
+| code-general-des-impots | 257 bis | 2026-12-21 | ABROGE_DIFF jusqu'au 2027-01-01 | cession-fonds, restructurations, socle-eca |
 | code-general-des-impots | 37 | 2026-10-23 |  | redaction-acte |
 | code-general-des-impots | 38 | 2026-11-04 | VIGUEUR | evaluation-titres-fonds, gap |
-| code-general-des-impots | 39 | à vérifier |  | contentieux-fiscal, gap |
+| code-general-des-impots | 39 | à vérifier |  | contentieux-fiscal, gap, juridique-annuel |
 | code-general-des-impots | 39 duodecies | à vérifier |  | calcul-plus-value, gap |
 | code-general-des-impots | 54 quater | à vérifier |  | contentieux-fiscal |
 | code-general-des-impots | 54 septies | à vérifier |  | restructurations |
 | code-general-des-impots | 57 | à vérifier |  | holding-apport |
+| code-general-des-impots | 6 | 2026-11-09 |  | juridique-annuel |
 | code-general-des-impots | 635 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession, redaction-acte |
 | code-general-des-impots | 641 | à vérifier |  | note-information-client |
 | code-general-des-impots | 669 | à vérifier |  | socle-eca, strategie-patrimoniale |
@@ -255,11 +269,11 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-monetaire-et-financier | R. 561-55 | 2026-10-23 |  | redaction-acte |
 | livre-des-procedures-fiscales | L. 10 | à vérifier |  | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 169 | 2026-10-26 | VIGUEUR | gap |
-| livre-des-procedures-fiscales | L. 176 | 2026-10-26 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | gap |
+| livre-des-procedures-fiscales | L. 176 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | gap |
 | livre-des-procedures-fiscales | L. 190 | à vérifier |  | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 57 | à vérifier |  | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 | à vérifier |  | contentieux-fiscal |
-| livre-des-procedures-fiscales | L. 59 A | 2026-10-26 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 59 A | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 64 | 2026-10-26 | VIGUEUR | consultation-juridique, holding-apport |
 | livre-des-procedures-fiscales | L. 64 A | 2026-10-26 | VIGUEUR | consultation-juridique, holding-apport |
 | livre-des-procedures-fiscales | L. 80 A | à vérifier |  | consultation-juridique, contentieux-fiscal, socle-eca |

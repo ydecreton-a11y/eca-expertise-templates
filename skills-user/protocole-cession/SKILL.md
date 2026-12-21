@@ -455,6 +455,7 @@ signature n'a plus aucun levier de structuration.
 
 ```
 0. POSTURE ET CONTEXTE
+   Avis en tête : signable en l'état ? conditions minimales (motivé au IX)
 I. LECTURE STRATÉGIQUE
    Qui a rédigé, ce que le texte cherche, ce qui est absent
 II. QUALIFICATION

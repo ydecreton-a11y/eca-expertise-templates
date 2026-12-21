@@ -132,7 +132,7 @@ risque) :
 | Déficits | Transfert des déficits sur agrément : lire CGI art. 209, II |
 | Intégration fiscale | Incidences sur le périmètre et la neutralisation : lire CGI art. 223 A s. |
 | Droits d'enregistrement | Fusion entre personnes morales passibles de l'IS : enregistrement gratuit, y compris la prise en charge du passif (CGI art. 816) ; étendu aux scissions et APA (CGI art. 817) — vérifiés ; immeubles : contribution de sécurité immobilière et publicité foncière à lire |
-| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS — socle § 5) |
+| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211-108, « transmission d'une activité économique autonome » — vérifiés 21/12/2026, socle § 5) |
 | Obligations déclaratives | État de suivi des plus-values en sursis (lire CGI art. 54 septies), déclaration de cessation et de résultat de la société absorbée (lire CGI art. 201 et 221, 2), délais à inscrire en « Échéances » |
 | Comptabilité | Valorisation des apports à la valeur comptable ou à la valeur réelle selon le contrôle et le sens de l'opération (lire le règlement de l'ANC applicable aux fusions et opérations assimilées) ; boni ou mali, mali technique |
 

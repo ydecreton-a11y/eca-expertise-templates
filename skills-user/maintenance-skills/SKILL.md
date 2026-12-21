@@ -266,6 +266,15 @@ Livraison, selon les consignes de la tâche programmée :
 
 ## 8. Exécution longue
 
+**Ordre de traitement** (l'exécution du 09/12/2026 s'est arrêtée sur la limite
+d'usage avant tout résultat) : 1. échéances qui tombent avant le prochain
+contrôle ; 2. entrées jamais vérifiées, code par code, en commençant par celles
+citées dans le plus de skills ; 3. pièges datés du socle ; 4. entrées déjà
+vérifiées. Lots de 20 références au plus, enregistrés un par un. Un article
+transféré ou renuméroté se reconnaît au statut et à la rubrique « ancien
+article » de LibreJustice. Quota Casus épuisé : continuer sur LibreJustice et
+Légifrance, sans attendre.
+
 Le mode complet représente plusieurs centaines de lectures. Enregistrer l'index
 après chaque lot (commit sur `main`) : une exécution interrompue reprend au
 premier lot non traité ; tout lot non traité est signalé dans le rapport.

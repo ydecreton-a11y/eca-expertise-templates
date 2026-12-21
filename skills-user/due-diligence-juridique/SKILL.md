@@ -144,7 +144,7 @@ demander les compléments avant la signature du protocole ou du compromis.
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées vérifiées à la source primaire en vigueur (socle § 2 et § 3)
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

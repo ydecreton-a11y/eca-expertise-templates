@@ -55,7 +55,10 @@ La note doit permettre au client de :
 
 **Ton :**
 - Neutre et professionnel (ni alarmiste, ni minimisant)
-- Direct : aller à l'essentiel
+- Direct : aller à l'essentiel ; note de synthèse client : 2 à 3 pages au plus,
+  sans supprimer une réserve, une condition ou un délai pour tenir
+- Style des textes de diffusion : REGLES-ET-NOTES.md § 4 (pas de tics
+  d'écriture IA, voix active)
 - Actionnable : toujours terminer par ce que le client doit faire
 
 ---
@@ -72,7 +75,9 @@ Le skill couvre aussi les écrits courts du cabinet :
   que le collègue doit faire ; pas de jargon inutile, mais pas de simplification
   qui fausse la règle.
 - **Mail client** : brouillon dans Microsoft 365 uniquement, jamais d'envoi sans
-  accord exprès.
+  accord exprès. Mise en forme imposée : REGLES-ET-NOTES.md § 6, appliquée à
+  la lettre (parties numérotées en gras, aucun paragraphe vide, clôture sans
+  signature).
 
 ## PHASE 3 — Structure de sortie
 
@@ -144,9 +149,9 @@ EN BREF
 CALENDRIER
 | Étape | Quand | Qui |
 |-------|-------|-----|
-| [...] | J+0 | Client |
-| [...] | J+30 | ECA |
-| [...] | J+90 | Notaire |
+| [...] | [date] | Client |
+| [...] | [date, ou N jours calendaires après l'étape 1] | ECA |
+| [...] | [date] | Notaire |
 
 POINTS D'ATTENTION
 🔴 [point bloquant si pas traité]
@@ -240,7 +245,7 @@ Yoann Decreton — 03 27 72 00 10 — accueilcambrai@eca-groupe.com
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées lues et vérifiées à la source (Légifrance, LibreJustice, Casus, Legal Data Hunter, Pourvoi) — voir legal-hallucination-checker
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

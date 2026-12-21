@@ -295,10 +295,10 @@ l'index des références (`maintenance-skills`).
 | Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 23/10/2026 | CGI art. 669 |
 | Droit de partage | Taux réduit réservé aux partages consécutifs à un divorce, une séparation de corps ou une rupture de PACS ; un changement de régime matrimonial relève du taux normal. | 23/10/2026 | CGI art. 746 |
 | Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile réduite. | 23/10/2026 — loi 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
-| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert au Code des impositions sur les biens et services). Pour tout livrable couvrant une opération à cheval sur 2027 : citer la référence applicable à la date de l'opération, et la nouvelle référence en regard. | 23/10/2026 | Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération |
+| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert au Code des impositions sur les biens et services). Pour tout livrable couvrant une opération à cheval sur 2027 : citer la référence applicable à la date de l'opération, et la nouvelle référence en regard. **257 bis → CIBS L. 211-107 (définition) et L. 211-108 (effets)** : le texte ne parle plus d'« universalité » mais de « transmission d'une activité économique autonome » ; adapter les clauses des actes signés à compter du 01/01/2027. Numérotation à lire dans la rédaction de l'ordonnance n° 2026-671 du 27/07/2026 : une table de concordance antérieure à cette date peut être fausse. | 21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus | Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération |
 | Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dispose d'un délai **égal à celui de l'administration** (R*196-3). | 23/10/2026 | LPF R*196-1 et R*196-3 |
 | Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Donation avec réserve d'usufruit : droits de vote de l'usufruitier **statutairement limités à l'affectation des bénéfices**. | 23/10/2026 — version au 21/02/2026 | CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt |
-| Report 150-0 B ter + quotient | Jurisprudence divergente : **présenter les deux thèses**, recommander un rescrit, ne jamais écrire « acquis » ni « inapplicable ». | Position ECA | Base Positions ECA + checker |
+| Report 150-0 B ter + quotient | Deux jugements, dans le même sens, **écartent** le quotient : la plus-value relève du taux spécifique du 2 ter de l'art. 200 A et non du barème de l'art. 197, condition du III de l'art. 163-0 A (TA Bordeaux 19/12/2024 n° 2301446, pt 8 ; TA Paris 17/12/2025 n° 2413796). Aucune décision favorable au contribuable sur ce report n'a été identifiée : TA Bordeaux 13/11/2025 n° 2304900 et TA Paris 13/02/2025 n° 2212919 portent sur des actions gratuites imposées au barème, ne pas les citer comme contraires. Restent non jugés : l'appel, la cassation et l'option globale pour le barème (200 A, 2 ter, a, 3°). Présenter la thèse défavorable comme dominante et la thèse favorable comme argumentable, recommander un rescrit, ne jamais écrire « acquis » ni « inapplicable ». | 21/12/2026 — jugements et art. 200 A lus en entier | Base Positions ECA + checker ; rechercher toute décision de CAA ou du CE |
 | Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. Le texte traite spécifiquement les plus-values 150-0 B ter dont le report expire (II 6° et IV A) et les revenus exceptionnels (« quart »). Chiffrer la CDHR dans chaque scénario comparé (cession directe / apport-cession / purge) avant toute conclusion. | 23/10/2026 — version au 21/02/2026 (LF 2026 art. 2) | CGI art. 224 |
 
 ---
@@ -471,6 +471,9 @@ Claude fusionne lui-même.
   qualifié, renvoi faux, coquille) en le signalant ; tout changement de fond
   ou de solution est soumis à Yoann, qui tranche. Toute modification
   ultérieure relance les points 0 et 1 sur les passages modifiés.
+- **Portée de la relecture** : une attaque du sous-agent est un point à
+  vérifier, pas une règle ni une vérité acquise. Le fil principal la contrôle
+  à la source, la retient ou l'écarte en une ligne motivée.
 - **Sous-agent indisponible** : le dire en une ligne et faire la relecture
   adverse dans le fil principal, en le signalant.
 
@@ -529,3 +532,34 @@ Claude fusionne lui-même.
 4. Si le dossier génère une échéance (délai de recours, engagement Dutreil,
    opposition, déclaration annuelle de suivi) : la signaler en fin de livrable
    sous « Échéances ».
+
+---
+
+## 10. Calibrage selon le modèle — constat daté du 21/12/2026 (Opus 5.6)
+
+Source : guide de rédaction des consignes publié par Anthropic pour Opus 5.6.
+À relire à chaque changement de modèle ; ces réglages complètent les règles
+ECA et ne les assouplissent jamais.
+
+1. **Complétude** (consultation, analyse de contrat, due diligence, défense
+   fiscale, gros actes) : le modèle est plus concis, au risque d'omettre. Ne se
+   fixer aucune cible de longueur ; phrases serrées, mais aucun point écarté
+   pour faire court. Tout élément trouvé en recherche et utile à la décision
+   figure dans le livrable ou dans le message de remise. Ne vise pas les
+   formats bornés (note client, post, mail).
+2. **Recherche ciblée** : requêtes étroites, sorties courtes, élargissement
+   seulement si la première lecture échoue. L'économie porte sur le repérage,
+   jamais sur la lecture intégrale d'un document retenu (§ 3.6 et § 4 bis),
+   ni sur le contrôle de 100 % des références.
+3. **Calculs** : poser le calcul étape par étape ou par script avant d'énoncer
+   un chiffre, même quand seul le résultat est demandé.
+4. **Arrêts obligatoires** : plan à valider (§ 1), camp inconnu, lecture
+   partielle d'une pièce, donnée critique manquante, position ECA contraire au
+   texte en vigueur, contrôle des références en échec, changement de fond issu
+   de la relecture adverse, envoi ou écriture chez un tiers, point de contrôle
+   ou question imposés par un skill ou par le registre. Pour le reste, terminer
+   le travail et signaler les points secondaires à la remise.
+5. **Longueur maximale imposée** : viser environ 70 % du plafond, sans
+   supprimer une réserve ni un délai pour tenir.
+6. **Annonce** : dire en une ou deux phrases ce qui va être fait avant le
+   premier appel d'outil, puis une ligne à chaque nouvelle étape importante.

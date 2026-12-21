@@ -95,8 +95,10 @@ date de lecture. Ces paramètres alimentent le script de calcul.
 1. Écrire un script (Python) dont chaque paramètre est une variable nommée et
    sourcée en commentaire ; l'exécuter ; joindre le détail.
 2. Positions ECA à appliquer (socle § 5 et base Positions) :
-   - report 150-0 B ter et quotient : **deux thèses, deux chiffrages**, rescrit
-     recommandé ; jamais « acquis » ni « inapplicable » ;
+   - report 150-0 B ter et quotient : **deux chiffrages**, sans quotient d'abord
+     (seule thèse retenue par les jugements identifiés, socle § 5), avec quotient
+     en variante argumentable ; rescrit recommandé ; jamais « acquis » ni
+     « inapplicable » ;
    - CDHR chiffrée dans **chaque** scénario comparé.
 3. Comparaison de scénarios si pertinent : cession directe / apport-cession /
    donation avant cession / purge du report — mêmes hypothèses, mêmes années.

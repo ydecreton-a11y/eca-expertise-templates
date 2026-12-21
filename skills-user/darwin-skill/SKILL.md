@@ -308,6 +308,11 @@ skills.
   exemple) est vérifiée comme dans un livrable (legal-hallucination-checker).
 - **Exemples chiffrés** : n'en garder que la forme ; une erreur dans un exemple
   est reproduite par le modèle.
+- **Changement de modèle** : ne pas réécrire un skill qui fonctionne. Garder
+  les consignes, rejouer les prompts de test sur le nouveau modèle, et ne
+  corriger que l'écart constaté (réglages communs : socle § 10).
+- **Coût** : à qualité égale, la version la plus courte l'emporte ; un ajout qui
+  n'améliore aucun test est annulé.
 - **Doublons** : un même bloc dans plusieurs skills est un défaut de la
   dimension 7 → le déplacer dans le socle.
 

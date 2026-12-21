@@ -33,7 +33,10 @@ décrets. Ordre de consultation (socle § 2) :
 4. **Jurisprudence** : CE, CAA, TA (Légifrance, LibreJustice, Casus) ; Cass. et CA
    (Pourvoi, avec portée et parcours procédural) ; CJUE (OpenEU).
 5. **Union** : directives, règlements, procédures législatives (OpenEU).
-6. **Base Notion Veille** : vérifier que le sujet n'a pas déjà été traité.
+6. **Réponses ministérielles** publiées sur la période (JO Assemblée nationale
+   et JO Sénat) : texte intégral de la réponse lu avant reprise ; assemblée,
+   législature, numéro, date et page.
+7. **Base Notion Veille** : vérifier que le sujet n'a pas déjà été traité.
 
 Ne retenir que des éléments datés de la période couverte, avec référence exacte
 (NOR, date, numéro de décision) et lien officiel.
@@ -48,6 +51,8 @@ Ne retenir que des éléments datés de la période couverte, avec référence e
 - Forme : accroche, contexte, 3 à 5 points lisibles, message clé, appel à
   l'échange ; 300 à 350 mots ; signature du **cabinet** (jamais personnelle) ;
   4 à 6 hashtags ; ton professionnel accessible.
+- Style : règles des textes de diffusion (REGLES-ET-NOTES.md § 4), sans tics
+  d'écriture IA ni tirets cadratins.
 - Toute référence citée vérifiée (checker) avant envoi ; aucun conseil
   individualisé.
 - Livraison : envoi à Yoann seul pour relecture ; il transmet lui-même le post
@@ -57,6 +62,10 @@ Ne retenir que des éléments datés de la période couverte, avec référence e
 - Période : 7 derniers jours ; sources dans l'ordre de la phase 1.
 - Filtre : impact direct sur les dossiers du cabinet et les PME clientes ;
   écarter ce qui ne concerne que les grands groupes.
+- **Équilibre des matières** (Yoann, 09/12/2026) : la veille n'est pas presque
+  toute fiscale. Balayage dédié du droit des sociétés et du droit des affaires
+  à chaque exécution ; aucun élément retenu → l'écrire, avec les sources
+  balayées.
 - Pour chaque élément : titre, référence exacte et lien, ce qui change, qui est
   concerné, action cabinet.
 - PowerPoint natif ECA, sans limite de slides (décision de Yoann du
@@ -152,13 +161,19 @@ VI. SOURCES
 Après rédaction de la note, proposer systématiquement l'entrée dans la base
 Notion Veille Juridique ECA (data source ID : `f201a44e-556f-4420-8f61-eec1f8cb2d5a`).
 
-Champs à renseigner :
-- **Titre** : "[Référence courte] — [Sujet en 5 mots]"
-- **Semaine** : S[N] AAAA
-- **Domaine** : Fiscalité IS / Fiscalité mobilière / LMNP / Transmission / Droit sociétés / Autre
-- **Résumé** : synthèse en 3 lignes (§II de la note)
-- **Impact client** : profils concernés + urgence
-- **Source** : référence Légifrance + BOFiP si disponible
+Champs existants (schéma lu le 21/12/2026 ; le relire avant écriture, ne pas
+modifier la structure de la base) :
+- **Titre** : "[Référence exacte] — [Sujet en 5 mots]"
+- **Semaine** : S[N] AAAA ; **Date détection** : date du jour
+- **Source** (une seule valeur de la liste) : Légifrance JORF, BOFiP, Cour de
+  cassation, Conseil d'État, Autre
+- **Thématique** (valeurs de la liste, plusieurs possibles)
+- **Résumé** : 3 à 4 lignes, avec l'impact client et la priorité
+- **Lien source** : lien officiel
+
+Corps de la page : analyse complète, réutilisable seule (référence, avant et
+après ou faits et solution, personnes concernées, incertitudes, action du
+cabinet, mots-clés et textes visés). Aucun nom de client.
 
 ---
 
@@ -263,7 +278,7 @@ La veille n'est pas limitée aux textes législatifs. Une jurisprudence majeure
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées vérifiées à la source primaire (socle § 2 et § 3)
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

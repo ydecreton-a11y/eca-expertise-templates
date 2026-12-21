@@ -82,7 +82,7 @@ consécutives, pièces manquantes. **Attendre la validation de Yoann.**
    d'auteur, données de tiers), aucune donnée nominative, aucune mention dans
    le livrable ; vérifier à la source toute règle qui en serait tirée ; ne
    jamais présenter un acte déposé par un tiers comme une norme.
-6. Si une ressource manque : « Ressource absente : [objet] » dans la note, et
+6. Si une ressource manque : « Ressource absente : [objet] » dans le message de remise, et
    proposer à Yoann d'ajouter au dépôt un modèle **anonymisé** une fois l'acte
    validé.
 

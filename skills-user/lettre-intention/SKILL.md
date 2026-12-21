@@ -169,7 +169,7 @@ décision de négociation à consigner dans la note d'intention.
 ## Phase 5 — Mode ANALYSE (LOI reçue)
 
 ```
-0. Posture
+0. Posture ; avis en tête : signable en l'état ? conditions minimales
 I.   Degré d'engagement réel (test de requalification) et clauses fermes
 II.  Positionnement sur la table des curseurs [Paramètre | Projet | Cible |
      Écart | Criticité 🔴🟠🟢]

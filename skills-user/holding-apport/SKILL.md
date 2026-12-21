@@ -1,6 +1,6 @@
 ---
 name: holding-apport
-description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, conventions d'animation ou de prestations, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, convention d'animation, management fees, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour un pur chiffrage (→ calcul-plus-value) pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
+description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, conventions d'animation ou de prestations, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, convention d'animation, management fees, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour un pur chiffrage (→ calcul-plus-value), pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
 ---
 
 # Holding et apport — ECA EXPERTISE
@@ -67,10 +67,11 @@ formalités ; déclarations du report.
 
 Partir des précédents du dépôt (socle § 4 : traité d'apport, attestation de
 report, nomination du commissaire, statuts de holding) :
-1. Statuts de la holding (ou modification) — standard socle § 6.
+1. Statuts de la holding (ou modification) — forme des actes de la vie
+   sociale (socle § 6.0), sans standard M&A.
 2. Décision de nomination du commissaire aux apports (ou décision de dispense
    motivée, si permise, avec l'avertissement de responsabilité).
-3. **Traité d'apport** : parties, définitions, désignation des titres, origine
+3. **Traité d'apport** (standard M&A, socle § 6) : parties, définitions, désignation des titres, origine
    de propriété, valeur et méthode, rémunération (titres émis, soulte limitée),
    date d'effet, déclarations et garanties de l'apporteur, régime fiscal
    (report, engagements), conditions suspensives, pouvoirs.

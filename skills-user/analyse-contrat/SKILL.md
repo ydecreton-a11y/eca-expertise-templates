@@ -91,6 +91,10 @@ Tout contrat impliquant des flux financiers doit traiter :
 ## PHASE 4 — Structure de sortie
 
 ```
+AVIS EN TÊTE
+   Signable en l'état ? Sinon, conditions minimales ; les trois risques
+   principaux ; prochaine action.
+
 I. QUALIFICATION JURIDIQUE ET CADRE APPLICABLE
    1.1 Nature du contrat et régime
    1.2 Parties, capacité, pouvoir de signature
@@ -217,7 +221,7 @@ ayant le périmètre le plus proche. »
 
 ## ✅ CHECKLIST AVANT REMISE
 
-Valider mentalement chaque point avant d'envoyer la réponse :
+Contrôler chaque point sur le livrable final, pas de mémoire :
 
 - [ ] Toutes les références citées vérifiées à la source primaire en vigueur (socle § 2 et § 3)
 - [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN

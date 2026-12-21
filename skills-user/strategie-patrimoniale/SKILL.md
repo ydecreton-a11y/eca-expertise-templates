@@ -97,6 +97,7 @@ Pièce pseudonymisée → demander l'attribut, jamais l'identité (socle § 7.1)
 
 ```
 STRATÉGIE PATRIMONIALE — [Client — Date — YD]
+     Recommandation en tête (scénario retenu, gain, risque principal)
 I.   Situation familiale et patrimoniale (cartographie, régime, donations antérieures)
 II.  Objectifs et contraintes
 III. Outils pertinents et écartés (et pourquoi)

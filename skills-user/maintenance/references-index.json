@@ -224,12 +224,12 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 481,
+     "ligne": 482,
      "extrait": "1.  Comparution et qualités (⚠️ conjoint, Art. 1424 C. civ. si parts communes)"
     },
     {
      "skill": "protocole-cession",
-     "ligne": 582,
+     "ligne": 583,
      "extrait": "- [ ] Consentement du conjoint traité si parts communes (Art. 1424 C. civ.),"
     }
    ]
@@ -288,17 +288,17 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 110,
+     "ligne": 114,
      "extrait": "| Enregistrement | Dans le délai d'un mois : actes constatant la transformation d'une société et ceux constatant une augmentation de capital, sauf augmentation "
     },
     {
      "skill": "redaction-acte",
-     "ligne": 220,
+     "ligne": 224,
      "extrait": "- **Fiscal** : CGI art. 635, 1, 5° (enregistrement) ; rachat de titres et"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 244,
+     "ligne": 248,
      "extrait": "(CGI art. 221, 2) ; à défaut, neutralité. Enregistrement : CGI art. 635, 1,"
     }
    ]
@@ -325,12 +325,12 @@
     },
     {
      "skill": "positions-eca",
-     "ligne": 224,
+     "ligne": 227,
      "extrait": "de l'article 726 du CGI, avec un abattement calculé par part, en plus de"
     },
     {
      "skill": "positions-eca",
-     "ligne": 236,
+     "ligne": 239,
      "extrait": "Référence : CGI art. 726, I, 1° bis et 2° (vérifié 26/10/2026)"
     },
     {
@@ -409,7 +409,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 107,
+     "ligne": 111,
      "extrait": "| Dépôt des actes | Actes, délibérations ou décisions modifiant les pièces déposées : dépôt dans le délai d'un mois à compter de leur date, avec un exemplaire d"
     }
    ]
@@ -460,12 +460,12 @@
     },
     {
      "skill": "maintenance-skills",
-     "ligne": 78,
+     "ligne": 79,
      "extrait": "⚠️ **Piège constaté le 23/10/2026 (C. mon. fin. L. 561-46).** Une version"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 109,
+     "ligne": 113,
      "extrait": "| Bénéficiaires effectifs | Inscription modificative dans les trente jours suivant tout fait ou acte modifiant les informations déclarées | C. mon. fin. R. 561-"
     }
    ]
@@ -534,7 +534,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 586,
+     "ligne": 587,
      "extrait": "- [ ] Crédit-vendeur : compatibilité avec CGI Art. 1681 F, I bis vérifiée"
     }
    ]
@@ -573,12 +573,12 @@
     },
     {
      "skill": "analyse-contrat",
-     "ligne": 163,
+     "ligne": 167,
      "extrait": "### 3. Clause de force majeure — version Art. 1218 C. civ. enrichie"
     },
     {
      "skill": "analyse-contrat",
-     "ligne": 168,
+     "ligne": 172,
      "extrait": "empêchant l'exécution de son obligation par le débiteur (Art. 1218 C. civ.)."
     }
    ]
@@ -600,12 +600,12 @@
     },
     {
      "skill": "analyse-contrat",
-     "ligne": 175,
+     "ligne": 179,
      "extrait": "### 4. Clause d'imprévision — version Art. 1195 C. civ. négociée"
     },
     {
      "skill": "analyse-contrat",
-     "ligne": 184,
+     "ligne": 188,
      "extrait": "**Vigilance** : l'Art. 1195 C. civ. est supplétif — il peut être écarté par"
     }
    ]
@@ -722,7 +722,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 280,
+     "ligne": 294,
      "extrait": "| LMNP — réintégration des amortissements | Le prix d'acquisition est minoré des amortissements déduits, **mais** des exceptions ont été ajoutées (résidences ét"
     }
    ]
@@ -783,12 +783,12 @@
     },
     {
      "skill": "note-information-client",
-     "ligne": 127,
+     "ligne": 132,
      "extrait": "> patrimoine est porté à [x] % conformément à l'art. L. 136-8 CSS.\""
     },
     {
      "skill": "socle-eca",
-     "ligne": 279,
+     "ligne": 293,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -816,8 +816,8 @@
    "code": "code-general-des-impots",
    "article": "200 A",
    "cle_librejustice": "200-a",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
    "etat_source": null,
    "occurrences": [
     {
@@ -837,7 +837,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 279,
+     "ligne": 293,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -859,7 +859,7 @@
     },
     {
      "skill": "positions-eca",
-     "ligne": 214,
+     "ligne": 217,
      "extrait": "- \"[Abattement fixe de départ en retraite — CGI art. 150-0 D ter]\" (✅ Active, si conditions remplies)"
     }
    ]
@@ -898,17 +898,17 @@
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 98,
+     "ligne": 107,
      "extrait": "150-0 B ter CGI pour bénéficier du report d'imposition.\""
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 187,
+     "ligne": 199,
      "extrait": "II. Problématique : Conditions d'application de l'Art. 150-0 B ter CGI"
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 191,
+     "ligne": 203,
      "extrait": "III. Règles : art. 150-0 B ter CGI dans sa version à la date de l'apport"
     },
     {
@@ -923,7 +923,7 @@
     },
     {
      "skill": "legal-hallucination-checker",
-     "ligne": 80,
+     "ligne": 105,
      "extrait": "| `Art. [N] CGI` / `Art. [N] C. civ.` / `Art. L[N] LPF` | Article de code | Art. 150-0 B ter CGI |"
     },
     {
@@ -984,6 +984,16 @@
      "skill": "gap",
      "ligne": 231,
      "extrait": "ne pas être déductible — sanctions et pénalités (CGI art. 39, 2), impôt sur"
+    },
+    {
+     "skill": "juridique-annuel",
+     "ligne": 183,
+     "extrait": "| **Charges non déductibles art. 39,4 CGI (OBLIGATOIRE, sociétés à l'IS)** | Vérifier systématiquement, à chaque exercice, les dépenses et charges à réintégrer "
+    },
+    {
+     "skill": "juridique-annuel",
+     "ligne": 241,
+     "extrait": "- **Forme d'écriture** : « article 39,4 du CGI » sans espace après la virgule ; montants d'affectation alignés en colonne sur les tabulations (libellé du bénéfi"
     }
    ]
   },
@@ -1082,7 +1092,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 182,
+     "ligne": 186,
      "extrait": "le plafond du taux réduit d'IS (CGI art. 219, I, b) et le calendrier des"
     }
    ]
@@ -1116,7 +1126,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 193,
+     "ligne": 205,
      "extrait": "lus à la source, jamais de mémoire), CDHR (art. 224 CGI), doctrine BOFiP"
     },
     {
@@ -1126,17 +1136,17 @@
     },
     {
      "skill": "legal-hallucination-checker",
-     "ligne": 390,
+     "ligne": 487,
      "extrait": "l'art. 224 CGI)."
     },
     {
      "skill": "socle-eca",
-     "ligne": 288,
+     "ligne": 302,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     },
     {
      "skill": "socle-eca",
-     "ligne": 288,
+     "ligne": 302,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     }
    ]
@@ -1190,7 +1200,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 283,
+     "ligne": 297,
      "extrait": "| Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile"
     }
    ]
@@ -1500,7 +1510,7 @@
    "article": "257 bis",
    "cle_librejustice": "257-bis",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-23",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2023-01-01",
@@ -1513,16 +1523,16 @@
     {
      "skill": "cession-fonds",
      "ligne": 69,
-     "extrait": "| TVA | Dispense de taxation en cas de transmission d'universalité ; le bénéficiaire continue la personne du cédant pour les régularisations | CGI art. 257 bis "
+     "extrait": "| TVA | Dispense de taxation en cas de transmission d'universalité ; le bénéficiaire continue la personne du cédant pour les régularisations | Jusqu'au 31/12/20"
     },
     {
      "skill": "restructurations",
      "ligne": 135,
-     "extrait": "| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS — socle § 5) |"
+     "extrait": "| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211"
     },
     {
      "skill": "socle-eca",
-     "ligne": 284,
+     "ligne": 298,
      "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
@@ -1559,7 +1569,7 @@
     },
     {
      "skill": "protocole-cession",
-     "ligne": 581,
+     "ligne": 582,
      "extrait": "discordance L. 23-10-7 traitée par prudence"
     }
    ]
@@ -1618,12 +1628,12 @@
     },
     {
      "skill": "contentieux-fiscal",
-     "ligne": 346,
+     "ligne": 347,
      "extrait": "- [ ] Position BOFiP opposable (Art. L80 A LPF) recherchée"
     },
     {
      "skill": "socle-eca",
-     "ligne": 115,
+     "ligne": 129,
      "extrait": "donnée (art. L. 80 A LPF) se lit dans la version datée du BOFiP, via"
     }
    ]
@@ -1640,7 +1650,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 130,
+     "ligne": 141,
      "extrait": "— Intérêt de retard et majorations (CGI art. 1727 et s. — taux lus à la source)"
     }
    ]
@@ -1662,7 +1672,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 131,
+     "ligne": 142,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
@@ -1803,17 +1813,17 @@
     },
     {
      "skill": "gap",
-     "ligne": 653,
+     "ligne": 654,
      "extrait": "(LPF art. R*196-1, c), pièces (BOI-RPPM-PVBMI-20-10-10-30, § 120 et 130)"
     },
     {
      "skill": "socle-eca",
-     "ligne": 285,
+     "ligne": 299,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     },
     {
      "skill": "socle-eca",
-     "ligne": 285,
+     "ligne": 299,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     }
    ]
@@ -1852,12 +1862,12 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 285,
+     "ligne": 299,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     },
     {
      "skill": "socle-eca",
-     "ligne": 285,
+     "ligne": 299,
      "extrait": "| Délais de réclamation fiscale | R*196-1 LPF modifié par le décret n° 2026-692 (en vigueur au 30/07/2026) ; après une procédure de reprise, le contribuable dis"
     }
    ]
@@ -1923,12 +1933,12 @@
     },
     {
      "skill": "dissolution-liquidation-tup",
-     "ligne": 98,
+     "ligne": 100,
      "extrait": "pas (C. civ. 1844-5, dernier alinéa)."
     },
     {
      "skill": "redaction-acte",
-     "ligne": 272,
+     "ligne": 276,
      "extrait": "(C. civ. 1844-5, vérifié) ; adapter la gouvernance (registre, décisions)."
     },
     {
@@ -2118,7 +2128,7 @@
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 87,
+     "ligne": 127,
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et "
     }
    ]
@@ -2145,7 +2155,7 @@
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 87,
+     "ligne": 127,
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et "
     }
    ]
@@ -2167,37 +2177,37 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 139,
+     "ligne": 143,
      "extrait": "obligatoire (CGI art. 221, 2 et 3) → consultation-juridique."
     },
     {
      "skill": "redaction-acte",
-     "ligne": 152,
+     "ligne": 156,
      "extrait": "l'activité réelle emporte cessation d'entreprise (CGI art. 221, 5, a). Il y a"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 180,
+     "ligne": 184,
      "extrait": "à l'IS par CGI art. 221, 1). Intégration fiscale : exercices ouverts et clos aux mêmes"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 244,
+     "ligne": 248,
      "extrait": "(CGI art. 221, 2) ; à défaut, neutralité. Enregistrement : CGI art. 635, 1,"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 331,
+     "ligne": 345,
      "extrait": "art. 221, 5) et risque sur les déficits reportables, titre d'occupation du"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 359,
+     "ligne": 375,
      "extrait": "dépôts, seuils de l'article 221, 5 du CGI, expiration de la durée sociale)."
     },
     {
      "skill": "redaction-acte",
-     "ligne": 370,
+     "ligne": 386,
      "extrait": "- Modifier l'objet social sans mesurer l'article 221, 5 du CGI ni la"
     },
     {
@@ -2229,7 +2239,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 282,
+     "ligne": 296,
      "extrait": "| Droit de partage | Taux réduit réservé aux partages consécutifs à un divorce, une séparation de corps ou une rupture de PACS ; un changement de régime matrimo"
     },
     {
@@ -2464,12 +2474,12 @@
     },
     {
      "skill": "gap",
-     "ligne": 580,
+     "ligne": 581,
      "extrait": "CGI art. 150-0 D, 14 et sa doctrine (§ 2.3) : régime du cédant, bénéficiaire,"
     },
     {
      "skill": "gap",
-     "ligne": 652,
+     "ligne": 653,
      "extrait": "Réclamation CGI art. 150-0 D, 14 — caractère définitif du versement, délai"
     },
     {
@@ -2626,7 +2636,7 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 131,
+     "ligne": 142,
      "extrait": "— Abus de droit : LPF L. 64 (but exclusivement fiscal) et L. 64 A (motif"
     },
     {
@@ -2653,7 +2663,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 208,
+     "ligne": 212,
      "extrait": "ou par décision de justice (SARL : L. 223-33 renvoyant à L. 223-9 ; SA et"
     }
    ]
@@ -2675,7 +2685,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 209,
+     "ligne": 213,
      "extrait": "SAS : L. 225-147 — vérifiés) ; cas de dispense et seuils réglementaires à"
     }
    ]
@@ -2697,7 +2707,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 110,
+     "ligne": 114,
      "extrait": "| Enregistrement | Dans le délai d'un mois : actes constatant la transformation d'une société et ceux constatant une augmentation de capital, sauf augmentation "
     }
    ]
@@ -2753,17 +2763,17 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 136,
+     "ligne": 140,
      "extrait": "la moitié des parts (L. 223-18 et L. 223-30, vérifiés). SA — conseil, sous"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 253,
+     "ligne": 257,
      "extrait": "possible, représentant ; SARL : personne physique obligatoire, L. 223-18,"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 265,
+     "ligne": 269,
      "extrait": "impératives, sous réserve de ratification (L. 223-18) ; SA : le conseil, sous"
     }
    ]
@@ -2785,7 +2795,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 181,
+     "ligne": 185,
      "extrait": "dates, en principe de douze mois (CGI art. 223 A). Lire aussi l'incidence sur"
     },
     {
@@ -2824,17 +2834,17 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 67,
+     "ligne": 81,
      "extrait": "| **B — Reprise d'un confrère** | 1. PV antérieurs remis par le client ou par le confrère prédécesseur ; 2. pièces déposées au greffe : avec les comptes annuels"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     }
    ]
@@ -2851,17 +2861,17 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 67,
+     "ligne": 81,
      "extrait": "| **B — Reprise d'un confrère** | 1. PV antérieurs remis par le client ou par le confrère prédécesseur ; 2. pièces déposées au greffe : avec les comptes annuels"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     }
    ]
@@ -2878,7 +2888,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 68,
+     "ligne": 82,
      "extrait": "| **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de"
     },
     {
@@ -2888,7 +2898,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 226,
+     "ligne": 230,
      "extrait": "personne morale nouvelle (C. com. L. 210-6, vérifié)."
     }
    ]
@@ -2905,7 +2915,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 68,
+     "ligne": 82,
      "extrait": "| **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de"
     }
    ]
@@ -2922,7 +2932,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 68,
+     "ligne": 82,
      "extrait": "| **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de"
     }
    ]
@@ -2939,7 +2949,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 82,
+     "ligne": 122,
      "extrait": "| Délai d'approbation | Respect du délai légal ; prorogation à demander si dépassé | C. com. L. 223-26 (SARL), L. 225-100 (SA), L. 227-9 et statuts (SAS) |"
     }
    ]
@@ -2956,7 +2966,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 82,
+     "ligne": 122,
      "extrait": "| Délai d'approbation | Respect du délai légal ; prorogation à demander si dépassé | C. com. L. 223-26 (SARL), L. 225-100 (SA), L. 227-9 et statuts (SAS) |"
     }
    ]
@@ -2973,22 +2983,22 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 82,
+     "ligne": 122,
      "extrait": "| Délai d'approbation | Respect du délai légal ; prorogation à demander si dépassé | C. com. L. 223-26 (SARL), L. 225-100 (SA), L. 227-9 et statuts (SAS) |"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 83,
+     "ligne": 123,
      "extrait": "| Organe et forme | AGO, consultation écrite, acte unanime, associé unique (registre, approbation par dépôt dans certains cas d'EURL) | C. com. L. 223-27, L. 22"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 92,
+     "ligne": 96,
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 95,
+     "ligne": 99,
      "extrait": "| Associé unique | Décision consignée au registre ; pas de délégation (SAS) | C. com. L. 227-9 (SAS) ; L. 223-31 (EURL, à lire) |"
     }
    ]
@@ -3005,7 +3015,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 83,
+     "ligne": 123,
      "extrait": "| Organe et forme | AGO, consultation écrite, acte unanime, associé unique (registre, approbation par dépôt dans certains cas d'EURL) | C. com. L. 223-27, L. 22"
     }
    ]
@@ -3022,12 +3032,12 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 83,
+     "ligne": 123,
      "extrait": "| Organe et forme | AGO, consultation écrite, acte unanime, associé unique (registre, approbation par dépôt dans certains cas d'EURL) | C. com. L. 223-27, L. 22"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 95,
+     "ligne": 99,
      "extrait": "| Associé unique | Décision consignée au registre ; pas de délégation (SAS) | C. com. L. 227-9 (SAS) ; L. 223-31 (EURL, à lire) |"
     }
    ]
@@ -3044,7 +3054,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 84,
+     "ligne": 124,
      "extrait": "| Affectation | Dotation de la réserve légale jusqu'au plafond ; bénéfice distribuable = bénéfice de l'exercice, diminué des pertes antérieures et des dotations"
     }
    ]
@@ -3061,17 +3071,17 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 84,
+     "ligne": 124,
      "extrait": "| Affectation | Dotation de la réserve légale jusqu'au plafond ; bénéfice distribuable = bénéfice de l'exercice, diminué des pertes antérieures et des dotations"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 85,
+     "ligne": 125,
      "extrait": "| Distribution | Sommes distribuables constatées après approbation ; décision de l'organe compétent ; aucune distribution si les capitaux propres sont ou devien"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 109,
+     "ligne": 151,
      "extrait": "priorité sur le bénéfice distribuable de l'exercice (L. 232-11, al. 2,"
     }
    ]
@@ -3088,17 +3098,17 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 85,
+     "ligne": 125,
      "extrait": "| Distribution | Sommes distribuables constatées après approbation ; décision de l'organe compétent ; aucune distribution si les capitaux propres sont ou devien"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 113,
+     "ligne": 155,
      "extrait": "limite du bénéfice réalisé depuis la clôture précédente (L. 232-12, al. 2,"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 117,
+     "ligne": 159,
      "extrait": "fictif** (L. 232-12, al. 3) : risque de répétition et de responsabilité."
     }
    ]
@@ -3115,12 +3125,12 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 86,
+     "ligne": 126,
      "extrait": "| Dividendes de dirigeants non salariés | Part des dividendes intégrée à l'assiette sociale au-delà d'un seuil calculé sur le capital, les primes et les comptes"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 181,
+     "ligne": 280,
      "extrait": "CSS L. 136-3 dans sa version applicable."
     }
    ]
@@ -3137,7 +3147,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 87,
+     "ligne": 127,
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et "
     }
    ]
@@ -3154,7 +3164,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 87,
+     "ligne": 127,
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et "
     }
    ]
@@ -3171,7 +3181,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 88,
+     "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
     }
    ]
@@ -3188,12 +3198,12 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 88,
+     "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
     },
     {
      "skill": "juridique-annuel",
-     "ligne": 91,
+     "ligne": 131,
      "extrait": "| Comptes courants débiteurs | Associé ou dirigeant personne physique : interdiction et sanctions possibles | C. com. L. 223-21 (SARL), L. 225-43 (SA) et L. 227"
     }
    ]
@@ -3210,7 +3220,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 88,
+     "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
     }
    ]
@@ -3227,7 +3237,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 88,
+     "ligne": 128,
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes | C. com. L. 223-19 à L. 223-21 (SARL"
     }
    ]
@@ -3244,7 +3254,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 90,
+     "ligne": 130,
      "extrait": "| Capitaux propres < ½ capital | Décision de dissolution ou non dans le délai légal, publicité, régularisation dans le délai | C. com. L. 223-42 (SARL), L. 225-"
     }
    ]
@@ -3261,7 +3271,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 90,
+     "ligne": 130,
      "extrait": "| Capitaux propres < ½ capital | Décision de dissolution ou non dans le délai légal, publicité, régularisation dans le délai | C. com. L. 223-42 (SARL), L. 225-"
     }
    ]
@@ -3278,7 +3288,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 91,
+     "ligne": 131,
      "extrait": "| Comptes courants débiteurs | Associé ou dirigeant personne physique : interdiction et sanctions possibles | C. com. L. 223-21 (SARL), L. 225-43 (SA) et L. 227"
     }
    ]
@@ -3295,7 +3305,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 91,
+     "ligne": 131,
      "extrait": "| Comptes courants débiteurs | Associé ou dirigeant personne physique : interdiction et sanctions possibles | C. com. L. 223-21 (SARL), L. 225-43 (SA) et L. 227"
     }
    ]
@@ -3312,7 +3322,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     }
    ]
@@ -3329,7 +3339,7 @@
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 92,
+     "ligne": 132,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
     }
    ]
@@ -3340,14 +3350,14 @@
    "code": "code-de-commerce",
    "article": "L. 823-1",
    "cle_librejustice": "l823-1",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
    "etat_source": null,
    "occurrences": [
     {
      "skill": "juridique-annuel",
-     "ligne": 93,
-     "extrait": "| Commissaire aux comptes | Rapports à viser ; fin de mandat à renouveler ou non | C. com. L. 823-1 s. |"
+     "ligne": 135,
+     "extrait": "| Commissaire aux comptes | Rapports à viser ; fin de mandat à renouveler ou non | C. com. L. 821-40 s. (vérifié 21/12/2026 ; ancien L. 823-1, transféré au 01/0"
     }
    ]
   },
@@ -3417,7 +3427,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 283,
+     "ligne": 297,
      "extrait": "| Information des salariés (cession titres / fonds) | Champ indexé sur l'absence d'obligation de CSE « attributions élargies » ; délai d'un mois ; amende civile"
     }
    ]
@@ -3439,22 +3449,22 @@
    "occurrences": [
     {
      "skill": "consultation-juridique",
-     "ligne": 213,
+     "ligne": 225,
      "extrait": "> \"L'article 787 B du CGI assimile à une société exerçant une activité"
     },
     {
      "skill": "consultation-juridique",
-     "ligne": 223,
+     "ligne": 235,
      "extrait": "> l'engagement individuel de conservation (CGI art. 787 B, version en vigueur"
     },
     {
      "skill": "note-information-client",
-     "ligne": 198,
+     "ligne": 203,
      "extrait": "années [quotité exonérée, durées et conditions lues dans l'article 787 B CGI en"
     },
     {
      "skill": "socle-eca",
-     "ligne": 286,
+     "ligne": 300,
      "extrait": "| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Don"
     },
     {
@@ -3491,7 +3501,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 354,
+     "ligne": 374,
      "extrait": "conventionnel exprès à l'art. 1843-4 C. civ. dans la clause d'expertise)."
     }
    ]
@@ -3741,7 +3751,7 @@
    "occurrences": [
     {
      "skill": "protocole-cession",
-     "ligne": 482,
+     "ligne": 483,
      "extrait": "2.  Exposé préalable (valeur interprétative — Art. 1188 C. civ. ; y consigner"
     }
    ]
@@ -3758,17 +3768,17 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 91,
+     "ligne": 95,
      "extrait": "| SARL | Changement de nationalité : unanimité. Siège : associés représentant plus de la moitié des parts. Autres modifications : trois quarts des parts (SARL c"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 136,
+     "ligne": 140,
      "extrait": "la moitié des parts (L. 223-18 et L. 223-30, vérifiés). SA — conseil, sous"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 211,
+     "ligne": 215,
      "extrait": "- **Incorporation de réserves** : SARL, moitié des parts (L. 223-30)."
     }
    ]
@@ -3785,12 +3795,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 92,
+     "ligne": 96,
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 261,
+     "ligne": 265,
      "extrait": "(L. 227-19, vérifié). Cohérence obligatoire avec le pacte → pacte-associes."
     }
    ]
@@ -3807,17 +3817,17 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 93,
+     "ligne": 97,
      "extrait": "| SA | AGE ; le conseil peut transférer le siège sur le territoire français et mettre les statuts en harmonie avec la loi, sous réserve de ratification | C. com"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 137,
+     "ligne": 141,
      "extrait": "réserve de ratification par l'AGO (L. 225-36, vérifié). SAS — statuts."
     },
     {
      "skill": "redaction-acte",
-     "ligne": 266,
+     "ligne": 270,
      "extrait": "réserve de ratification par l'AGE (L. 225-36) — vérifiés. Profiter de toute"
     }
    ]
@@ -3834,7 +3844,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 94,
+     "ligne": 98,
      "extrait": "| Sociétés civiles | Unanimité à défaut de clause contraire ; jamais d'augmentation des engagements sans consentement | C. civ. 1836 |"
     }
    ]
@@ -3851,17 +3861,17 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 106,
+     "ligne": 110,
      "extrait": "| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de l"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 146,
+     "ligne": 150,
      "extrait": "changement de département (à vérifier selon R. 210-9 et la pratique du"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 189,
+     "ligne": 193,
      "extrait": "(R. 210-9, à vérifier)."
     }
    ]
@@ -3878,7 +3888,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 106,
+     "ligne": 110,
      "extrait": "| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de l"
     }
    ]
@@ -3895,12 +3905,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 108,
+     "ligne": 112,
      "extrait": "| Inscription modificative | Demande par le guichet unique dans le mois de tout fait ou acte la rendant nécessaire | C. com. R. 123-66 |"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 255,
+     "ligne": 259,
      "extrait": "modificative (R. 123-66) et bénéficiaires effectifs (R. 561-55) ; clause de"
     }
    ]
@@ -3917,12 +3927,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 109,
+     "ligne": 113,
      "extrait": "| Bénéficiaires effectifs | Inscription modificative dans les trente jours suivant tout fait ou acte modifiant les informations déclarées | C. mon. fin. R. 561-"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 255,
+     "ligne": 259,
      "extrait": "modificative (R. 123-66) et bénéficiaires effectifs (R. 561-55) ; clause de"
     }
    ]
@@ -3939,7 +3949,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 126,
+     "ligne": 130,
      "extrait": "L. 711-3, vérifié 23/10/2026). Proposer le dépôt de la marque et du nom de"
     }
    ]
@@ -3956,12 +3966,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 163,
+     "ligne": 167,
      "extrait": "déchéance (C. com. L. 145-47, vérifié) ; activité étrangère à la"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 330,
+     "ligne": 344,
      "extrait": "L. 145-47 C. com.), suivi des seuils de changement d'activité réelle (CGI"
     }
    ]
@@ -3978,12 +3988,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 179,
+     "ligne": 183,
      "extrait": "est établie sur les bénéfices de la période écoulée (CGI art. 37, applicable"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 372,
+     "ligne": 388,
      "extrait": "- Prolonger un exercice sans mesurer l'article 37 du CGI et l'intégration"
     }
    ]
@@ -4000,7 +4010,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 196,
+     "ligne": 200,
      "extrait": "l'année qui suit l'expiration (C. civ. 1844-6)."
     }
    ]
@@ -4017,7 +4027,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 204,
+     "ligne": 208,
      "extrait": "d'augmentation réservée aux salariés (C. com. L. 225-129-6, vérifié ;"
     }
    ]
@@ -4034,12 +4044,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 205,
+     "ligne": 209,
      "extrait": "applicable à la SAS par renvoi de L. 227-1, vérifié), sauf exception du"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 235,
+     "ligne": 239,
      "extrait": "- **SAS → autre forme** : règles des SA par renvoi de L. 227-1, **à"
     },
     {
@@ -4061,7 +4071,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 208,
+     "ligne": 212,
      "extrait": "ou par décision de justice (SARL : L. 223-33 renvoyant à L. 223-9 ; SA et"
     }
    ]
@@ -4078,12 +4088,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 215,
+     "ligne": 219,
      "extrait": "annulation ; égalité des associés (SARL L. 223-34 ; SA et SAS L. 225-205 —"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 219,
+     "ligne": 223,
      "extrait": "points d'entrée à lire (C. com. L. 223-34, L. 225-204, L. 231-1 s.)."
     }
    ]
@@ -4100,7 +4110,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 215,
+     "ligne": 219,
      "extrait": "annulation ; égalité des associés (SARL L. 223-34 ; SA et SAS L. 225-205 —"
     }
    ]
@@ -4117,7 +4127,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 219,
+     "ligne": 223,
      "extrait": "points d'entrée à lire (C. com. L. 223-34, L. 225-204, L. 231-1 s.)."
     }
    ]
@@ -4134,7 +4144,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 219,
+     "ligne": 223,
      "extrait": "points d'entrée à lire (C. com. L. 223-34, L. 225-204, L. 231-1 s.)."
     }
    ]
@@ -4151,7 +4161,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 227,
+     "ligne": 231,
      "extrait": "- **SARL → SAS** : unanimité (L. 227-3). **SARL → SA** : majorité de"
     }
    ]
@@ -4168,12 +4178,12 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 229,
+     "ligne": 233,
      "extrait": "la situation de la société (L. 223-43). **SARL → SNC ou commandite** :"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 230,
+     "ligne": 234,
      "extrait": "unanimité (L. 223-43)."
     }
    ]
@@ -4190,7 +4200,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 234,
+     "ligne": 238,
      "extrait": "l'évaluation, à peine de nullité (L. 224-3)."
     }
    ]
@@ -4207,7 +4217,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 239,
+     "ligne": 243,
      "extrait": "capital (L. 225-244) ; transformation en SARL aux conditions de modification"
     }
    ]
@@ -4224,7 +4234,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 240,
+     "ligne": 244,
      "extrait": "des statuts des SARL (L. 225-245). **SA → autre forme** : L. 225-243"
     }
    ]
@@ -4241,7 +4251,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 240,
+     "ligne": 244,
      "extrait": "des statuts des SARL (L. 225-245). **SA → autre forme** : L. 225-243"
     }
    ]
@@ -4258,7 +4268,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 259,
+     "ligne": 263,
      "extrait": "- Inaliénabilité (dix ans au plus, L. 227-13) et exclusion : unanimité pour"
     }
    ]
@@ -4275,7 +4285,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 274,
+     "ligne": 278,
      "extrait": "physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,"
     }
    ]
@@ -4292,7 +4302,7 @@
    "occurrences": [
     {
      "skill": "redaction-acte",
-     "ligne": 274,
+     "ligne": 278,
      "extrait": "physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,"
     }
    ]
@@ -4554,7 +4564,7 @@
     },
     {
      "skill": "restructurations",
-     "ligne": 281,
+     "ligne": 283,
      "extrait": "elle survit à l'opération (L. 236-15)."
     }
    ]
@@ -4596,7 +4606,7 @@
     },
     {
      "skill": "restructurations",
-     "ligne": 279,
+     "ligne": 281,
      "extrait": "- Fixer une date d'effet rétroactive hors des bornes de L. 236-4."
     }
    ]
@@ -4857,7 +4867,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 279,
+     "ligne": 293,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
@@ -4874,7 +4884,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 281,
+     "ligne": 295,
      "extrait": "| Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 23/10/2026 | CGI"
     },
     {
@@ -4896,7 +4906,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 286,
+     "ligne": 300,
      "extrait": "| Pacte Dutreil | Régime modifié par la LF 2026 (art. 8) : lire 787 B dans la version à la date de transmission (biens exclus, détention indirecte, durées). Don"
     },
     {
@@ -4918,7 +4928,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 288,
+     "ligne": 302,
      "extrait": "| Contribution différentielle (CDHR) | Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions des skills **n'existe pas**. L"
     }
    ],
@@ -5004,7 +5014,7 @@
    "occurrences": [
     {
      "skill": "note-information-client",
-     "ligne": 179,
+     "ligne": 184,
      "extrait": "| Donataire (donation reçue) | Explicatif sur les obligations futures (rappel fiscal des donations antérieures, CGI art. 784, délai lu à la source) | Réintégrat"
     },
     {
@@ -5230,12 +5240,12 @@
    "occurrences": [
     {
      "skill": "veille-juridique",
-     "ligne": 237,
+     "ligne": 252,
      "extrait": "**CE, 9 octobre 2024, n° 490685 (mentionné aux tables) — usufruit temporaire, art. 13, 5 CGI**"
     },
     {
      "skill": "veille-juridique",
-     "ligne": 241,
+     "ligne": 256,
      "extrait": "> dérogatoires de l'art. 13, 5 CGI, s'entend de la constitution initiale à titre"
     }
    ]
@@ -5268,7 +5278,7 @@
    "article": "L. 176",
    "cle_librejustice": "l176",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2023-01-01",
@@ -5390,7 +5400,7 @@
    "article": "L. 59 A",
    "cle_librejustice": "l59-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-10-26",
+   "derniere_verification": "2026-12-21",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2022-01-01",
@@ -5583,7 +5593,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 671,
+     "ligne": 672,
      "extrait": "- [ ] Garantie de la garantie traitée, ou son absence signalée comme un choix ; caution personne physique : mention de C. civ. art. 2297"
     }
    ]
@@ -5621,8 +5631,286 @@
    "occurrences": [
     {
      "skill": "note-information-client",
-     "ligne": 175,
+     "ligne": 180,
      "extrait": "| Héritier (succession en cours) | Empathique, pédagogique, pas de pression temporelle (deuil) | Délai de dépôt de la déclaration de succession (CGI art. 641, d"
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:L. 211-107",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "L. 211-107",
+   "cle_librejustice": "l211-107",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "cession-fonds",
+     "ligne": 69,
+     "extrait": "| TVA | Dispense de taxation en cas de transmission d'universalité ; le bénéficiaire continue la personne du cédant pour les régularisations | Jusqu'au 31/12/20"
+    },
+    {
+     "skill": "restructurations",
+     "ligne": 135,
+     "extrait": "| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:L. 211-108",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "L. 211-108",
+   "cle_librejustice": "l211-108",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "cession-fonds",
+     "ligne": 69,
+     "extrait": "| TVA | Dispense de taxation en cas de transmission d'universalité ; le bénéficiaire continue la personne du cédant pour les régularisations | Jusqu'au 31/12/20"
+    },
+    {
+     "skill": "restructurations",
+     "ligne": 135,
+     "extrait": "| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 233-16",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 233-16",
+   "cle_librejustice": "l233-16",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-10-23",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 102,
+     "extrait": "| Filiales et participations | Dividendes reçus, activité et résultats des filiales (à obtenir s'ils manquent), contrôle au sens de L. 233-16 |"
+    },
+    {
+     "skill": "juridique-annuel",
+     "ligne": 132,
+     "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 232-1",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 232-1",
+   "cle_librejustice": "l232-1",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:238 bis",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "238 bis",
+   "cle_librejustice": "238-bis",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:2026-403",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "2026-403",
+   "cle_librejustice": "2026-403",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:6",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "6",
+   "cle_librejustice": "6",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 233-6",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 233-6",
+   "cle_librejustice": "l233-6",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 441-14",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 441-14",
+   "cle_librejustice": "l441-14",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 133,
+     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 232-13",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 232-13",
+   "cle_librejustice": "l232-13",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-11-09",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 134,
+     "extrait": "| Trésorerie et paiement du dividende | Capacité à payer à la date prévue (trésorerie, BFR, saisonnalité) ; à défaut, fixer une date de mise en paiement dans le"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 821-40",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 821-40",
+   "cle_librejustice": "l821-40",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 135,
+     "extrait": "| Commissaire aux comptes | Rapports à viser ; fin de mandat à renouveler ou non | C. com. L. 821-40 s. (vérifié 21/12/2026 ; ancien L. 823-1, transféré au 01/0"
+    }
+   ]
+  },
+  {
+   "id": "code-general-des-impots:243 bis",
+   "type": "article",
+   "code": "code-general-des-impots",
+   "article": "243 bis",
+   "cle_librejustice": "243-bis",
+   "statut_verification": "a_verifier",
+   "derniere_verification": null,
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "juridique-annuel",
+     "ligne": 206,
+     "extrait": "morale ventilés en « éligibles » (cohérence avec l'IFU) — CGI art. 243 bis,"
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:257 bis",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "257 bis",
+   "cle_librejustice": "257-bis",
+   "statut_verification": "a_verifier",
+   "derniere_verification": null,
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
+    }
+   ]
+  },
+  {
+   "id": "code-des-impositions-sur-les-biens-et-services:2026-671",
+   "type": "article",
+   "code": "code-des-impositions-sur-les-biens-et-services",
+   "article": "2026-671",
+   "cle_librejustice": "2026-671",
+   "statut_verification": "a_verifier",
+   "derniere_verification": null,
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "socle-eca",
+     "ligne": 298,
+     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
   }
@@ -6066,7 +6354,8 @@
     "socle-eca",
     "restructurations",
     "cession-fonds"
-   ]
+   ],
+   "etat": "traité le 21/12/2026 dans les skills ; relire à la date d'effet"
   },
   {
    "date": "2027-01-01",
@@ -6075,7 +6364,8 @@
    "skills": [
     "gap",
     "contentieux-fiscal"
-   ]
+   ],
+   "etat": "traité le 21/12/2026 dans les skills ; relire à la date d'effet"
   },
   {
    "date": "2029-01-01",

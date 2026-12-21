@@ -123,16 +123,19 @@ Après avoir livré une consultation, un calcul, ou une analyse, **proposer l'aj
          "Source secondaire": "[BOFiP ou doctrine]",
          "date:Date vérification:start": "[date du jour]",
          "date:Date vérification:is_datetime": 0,
-         "Statut": "🆕 Proposition",
+         "date:Date de revue:start": "[date d'effet du texte surveillé, sinon 6 mois après vérification]",
+         "Texte à surveiller": "[réforme, abrogation différée, appel ou pourvoi en cours — ou vide]",
+         "Statut": "✅ Active",
          "Impact client": "[profils concernés]",
          "Note interne": "[piège ou contexte]"
        }
      }]
    )
 
-5. La position est créée avec le statut "🆕 Proposition".
-   Yoann peut la passer en "✅ Active" dans Notion après vérification.
-   Les futures conversations la verront en Phase 1.
+5. Une position dont Yoann valide l'ajout dans la conversation est créée
+   directement en "✅ Active" (règle du 02/11/2026). Le statut
+   "🆕 Proposition" est réservé à ce que Yoann demande d'enregistrer sans
+   trancher. Les futures conversations la verront en Phase 1.
 ```
 
 ### Critères de proposition
@@ -198,7 +201,7 @@ Lire les valeurs exactes du champ Domaine dans le schéma de la base (notion-fet
 - ✅ Active (position validée, à appliquer)
 - 🔄 À revérifier (position potentiellement obsolète)
 - ❌ Abrogée (position caduque — ne plus appliquer)
-- 🆕 Proposition (position proposée par Claude, en attente de validation Yoann)
+- 🆕 Proposition (position proposée par Claude, enregistrée à la demande de Yoann sans être tranchée)
 
 ---
 
@@ -235,7 +238,7 @@ Lire les valeurs exactes du champ Domaine dans le schéma de la base (notion-fet
    Certitude : ✅ Certitude textuelle
    Référence : CGI art. 726, I, 1° bis et 2° (vérifié 26/10/2026)
    Souhaites-tu que je l'ajoute ?"
-→ Yoann valide → entrée créée en statut "🆕 Proposition"
+→ Yoann valide → entrée créée en statut "✅ Active"
 ```
 
 ---
