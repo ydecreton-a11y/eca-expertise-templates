@@ -922,6 +922,11 @@
      "skill": "socle-eca",
      "ligne": 329,
      "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 329,
+     "extrait": "| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobi"
     }
    ]
   },
@@ -4225,7 +4230,7 @@
     {
      "skill": "socle-eca",
      "ligne": 411,
-     "extrait": "déterminable → l'art. 1843-4, II C. civ. ne joue pas → renvoi conventionnel"
+     "extrait": "pacte → l'art. 1843-4, II C. civ. ne joue pas de plein droit → la clause"
     }
    ]
   },
@@ -4491,6 +4496,11 @@
     "classement": "INCHANGE"
    },
    "occurrences": [
+    {
+     "skill": "pacte-associes",
+     "ligne": 114,
+     "extrait": "cession forcée issue du pacte au pacte et à C. civ. 1592 : faute de mode de"
+    },
     {
      "skill": "protocole-cession",
      "ligne": 228,
@@ -7654,6 +7664,11 @@
    },
    "occurrences": [
     {
+     "skill": "pacte-associes",
+     "ligne": 120,
+     "extrait": "statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,"
+    },
+    {
      "skill": "redaction-acte",
      "ligne": 96,
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,"
@@ -7795,6 +7810,26 @@
      "skill": "strategie-patrimoniale",
      "ligne": 78,
      "extrait": "| Pacte successoral (RAAR) | Renonciation anticipée à l'action en réduction | Acte authentique spécifique reçu par **deux notaires**, signé séparément par chaqu"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 227-18",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 227-18",
+   "cle_librejustice": "l227-18",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2000-09-21"
+   },
+   "occurrences": [
+    {
+     "skill": "pacte-associes",
+     "ligne": 120,
+     "extrait": "statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,"
     }
    ]
   }
@@ -8213,6 +8248,34 @@
    "portee_retenue": "L. 223-26 : requête en prolongation tardive recevable ; décision d'espèce",
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie"
+  },
+  {
+   "id": "Cass. com. 14/11/2018 n° 17-15.828 (inédit)",
+   "skills": [
+    "pacte-associes"
+   ],
+   "portee_retenue": "1843-4 (rédaction antérieure à 2014) sans application à une promesse librement consentie, sauf stipulations contraires",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie"
+  },
+  {
+   "id": "Cass. com. 11/03/2014 n° 11-26.915 (publié)",
+   "skills": [
+    "pacte-associes"
+   ],
+   "portee_retenue": "même solution, promesse unilatérale de vente",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie"
+  },
+  {
+   "id": "CA Douai 01/12/2022 n° 20/04891",
+   "skills": [
+    "pacte-associes"
+   ],
+   "portee_retenue": "cession forcée issue du seul pacte : pacte et 1592, non 1843-4 ; aucun pourvoi trouvé",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "note": "application d'espèce"
   }
  ],
  "textes": [

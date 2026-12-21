@@ -326,7 +326,7 @@ l'index des références (`maintenance-skills`).
 
 | Piège | Ce qu'il faut savoir | Vérifié | Source à relire |
 |---|---|---|---|
-| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobilières). ⚠️ INCERTAIN — PV immobilières des non-résidents (CGI 244 bis A) : elles relèvent du I bis de L. 136-7, que la dérogation du IV de L. 136-8 ne vise pas ; lire le taux séparément, ainsi que l'exonération du I ter. Ne jamais appliquer un taux global unique de mémoire (piège historique : 17,2 % / PFU 30 %). | 21/12/2026 — version en vigueur au 27/06/2026 (loi n° 2026-534, art. 65) | CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
+| Prélèvements sociaux du patrimoine | Les taux de CSG sont **différenciés** selon la nature du revenu (dividendes/PV mobilières ≠ revenus fonciers et PV immobilières). PV immobilières des **non-résidents** (CGI 244 bis A) : retenir le même taux réduit de CSG que pour les résidents, position publiée par l'administration (Service-Public, fiche F2329, mise à jour le 30/06/2026) ; seul le prélèvement de solidarité est dû en cas d'affiliation à un régime obligatoire de l'EEE ou de la Suisse (L. 136-7, I ter). Réserve : le IV de L. 136-8 ne vise que le I, 2° de L. 136-7, et non le I bis ; aucun BOFiP postérieur à la hausse de 2026 ne tranche, et la fiche n'a pas la valeur d'une doctrine opposable. Ne jamais appliquer un taux global unique de mémoire (piège historique : 17,2 % / PFU 30 %). | 21/12/2026 — version en vigueur au 27/06/2026 (loi n° 2026-534, art. 65) | CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
 | LMNP — réintégration des amortissements | Le prix d'acquisition est minoré des amortissements déduits, **mais** des exceptions existent (résidences étudiants/seniors, établissements médico-sociaux…) **depuis l'origine** : réintégration et exceptions résultent de la LF 2025 (loi n° 2025-127 du 14/02/2025, art. 84 : cessions réalisées à compter du lendemain de sa promulgation). La LF 2026 (art. 47) a étendu la réintégration aux amortissements déduits des revenus fonciers (CGI art. 31, I, 1°, i et j). | 21/12/2026 — versions au 16/02/2025 et au 21/02/2026 | CGI art. 150 VB III, version à la date de cession |
 | Barème usufruit / nue-propriété | Lire la tranche « moins de N ans révolus » ; erreur fréquente d'une tranche (58 ans → NP 50 %, pas 60 %). | 21/12/2026 | CGI art. 669 |
 | Droit de partage | Taux réduit réservé aux partages consécutifs à un divorce, une séparation de corps ou une rupture de PACS ; un changement de régime matrimonial relève du taux normal. | 21/12/2026 | CGI art. 746 |
@@ -407,10 +407,10 @@ international**, calibré sur le contexte.
 9. **Option la plus sécurisante d'emblée** : mécanismes en cascade, solutions
    de repli, sans attendre que Yoann le demande.
 10. **Répercussions** : toute modification d'une clause est propagée dans le
-    reste du document (ex. formule de prix dans les statuts → valeur
-    déterminable → l'art. 1843-4, II C. civ. ne joue pas → renvoi conventionnel
-    exprès dans la clause d'expertise ; le I reste applicable si la loi y
-    renvoie).
+    reste du document (ex. formule de prix, ou cession prévue par le seul
+    pacte → l'art. 1843-4, II C. civ. ne joue pas de plein droit → la clause
+    d'expertise stipule elle-même la désignation du tiers, son remplaçant et
+    la désignation par le juge à défaut d'accord ; détail : `pacte-associes`).
 11. **Aucune mention** d'un modèle, d'un auteur tiers ou d'un précédent client
     dans un livrable transmis (texte, commentaires, métadonnées). Yoann est le
     rédacteur. Pas d'appréciation de « friction » dans les commentaires.

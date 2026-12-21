@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**284 articles** (284 vérifiés, 0 à vérifier) · 13 BOFiP · 28 décisions · 11 textes · 10 pièges datés · 8 échéances
+**285 articles** (285 vérifiés, 0 à vérifier) · 13 BOFiP · 31 décisions · 11 textes · 10 pièges datés · 8 échéances
 
 ## Échéances annoncées
 
@@ -46,7 +46,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1424 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, protocole-cession |
 | code-civil | 1427 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-civil | 1583 | 2026-12-21 | VIGUEUR | acte-definitif-titres, lettre-intention, protocole-cession |
-| code-civil | 1592 | 2026-12-21 | VIGUEUR | protocole-cession |
+| code-civil | 1592 | 2026-12-21 | VIGUEUR | pacte-associes, protocole-cession |
 | code-civil | 1626 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 1641 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 1690 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
@@ -122,8 +122,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 227-13 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-de-commerce | L. 227-14 | 2026-12-21 | VIGUEUR | protocole-cession, redaction-acte |
 | code-de-commerce | L. 227-15 | 2026-12-21 | VIGUEUR | protocole-cession |
-| code-de-commerce | L. 227-16 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 227-16 | 2026-12-21 | VIGUEUR | pacte-associes, redaction-acte |
 | code-de-commerce | L. 227-17 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | L. 227-18 | 2026-12-21 | VIGUEUR | pacte-associes |
 | code-de-commerce | L. 227-19 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-de-commerce | L. 227-3 | 2026-12-21 | VIGUEUR | redaction-acte |
 | code-de-commerce | L. 227-4 | 2026-12-21 | VIGUEUR | redaction-acte |
@@ -358,6 +359,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | CE 30/03/2026 n° 502243 (tables) | veille-juridique | 13, 5 : règles applicables à la cession d'usufruit temporaire rémunérée par des titres | 2026-12-21 |  |
 | Cass. com. 06/06/2001 n° 98-18.503 (inédit) | protocole-cession | 1592 : seule une erreur grossière du tiers remet en cause le prix | 2026-12-21 |  |
 | CA Nancy 29/06/2022 n° 22/01044 | juridique-annuel | L. 223-26 : requête en prolongation tardive recevable ; décision d'espèce | 2026-12-21 |  |
+| Cass. com. 14/11/2018 n° 17-15.828 (inédit) | pacte-associes | 1843-4 (rédaction antérieure à 2014) sans application à une promesse librement consentie, sauf stipulations contraires | 2026-12-21 |  |
+| Cass. com. 11/03/2014 n° 11-26.915 (publié) | pacte-associes | même solution, promesse unilatérale de vente | 2026-12-21 |  |
+| CA Douai 01/12/2022 n° 20/04891 | pacte-associes | cession forcée issue du seul pacte : pacte et 1592, non 1843-4 ; aucun pourvoi trouvé | 2026-12-21 | application d'espèce |
 
 ## Textes
 

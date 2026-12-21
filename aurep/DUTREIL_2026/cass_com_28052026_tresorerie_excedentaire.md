@@ -10,7 +10,7 @@
 
 Société de production audiovisuelle dont :
 - Le **CA provenait quasi-intégralement** de l'activité commerciale de services
-- Les **actifs** étaient constitués à **90% de trésorerie** (VMP + disponibilités) et de participations dans les énergies renouvelables
+- La **trésorerie et les investissements** (participations et créances dans les énergies renouvelables) ont pu représenter **90 % de l'actif brut** : constat d'espèce, l'arrêt ne pose aucun seuil
 - La **trésorerie représentait 7 à 9 fois le CA**, plus de 15 fois les dettes CT, et 15 à 27 fois les bénéfices
 - L'activité commerciale **nécessitait peu de moyens matériels**
 - **Aucun projet d'emploi** des fonds dans l'activité éligible
