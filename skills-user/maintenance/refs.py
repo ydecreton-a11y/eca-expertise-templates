@@ -47,7 +47,10 @@ REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-du-travail', 'L. 141-23'): ('code-de-commerce', 'L. 141-23')}
 DROP = {('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
         ('code-de-la-securite-sociale', '2026-534'),
-        ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2')}
+        ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2'),
+        (CGI, '2026-403'), (CGI, '6'),
+        ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
+        ('code-des-impositions-sur-les-biens-et-services', '2026-671')}
 INEXISTANTS = {(CGI, '150-0 F ter')}
 
 def _code_for(line, a_start, a_end, art):

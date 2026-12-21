@@ -5757,40 +5757,6 @@
    ]
   },
   {
-   "id": "code-general-des-impots:2026-403",
-   "type": "article",
-   "code": "code-general-des-impots",
-   "article": "2026-403",
-   "cle_librejustice": "2026-403",
-   "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
-   "occurrences": [
-    {
-     "skill": "juridique-annuel",
-     "ligne": 133,
-     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
-    }
-   ]
-  },
-  {
-   "id": "code-general-des-impots:6",
-   "type": "article",
-   "code": "code-general-des-impots",
-   "article": "6",
-   "cle_librejustice": "6",
-   "statut_verification": "verifie",
-   "derniere_verification": "2026-11-09",
-   "etat_source": null,
-   "occurrences": [
-    {
-     "skill": "juridique-annuel",
-     "ligne": 133,
-     "extrait": "| Rapport de gestion | Contenu exigé par la loi, rubrique par rubrique (Phase 3 bis) ; références de N-1 relues (articles abrogés ou renumérotés) | C. com. L. 2"
-    }
-   ]
-  },
-  {
    "id": "code-de-commerce:L. 233-6",
    "type": "article",
    "code": "code-de-commerce",
@@ -5872,45 +5838,6 @@
      "skill": "juridique-annuel",
      "ligne": 206,
      "extrait": "morale ventilés en « éligibles » (cohérence avec l'IFU) — CGI art. 243 bis,"
-    }
-   ]
-  },
-  {
-   "id": "code-des-impositions-sur-les-biens-et-services:257 bis",
-   "type": "article",
-   "code": "code-des-impositions-sur-les-biens-et-services",
-   "article": "257 bis",
-   "cle_librejustice": "257-bis",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
-   "occurrences": [
-    {
-     "skill": "socle-eca",
-     "ligne": 298,
-     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
-    },
-    {
-     "skill": "socle-eca",
-     "ligne": 298,
-     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
-    }
-   ]
-  },
-  {
-   "id": "code-des-impositions-sur-les-biens-et-services:2026-671",
-   "type": "article",
-   "code": "code-des-impositions-sur-les-biens-et-services",
-   "article": "2026-671",
-   "cle_librejustice": "2026-671",
-   "statut_verification": "a_verifier",
-   "derniere_verification": null,
-   "etat_source": null,
-   "occurrences": [
-    {
-     "skill": "socle-eca",
-     "ligne": 298,
-     "extrait": "| Recodification de la TVA | Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert "
     }
    ]
   }

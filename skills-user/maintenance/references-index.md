@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : aucune. Tenu par `maintenance-s
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**264 articles** (132 vérifiés, 132 à vérifier) · 10 BOFiP · 22 décisions · 9 textes · 10 pièges datés · 4 échéances
+**260 articles** (130 vérifiés, 130 à vérifier) · 10 BOFiP · 22 décisions · 9 textes · 10 pièges datés · 4 échéances
 
 ## Échéances annoncées
 
@@ -171,8 +171,6 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-securite-sociale | L. 136-8 | à vérifier |  | calcul-plus-value, note-information-client, socle-eca |
 | code-de-la-securite-sociale | L. 244-3 | 2026-10-26 | VIGUEUR | gap |
 | code-des-assurances | L. 132-12 | à vérifier |  | strategie-patrimoniale |
-| code-des-impositions-sur-les-biens-et-services | 2026-671 | à vérifier |  | socle-eca |
-| code-des-impositions-sur-les-biens-et-services | 257 bis | à vérifier |  | socle-eca |
 | code-des-impositions-sur-les-biens-et-services | L. 211-107 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
 | code-des-impositions-sur-les-biens-et-services | L. 211-108 | 2026-12-21 |  | cession-fonds, restructurations, socle-eca |
 | code-du-travail | L. 1224-1 | 2026-10-23 |  | cession-fonds, dissolution-liquidation-tup, due-diligence-juridique, lettre-intention, restructurations |
@@ -208,7 +206,6 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 1727 | à vérifier |  | consultation-juridique |
 | code-general-des-impots | 200 A | 2026-12-21 |  | calcul-plus-value, legal-hallucination-checker, socle-eca |
 | code-general-des-impots | 201 | 2026-10-23 |  | cession-fonds, restructurations |
-| code-general-des-impots | 2026-403 | 2026-11-09 |  | juridique-annuel |
 | code-general-des-impots | 206 | à vérifier |  | redaction-acte |
 | code-general-des-impots | 209 | à vérifier |  | restructurations |
 | code-general-des-impots | 210 A | 2026-10-23 |  | dissolution-liquidation-tup, restructurations |
@@ -236,7 +233,6 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 54 quater | à vérifier |  | contentieux-fiscal |
 | code-general-des-impots | 54 septies | à vérifier |  | restructurations |
 | code-general-des-impots | 57 | à vérifier |  | holding-apport |
-| code-general-des-impots | 6 | 2026-11-09 |  | juridique-annuel |
 | code-general-des-impots | 635 | 2026-10-23 |  | acte-definitif-titres, cession-fonds, protocole-cession, redaction-acte |
 | code-general-des-impots | 641 | à vérifier |  | note-information-client |
 | code-general-des-impots | 669 | à vérifier |  | socle-eca, strategie-patrimoniale |
