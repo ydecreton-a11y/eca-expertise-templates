@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**361 articles** (361 vérifiés, 0 à vérifier) · 20 BOFiP · 53 décisions · 12 textes · 10 pièges datés · 13 échéances
+**362 articles** (362 vérifiés, 0 à vérifier) · 22 BOFiP · 59 décisions · 12 textes · 10 pièges datés · 13 échéances
 
 ## Échéances annoncées
 
@@ -376,6 +376,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | livre-des-procedures-fiscales | L. 188 B | 2026-12-21 | VIGUEUR | gap |
 | livre-des-procedures-fiscales | L. 188 C | 2026-12-21 | VIGUEUR | contentieux-fiscal, gap |
 | livre-des-procedures-fiscales | L. 190 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
+| livre-des-procedures-fiscales | L. 23 A | 2026-12-21 | VIGUEUR | calcul-ifi |
 | livre-des-procedures-fiscales | L. 57 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 59 A | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-31 ; version future au 2027-01-01 | contentieux-fiscal |
@@ -411,9 +412,11 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | BOI-RPPM-PVBMI | protocole-cession | 2026-12-21 | série à lire pour le fait générateur des cessions de titres sous condition suspensive |
 | BOI-PAT-IFI-20-20-20-10 | calcul-ifi | 2026-12-21 | § 80 à 180 lus le 21/12/2026 |
 | BOI-PAT-IFI-20-30-30 | calcul-ifi | 2026-12-21 | § 20 à 350 lus le 21/12/2026 |
-| BOI-PAT-IFI-20-40-10 | calcul-ifi | 2026-12-21 | § 150 à 200 seulement lus le 21/12/2026 |
+| BOI-PAT-IFI-20-40-10 | calcul-ifi | 2026-12-21 | § 1 à 330 lus le 21/12/2026 |
 | BOI-RES-BNC-000136 | professions-liberales | 2026-12-21 | rémunération technique lus le 21/12/2026 |
 | BOI-RSA-GER-10-30 | professions-liberales | 2026-12-21 | § 470 à 540 lus le 21/12/2026 |
+| BOI-PAT-IFI-20-40-20 | calcul-ifi | 2026-12-21 | lu en entier le 21/12/2026 |
+| BOI-PAT-IFI-40-30-10 | calcul-ifi | 2026-12-21 | § 120 à 210 lus le 21/12/2026 |
 
 ## Jurisprudence
 
@@ -472,6 +475,12 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Cass. 2e civ. 27/11/2014 n° 13-26.022 | professions-liberales | SELAS : double affiliation | 2026-12-21 |  |
 | Cass. 2e civ. 24/05/2017 n° 16-18.834 | professions-liberales | avocat directeur général de SELAS | 2026-12-21 |  |
 | Cass. 2e civ. 19/10/2023 n° 21-20.366 | professions-liberales | bénéfices de SEL distribués à la SPFPL dans l'assiette du TNS | 2026-12-21 |  |
+| Cons. const. 17/01/2020 n° 2019-820 QPC | calcul-ifi | résidence principale en SCI : pas d'abattement de 30 % | 2026-12-21 |  |
+| Cass. com. 13/01/2021 n° 19-14.256 | calcul-ifi | même solution ; décote de 10 % admise par l'administration | 2026-12-21 |  |
+| Cass. com. 26/09/2018 n° 17-20.000 | calcul-ifi | associé majoritaire sans risque de blocage : pas de décote de liquidité | 2026-12-21 |  |
+| Cass. com. 15/02/2023 n° 20-19.451 | calcul-ifi | clause d'agrément : effet sur la valeur à rechercher | 2026-12-21 |  |
+| Cass. com. 09/07/2025 n° 24-13.540 | calcul-ifi | pas de décote d'indivision en plus des décotes d'illiquidité | 2026-12-21 |  |
+| Cass. com. 28/03/2019 n° 17-23.671 | calcul-ifi | plafonnement : plus-value de SCI réalisée et non distribuée prise en compte | 2026-12-21 |  |
 
 ## Textes
 

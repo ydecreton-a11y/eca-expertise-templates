@@ -2083,7 +2083,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 144,
+     "ligne": 198,
      "extrait": "montage dont le seul effet est l'IFI est signalé (LPF art. L. 64 et L. 64 A)."
     },
     {
@@ -3228,7 +3228,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 144,
+     "ligne": 198,
      "extrait": "montage dont le seul effet est l'IFI est signalé (LPF art. L. 64 et L. 64 A)."
     },
     {
@@ -6136,7 +6136,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 54,
+     "ligne": 61,
      "extrait": "répartition selon l'article 669 du CGI ; usufruit issu d'une donation entre"
     },
     {
@@ -8715,7 +8715,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 53,
+     "ligne": 60,
      "extrait": "- **Usufruit du conjoint survivant** : usufruit **légal** (C. civ. art. 757) ="
     }
    ]
@@ -8732,7 +8732,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 64,
+     "ligne": 84,
      "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
     }
    ]
@@ -8749,7 +8749,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 64,
+     "ligne": 84,
      "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
     }
    ]
@@ -8766,7 +8766,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 111,
+     "ligne": 152,
      "extrait": "1. Passif : CGI art. 974 (vérifié 21/12/2026) et BOI-PAT-IFI-20-40-10 : dette"
     }
    ]
@@ -8788,8 +8788,8 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 116,
-     "extrait": "2. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
+     "ligne": 162,
+     "extrait": "3. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
     }
    ]
   },
@@ -8810,8 +8810,8 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 116,
-     "extrait": "2. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
+     "ligne": 162,
+     "extrait": "3. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
     }
    ]
   },
@@ -8832,7 +8832,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 117,
+     "ligne": 163,
      "extrait": "plafonnement (979) avec sa clause anti-abus sur les revenus logés dans une"
     }
    ]
@@ -8854,7 +8854,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 134,
+     "ligne": 184,
      "extrait": "- **Reprise** : CGI et LPF art. L. 180 (délai abrégé si l'exigibilité ressort"
     }
    ]
@@ -8871,7 +8871,7 @@
    "occurrences": [
     {
      "skill": "calcul-ifi",
-     "ligne": 135,
+     "ligne": 185,
      "extrait": "de la déclaration) et L. 186 (vérifié 21/12/2026). Une rubrique non remplie"
     }
    ]
@@ -9642,6 +9642,28 @@
      "extrait": "part (C. civ. art. 1857) : à dire avant l'entrée d'un enfant ou d'une"
     }
    ]
+  },
+  {
+   "id": "livre-des-procedures-fiscales:L. 23 A",
+   "type": "article",
+   "code": "livre-des-procedures-fiscales",
+   "article": "L. 23 A",
+   "cle_librejustice": "l23-a",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-21",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2018-06-23",
+    "classement": "NOUVEAU",
+    "confrontation": "texte lu à la source"
+   },
+   "occurrences": [
+    {
+     "skill": "calcul-ifi",
+     "ligne": 192,
+     "extrait": "L. 23 A) ; préparer dès la déclaration valeurs, dettes et exonérations."
+    }
+   ]
   }
  ],
  "bofip": [
@@ -9821,7 +9843,7 @@
    "skills": [
     "calcul-ifi"
    ],
-   "note": "§ 150 à 200 seulement lus le 21/12/2026",
+   "note": "§ 1 à 330 lus le 21/12/2026",
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "en vigueur"
@@ -9842,6 +9864,26 @@
     "professions-liberales"
    ],
    "note": "§ 470 à 540 lus le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-PAT-IFI-20-40-20",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "note": "lu en entier le 21/12/2026",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-PAT-IFI-40-30-10",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "note": "§ 120 à 210 lus le 21/12/2026",
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "en vigueur"
@@ -10379,6 +10421,66 @@
    "derniere_verification": "2026-12-21",
    "statut_verification": "verifie",
    "etat": "décision lue ; publication et suites à relever à la prochaine maintenance"
+  },
+  {
+   "id": "Cons. const. 17/01/2020 n° 2019-820 QPC",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "résidence principale en SCI : pas d'abattement de 30 %",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "conformité"
+  },
+  {
+   "id": "Cass. com. 13/01/2021 n° 19-14.256",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "même solution ; décote de 10 % admise par l'administration",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "rejet, inédit, ISF"
+  },
+  {
+   "id": "Cass. com. 26/09/2018 n° 17-20.000",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "associé majoritaire sans risque de blocage : pas de décote de liquidité",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "rejet, inédit, ISF"
+  },
+  {
+   "id": "Cass. com. 15/02/2023 n° 20-19.451",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "clause d'agrément : effet sur la valeur à rechercher",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "cassation partielle, inédit, ISF"
+  },
+  {
+   "id": "Cass. com. 09/07/2025 n° 24-13.540",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "pas de décote d'indivision en plus des décotes d'illiquidité",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "rejet, inédit, ISF"
+  },
+  {
+   "id": "Cass. com. 28/03/2019 n° 17-23.671",
+   "skills": [
+    "calcul-ifi"
+   ],
+   "portee_retenue": "plafonnement : plus-value de SCI réalisée et non distribuée prise en compte",
+   "derniere_verification": "2026-12-21",
+   "statut_verification": "verifie",
+   "etat": "rejet, publié, ISF"
   }
  ],
  "textes": [
