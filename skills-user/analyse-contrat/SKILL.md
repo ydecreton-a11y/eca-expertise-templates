@@ -1,6 +1,6 @@
 ---
 name: analyse-contrat
-description: "Skill ECA EXPERTISE pour toute analyse, relecture, rédaction ou sécurisation d'un document contractuel : contrat, convention, bail, CGV, pacte, NDA, MOU, lettre de mission, protocole, acte de cession, garantie. Déclencher dès qu'un document contractuel est fourni ou qu'une clause doit être analysée ou rédigée. Mots-clés : analyser, relire, vérifier, sécuriser, rédiger, améliorer un contrat, une clause, un accord, un avenant. NE PAS utiliser si : la demande est une consultation de droit pur sans document fourni (→ consultation-juridique), si un acte de droit des sociétés doit être créé de zéro (→ redaction-acte), ou si le document est un pacte d'associés (→ pacte-associes), un protocole ou une cession de titres (→ protocole-cession), une GAP (→ gap) ou une cession de fonds (→ cession-fonds)."
+description: "Skill ECA EXPERTISE pour toute analyse, relecture, rédaction ou sécurisation d'un document contractuel : contrat, convention, bail, CGV, pacte, NDA, MOU, lettre de mission, protocole, acte de cession, garantie. Déclencher dès qu'un document contractuel est fourni ou qu'une clause doit être analysée ou rédigée. Mots-clés : analyser, relire, vérifier, sécuriser, rédiger, améliorer un contrat, une clause, un accord, un avenant. NE PAS utiliser si : la demande est une consultation de droit pur sans document fourni (→ consultation-juridique), si un acte de droit des sociétés doit être créé de zéro (→ redaction-acte), ou si le document est une convention entre sociétés liées (→ conventions-intragroupe), un pacte d'associés (→ pacte-associes), un protocole ou une cession de titres (→ protocole-cession), une GAP (→ gap) ou une cession de fonds (→ cession-fonds)."
 ---
 
 # Analyse contractuelle
@@ -54,10 +54,14 @@ Seulement ceux que le contrat soulève, clauses absentes comprises :
 
 ### 3.2 Bail commercial, sous-traitance, assurance, propriété intellectuelle
 
-Lire en plus la rubrique concernée de `references/contrats-speciaux.md` : réforme du
-bail commercial de 2026 (garanties, loyer mensuel, clause résolutoire, clause
-« tunnel », vente du local), vigilance du maître de l'ouvrage à compter du
-25/12/2026, résiliation des contrats d'assurance, cession de droits d'auteur.
+- **Bail commercial ou professionnel, à analyser, rédiger ou modifier** : lire en
+  entier `references/bail-commercial.md` (choix du contrat, loi n° 2026-403, clauses
+  à risque, bailleur et locataire liés, avenant, renouvellement, rédactions).
+- Rubrique concernée de `references/contrats-speciaux.md` : vigilance du maître de
+  l'ouvrage à compter du 25/12/2026, résiliation des contrats d'assurance, cession de
+  droits d'auteur.
+- Convention entre sociétés liées ou avec leur dirigeant (prestations, trésorerie,
+  garantie, abandon de créance) : → `conventions-intragroupe`.
 
 ## 4. Restitution
 

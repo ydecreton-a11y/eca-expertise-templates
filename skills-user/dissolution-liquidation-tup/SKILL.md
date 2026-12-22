@@ -64,7 +64,8 @@ défaut, `redaction-acte` Étape 3 :
    (socle § 6.0), sans standard M&A.
 2. Nomination du liquidateur, siège de la liquidation.
 3. Pendant la liquidation : actes de réalisation de l'actif, apurement,
-   abandon ou remboursement des comptes courants (avec leurs effets fiscaux).
+   abandon ou remboursement des comptes courants : effets chez la société et chez
+   l'associé, rédaction, dans `conventions-intragroupe`.
 4. Comptes de liquidation, quitus, répartition du boni (tableau de partage
    arithmétiquement vérifié par calcul), clôture.
 5. TUP : décision de dissolution sans liquidation, publication, suivi du délai

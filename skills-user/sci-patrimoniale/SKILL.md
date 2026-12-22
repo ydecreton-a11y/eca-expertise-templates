@@ -31,9 +31,9 @@ Avec Juriacte et Radar pour la situation légale, Pennylane pour les comptes.
 
 | Demande | Traitement |
 |---|---|
-| Créer, choisir le régime | Phase 2, puis `redaction-acte` |
+| Créer, choisir le régime | Phase 2, puis `constitution-societe` (statuts, formation, options) |
 | Distribuer, vendre un immeuble, partager un prix | Phase 3, puis `calcul-plus-value` |
-| Avancer, rembourser, laisser un compte débiteur | Phase 4 |
+| Avancer, rembourser, laisser un compte débiteur ; avance par la société d'exploitation | Phase 4 |
 | Loger un associé, louer meublé, louer à la société d'exploitation | Phase 5 |
 | Décès, retrait, exclusion, agrément, cession ou donation de parts | Phase 6 |
 | Sortir l'immeuble, dissoudre | Phase 7, puis `dissolution-liquidation-tup` |
@@ -95,6 +95,9 @@ charge de l'impôt de plus-value quand celui qui paie n'est pas celui qui reçoi
 - **Débiteur** : aucune interdiction générale propre à la SCI, mais objet
   social, intérêt social, intérêts, et imposition possible à l'IS (CGI art. 111,
   a). Clause de confusion ou de compensation à vérifier au décès.
+- **Avance de la société d'exploitation à la SCI du dirigeant** : en principe
+  écartée (personne interposée, monopole bancaire, intérêt social) ; voies de
+  remplacement dans `conventions-intragroupe`, fiche trésorerie.
 - **Donation du compte ou des fonds** : l'inscription au nom des enfants n'est
   pas une donation prouvée. Acte, déclaration de don, traçabilité.
 - **IFI** : compte courant du foyer écarté par principe (→ `calcul-ifi`).
@@ -104,7 +107,7 @@ charge de l'impôt de plus-value quand celui qui paie n'est pas celui qui reçoi
 | Situation | SCI à l'IR | SCI à l'IS |
 |---|---|---|
 | Associé logé gratuitement | pas de loyer imposé pour le logement réservé (CGI art. 15, II), charges non déductibles | loyer normal réintégré et avantage distribué : TA Nîmes 16/02/2024 n° 2202021 ; TA Nice 12/12/2024 n° 2203671 |
-| Location à la société d'exploitation | bail écrit, loyer de marché, TVA sur option | idem ; conventions entre sociétés liées |
+| Location à la société d'exploitation | bail écrit, loyer de marché prouvé, TVA sur option, aménagements du locataire : `analyse-contrat`, fiche bail, § 4 | idem ; conventions entre sociétés liées |
 | Location meublée | risque d'IS de plein droit | à valider avec l'objet social |
 
 Mise à disposition gratuite : objet social **et** décision des associés ;
@@ -130,7 +133,8 @@ et l'échéance (CGI art. 990 E ; socle § 5).
    décès (C. civ. art. 1870-1). Indivision des parts : mandataire commun.
 4. **Retrait** : statuts, unanimité ou juste motif (C. civ. art. 1869) ;
    remboursement en valeur, expert de l'article 1843-4 ; vérifier que la SCI
-   peut payer avant de conseiller.
+   peut payer avant de conseiller. Rachat, annulation, intérêts d'emprunt et droits :
+   `operations-capital`, fiche réduction.
 5. **Valeur** : `evaluation-titres-fonds`.
 6. **Dette sociale** : chaque associé répond indéfiniment à proportion de sa
    part (C. civ. art. 1857) : à dire avant l'entrée d'un enfant ou d'une
@@ -158,6 +162,6 @@ art. 1844-5) : prévoir vite un second associé.
 6. Effets sur l'IFI et la succession, avec le skill à charger
 ```
 
-Actes : `redaction-acte`, forme des modèles, sans standard M&A.
+Actes : `redaction-acte` (décès : fiche F16), forme des modèles, sans standard M&A.
 
 Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

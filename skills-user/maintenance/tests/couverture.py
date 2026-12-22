@@ -48,7 +48,9 @@ def main():
     perdus = 0
     for c in cas:
         apres, oa, abs_a = charge(RACINE, c["charge"])
-        av = charge(a.avant, c.get("charge_avant", c["charge"])) if a.avant else None
+        av = charge(a.avant, c["charge"]) if a.avant else None
+        if av and av[2] and "charge_avant" in c:   # fichiers créés depuis : ancienne liste
+            av = charge(a.avant, c["charge_avant"])
         ok = ko = 0
         lignes = []
         for point, motif in c["grille"].items():

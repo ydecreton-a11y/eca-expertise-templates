@@ -4,33 +4,7 @@
 
 ## Bail commercial
 
-Règles issues de la loi n° 2026-403 (vérifiées 21/12/2026).
-Le plafond des garanties et le loyer mensuel ne visent que les locaux de commerce
-de détail ou de gros et de prestations de services commerciales ou artisanales
-(C. com. L. 145-32-1).
-- **Garanties** (L. 145-40) : dépôt de garantie, et valeur des autres garanties de
-  toute nature, plafonnés aux loyers d'un trimestre (baux conclus ou renouvelés
-  depuis le 26/05/2026) ; restitution dans les trois mois de la remise des clés,
-  six mois pour les autres garanties (baux en cours : remise des clés à
-  l'expiration de trois mois après la promulgation du 26/05/2026).
-- **Vente ou donation des murs** (L. 145-40, al. 3) : la dette de restitution
-  passe au nouveau bailleur et les autres garanties deviennent caduques de
-  droit : les renégocier avant l'acte.
-- **Loyer mensuel** (L. 145-32-1) : de droit à la demande du preneur à jour, baux
-  en cours compris, dès l'échéance suivante.
-- **Clause résolutoire** (L. 145-41) : délais et suspension supposent un preneur
-  capable de régler la dette et ayant repris le loyer courant intégral avant la
-  première audience.
-- **Clause « tunnel »** (L. 145-38-1) : autorisée si elle encadre dans les mêmes
-  proportions la hausse et la baisse de l'indice des loyers commerciaux ; sort
-  des clauses des baux en cours non réglé par le texte.
-- **Vente du local** (L. 145-46-1) : notification au locataire valant offre, prix
-  et conditions à peine de nullité, un mois pour répondre ; bureaux exclusifs et
-  entrepôts exclus ; exceptions du dernier alinéa (cession globale de l'immeuble,
-  au conjoint, à un ascendant ou descendant…) à lire. Liste des activités
-  artisanales renvoyée à un décret non trouvé : notifier par prudence.
-- Clause contraire à ces règles (hors L. 145-46-1) : réputée non écrite
-  (L. 145-15).
+→ `references/bail-commercial.md`, à lire en entier.
 
 ## Sous-traitance acceptée par le maître de l'ouvrage
 

@@ -37,7 +37,7 @@ débiteur, qui ne pouvait être raisonnablement prévu lors de la conclusion du
 contrat et dont les effets ne peuvent être évités par des mesures appropriées,
 empêchant l'exécution de son obligation par le débiteur (Art. 1218 C. civ.).
 La Partie qui invoque la force majeure notifiera l'autre Partie par écrit dans
-un délai de [X] Jours Ouvrés suivant la survenance de l'événement. Si l'empêchement
+un délai de [X] jours ouvrés suivant la survenance de l'événement. Si l'empêchement
 est définitif ou excède [X mois], chaque Partie pourra résilier le contrat
 sans indemnité, par lettre recommandée avec accusé de réception. »
 ```
@@ -57,13 +57,13 @@ La clause ci-dessus ne dit rien de la saisine du juge par une seule partie ni de
 la poursuite de l'exécution pendant la renégociation, prévues par le texte : dire
 expressément si elles sont maintenues ou écartées, selon le camp défendu.
 
-## 5. Clause d'indexation — version sécurisée
+## 5. Clause d'indexation — version sécurisée (bail commercial : → `bail-commercial.md`)
 ```
 « Le prix sera révisé chaque [période] selon la formule suivante :
-P = P₀ × (I_n / I_n-1)
-où I est l'indice [INSEE / professionnel précis], dans sa dernière publication
-disponible à la date de révision, et I_n-1 sa valeur de référence à la date
-[de signature/de la révision précédente].
+P = P₀ × (I₁ / I₀)
+où P₀ est le prix en vigueur avant la révision, I₁ la dernière valeur publiée de
+l'indice [INSEE / professionnel précis] à la date de révision, et I₀ sa valeur
+retenue [à la signature, puis à la révision précédente].
 En cas de disparition de l'indice, il sera remplacé par l'indice de
 substitution publié par l'organisme compétent ou, à défaut, par l'indice
 ayant le périmètre le plus proche. »

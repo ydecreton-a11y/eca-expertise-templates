@@ -104,6 +104,8 @@ date de lecture. Ces paramètres alimentent le script de calcul.
      niches : rubrique CDHR de `socle-eca/references/pieges-dates.md`.
 3. Comparaison de scénarios si pertinent : cession directe / apport-cession /
    donation avant cession / purge du report — mêmes hypothèses, mêmes années.
+   Sortie financée par la société (rachat, réduction du nominal, dividende) : régime de
+   chaque mode et enregistrement dans `operations-capital`, fiche réduction, § 3 et 4.
 
 ## Phase 4 — Sortie
 

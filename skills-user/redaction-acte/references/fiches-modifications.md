@@ -1,8 +1,8 @@
 # Fiches par modification
 
-> Lire **en entier** la fiche de chaque modification contenue dans l'acte : ce qu'il faut trancher, rédiger et prévenir. « 4.1 » et « 4.2 » renvoient à `organes-formalites.md`. Références « vérifié » (23/10/2026 sauf autre date indiquée) : à relire dans la version applicable à la date de l'acte. Les autres sont des points d'entrée à lire avant d'être citées.
+> Lire **en entier** la fiche de chaque modification ou décision contenue dans l'acte : ce qu'il faut trancher, rédiger et prévenir. « 4.1 » et « 4.2 » renvoient à `organes-formalites.md`. Références « vérifié » (23/10/2026 sauf autre date indiquée) : à relire dans la version applicable à la date de l'acte. Les autres sont des points d'entrée à lire avant d'être citées.
 
-**Sommaire** : F1 dénomination · F2 siège · F3 objet · F4 date de clôture · F5 durée et prorogation · F6 capital · F7 transformation · F8 dirigeants · F9 clauses et gouvernance (SAS) · F10 mise en harmonie · F11 associé unique et pluralité · F12 décisions connexes souvent oubliées
+**Sommaire** : F1 dénomination · F2 siège · F3 objet · F4 date de clôture · F5 durée et prorogation · F6 capital · F7 transformation · F8 dirigeants · F9 clauses et gouvernance (SAS) · F10 mise en harmonie · F11 associé unique et pluralité · F12 décisions connexes souvent oubliées · F13 établissements · F14 commissaire aux comptes · F15 bénéficiaires effectifs · F16 décès d'un associé ou d'un dirigeant · F17 autorisation d'emprunt, d'acquisition ou de garantie
 
 ## F1 — Dénomination sociale
 - **Organe** : modification statutaire (4.1).
@@ -30,9 +30,16 @@
   compétent, CFE, contrat de bail ou de domiciliation (le siège doit reposer
   sur un titre d'occupation), transfert ou maintien d'un établissement,
   conventions collectives territoriales éventuelles.
-- **Formalités** : 4.2 ; annonce dans le département d'origine et d'arrivée si
-  changement de département (à vérifier selon R. 210-9 et la pratique du
-  guichet unique).
+- **Formalités** : 4.2. Transfert hors du ressort du greffe (vérifié 22/12/2026) :
+  **deux avis**, l'un dans le département de l'ancien siège (R. 210-9), l'autre dans
+  celui du nouveau, avec ses mentions propres (R. 210-11) ; statuts déposés au nouveau
+  greffe avec la liste des sièges antérieurs (R. 123-110) ; nouvelle déclaration des
+  bénéficiaires effectifs, demandée par la fiche officielle F31479. Ancien siège
+  conservé comme établissement : F13.
+- **Domicile du dirigeant** (vérifié 22/12/2026) : siège au domicile, durée et
+  notification préalable au bailleur ou au syndic (L. 123-11-1) ; confidentialité de
+  l'adresse personnelle au registre, sur demande, y compris dans les actes déjà
+  déposés (R. 123-54-1) : la proposer.
 
 ## F3 — Objet social
 - **Organe** : modification statutaire (4.1).
@@ -86,65 +93,12 @@
   et la signaler dans `juridique-annuel`.
 
 ## F6 — Capital
-- **Augmentation en numéraire** : droit préférentiel de souscription et
-  renonciation ; libération ; certificat du dépositaire. SA et SAS ayant des
-  salariés : l'AGE doit se prononcer sur un projet de résolution
-  d'augmentation réservée aux salariés (C. com. L. 225-129-6, vérifié ;
-  applicable à la SAS par renvoi de L. 227-1, vérifié), sauf exception du
-  second alinéa.
-- **Augmentation en nature** : commissaire aux apports, désigné à l'unanimité
-  ou par décision de justice (SARL : L. 223-33 renvoyant à L. 223-9 ; SA et
-  SAS : L. 225-147 — vérifiés) ; cas de dispense et seuils réglementaires à
-  lire. En SARL, sans commissaire ou si la valeur retenue diffère de la
-  sienne : responsabilité solidaire **des gérants et des souscripteurs à
-  l'augmentation**, pendant cinq ans, à l'égard des tiers (L. 223-33, al. 2,
-  vérifié 21/12/2026) ; la règle visant les associés est celle de la
-  constitution.
-- **Incorporation de réserves** : SARL, moitié des parts (L. 223-30).
-- **Réduction non motivée par des pertes** : opposition des créanciers
-  antérieurs au dépôt du PV, dans le délai réglementaire ; les opérations ne
-  peuvent commencer pendant ce délai ni, en SA et SAS, avant qu'il ait été
-  statué en première instance sur l'opposition ; rachat de parts ou d'actions
-  autorisé pour annulation ; égalité des associés (SARL : L. 223-34 ; SA et
-  SAS : L. 225-205 pour l'opposition, L. 225-204 pour l'égalité, L. 225-207
-  pour le rachat — vérifiés 21/12/2026). Rédiger sous **condition suspensive** d'absence d'opposition et
-  prévoir l'acte constatant la réalisation.
-- **Réduction motivée par des pertes**, coup d'accordéon, capital variable :
-  points d'entrée à lire (C. com. L. 223-34, L. 225-204, L. 231-1 s.).
-- **Fiscal** : CGI art. 635, 1, 5° (enregistrement) ; rachat de titres et
-  réduction : régime de l'associé (plus-value ou revenu distribué) →
-  calcul-plus-value.
+Augmentation, réduction, rachat, accordéon, capital variable, entrée de salariés :
+→ skill `operations-capital` (rapport, résolutions, bulletins, calendrier). Seule
+une reconstitution constatée après coup se traite ici, dans la forme de l'Étape 6.
 
 ## F7 — Transformation
-- **Principe** : la transformation régulière n'entraîne pas la création d'une
-  personne morale nouvelle (C. com. L. 210-6, vérifié).
-- **SARL → SAS** : unanimité (L. 227-3). **SARL → SA** : majorité de
-  modification des statuts, ou majorité des parts sociales si les capitaux
-  propres du dernier bilan excèdent le seuil de l'al. 2 ; rapport préalable
-  d'un commissaire aux comptes inscrit sur la situation de la société ; à
-  défaut, transformation annulable (L. 223-43, al. 2 à 4, vérifié 21/12/2026). **SARL → SNC ou commandite** :
-  unanimité, à peine de nullité (L. 223-43, al. 1).
-- **Société sans CAC → société par actions** : commissaire à la transformation
-  désigné à l'unanimité ou, à défaut, en justice ; il apprécie la valeur des
-  biens et les avantages particuliers ; les associés statuent sur
-  l'évaluation et les avantages particuliers par une **approbation expresse,
-  mentionnée au procès-verbal** ; à défaut, la transformation peut être annulée
-  (L. 224-3, al. 3, rédaction en vigueur depuis le 01/10/2025, vérifié
-  21/12/2026).
-- **SAS → autre forme** : règles des SA par renvoi de L. 227-1, **à
-  l'exclusion de L. 225-243** (la condition de deux ans d'existence et de deux
-  bilans approuvés ne s'applique pas à la SAS). Décision sur le rapport du CAC
-  s'il en existe, attestant que les capitaux propres sont au moins égaux au
-  capital (L. 225-244) ; transformation en SARL aux conditions de modification
-  des statuts des SARL (L. 225-245). **SA → autre forme** : L. 225-243
-  s'applique. Tous vérifiés 23/10/2026.
-- **Fiscal (vérifié)** : cessation d'entreprise si la transformation crée une
-  personne morale nouvelle ou si la société cesse d'être soumise à l'IS
-  (CGI art. 221, 2) ; à défaut, neutralité. Enregistrement : CGI art. 635, 1,
-  5°.
-- **Rédaction** : constater les conditions légales dans le PV, adopter les
-  nouveaux statuts, nommer les dirigeants de la nouvelle forme, régler le sort
-  de l'exercice en cours, des mandats (CAC), du quitus et des conventions.
+→ `references/transformation.md`, à lire en entier.
 
 ## F8 — Dirigeants
 - Compétence et majorité selon forme et statuts ; juste motif selon la forme ;
@@ -175,14 +129,127 @@
   réel en société civile, écarté pour la SARL (C. com. L. 223-4) et la SAS
   (C. com. L. 227-4) — vérifiés 21/12/2026. Adapter la gouvernance (registre,
   décisions).
-- Régime fiscal : une SARL devenue unipersonnelle avec un associé personne
-  physique peut relever d'un régime fiscal différent — lire CGI art. 8 et 206,
-  3 et sécuriser l'option à l'IS si elle doit être maintenue. Retour à la
-  pluralité : nouvelle gouvernance, agrément, pacte.
+- **SARL à l'IS dont toutes les parts passent à une personne physique** (cession,
+  rachat, retrait, décès) : elle relève de plein droit de l'IR (CGI art. 8, 4°), ce qui
+  vaut cessation d'entreprise (CGI 221, 2, atténuation de l'article 221 bis ;
+  BOI-BIC-CESS-10-20-30, § 350) et distribution réputée des réserves (CGI 111 bis).
+  Pour rester à l'IS : **option notifiée avant la fin du troisième mois qui suit la
+  réunion des parts**, avec effet au même jour (CGI 239, 1). La résolution l'arrête,
+  la lettre au service des impôts part avec le dossier (vérifié 22/12/2026). SASU et
+  associé personne morale : sans objet.
+- **Retour à la pluralité** : l'EURL à l'IR passe à l'IS de plein droit, sauf option
+  de l'article 239 bis AA ou 239 bis AB (CGI 206, 1 ; effets : CGI 202 ter, vérifié
+  22/12/2026) ; nouvelle gouvernance, agrément, pacte.
 
 ## F12 — Décisions connexes souvent oubliées
-- Nomination ou non-renouvellement du CAC (juridique-annuel), ouverture ou
-  fermeture d'établissement secondaire (formalité sans modification
-  statutaire), option ou renonciation fiscale (consultation-juridique),
-  modification des pouvoirs bancaires, mise à jour du registre des mouvements
-  de titres.
+- Option ou renonciation fiscale (consultation-juridique), modification des pouvoirs
+  bancaires, mise à jour du registre des mouvements de titres, conventions avec une
+  société liée (conventions-intragroupe), et fiches F13 à F17.
+
+## F13 — Établissements (vérifié 22/12/2026)
+- **Notion** : établissement permanent, distinct du siège, dirigé par la personne
+  immatriculée, un préposé ou une personne ayant le pouvoir d'engager la société
+  (R. 123-40). Dépôt, chantier, simple bureau de passage : non, mais à vérifier au
+  regard du personnel et de la clientèle reçue.
+- **Décision** : dirigeant, sauf clause statutaire ; pas de modification des statuts.
+  Décision écrite recommandée si la banque, le bailleur ou une autorité la demande.
+- **Formalités**, dans le mois **avant ou après** l'ouverture (R. 123-41) : hors du
+  ressort du greffe, immatriculation secondaire (R. 123-63) ; dans le même ressort,
+  inscription complémentaire (R. 123-67). CFE : déclaration provisoire avant le
+  1er janvier de l'année suivante (CGI 1477, II). Fermeture et transfert : mêmes
+  réflexes, radiation de l'établissement et cessation à la CFE.
+- **Impacts** : objet et destination du bail, assurance, enseigne et marque,
+  autorisations et accessibilité, déclaration des salariés et convention collective,
+  comité social et économique, TVA inchangée, délégation de pouvoirs au responsable.
+  Ouverture par reprise d'un fonds : → cession-fonds.
+
+## F14 — Commissaire aux comptes (vérifié 22/12/2026)
+- **Obligation** : deux des trois seuils de l'article D. 221-5 (bilan 5 M€, chiffre
+  d'affaires hors taxes 10 M€, cinquante salariés). **Groupe** : la société qui en
+  contrôle d'autres, si l'ensemble dépasse les mêmes seuils, chiffres additionnés
+  (D. 821-171), sauf si elle est elle-même
+  contrôlée par une société déjà dotée d'un commissaire ; ses filiales au-delà de
+  2,5 M€, 5 M€ et vingt-cinq salariés (L. 821-43, D. 821-172). Contrôler les seuils
+  dès la création ou l'acquisition d'une filiale. Statuts : une clause peut l'imposer.
+- **Nomination** : associés statuant dans les conditions ordinaires ; six exercices,
+  ou trois si la désignation est volontaire ou due au groupe (L. 821-44, L. 821-46).
+  Suppléant seulement si le titulaire est une personne physique ou une société
+  unipersonnelle (L. 821-40). Missions d'apport ou de fusion des deux derniers
+  exercices à mentionner. Acceptation, déclaration d'indépendance, formalité.
+- **Fin** : après l'assemblée statuant sur les comptes du sixième exercice.
+  Non-renouvellement possible si les seuils n'ont pas été dépassés pendant les deux
+  exercices précédant l'expiration ; l'intéressé est entendu s'il le demande
+  (L. 821-51). Pas de révocation par les associés : récusation ou relèvement en
+  justice, 5 % du capital (L. 821-49, L. 821-50).
+- **Omission** : tout associé peut faire désigner un commissaire en justice (L.
+  821-47). Vérifier la validité des décisions prises sans rapport avant de les
+  confirmer.
+
+## F15 — Bénéficiaires effectifs (vérifié 22/12/2026)
+- **Quand** : cession, donation, décès, augmentation ou réduction de capital, pacte,
+  changement de dirigeant si aucun autre bénéficiaire n'existe, changement de domicile,
+  siège transféré dans un autre ressort : trente jours calendaires (C. mon. fin.
+  R. 561-55).
+- **Qui** : plus de 25 % du capital ou des votes, directement ou indirectement, ou
+  contrôle par tout moyen ; à défaut, le représentant légal, et si c'est une société,
+  ses propres représentants personnes physiques (R. 561-1). Remonter chaque chaîne de
+  détention, usufruit et indivision compris ; conserver le tableau.
+- **Sanction** : mise en demeure, puis radiation d'office après trois mois (L. 561-47,
+  L. 561-47-1) ; amende de 200 000 € et interdiction de gérer pour l'absence de
+  déclaration ou la déclaration inexacte (L. 574-5, version du 28/05/2026). Banques,
+  notaires et cabinet doivent signaler les divergences au greffe : la déclaration est
+  relue à chaque dossier.
+- Bénéficiaire qui ne répond pas : référé, au besoin sous astreinte (L. 561-45-2).
+
+## F16 — Décès d'un associé ou d'un dirigeant (vérifié 22/12/2026)
+- **Diriger d'abord** : SARL sans gérant, tout associé ou le commissaire aux comptes
+  convoque l'assemblée à seule fin de le remplacer (L. 223-27) ; SAS, clause de
+  suppléance, sinon mandataire ; société civile, tout associé réunit les autres pour
+  nommer un gérant ou fait désigner un mandataire sur requête (C. civ. 1846), et la
+  dissolution peut être demandée après un an sans gérant (C. civ. 1846-1). Banque,
+  paie et signatures dans les premiers jours.
+- **Qui devient associé ?**
+
+  | Forme | À défaut de clause | Avec clause d'agrément |
+  |---|---|---|
+  | SARL | Transmission libre aux héritiers et au conjoint (L. 223-13) | Majorité et délais de l'article L. 223-14 au plus ; refus sans rachat dans les délais : agrément acquis |
+  | Société civile | Continuation avec les héritiers (C. civ. 1870) | Valeur due par les nouveaux titulaires ou par la société qui annule les parts (C. civ. 1870-1) |
+  | SAS | Transmission libre | Selon les statuts, si la clause vise la succession |
+
+- **Valeur au jour du décès**, fixée au besoin par l'expert de l'article 1843-4
+  (L. 223-13 ; C. civ. 1870-1). La même valeur sert à la déclaration de succession et au
+  rachat ; tout écart se justifie.
+- L'héritier ou le conjoint **non agréé n'est pas associé** : ni convocation, ni vote, ni
+  action en nullité des assemblées (Cass. com. 27/03/2019 n° 17-23.886). En attendant la
+  décision, ne tenir que les assemblées indispensables.
+- **Indivision** : un mandataire unique vote pour les indivisaires (C. civ. 1844) ; le
+  désigner par écrit avant l'assemblée.
+- **Actes** : constat du décès et des droits (acte de notoriété, attestation du notaire),
+  agrément ou refus, rachat (`operations-capital`), mise à jour des statuts et du
+  registre, bénéficiaires effectifs, nomination du dirigeant.
+- **À signaler** : compte courant dans la succession, cautions du défunt, assurance
+  homme-clé, engagement Dutreil après le décès et ses délais, conjoint commun en biens,
+  mineur (→ `strategie-patrimoniale`, `sci-patrimoniale`).
+
+## F17 — Autorisation d'emprunt, d'acquisition ou de garantie (vérifié 22/12/2026)
+- **Est-elle nécessaire ?** Le gérant de SARL et le président de SAS engagent la société
+  envers les tiers malgré les limites statutaires (L. 223-18, L. 227-6) ; le gérant de
+  société civile, par les seuls actes entrant dans l'objet social (C. civ. 1849). La
+  décision protège le dirigeant, le notaire et la banque : la donner dès que les statuts
+  la prévoient, que l'actif principal est en cause ou que l'objet est discutable.
+- **Contenu** : opération, prix ou montant maximal, durée, taux maximal, garanties
+  précises, intérêt pour la société, pouvoirs nominatifs avec faculté de substitution,
+  durée de l'autorisation, engagement personnel demandé aux associés.
+- **Contrôles** : modification préalable de l'objet, apport en compte courant, vote de
+  l'usufruitier et du nu-propriétaire, associé mineur, engagement des associés d'une
+  société civile envers la banque, conventions réglementées. Dette d'**un autre** :
+  → `conventions-intragroupe`, garanties ; prêt à un dirigeant ou associé : interdit.
+- **Rédaction** :
+
+  > « La collectivité des associés, après avoir pris connaissance de [l'offre de prêt /
+  > du compromis] en date du [ ], constate que l'opération entre dans l'objet social et
+  > répond à l'intérêt de la Société, qui en retire […]. Elle autorise [ ], en qualité de
+  > [ ], à [acquérir … / emprunter auprès de … la somme maximale de … euros, sur … au
+  > plus, au taux annuel hors assurance de … % au plus], à consentir en garantie […] et à
+  > signer à cet effet tous actes, avec faculté de se substituer toute personne de son
+  > choix. La présente autorisation est valable jusqu'au [ ]. »

@@ -1,6 +1,6 @@
 ---
 name: holding-apport
-description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, conventions d'animation ou de prestations, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, convention d'animation, management fees, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour un pur chiffrage (→ calcul-plus-value), pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
+description: "Création d'une holding et apport de titres (ou de fonds) pour ECA EXPERTISE : choix de l'opération (apport, apport-cession, cession à soi-même / OBO), report d'imposition 150-0 B ter, commissaire aux apports, traité d'apport, statuts de la holding, nomination de la holding comme dirigeante, régime mère-fille et intégration, suivi annuel du report. Déclencher sur : holding, apport de titres, apport en nature, apport-cession, 150-0 B ter, traité d'apport, commissaire aux apports, holding présidente, holding animatrice, filialisation, OBO, réinvestissement, attestation de report. NE PAS utiliser en phase exploratoire sans opération choisie (→ strategie-patrimoniale), pour rédiger les conventions du groupe (→ conventions-intragroupe), pour un pur chiffrage (→ calcul-plus-value), pour un apport d'immeuble isolé sans holding (→ consultation-juridique) ou pour un apport partiel d'actif d'une branche d'activité par une société (→ restructurations)."
 ---
 
 # Holding et apport — ECA EXPERTISE
@@ -51,8 +51,7 @@ l'apporteur (titres communs → consentement), démembrements, garanties bancair
 | Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |
 | Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une ou plusieurs personnes physiques : une holding ne peut pas en être gérante | C. com. L. 227-7 (SAS) ; L. 223-18 (SARL, vérifié 23/10/2026) |
 | Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art. 223 A s. |
-| Holding animatrice | Critères d'animation (Dutreil, IFI, PV) ; convention d'animation et prestations facturées distinctes | Jurisprudence Cass. com. et CE ; BOFiP ; base Positions ECA |
-| Conventions intragroupe | Prix de marché, conventions réglementées, TVA des prestations | C. com. conventions réglementées ; CGI art. 57 si international |
+| Holding animatrice, conventions du groupe | Preuves d'animation (Dutreil, IFI), prestations, trésorerie, TVA et taxe sur les salaires de la holding : à décider **avant** l'apport, car elles commandent l'objet, le personnel et la trésorerie de la holding | `conventions-intragroupe` |
 
 ## Phase 3 — Schéma et séquence
 
@@ -69,7 +68,8 @@ formalités ; déclarations du report.
 Partir des précédents du dépôt (socle § 4 : traité d'apport, attestation de
 report, nomination du commissaire, statuts de holding) :
 1. Statuts de la holding (ou modification) — forme des actes de la vie
-   sociale (socle § 6.0), sans standard M&A.
+   sociale (socle § 6.0), sans standard M&A ; clauses, formation et formalités :
+   `constitution-societe`.
 2. Décision de nomination du commissaire aux apports (ou décision de dispense
    motivée, si permise, avec l'avertissement de responsabilité).
 3. **Traité d'apport** (standard M&A, socle § 6) : parties, définitions, désignation des titres, origine
@@ -77,10 +77,10 @@ report, nomination du commissaire, statuts de holding) :
    date d'effet, déclarations et garanties de l'apporteur, régime fiscal
    (report, engagements), conditions suspensives, pouvoirs.
 4. Décisions d'agrément de la société apportée ; décision d'augmentation de
-   capital de la holding ; ordre de mouvement ; formalités.
-5. Nomination de la holding comme dirigeante ; démission corrélative ;
-   rémunération de la holding (convention de prestations ou d'animation),
-   conventions réglementées à prévoir.
+   capital de la holding existante (`operations-capital`, apport en nature) ; ordre de
+   mouvement ; formalités.
+5. Nomination de la holding comme dirigeante ; démission corrélative ; conventions et
+   leur approbation (`conventions-intragroupe`).
 6. Attestation et déclarations du report ; **fiche de suivi annuel** du report
    (déclaration annuelle, délai de cession et de réinvestissement).
 

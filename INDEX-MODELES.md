@@ -18,8 +18,8 @@
 | PV d'AGE de SARL | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` | Référence (`socle-eca` § 6, précédent « Glanworth ») |
 | Procuration / pouvoir guichet unique | `05_PV_Decisions/CELEFI_Pouvoir_guichet_unique_INPI.docx` | Référence (`socle-eca` § 6, précédent « CELEFI ») ; sert aussi au banc d'essai du contrôleur |
 | PV d'AGE de modifications statutaires (SAS) | `05_PV_Decisions/CELEFI_PV_AGE_modifications_statutaires.docx` | Proposé |
-| Réduction de capital par rachat et annulation de parts (SARL), dossier complet | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` (AGE sous condition suspensive), puis `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` (décision de la gérante constatant la réalisation) ; crédit-vendeur et abandon de compte courant liés en `07_Sortie_Associe_Liquidation` | Précédent |
-| Transformation d'une SAS en SARL (aucun précédent de SARL en SAS au dépôt) | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` ; statuts : `01_Statuts/EvoaNord_-_Projet_Statuts.docx` | Précédent |
+| Réduction de capital par rachat et annulation de parts (SARL), dossier complet | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` (AGE sous condition suspensive), puis `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` (décision de la gérante constatant la réalisation) ; crédit-vendeur et abandon de compte courant liés en `07_Sortie_Associe_Liquidation` | Précédent ; rédactions à jour : `operations-capital`. Ne pas reprendre ses deux actes distincts (rachat, puis réduction), qui rendent le rachat passible du droit de cession |
+| Transformation d'une SAS en SARL (SARL en SAS : voir « Actes sans modèle ») | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` ; statuts : `01_Statuts/EvoaNord_-_Projet_Statuts.docx` | Précédent |
 | Décision d'associé unique : dissolution / liquidation | `05_PV_Decisions/Ambassade_-_DU_DISSO_02-2026.docx`, `Ambassade_-_DU_liquid_XX_03_26.docx` | Proposé |
 | Décision de distribution de dividendes | `05_PV_Decisions/DA_17_03_2026_-_distrib_15_Ke.docx` | Proposé |
 | PV unique : cessions et refonte des statuts (dossier complet) | `05_PV_Decisions/EVOA IDF - PV unique 12-10-2026 (cessions et refonte des statuts).docx`, avec statuts mis à jour, ordres de mouvement, 2759 et courrier SDE | Précédent |
@@ -117,6 +117,20 @@ Précédents de forme et de méthode (gabarit : `courrier ECA.docx`). Thèmes : 
 ## Évaluation (`12_évaluation_entreprise`)
 
 Voir le `README.md` du dossier.
+
+## Actes sans modèle au dépôt
+
+Rédactions à jour dans les fiches des skills (`skills-user/<skill>/references/`), à placer dans la présentation validée. Les matrices du service n'en tiennent pas lieu (second cerveau § 5).
+
+| Acte | Où |
+|---|---|
+| Clauses de statuts (SAS, SARL, société civile), blocage à 50/50, apports | `constitution-societe` : `clauses-statuts.md`, `apports-fondateurs.md` |
+| Société en formation : comparution, état des actes, mandat, reprise | `constitution-societe` : `societe-en-formation.md` |
+| Augmentation, réduction, rachat, coup d'accordéon, BSPCE, actions gratuites : résolutions et bulletin | `operations-capital` : `resolutions.md` |
+| Transformation, dont SARL en SAS | `redaction-acte` : `transformation.md` |
+| Autorisation d'emprunt, d'acquisition ou de garantie | `redaction-acte` : `fiches-modifications.md`, F17 |
+| Trésorerie, prestations, animation, intégration fiscale, compte courant bloqué, abandon, garantie | `conventions-intragroupe` : `clauses.md` et la fiche du sujet |
+| Bail commercial, avenant, renouvellement | `analyse-contrat` : `bail-commercial.md` |
 
 ## Doublons supprimés le 02/12/2026 (contenu identique octet par octet, récupérables dans l'historique Git)
 
