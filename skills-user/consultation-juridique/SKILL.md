@@ -22,7 +22,9 @@ description: >
 Charger `socle-eca`. Si un point de la demande relève d'un skill spécialisé, le
 charger en plus pour ce point : chiffrage → `calcul-plus-value` ou `calcul-ifi` ;
 procédure en cours → `contentieux-fiscal` ; holding et apport → `holding-apport` ;
-restructuration → `restructurations`.
+restructuration → `restructurations` ; société à créer → `constitution-societe` ;
+capital → `operations-capital` ; flux et garanties de groupe →
+`conventions-intragroupe`.
 
 ## Ce que la réponse doit établir
 
