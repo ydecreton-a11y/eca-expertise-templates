@@ -5,10 +5,8 @@ description: "Acte définitif de cession de titres (parts sociales ou actions) p
 
 # Acte définitif de cession de titres — ECA EXPERTISE
 
-Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Aucun
-taux, seuil ou délai n'est écrit de mémoire (socle § 3). Les références
-marquées « vérifié 23/10/2026 » ont été lues à la source à cette date ; elles
-se relisent dans leur version applicable à la date de l'acte.
+Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Références
+« vérifié » : à relire dans la version applicable à la date de l'acte.
 
 > **Principe directeur.** Le protocole synallagmatique sous conditions
 > suspensives est déjà la vente (C. civ. 1583, vérifié 23/10/2026). L'acte
@@ -28,8 +26,7 @@ Aucune rédaction avant validation de chaque point :
 1. **Protocole lu intégralement**, avec ses avenants et annexes (comptes de
    référence, annexe de divulgation, projet de GAP). Lecture partielle →
    le signaler et s'arrêter (socle § 3.6).
-2. **Posture reprise du protocole** : « Posture : conseil du [cédant /
-   acquéreur]. » Changement de posture : instruction expresse de Yoann.
+2. **Posture reprise du protocole** (`socle-eca` § 7.4).
 3. **Tableau de levée des conditions suspensives** :
 
 | Condition | Bénéficiaire | Date limite (protocole) | Levée / renoncée | Pièce justificative | Forme de la renonciation respectée ? |
@@ -43,8 +40,8 @@ Aucune rédaction avant validation de chaque point :
    - Condition réputée accomplie parce que la partie qui y avait intérêt en a
      empêché l'accomplissement (C. civ. 1304-3, vérifié 23/10/2026) : la
      constater expressément avec ses faits, ne jamais la présumer.
-4. **Formalités d'ordre public accomplies** (carte de `protocole-cession`
-   § 2.3) : information des salariés (justificatifs de notification et date,
+4. **Formalités d'ordre public accomplies** (§ 2.3,
+   `protocole-cession/references/formalites-ordre-public.md`) : information des salariés (justificatifs de notification et date,
    au moins un mois avant la signature du protocole), agrément, préemption
    purgée, consentement du conjoint, autorisations.
 5. **État des documents liés** : GAP prête à signer et sa garantie (caution,
@@ -165,23 +162,15 @@ qualifiée :
 | Dépôt au greffe (parts sociales, statuts modifiés) | Actes modificatifs déposés dans le délai d'un mois à compter de leur date, avec un exemplaire des statuts à jour certifié conforme (C. com. R. 123-105) |
 | Bénéficiaires effectifs | Obligation d'obtenir et de conserver des informations à jour (C. mon. fin. L. 561-45-1) ; déclaration au RCS (L. 561-46 ; version en vigueur jusqu'au 31/12/2028, remplacée au 01/01/2029 par la rédaction issue de l'ordonnance n° 2025-1091 du 19/11/2025, art. 28 — vérifié 23/10/2026 : relire le régime à la date de l'acte) |
 | Plus-value du cédant | CGI art. 150-0 A s. ; formulaire en vigueur ; renvoi `calcul-plus-value` |
-| Crédit-vendeur | Demande de paiement échelonné de l'impôt : CGI art. 1681 F, I bis — conditions et date limite de demande (voir `protocole-cession` § 4.2) |
+| Crédit-vendeur | Demande de paiement échelonné de l'impôt : CGI art. 1681 F, I bis — conditions et date limite de demande (§ 4.2, `protocole-cession/references/fiscalite.md`) |
 | Séquestre, GAP, earn-out | Dates de libération, de déclaration, de calcul : protocole et GAP |
 
 ⚠️ La fraction séquestrée ou payée à terme est en principe imposable dès la
-cession (voir `protocole-cession` § 4.2) : le rappeler au cédant dans la note.
+cession (§ 4.2, même fichier) : le rappeler au cédant dans la note.
 
-## Phase 5 — Contrôles avant remise
+## Remise
 
-- [ ] Phase 0 entièrement validée, tableau des conditions annexé
-- [ ] Définitions et renvois identiques au protocole et à la GAP (contrôle mécanique : chaque renvoi existe, chaque terme défini est employé avec sa majuscule)
-- [ ] Clauses de non-novation, survie, primauté et intégralité présentes et cohérentes
-- [ ] Prix définitif recalculé par script ; montants en chiffres et en lettres concordants
-- [ ] Conjoint, comptes courants, cautions traités expressément
-- [ ] Délais tous qualifiés (jours calendaires, ouvrés ou ouvrables, ou mois)
-- [ ] Relecture adverse en sous-agent (socle § 9), puis `legal-hallucination-checker` (bloquant) et `positions-eca`
-- [ ] Word ECA (socle § 8) ; aucune mention de modèle ou de précédent
-- [ ] Section « Échéances » en fin de livrable
-
-Faire précéder l'acte d'une **note d'intention à Yoann** : choix de primauté,
-points réitérés ou mis à jour, risques résiduels, pièces manquantes.
+Faire précéder l'acte d'une **note d'intention à Yoann** : choix de primauté, points
+réitérés ou mis à jour, risques résiduels, pièces manquantes. Contrôle mécanique : chaque
+renvoi au protocole et à la GAP existe, chaque terme défini est identique ; prix définitif
+recalculé par script, montants concordants en chiffres et en lettres. Puis `socle-eca` § 9.

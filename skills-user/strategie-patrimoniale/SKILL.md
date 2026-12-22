@@ -17,11 +17,8 @@ description: >
 
 # Stratégie patrimoniale et transmission — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, garde-fous § 7.3 — actes notariés).
-> Barèmes, abattements, durées d'engagement et seuils se lisent à la source, à
-> la date de l'acte envisagé. Les exemples ci-dessous sont des exemples de
-> **forme**, sans valeur chiffrée.
+Charger `socle-eca`. Barèmes, abattements, durées d'engagement et seuils se lisent à
+la source, à la date de l'acte envisagé.
 
 Le conseil patrimonial échoue rarement sur la technique et souvent sur les
 faits : un régime matrimonial mal identifié, une donation antérieure oubliée,
@@ -72,6 +69,7 @@ Pièce pseudonymisée → demander l'attribut, jamais l'identité (socle § 7.1)
 | Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les sociétés | CGI art. 669 (lire la tranche exacte) ; C. civ. art. 578 s. et 1844 |
 | Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, **par acte authentique ou sous seing privé ayant date certaine avant l'ouverture de la succession** (CGI art. 773, 2°, vérifié 21/12/2026), garanties, risque fiscal sur la dette | C. civ. art. 587 ; CGI art. 773 et 774 bis ; jurisprudence CE / Cass. à vérifier |
 | Pacte Dutreil | Exonération partielle de droits | Engagements (collectif, individuel), direction, activité, holding animatrice, biens exclus — **régime modifié par la LF 2026** ; combiné à une donation avec réserve d'usufruit, les droits de vote de l'usufruitier doivent être **statutairement limités à l'affectation des bénéfices** (l'usufruit ne conserve donc pas le pouvoir) | CGI art. 787 B et 787 C (version à la date de transmission) ; BOFiP (Casus, en vérifiant sa mise à jour après la LF 2026) ; module Dutreil du dépôt |
+| Cession à titre onéreux d'un usufruit temporaire | Trésorerie, acquisition par une société | Prix, ou valeur vénale si elle est supérieure, imposé dans la catégorie du revenu du bien. La « première cession » est la constitution initiale pour une période donnée : une nouvelle constitution pour une période ultérieure en est une aussi, même qualifiée de « prorogation ». Même régime si l'usufruit est rémunéré par des titres. Revoir les renouvellements prévus (OBO, SCI) ; donation de nue-propriété hors champ | CGI art. 13, 5 ; CE 09/10/2024 n° 490685 et CE 30/03/2026 n° 502243, mentionnés aux tables (vérifiés 21/12/2026) |
 | Holding familiale / apport | Contrôle, réinvestissement, transmission de titres de holding | Animation, trésorerie excédentaire, abus de droit | → `holding-apport` |
 | Cession avant ou après donation | Purge de la plus-value par la donation | Antériorité réelle de la donation, absence de cession déjà engagée | Jurisprudence abus de droit ; CGI art. 150-0 B ter si apport |
 | Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives ; dirigeant ou indépendant débiteur de cotisations : l'opposition des organismes de recouvrement entraîne le rachat forcé du contrat rachetable (CSS L. 133-4-9, vérifié 21/12/2026) | CGI art. 757 B et 990 I ; C. assur. L. 132-12 s. |
@@ -110,27 +108,13 @@ VII. Informations à obtenir
 VIII.Échéances (engagements, déclarations, dates d'âge déterminantes pour le barème)
 ```
 
-Avant remise : relecture adverse en sous-agent (socle § 9 ; adversaires :
-l'administration, puis un héritier réservataire ou un notaire contradicteur),
-puis fin de livrable du socle § 9.
+Fin de livrable : `socle-eca` § 9 (contradicteurs : l'administration, puis un héritier
+réservataire ou un notaire).
 
 Note client → `note-information-client`. Actes notariés (donation, contrat de
 mariage, RAAR) → projet de note ou de clauses pour le notaire, pas d'acte.
 
----
-
-## Exemples de forme
-
-**Bon diagnostic** : « Le rappel fiscal révèle une donation antérieure de [montant]
-consentie le [date] par le père : l'abattement disponible de ce donateur pour
-cet enfant est réduit à [calcul]. À [âge] ans, la nue-propriété vaut [x] % de
-la pleine propriété (art. 669, tranche lue). Le scénario B réduit l'assiette
-taxable de [calcul] par rapport au scénario A. »
-
-**Insuffisant** : « Nous recommandons une combinaison Dutreil + nue-propriété
-pour optimiser la transmission. »
-
-## Erreurs déjà relevées dans les anciennes versions de ces skills
+## Erreurs déjà commises
 
 - Tranche du barème de l'usufruit décalée d'une ligne (58 ans traité comme
   « moins de 51 ans »).

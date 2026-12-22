@@ -1,0 +1,17 @@
+# Régime fiscal (Phase 3)
+
+> À traiter avant le traité. Références « vérifié » : lues à la source le 23/10/2026 sauf autre date indiquée, dans la rédaction issue de l'ordonnance n° 2023-393 du 24 mai 2023 et du décret n° 2023-430 du 2 juin 2023 (projets déposés au greffe à compter du 1er juillet 2023) ; à relire dans la version applicable à la date de dépôt du projet. Les autres sont des points d'entrée à lire avant d'être citées.
+
+| Sujet | Règle et point d'entrée |
+|---|---|
+| Définitions des opérations éligibles | Fusion, scission, APA d'une ou plusieurs branches complètes, opérations sans échange de titres (CGI art. 210-0 A, I, vérifié) |
+| Clause anti-abus | Exclusion des opérations dont la fraude ou l'évasion fiscales est l'objectif principal ou l'un des objectifs principaux ; motifs économiques valables à documenter dans le traité et la note (210-0 A, III, vérifié) |
+| Régime de faveur | CGI art. 210 A : engagements de l'absorbante ou de la bénéficiaire, à reproduire intégralement dans le traité (lire le texte en vigueur avant rédaction) |
+| APA et scission (vérifié) | 210 A s'applique de plein droit à l'APA d'une ou plusieurs branches complètes d'activité ou d'éléments assimilés (participations de plus de 50 %, ou de plus de 30 % sans associé supérieur) et à la scission d'au moins deux branches complètes réparties entre les bénéficiaires ; à défaut, **agrément** (motif économique, activité autonome, engagement de conservation de trois ans des titres reçus, respect de 210-0 A, imposition future des plus-values) ; scission : conservation exigée des associés détenant 5 % au moins des droits de vote ou dirigeants détenant 0,1 % au moins (CGI art. 210 B) |
+| Titres reçus en contrepartie d'un APA | Plus-value future calculée par référence à la valeur fiscale des biens apportés dans les écritures de l'apporteuse (CGI art. 210 B, 2, vérifié) : la plus-value latente est transférée sur les titres |
+| Déficits | Transfert des déficits sur agrément ; dispense d'agrément possible pour une fusion si trois conditions sont réunies (montant cumulé sous le plafond, origine des déficits, absence de cession ou de cessation d'un fonds ou d'un établissement pendant la période), jamais pour une scission ni un APA : lire CGI art. 209, II, 1 et 2 (vérifié 21/12/2026) |
+| Intégration fiscale | Incidences sur le périmètre et la neutralisation : lire CGI art. 223 A s. |
+| Droits d'enregistrement | Fusion entre personnes morales passibles de l'IS : enregistrement gratuit, y compris la prise en charge du passif (CGI art. 816) ; étendu aux scissions et APA (CGI art. 817) — vérifiés ; immeubles : contribution de sécurité immobilière et publicité foncière à lire |
+| TVA | Dispense de taxation de la transmission d'universalité, régularisations transmises (CGI art. 257 bis jusqu'au 31/12/2026, puis CIBS L. 211-107 et L. 211-108, « transmission d'une activité économique autonome » — vérifiés 21/12/2026, socle § 5) |
+| Obligations déclaratives | État de suivi des plus-values en sursis (lire CGI art. 54 septies), déclaration de cessation et de résultat de la société absorbée (lire CGI art. 201 et 221, 2), délais à inscrire en « Échéances » |
+| Comptabilité | Valorisation des apports à la valeur comptable ou à la valeur réelle selon le contrôle et le sens de l'opération (lire le règlement de l'ANC applicable aux fusions et opérations assimilées) ; boni ou mali, mali technique |

@@ -1,0 +1,50 @@
+# Forme des actes de la vie sociale et des courriers
+
+> À lire en entier avant de produire un PV, une décision (associé unique, acte unanime), une procuration, un rapport de gestion ou un courrier au client ou au greffe. Ces règles de forme, validées par Yoann, s'appliquent **à la lettre** et priment sur la présentation d'une trame N-1 ou d'un modèle.
+> Beaucoup sont contrôlées par le module H de `controle_livrable.py` ; le rendu page par page se contrôle à l'œil, sur le PDF.
+> Présentation : reprendre celle d'un dossier comparable déjà validé, ne pas en inventer une.
+
+## 1. Règles communes
+
+- **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
+- **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
+  - Seule exception : énumération de **deux puces longues** (rappel 243 bis, conventions, pièces adressées au greffe) : une ligne vide entre les deux.
+- **Sauts de page** : aucun saut caché dans un paragraphe, aucune série de lignes vides servant de faux saut, aucun saut avant la première résolution ou décision, quelle que soit la forme (AG réellement tenue, associé unique, décisions unanimes) : elle suit directement le texte qui la précède (« … figurant à l'ordre du jour : ») (30/11/2026).
+- **Coupures** : aucun montant, mot ou chiffre isolé en fin ou début de ligne. Espaces insécables dans les montants, entre un nombre et « % » ou « € », à l'intérieur des guillemets « … » et avant le « : » des intertitres.
+- **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule. Total de pages du pied de page en champ, jamais en dur.
+- **Titres** de résolution ou de décision solidaires de leur texte.
+
+## 2. PV et décisions
+
+- **En-tête** : ligne « … RCS VILLE » centrée (PV, extrait et rapport), une ligne vide, puis le titre.
+- **Associé unique** : même rigueur de forme qu'une AG, aucune présentation propre (16/12/2026).
+- **Répartition du capital** : tableau sans bordures verticales (associé / pleine propriété / nue-propriété / total, numéros des parts en petit sous chaque nombre, ligne de total), suivi de « Soit … parts présentes, représentant la totalité… ». Usufruitiers en un paragraphe qui précise les numéros de parts de chaque nu-propriétaire.
+- **Affectation du résultat** : montants parfaitement alignés en colonne sur les tabulations (bénéfice, réserve légale, autres réserves) ; libellé du bénéfice en gras, montant non gras.
+- **Clôture et signatures** (30/11/2026), sur la même page : la dernière résolution ou décision (pouvoirs), la formule de clôture et la signature ; jamais une page portant la seule clôture. Une seule ligne vide entre « Fait à …, le … » et le bloc de signature.
+  - Un seul signataire : nom puis qualité, en gras, centrés, sans tableau.
+  - Plusieurs signataires : côte à côte, tableau sans bordure, deux par ligne, nom et qualité en gras centrés ; en nombre impair, le dernier centré seul en dessous.
+  - SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature « Président de séance et gérant ».
+
+## 3. Signature électronique (09/12/2026)
+
+- PV, décisions et procurations : **toujours demander à Yoann** si l'acte sera signé électroniquement.
+- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au règlement (UE) n° 910/2014 du 23 juillet 2014, dit « eIDAS » (C. civ. 1366 et 1367 et règlement relus à la source à chaque usage) ; plateforme : celle du modèle de PV d'AGE, sauf indication contraire.
+- Procuration signée électroniquement : supprimer la mention manuscrite « Bon pour pouvoir », sans objet, et la remplacer par la mention eIDAS.
+
+## 4. Déclaration de confidentialité
+
+- Seule dénomination actuelle de la société, sans « anciennement … ».
+
+## 5. Courriers au client et au greffe
+
+Toujours sur l'en-tête ECA (modèle « courrier ECA » du dépôt), jamais sur papier libre, y compris pour un dossier dématérialisé (16/12/2026, consigne stricte permanente). Mise en forme exacte, dans l'ordre :
+
+1. bloc destinataire : dénomination puis nom en style RALEWAYADRESSEGRAS, retrait gauche 5664 ; adresse en RALEWAYADRESSE ;
+2. une ligne vide ;
+3. références « LJ/YD » (LJ = expert-comptable signataire, YD = Yoann ; jamais « YD/YD »), tabulation gauche à 5664, « Saint-Nicolas, le … » ;
+4. deux lignes vides ;
+5. « Objet : » en gras, puis l'objet ;
+6. une ligne vide, puis la formule d'appel (« Madame la Présidente, », « Monsieur le Greffier, »…) ;
+7. une ligne vide entre chaque paragraphe, et entre la phrase d'introduction et la première puce ; puces Word du modèle (courrier client : collées ; courrier greffe : une ligne vide entre ses deux puces) ;
+8. formule de politesse, une seule ligne vide, puis signature « Yoann DECRETON, » / « Service juridique. » en RALEWAYTEXTEGRAS, centrée ;
+9. tout le texte en noir.

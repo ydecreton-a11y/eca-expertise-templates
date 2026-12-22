@@ -19,9 +19,11 @@ avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pa
   F. Structure : numérotation des articles (y compris numérotation automatique
      de Word), renvois internes vers un article inexistant, termes définis non
      utilisés, définis deux fois, ou employés sans définition.
-  G. Fidélité au modèle (option --modele) : paragraphes dont la rédaction
-     s'écarte du modèle au-delà des données du dossier, paragraphes ajoutés ou
-     supprimés, données du précédent restées dans le livrable.
+  G. Comparaison au modèle (option --modele) : données du précédent restées
+     dans le livrable, et bilan des écarts de rédaction. Le détail des
+     paragraphes modifiés, ajoutés ou supprimés n'est donné qu'avec --fidelite
+     (pacte d'associés, clause à reprendre mot pour mot) : ailleurs, la
+     rédaction est libre (second cerveau § 5).
   H. Règles de forme validées par Yoann (second cerveau § 5) : puces
      séparées par une ligne vide, tirets tapés, saut de page avant la
      première résolution, lignes vides en série, « 1er » sans exposant,
@@ -30,7 +32,7 @@ avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pa
 Usage :
   python3 controle_livrable.py LIVRABLE.docx [--config fichier.json]
                                [--rapport rapport.md] [--json rapport.json]
-                               [--modele modele_du_depot.docx]
+                               [--modele modele_du_depot.docx [--fidelite]]
 
 Code de sortie : 2 si au moins une anomalie bloquante, 0 sinon, 1 si erreur.
 Aucune dépendance hors de la bibliothèque standard de Python.
@@ -1025,13 +1027,14 @@ def lire_blocs_corps(chemin):
     return [b for b in blocs if b.partie in ("corps", "texte") and b.texte.strip()]
 
 
-def module_g(blocs, constats, chemin_modele, config):
+def module_g(blocs, constats, chemin_modele, config, fidelite=False):
     modele = lire_blocs_corps(chemin_modele)
     livrable = [b for b in blocs if b.partie in ("corps", "texte") and b.texte.strip()]
     sq_m = [_squelette(b.affiche()) for b in modele]
     sq_l = [_squelette(b.affiche()) for b in livrable]
     sm = difflib.SequenceMatcher(None, sq_m, sq_l, autojunk=False)
-    nb_donnees, nb_redac = 0, 0
+    nb_donnees, nb_redac, nb_absents, nb_ajoutes = 0, 0, 0, 0
+    ecarts = []
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
             for k in range(i2 - i1):
@@ -1052,17 +1055,21 @@ def module_g(blocs, constats, chemin_modele, config):
                     nb_donnees += 1
                     continue
                 nb_redac += 1
-                constats.append(Constat("G", "a_verifier", livrable[meilleur].lieu(),
+                ecarts.append(Constat("G", "a_verifier", livrable[meilleur].lieu(),
                                         "Rédaction différente du modèle (§ %d du modèle) : écart voulu à justifier, ou à corriger" % modele[i].numero,
                                         ecart))
             else:
-                constats.append(Constat("G", "a_verifier", "Modèle, § %d" % modele[i].numero,
+                nb_absents += 1
+                ecarts.append(Constat("G", "a_verifier", "Modèle, § %d" % modele[i].numero,
                                         "Paragraphe du modèle absent du livrable",
                                         _court(modele[i].affiche(), 160)))
         for j in restants_l:
-            constats.append(Constat("G", "a_verifier", livrable[j].lieu(),
+            nb_ajoutes += 1
+            ecarts.append(Constat("G", "a_verifier", livrable[j].lieu(),
                                     "Paragraphe ajouté, absent du modèle",
                                     _court(livrable[j].affiche(), 160)))
+    if fidelite:
+        constats.extend(ecarts)
     # Données du précédent restées dans le livrable
     cabinet = set(x.lower() for x in config.get("donnees_cabinet", []))
     communs = set(x.lower() for x in config.get("mots_capitales_courants", []))
@@ -1080,8 +1087,9 @@ def module_g(blocs, constats, chemin_modele, config):
                                         "Donnée du modèle reprise telle quelle : « %s »" % _court(val, 50),
                                         "Présente dans le modèle (§ %d) et dans le livrable : vérifier qu'il s'agit bien d'une donnée du dossier et non d'un reliquat du précédent." % b.numero))
     constats.append(Constat("G", "information", "Document",
-                            "Comparaison au modèle « %s » : %d paragraphe(s) aux données remplacées, %d rédaction(s) modifiée(s)"
-                            % (os.path.basename(chemin_modele), nb_donnees, nb_redac), ""))
+                            "Comparaison au modèle « %s » : %d paragraphe(s) aux données remplacées, %d rédaction(s) modifiée(s), %d paragraphe(s) du modèle non repris, %d ajouté(s)"
+                            % (os.path.basename(chemin_modele), nb_donnees, nb_redac, nb_absents, nb_ajoutes),
+                            "" if fidelite or not ecarts else "Rédaction libre : relire les passages du modèle non repris ; détail avec --fidelite."))
 
 
 def _diff_mots(a, b):
@@ -1305,7 +1313,7 @@ NOMS_MODULES = {
     "D": "D. Résidus de rédaction et métadonnées",
     "E": "E. Montants en chiffres et en lettres",
     "F": "F. Structure : numérotation, renvois internes, termes définis",
-    "G": "G. Fidélité au modèle",
+    "G": "G. Comparaison au modèle",
     "H": "H. Règles de forme ECA (second cerveau § 5)",
 }
 
@@ -1358,7 +1366,7 @@ def charger_config(chemin):
         return json.load(f)
 
 
-def controler(chemin, config, modele=None):
+def controler(chemin, config, modele=None, fidelite=False):
     ext = os.path.splitext(chemin)[1].lower()
     if ext == ".docx":
         blocs, meta, bruts = lire_docx(chemin)
@@ -1374,7 +1382,7 @@ def controler(chemin, config, modele=None):
     module_e(blocs, constats)
     module_f(blocs, constats, inventaire)
     if modele:
-        module_g(blocs, constats, modele, config)
+        module_g(blocs, constats, modele, config, fidelite)
     module_h(chemin, blocs, constats)
     return constats, inventaire, len(blocs), meta
 
@@ -1385,11 +1393,12 @@ def main():
     ap.add_argument("--config")
     ap.add_argument("--rapport", help="Chemin du rapport Markdown (sinon affiché)")
     ap.add_argument("--json", help="Chemin d'un export JSON des constats et de l'inventaire")
-    ap.add_argument("--modele", help="Modèle du dépôt dont le livrable doit reprendre le texte (module G : PV, procurations)")
+    ap.add_argument("--modele", help="Modèle du dépôt suivi : relève ses données restées dans le livrable et le bilan des écarts")
+    ap.add_argument("--fidelite", action="store_true", help="Avec --modele : détail de chaque paragraphe modifié, ajouté ou supprimé (pacte, clause mot pour mot)")
     args = ap.parse_args()
     try:
         config = charger_config(args.config)
-        constats, inventaire, nb, meta = controler(args.livrable, config, args.modele)
+        constats, inventaire, nb, meta = controler(args.livrable, config, args.modele, args.fidelite)
     except Exception as e:  # le contrôle ne doit jamais échouer en silence
         print("ÉCHEC DU CONTRÔLE — %s : %s" % (type(e).__name__, e), file=sys.stderr)
         return 1

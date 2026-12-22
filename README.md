@@ -6,7 +6,7 @@ Bibliothèque de modèles d'actes juridiques et fiscaux du cabinet **ECA EXPERTI
 
 | Dossier | Contenu |
 |---|---|
-| `00_Second_Cerveau` | Règles de sortie, workflow, notes et avis (lu avant tout livrable) |
+| `00_Second_Cerveau` | Règles de Yoann : `REGLES-ET-NOTES.md`, lu avant tout livrable ; forme des actes, juridique annuel, OpenBot et journal, lus selon le cas |
 | `01_Statuts` | Statuts SAS, SARL, SCI, SELARL, SPFPL ; défauts connus des modèles SAS |
 | `02_Cessions_Titres` | Lettres d'intention et actes de cession d'actions et de parts, promesse unilatérale de vente de parts |
 | `03_Fonds_Commerce` | LOI, compromis, actes définitifs de cession de fonds et de patientèle |

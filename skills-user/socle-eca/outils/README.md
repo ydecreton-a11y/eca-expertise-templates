@@ -1,4 +1,10 @@
-# Contrôleur de livrable ECA — version 3
+# Outils du socle ECA
+
+- `corpus.py` : inventaire, recherche plein texte et lecture intégrale du fonds
+  documentaire du dépôt (`socle-eca` § 4 bis ; aide en tête du script).
+- `controle_livrable.py` : contrôleur de livrable, décrit ci-dessous.
+
+# Contrôleur de livrable ECA — version 3.1
 
 Contrôle mécanique de forme d'un livrable avant remise (`socle-eca` § 9). Il
 repère, il ne certifie pas : ni l'exactitude juridique, ni le contenu des
@@ -16,7 +22,8 @@ références (rôle du `legal-hallucination-checker` et de la relecture).
 
 ```
 python3 controle_livrable.py LIVRABLE.docx --rapport rapport.md --json rapport.json
-python3 controle_livrable.py PV.docx --modele MODELE_DU_DEPOT.docx      # module G
+python3 controle_livrable.py PV.docx --modele MODELE_DU_DEPOT.docx                 # module G, bilan
+python3 controle_livrable.py PACTE.docx --modele MODELE_DU_DEPOT.docx --fidelite   # module G, détail
 ```
 
 Formats : `.docx`, `.md`, `.txt`. Code de sortie : `2` si une anomalie
@@ -34,7 +41,7 @@ bloquante subsiste, `0` sinon, `1` si le contrôle a échoué (ne jamais conclur
 | E | Montant ou nombre en chiffres discordant avec sa forme en lettres | Bloquant |
 | F | Numérotation des articles (y compris numérotation automatique de Word, tables des matières écartées), sous-numérotation, renvois internes vers un article inexistant, termes définis jamais utilisés ou définis deux fois, expressions en majuscules employées sans définition (10 au plus par document) | Bloquant pour une numérotation saisie discontinue ou un renvoi au-delà du dernier article d'une structure fiable ; à vérifier sinon |
 | H | Règles de forme validées par Yoann (second cerveau § 5) : ligne vide entre des puces Word (exception : deux puces longues), tirets ou puces tapés à la main, saut de page avant la première résolution ou décision, phrase d'introduction collée à la première puce, trois lignes vides consécutives, saut de page manuel dans un paragraphe de texte, « 1er » sans exposant, « 39, 4 », « YD/YD », « anciennement », espace ordinaire là où une insécable est attendue (nombre et « % » ou « € », guillemets, « : » d'un intertitre) | Bloquant pour les puces espacées (trois ou plus), les tirets tapés, le saut de page avant la première résolution, « 39, 4 » et « YD/YD » ; à vérifier sinon |
-| G | Avec `--modele` : rédaction modifiée par rapport au modèle hors données du dossier (accords en genre et en nombre, dates, noms, adresses et numéros tolérés), paragraphes supprimés ou ajoutés, données du précédent restées dans le livrable | À vérifier |
+| G | Avec `--modele` : données du précédent restées dans le livrable (à vérifier), bilan des écarts de rédaction (information). Avec `--modele … --fidelite` : détail de chaque paragraphe modifié, ajouté ou supprimé, hors données du dossier. À réserver au pacte d'associés et aux clauses reprises mot pour mot : ailleurs, la rédaction est libre (second cerveau § 5) | À vérifier ou information |
 
 ## Banc d'essai (05/11/2026)
 
@@ -75,3 +82,12 @@ numérotation automatique couvre les formats usuels (décimal, lettres,
 romains), pas les numérotations liées à des champs ; le module G compare au
 modèle désigné et ne choisit pas le modèle lui-même ; une phrase entièrement
 réécrite apparaît comme un paragraphe supprimé et un paragraphe ajouté.
+
+## Version 3.1 (22/12/2026)
+
+Essai sur un PV d'AGE fictif rédigé librement à partir du modèle : aucune
+anomalie bloquante, mais 101 lignes « à vérifier » du seul module G, qui
+signalait chaque écart au modèle alors que la rédaction est libre depuis le
+02/12/2026. Le module donne désormais un bilan ; le détail se demande avec
+`--fidelite`. Les données d'un précédent restées dans l'acte sont toujours
+relevées une à une. Banc d'essai relancé avec `--fidelite` : résultat inchangé.

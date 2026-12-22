@@ -5,10 +5,8 @@ description: "Calcul et sécurisation de l'IFI pour ECA EXPERTISE : redevable et
 
 # Calcul de l'IFI — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, fin de livrable § 9). Aucun taux, seuil ou
-> barème n'est repris de mémoire : chacun se relit **dans sa version applicable
-> au 1er janvier de l'année d'imposition**.
+Charger `socle-eca`. Taux, seuils et barème se relisent **dans leur version applicable
+au 1er janvier de l'année d'imposition**.
 
 L'erreur coûteuse n'est presque jamais le barème : c'est une dette déduite à
 tort, un compte courant oublié, une exonération professionnelle supposée ou une
@@ -107,7 +105,7 @@ BOI-PAT-IFI-20-20-20-10 et BOI-PAT-IFI-20-30-30 (05/06/2024).
    l'immobilier (§ 280). Valeur vénale des parts : actif net **réel**, toutes
    dettes réelles déduites (dépôts de garantie, fournisseurs, impôts).
 
-**Résidence principale en SCI** : l'abattement de 30 % est exclu (Cons. const.
+**Résidence principale** : une seule par foyer. En SCI, l'abattement de 30 % est exclu (Cons. const.
 17/01/2020 n° 2019-820 QPC ; Cass. com. 13/01/2021 n° 19-14.256), sauf société
 transparente. Une décote pour occupation est plaidable : l'administration avait
 elle-même admis 10 % dans cette affaire ; l'arrêt n'en fait pas une règle.
@@ -228,14 +226,4 @@ Conséquences pratiques :
 Classeur interne par défaut : feuilles Hypothèses, Immeubles, Sociétés, Passif,
 Impôt, Sensibilité ; formules vivantes.
 
-## Checklist avant remise
-
-- [ ] Date de référence 1er janvier partout ; versions des textes à cette date
-- [ ] Chaque société calculée du bas vers le haut, trois montants visibles
-- [ ] Chaque dette classée et sourcée ; comptes courants chiffrés deux fois
-- [ ] Une seule résidence principale ; aucun abattement de 30 % si elle est en SCI
-- [ ] IFI déduit de sa propre base ; taxes foncières traitées
-- [ ] Dette d'un bien partiellement exonéré réduite dans la même proportion
-- [ ] Script `--test` réussi, résultat identique au classeur
-- [ ] Hypothèses en tête, valeurs vénales justifiées
-- [ ] Fin de livrable du socle § 9 (relecture adverse comprise)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

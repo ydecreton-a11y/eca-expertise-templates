@@ -5,9 +5,7 @@ description: "Préparation et suite des rendez-vous clients d'ECA EXPERTISE : fi
 
 # Rendez-vous client — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier § 1, connecteurs,
-> garde-fous § 7, périmètre d'intervention du cabinet, mails). Ce skill prépare
-> et suit ; il ne tranche aucune question de droit.
+Charger `socle-eca`. Ce skill prépare et suit ; il ne tranche aucune question de droit.
 
 Un bon rendez-vous se joue sur trois choses : ce que Yoann sait déjà, les deux
 ou trois sujets que le client n'a pas vus, et ce qui part le jour même.
@@ -114,13 +112,4 @@ Présents
 - Analyse à mener : passer la main au skill métier avec les faits établis.
 - Mise à jour de la mémoire : selon les règles du socle.
 
-## Checklist avant remise
-
-- [ ] Bon client, bonne société, données datées
-- [ ] Trois sujets utiles au plus, chacun fondé sur une donnée
-- [ ] Faits, décisions et points à vérifier séparés
-- [ ] Aucun point de droit présenté comme acquis sans contrôle
-- [ ] Délais qualifiés, responsables nommés
-- [ ] Aucun prix inventé ; périmètre du cabinet respecté
-- [ ] Mail en brouillon ; aucune donnée d'un autre client
-- [ ] Fin de livrable du socle § 9 pour tout fichier remis
+Tout fichier remis suit `socle-eca` § 9.

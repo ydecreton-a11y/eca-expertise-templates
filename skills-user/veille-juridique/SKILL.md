@@ -3,46 +3,38 @@ name: veille-juridique
 description: "Skill ECA EXPERTISE pour toute veille, synthèse ou analyse d'un texte législatif ou réglementaire nouveau, et pour les deux tâches de veille programmées (lundi LinkedIn, mercredi PowerPoint ECA). Déclencher sur : loi de finances, ordonnance, décret, circulaire, directive européenne, arrêté, instruction fiscale, jurisprudence récente à impact client. Mots-clés : veille juridique, veille fiscale, actualité, nouveauté fiscale, qu'est-ce que change, analyse de la loi, synthèse réforme, impact réforme, LF 2026, LF 2027, décret récent, nouveauté législative, ce qui change, impact pour mes clients."
 ---
 
-# Skill : Veille juridique et fiscale — ECA EXPERTISE
+# Veille juridique et fiscale
 
-> **Socle** : charger `socle-eca` — ouverture du dossier (§ 1), carte des
-> connecteurs (§ 2), règles de vérification (§ 3), accès aux modèles (§ 4),
-> pièges datés (§ 5), standard de rédaction (§ 6), garde-fous (§ 7), Word ECA
-> (§ 8), fin de livrable (§ 9). Aucun taux, seuil ou délai n'est repris de mémoire.
+Charger `socle-eca`.
 
-## PHASE 0 — Format demandé
+| Demande | Format |
+|---|---|
+| Analyse d'un texte ou d'une décision | Note de veille |
+| Tâche programmée du lundi | Post LinkedIn (« Formats programmés », A) |
+| Tâche programmée du mercredi | Veille interne et PowerPoint ECA (B) |
 
-```
-Analyse ponctuelle d'un texte ou d'une décision   → NOTE DE VEILLE (phases 1 à 5)
-Tâche programmée du lundi                         → POST LINKEDIN (§ Formats programmés A)
-Tâche programmée du mercredi                      → VEILLE INTERNE + POWERPOINT ECA (§ B)
-```
+## PHASE 1. Sources
 
-## PHASE 1 — Sourcing (sources primaires, jamais de mémoire)
-
-Un texte récent peut avoir été corrigé par erratum, différé, ou attendre ses
-décrets. Ordre de consultation (socle § 2) :
-1. **JORF** : sommaire de chaque numéro de la période, toutes pages
-   (Connecteurs juridiques), puis texte intégral (Légifrance), date d'entrée en
-   vigueur, dispositions transitoires ; décrets encore attendus d'une loi :
-   échéancier d'application.
-2. **Textes consolidés à date** (LibreJustice) : droit antérieur vs droit
-   nouveau, article par article.
-3. **Doctrine** : actualités du BOFiP de la période, une par une, et version
-   comparée du document touché (Connecteurs juridiques, copie quotidienne ;
-   Legal Data Hunter ou Casus en repli) ; doctrine sociale : actualités du BOSS.
-4. **Jurisprudence** : CE, CAA, TA (nouveautés de Connecteurs juridiques ;
-   Légifrance, LibreJustice) ; Cass. et CA
-   (Pourvoi, avec portée et parcours procédural) ; CJUE (OpenEU).
+Sources primaires, dans l'ordre utile à la période (`socle-eca` § 2) :
+1. **JORF** : sommaire de chaque numéro de la période, toutes pages (Connecteurs
+   juridiques), puis texte intégral (Légifrance), date d'entrée en vigueur,
+   dispositions transitoires, erratum ; décrets encore attendus : échéancier
+   d'application.
+2. **Textes consolidés à date** (LibreJustice) : droit antérieur et droit nouveau,
+   article par article.
+3. **Doctrine** : actualités du BOFiP de la période, une par une, et version comparée du
+   document touché (Connecteurs juridiques ; Legal Data Hunter ou Casus en repli) ;
+   actualités du BOSS.
+4. **Jurisprudence** : CE, CAA, TA (nouveautés de Connecteurs juridiques ; Légifrance,
+   LibreJustice) ; Cass. et CA (Pourvoi, avec portée et parcours procédural) ; CJUE
+   (OpenEU).
 5. **Union** : directives, règlements, procédures législatives (OpenEU).
-6. **Réponses ministérielles** publiées sur la période (JO Assemblée nationale
-   et JO Sénat ; Connecteurs juridiques, source parlementaire, question par
-   question) : texte intégral de la réponse lu avant reprise ; assemblée,
-   législature, numéro, date et page.
-7. **Base Notion Veille** : vérifier que le sujet n'a pas déjà été traité.
+6. **Réponses ministérielles** publiées sur la période (Connecteurs juridiques, source
+   parlementaire) : texte intégral lu ; assemblée, législature, numéro, date, page.
+7. **Base Notion Veille** : le sujet a-t-il déjà été traité ?
 
-Ne retenir que des éléments datés de la période couverte, avec référence exacte
-(NOR, date, numéro de décision) et lien officiel.
+Ne retenir que des éléments datés de la période, avec référence exacte (NOR, date, numéro)
+et lien officiel.
 
 ## Formats programmés
 
@@ -88,217 +80,58 @@ Ne retenir que des éléments datés de la période couverte, avec référence e
   « Impact skills » dans la synthèse (texte, références touchées, skills
   concernés) et lancement de `maintenance-skills` en mode ciblé.
 
-## PHASE 2 — Analyse du texte
+## Analyser un texte ou une décision
 
-### 2.1 Identification précise
-- Référence complète : numéro, date, JORF
-- Date d'entrée en vigueur (≠ date de publication)
-- Décrets d'application publiés ? Attendus ?
-- Rétroactivité éventuelle ?
+- **Identification** : référence complète, publication, **entrée en vigueur** (rarement la
+  même date), rétroactivité, mesures transitoires.
+- **Erratum** : le chercher au JORF ; s'il existe, le dire en tête de la note et viser le
+  texte rectifié.
+- **Décret attendu** : dispositif non opérationnel tant qu'il n'est pas paru ; le dire,
+  donner le calendrier annoncé s'il existe, baliser les modalités `⚠️ INCERTAIN`.
+- **Ce qui change** : droit antérieur, droit nouveau, conditions, exceptions.
+- **Décision** : juridiction, formation, faits, question, solution, portée ; ancienne
+  position et nouvelle ; dossiers en cours et stratégies à revoir. Retenir celles des
+  juridictions suprêmes qui renversent, précisent ou consacrent une position utile à un
+  client du cabinet.
 
-### 2.2 Analyse substantielle
-- Quoi change exactement ? (droit antérieur vs droit nouveau)
-- Conditions d'application : qui est concerné, à partir de quand ?
-- Exceptions et régimes transitoires
-- ⚠️ Zones d'incertitude : texte en attente d'instruction, questions
-  d'interprétation non tranchées
+**Effet par profil de clients** : c'est ce qui distingue cette veille d'une copie de
+Légifrance. Loueurs en meublé, dirigeants de SARL et de SAS, SCI à l'IS, transmissions en
+cours, apports-cessions en report, particuliers (dividendes, plus-values) : effet, urgence
+🔴/🟠/🟢, action. Effet nul ou marginal : le dire, ne pas gonfler.
 
----
-
-## PHASE 3 — Impact par profil client ECA (clé de valeur ajoutée)
-
-Cette phase est ce qui distingue une veille cabinet d'un copier-coller
-Légifrance. Pour chaque texte analysé, évaluer l'impact sur les profils
-clients ECA :
-
-| Profil client | Impact du texte | Urgence | Action recommandée |
-|---------------|-----------------|---------|-------------------|
-| LMNP/LMP | [impact spécifique] | 🔴/🟠/🟢 | [action] |
-| Dirigeants SARL/SAS IS | [impact] | | |
-| SCI à l'IS | [impact] | | |
-| Transmission en cours | [impact] | | |
-| Apport-cession en report | [impact] | | |
-| Particuliers (dividendes, PV) | [impact] | | |
-
-**Si impact nul ou marginal sur un profil → le dire explicitement.**
-Ne pas gonfler l'impact pour donner l'impression de veille exhaustive.
-
----
-
-## PHASE 4 — Structure de sortie
+## Note de veille
 
 ```
-NOTE DE VEILLE JURIDIQUE ET FISCALE
-[Référence — Date — YD]
-
-I. TEXTE ANALYSÉ
-   Référence complète, date JO, date d'entrée en vigueur.
-
-II. SYNTHÈSE EN 3 LIGNES
-   Ce que ça change. Pour qui. À partir de quand.
-   [La synthèse doit être lisible par un expert-comptable en 30 secondes]
-
-III. ANALYSE DÉTAILLÉE
-   3.1 Droit antérieur
-   3.2 Droit nouveau
-   3.3 Dispositions transitoires
-   3.4 ⚠️ Points d'incertitude / en attente d'instruction
-
-IV. IMPACT PAR PROFIL CLIENT
-   [Tableau §3 ci-dessus]
-
-V. ACTIONS RECOMMANDÉES PAR LE CABINET
-   — Dossiers à revoir en urgence (liste si applicable)
-   — Conseils préventifs à déclencher
-   — Points à aborder lors des prochains RDV clients concernés
-
-VI. SOURCES
-   Texte(s) vérifié(s) via Légifrance : [références]
-   BOFiP consulté : [oui/non — instruction disponible : oui/non]
+SYNTHÈSE (3 lignes) : ce que ça change, pour qui, à partir de quand ; lisible en 30
+secondes par un expert-comptable
+1. Texte ou décision : référence, dates
+2. Droit antérieur / droit nouveau / transition / ⚠️ incertitudes
+3. Effet par profil de clients
+4. Actions du cabinet : dossiers à revoir, conseils préventifs, points de rendez-vous
+5. Sources lues
 ```
 
----
+Bonne synthèse : « La loi n° … porte le taux de … à [x] %. Exception : […]. Applicable
+aux revenus perçus à compter du […]. » Insuffisant : « Les prélèvements augmentent, à
+surveiller. »
 
-## PHASE 5 — Entrée Notion (si demandé ou si semaine de veille S[N])
+Une position nouvelle est proposée à `positions-eca` ; un texte qui touche un skill,
+signalé à `maintenance-skills`. Remise : Word ECA (`socle-eca` § 8), YD et
+l'expert-comptable du dossier ; `socle-eca` § 9, sans relecture adverse automatique.
 
-Après rédaction de la note, proposer systématiquement l'entrée dans la base
-Notion Veille Juridique ECA (data source ID : `f201a44e-556f-4420-8f61-eec1f8cb2d5a`).
+## Entrée Notion
 
-Champs existants (schéma lu le 21/12/2026 ; le relire avant écriture, ne pas
-modifier la structure de la base) :
-- **Titre** : "[Référence exacte] — [Sujet en 5 mots]"
+Après la note ou la veille du mercredi, base Veille Juridique ECA (collection
+`f201a44e-556f-4420-8f61-eec1f8cb2d5a`). Champs (schéma lu le 21/12/2026, à relire avant
+écriture, structure à ne pas modifier) :
+- **Titre** : « [Référence exacte] — [Sujet en 5 mots] »
 - **Semaine** : S[N] AAAA ; **Date détection** : date du jour
-- **Source** (une seule valeur de la liste) : Légifrance JORF, BOFiP, Cour de
-  cassation, Conseil d'État, Autre
+- **Source** (une seule valeur) : Légifrance JORF, BOFiP, Cour de cassation, Conseil
+  d'État, Autre
 - **Thématique** (valeurs de la liste, plusieurs possibles)
-- **Résumé** : 3 à 4 lignes, avec l'impact client et la priorité
+- **Résumé** : 3 à 4 lignes, avec l'effet client et la priorité
 - **Lien source** : lien officiel
 
-Corps de la page : analyse complète, réutilisable seule (référence, avant et
-après ou faits et solution, personnes concernées, incertitudes, action du
-cabinet, mots-clés et textes visés). Aucun nom de client.
-
----
-
-## Exemple de veille bien formée (extrait)
-
-**Synthèse en 3 lignes (bonne pratique) :**
-> "La loi n° [référence vérifiée] porte le taux de CSG sur [catégorie de
-> revenus] à [x] %, soit [y] % de prélèvements sociaux au total. Exception :
-> [catégories exclues, lues dans le texte]. Applicable [date d'effet exacte]."
-> (Exemple de forme : chaque valeur est lue dans le texte au jour de la veille.)
-
-**Impact client correctement formulé :**
-> "Dirigeants percevant des dividendes : hausse de [x] point(s).
-> Sur une distribution de [montant], surcoût de [calcul].
-> Action : [arbitrage de calendrier précis, daté]."
-
-**❌ Ce qui est insuffisant :**
-> "Les prélèvements sociaux augmentent. À surveiller pour vos clients."
-
----
-
-## ENRICHISSEMENT — Gestion des cas particuliers
-
-### Cas 1 — Erratum publié au JORF
-Un texte de loi ou d'ordonnance peut être corrigé par un erratum dans les jours/
-semaines suivant sa publication. **Toujours vérifier au JORF la version consolidée
-en vigueur.**
-
-```
-recherche_journal_officiel(search="erratum [titre du texte ou numéro]", text_types=["LOI"])
-```
-
-Si erratum identifié :
-- Signaler en tête de la note : « Note rédigée sur la base du texte tel que rectifié
-  par l'erratum publié au JORF du [date] »
-- Mentionner explicitement les passages corrigés si la veille les concerne
-
-### Cas 2 — Décrets d'application en attente
-Une loi peut être votée mais inapplicable tant que ses décrets ne sont pas publiés.
-
-**Workflow :**
-1. Identifier les renvois à décret dans le texte (« Un décret en Conseil d'État précise... »)
-2. Vérifier sur Légifrance si les décrets ont été publiés
-3. Si non publiés :
-   - Signaler que le dispositif n'est pas encore opérationnel
-   - Estimer le calendrier (référence au programme de travail du gouvernement si disponible)
-   - ⚠️ INCERTAIN sur les modalités précises tant que le décret n'est pas paru
-
-### Cas 3 — Jurisprudence à intégrer dans la veille
-La veille n'est pas limitée aux textes législatifs. Une jurisprudence majeure
-(CE Plénière, Cass. ch. mixte, Cons. const. QPC) peut renverser une position
-établie et appelle une analyse veille.
-
-**Critères de déclenchement :**
-- Décision de juridiction suprême (CE, Cass., Cons. const.)
-- Renversement, précision ou consécration d'une position
-- Impact sur au moins un profil client ECA
-
-**Workflow spécifique jurisprudence :**
-```
-1. Identification : juridiction, formation, date, numéro, mots-clés
-2. Étude : faits, question de droit, solution, motivation, portée
-3. Comparaison : ancienne position vs nouvelle (jurisprudence antérieure / BOFiP / doctrine)
-4. Impact pratique :
-   — Dossiers en cours concernés ?
-   — Stratégies à réviser ?
-   — Communication client requise ?
-5. Action ECA recommandée : note d'information, mise à jour des skills
-   (→ `maintenance-skills`), RDV ciblés
-```
-
----
-
-## EXEMPLE — Veille jurisprudence bien formée
-
-**CE, 9 octobre 2024, n° 490685 (mentionné aux tables) — usufruit temporaire, art. 13, 5 CGI**
-
-> « **Synthèse en 3 lignes**
-> La « première cession » d'un usufruit temporaire, imposée selon les règles
-> dérogatoires de l'art. 13, 5 CGI, s'entend de la constitution initiale à titre
-> onéreux d'un usufruit sur un bien donné **pour une période donnée**. Une nouvelle
-> constitution pour une période ultérieure est elle-même une première cession,
-> même si elle suit une cession antérieure et que les parties la qualifient de
-> « prorogation ».
-> **Impact :** la « prorogation » onéreuse d'un usufruit temporaire ne fait pas
-> échapper au régime de l'art. 13, 5 ; le prix ou, si elle est supérieure, la
-> valeur vénale de l'usufruit est imposé dans la catégorie du revenu du bien.
-> À rapprocher : CE, 30 mars 2026, n° 502243 (mentionné aux tables), même régime
-> lorsque la cession est rémunérée par des titres de sociétés.
-> **Applicable :** contentieux en cours et opérations futures. »
-
-> **Impact par profil ECA :**
-> | Profil | Impact | Urgence |
-> |--------|--------|---------|
-> | Cession d'usufruit temporaire (SCI, titres) | 🔴 Requalification en revenu de toute « prorogation » onéreuse | Élevée |
-> | OBO ou montage avec usufruit temporaire | 🟠 Revoir les renouvellements prévus | Modérée |
-> | Donation de nue-propriété | 🟢 Hors champ (transmission à titre gratuit) | Faible |
-
-(Exemple de forme : vérifier l'arrêt et sa portée à la source avant toute reprise.)
-
-> **Action ECA :** proposition de position ECA + entrée Notion Veille + signalement des dossiers actifs concernés.
-
----
-
-## ✅ CHECKLIST AVANT REMISE
-
-Contrôler chaque point sur le livrable final, pas de mémoire :
-
-- [ ] Toutes les références citées vérifiées à la source primaire (socle § 2 et § 3)
-- [ ] Zones d'incertitude explicitement balisées avec ⚠️ INCERTAIN
-- [ ] La conclusion répond directement et précisément à la question posée
-- [ ] Niveau de risque justifié par un argumentaire (pas seulement affiché)
-- [ ] Aucune position incertaine présentée comme certaine
-- [ ] legal-hallucination-checker déclenché sur 100 % des références, sans référence non vérifiée restante (bloquant)
-- [ ] Word ECA conforme au socle § 8 (corps noir ; titres d'actes noir gras)
-- [ ] Référence YD + expert-comptable signataire mentionnée
-- [ ] Date d'entrée en vigueur ≠ date de publication vérifiée
-- [ ] Décrets d'application identifiés (publiés / attendus)
-- [ ] Erratum éventuel vérifié au JORF
-- [ ] Impact par profil client ECA évalué (au moins 4 profils)
-- [ ] Entrée Notion Veille Juridique préparée si demandée
-
-**Si un seul item n'est pas validé → ne pas livrer. Reprendre la phase concernée.**
-
----
+Corps de la page : analyse complète, réutilisable seule (référence, avant et après ou faits
+et solution, personnes concernées, incertitudes, action du cabinet, mots-clés et textes
+visés). Aucun nom de client.

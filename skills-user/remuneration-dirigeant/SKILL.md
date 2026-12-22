@@ -5,11 +5,8 @@ description: "Rémunération des dirigeants pour ECA EXPERTISE : statut social (
 
 # Rémunération du dirigeant — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, fin de livrable § 9). Aucun taux, plafond ou
-> barème n'est repris de mémoire : chacun se relit à la source pour l'année
-> traitée. **Aucune comparaison sans les chiffres réels du dossier** (règle du
-> 01/12/2026).
+Charger `socle-eca`. Taux, plafonds et barème se relisent à la source pour l'année
+traitée. **Aucune comparaison sans les chiffres réels du dossier** (01/12/2026).
 
 La question posée est « salaire ou dividendes ? ». La question utile est :
 **de combien le dirigeant a-t-il besoin, quels droits veut-il acquérir, et que
@@ -151,12 +148,4 @@ approbation par l'assemblée et risque expliqués.
 Classeur interne avec formules ; note client seulement sur demande
 (`note-information-client`, 2 à 3 pages).
 
-## Checklist avant remise
-
-- [ ] Statut établi sur la répartition réelle, conjoint et enfants mineurs inclus
-- [ ] Seuil de 10 % calculé sur le capital libéré et la moyenne des comptes
-- [ ] Paramètres relus ; script `--test` réussi ; ressources = emplois
-- [ ] Impôt non compté deux fois ; taux réduit d'IS vérifié
-- [ ] Droits sociaux présentés à côté du net
-- [ ] Décision régulière prévue avant tout versement
-- [ ] Fin de livrable du socle § 9 (relecture adverse comprise)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

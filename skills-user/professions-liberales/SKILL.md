@@ -5,9 +5,8 @@ description: "Professions libérales réglementées pour ECA EXPERTISE (santé, 
 
 # Professions libérales réglementées — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, secret professionnel, fin de livrable § 9).
-> Aucun taux, seuil ou délai n'est repris de mémoire.
+Charger `socle-eca`. Le secret professionnel du client couvre ses patients et ses
+clients.
 
 Trois couches se superposent : le droit commun des sociétés, l'ordonnance
 n° 2023-77 du 08/02/2023, et les textes **propres à la profession**. Une réponse
@@ -129,13 +128,4 @@ statuts compatibles ; mention professionnelle exigée ; dossier ordinal prêt.
 Actes : `redaction-acte` (vie sociale), `cession-fonds` (patientèle, en
 l'adaptant), `holding-apport` (SPFPL). Office ou donation : notaire.
 
-## Checklist avant remise
-
-- [ ] Texte spécial de la profession lu, à la date du dossier
-- [ ] Tableau capital et votes conforme, fraction par fraction
-- [ ] Autorité professionnelle saisie avant l'immatriculation ou l'opération
-- [ ] Rémunération technique et mandat distingués (fiscal, social, vote)
-- [ ] Affiliation SELAS et SPFPL vérifiée
-- [ ] Cessation, plus-value et solidarité traitées, échéances signalées
-- [ ] Aucune donnée de patient ou de client du professionnel
-- [ ] Fin de livrable du socle § 9 (relecture adverse comprise)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).
