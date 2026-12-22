@@ -4,8 +4,10 @@
   python3 refs.py extract   <dossier_skills> <sortie.json>
   python3 refs.py reconcile <references-index.json> <extraction.json> [AAAA-MM-JJ]
   python3 refs.py render    <references-index.json> <references-index.md>
+  python3 refs.py comparer  <skills_ancienne_version> <skills_nouvelle_version>
 
-extract   : relève les références d'articles citées dans tous les SKILL.md
+extract   : relève les références d'articles citées dans tous les SKILL.md, leurs
+            fichiers references/*.md et le second cerveau du dépôt
             (dossier contenant un sous-dossier par skill, ou des fichiers .md).
 reconcile : ajoute à l'index les références nouvelles (statut « a_verifier »),
             retire celles qui ne sont plus citées, rafraîchit les occurrences ;
@@ -14,11 +16,15 @@ reconcile : ajoute à l'index les références nouvelles (statut « a_verifier �
             rétrogradées en silence). Ne touche ni aux BOFiP, ni à la jurisprudence,
             ni aux textes, pièges et échéances (tenus à la main).
 render    : régénère la vue lisible .md à partir du .json.
+comparer  : après un allègement, liste ce que la nouvelle version a perdu
+            (articles, décisions, BOFiP, textes, montants, taux, délais) avec la
+            ligne d'origine, la taille par skill et les renvois internes cassés.
+            Une perte n'est pas une faute : chacune se justifie ou se corrige.
 L'extraction travaille par bloc logique (paragraphe, élément de liste, ligne de
 tableau, titre) : un code ou une marque « vérifié » placés sur la ligne voisine
 d'un paragraphe replié sont pris en compte (règles détaillées dans extract).
 Elle est heuristique : son résultat se relit (les faux positifs se corrigent
-dans REMAP / DROP ci-dessous, jamais en silence). Révision du 26/10/2026.
+dans REMAP / DROP ci-dessous, jamais en silence). Révision du 22/12/2026.
 """
 import json, re, os, sys, collections, datetime
 CGI = 'code-general-des-impots'
@@ -108,14 +114,27 @@ def _norm(code, a):
     return re.sub(r'\s+', ' ', a)
 
 def _files(d):
-    """Un sous-dossier par skill (SKILL.md) ; à défaut, fichiers .md à plat."""
-    skills = [(os.path.basename(r), os.path.join(r, 'SKILL.md')) for r, _, fs in sorted(os.walk(d)) if 'SKILL.md' in fs]
-    if skills:
-        yield from skills
+    """(skill, chemin, fichier annexe ou None). Un sous-dossier par skill : son
+    SKILL.md, puis ses fichiers references/*.md ; puis le second cerveau du dépôt
+    (hors journal et règles OpenBot). À défaut de skill : fichiers .md à plat."""
+    skills = [r for r, _, fs in sorted(os.walk(d)) if 'SKILL.md' in fs]
+    if not skills:
+        for f in sorted(os.listdir(d)):
+            if f.endswith('.md'):
+                yield f[:-3], os.path.join(d, f), None
         return
-    for f in sorted(os.listdir(d)):
-        if f.endswith('.md'):
-            yield f[:-3], os.path.join(d, f)
+    for r in skills:
+        yield os.path.basename(r), os.path.join(r, 'SKILL.md'), None
+        ref = os.path.join(r, 'references')
+        if os.path.isdir(ref):
+            for f in sorted(os.listdir(ref)):
+                if f.endswith('.md'):
+                    yield os.path.basename(r), os.path.join(ref, f), 'references/' + f
+    sc = os.path.join(os.path.dirname(os.path.abspath(d)), '00_Second_Cerveau')
+    if os.path.isdir(sc):
+        for f in sorted(os.listdir(sc)):
+            if f.endswith('.md') and f not in ('JOURNAL.md', 'OPENBOT.md'):
+                yield 'second-cerveau', os.path.join(sc, f), f
 
 ABBR = {'art', 'Art', 'civ', 'com', 'trav', 'mon', 'fin', 'prop', 'intell', 'conso',
         'assur', 'al', 's', 'cf', 'ex', 'Cass', 'n', 'req', 'éd', 'p', 'soc', 'crim', 'ass', 'plén'}
@@ -215,7 +234,7 @@ def extract(d):
     refs = collections.OrderedDict()
     def add(c, a, occ):
         refs.setdefault((c, a), []).append(occ)
-    for skill, path in _files(d):
+    for skill, path, annexe in _files(d):
         txt = open(path, encoding='utf-8').read()
         lines = txt.split('\n')
         hdr = re.search(r'« vérifié\s+(\d{2}/\d{2}/\d{4})\s*»', txt)
@@ -281,6 +300,8 @@ def extract(d):
                            or NOT_VERIFIED_AFTER.search(text[m.end(1):m.end(1) + 40])):
                     vd = None
                 occ = {'skill': skill, 'ligne': li + 1, 'verifie': vd, 'extrait': line.strip()[:160]}
+                if annexe:
+                    occ['fichier'] = annexe
                 if code == CGI and a == '990' and text[m.end():m.end() + 2] == ' I':
                     a = '990 I'
                 if code == CGI and a == '150':
@@ -362,9 +383,77 @@ def cmd_render(idx_path, md_path):
     open(md_path, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('Vue régénérée :', md_path)
 
+NB = r"\d{1,3}(?:[ \u00a0\u202f.]\d{3})+|\d+(?:,\d+)?"
+MOTS_NB = r"une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|douze|quinze|vingt|trente|quarante|soixante"
+JETONS = {
+    'BOFiP': re.compile(r"BOI-[A-Z0-9]+(?:-[A-Z0-9]+)+"),
+    'Décision': re.compile(r"\b\d{2}-\d{2}\.\d{3}\b|\b\d{2}[A-Z]{2}\d{5}\b|\bC-\d{1,3}/\d{2}\b|\b\d{4}-\d{2,4}(?:/\d+)* QPC|(?<=n° )\d{6,7}\b|(?<=n°)\d{6,7}\b|\b\d{2}/\d{4,5}\b"),
+    'Texte': re.compile(r"(?<![\d/-])(?:19[4-9]\d|20[0-3]\d|\d{2})-\d{2,4}(?![\d/.-])"),
+    'Montant ou taux': re.compile(r"(?:%s)\s?(?:€|k€|M€|%%)" % NB),
+    'Délai': re.compile(r"\b(?:\d+|%s)\s+(?:jours?|semaines?|mois|ans|années|exercices)\b(?:\s+(?:calendaires?|ouvrés?|ouvrables?|francs?))?" % MOTS_NB, re.I),
+}
+
+def _textes(d):
+    out = collections.OrderedDict()
+    for skill, path, annexe in _files(d):
+        out.setdefault(skill, []).append((annexe or 'SKILL.md', open(path, encoding='utf-8').read()))
+    return out
+
+def _plat(x):
+    return re.sub(r'[\s\u00a0\u202f]+', ' ', x).strip().lower()
+
+def cmd_comparer(da, db):
+    A, B = _textes(da), _textes(db)
+    ra, rb = extract(da), extract(db)
+    perdus = [k for k in ra if k not in rb]
+    print('ARTICLES : %d avant, %d après, %d perdus' % (len(ra), len(rb), len(perdus)))
+    for k in perdus:
+        o = ra[k][0]
+        print('  - %s %s  [%s l.%d] %s' % (k[0], k[1], o['skill'], o['ligne'], o['extrait'][:140]))
+    tb = ' '.join(_plat(x) for l in B.values() for _, x in l)
+    for nom, rx in JETONS.items():
+        vus, manque = set(), []
+        for skill, l in A.items():
+            for fic, x in l:
+                for i, ligne in enumerate(x.split('\n'), 1):
+                    for m in rx.finditer(ligne):
+                        j = _plat(m.group(0))
+                        if j in vus:
+                            continue
+                        vus.add(j)
+                        if not re.search(r'(?<![\w])' + re.escape(j) + r'(?![\w])', tb):
+                            manque.append((m.group(0), skill, fic, i, ligne.strip()))
+        print('%s : %d distincts avant, %d absents après' % (nom.upper(), len(vus), len(manque)))
+        for j, skill, fic, i, ligne in manque:
+            print('  - %s  [%s %s l.%d] %s' % (j, skill, fic, i, ligne[:150]))
+    print('TAILLE (octets)')
+    ta = tb_ = 0
+    for s in list(A) + [s for s in B if s not in A]:
+        a = sum(len(x.encode()) for _, x in A.get(s, []))
+        b0 = sum(len(x.encode()) for f, x in B.get(s, []) if f == 'SKILL.md' or s == 'second-cerveau')
+        b1 = sum(len(x.encode()) for _, x in B.get(s, []))
+        ta += a; tb_ += b0
+        if a != b1:
+            print('  %-30s %7d -> %7d%s' % (s, a, b0, ('  (+ %d en références lues à la demande)' % (b1 - b0)) if b1 > b0 else ''))
+    print('  %-30s %7d -> %7d' % ('TOTAL', ta, tb_))
+    print('RENVOIS CASSÉS (nouvelle version)')
+    noms, n = set(B), 0
+    for s, l in B.items():
+        for fic, x in l:
+            for m in re.finditer(r'`((?:[\w-]+/)?references/[\w.-]+\.md)`', x):
+                c = m.group(1)
+                q = os.path.join(db, c) if not c.startswith('references/') else os.path.join(db, s, c)
+                if not os.path.exists(q):
+                    n += 1; print('  -', s, fic, '->', c)
+            for m in re.finditer(r'→ ([a-z][a-z-]+[a-z])\)', x):
+                if m.group(1) not in noms and '-' in m.group(1):
+                    n += 1; print('  -', s, fic, '-> skill inconnu', m.group(1))
+    print('  %d' % n)
+
 if __name__ == '__main__':
     c = sys.argv[1] if len(sys.argv) > 1 else ''
     if c == 'extract': cmd_extract(sys.argv[2], sys.argv[3])
     elif c == 'reconcile': cmd_reconcile(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)
     elif c == 'render': cmd_render(sys.argv[2], sys.argv[3])
+    elif c == 'comparer': cmd_comparer(sys.argv[2], sys.argv[3])
     else: print(__doc__)
