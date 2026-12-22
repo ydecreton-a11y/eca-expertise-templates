@@ -48,3 +48,5 @@ Toujours sur l'en-tête ECA (modèle « courrier ECA » du dépôt), jamais sur 
 7. une ligne vide entre chaque paragraphe, et entre la phrase d'introduction et la première puce ; puces Word du modèle (courrier client : collées ; courrier greffe : une ligne vide entre ses deux puces) ;
 8. formule de politesse, une seule ligne vide, puis signature « Yoann DECRETON, » / « Service juridique. » en RALEWAYTEXTEGRAS, centrée ;
 9. tout le texte en noir.
+
+**Chèque du greffe** (22/12/2026) : établi par le client, à l'ordre du greffe du tribunal de commerce ; le courrier au client le demande, le courrier au greffe précise qu'il émane de la société.
