@@ -145,7 +145,8 @@ réponses de Yoann. Ne rien rédiger avant.**
    ouverts.
 2. « Échéances » : périodes d'inaliénabilité, dates de leaver, exercices de
    promesses.
-3. `socle-eca` § 9 ; contradicteur : le conseil du camp opposé.
+3. `socle-eca` § 9 (contrôleur avec `--modele` et `--fidelite`) ; contradicteur : le
+   conseil du camp opposé.
 
 ---
 

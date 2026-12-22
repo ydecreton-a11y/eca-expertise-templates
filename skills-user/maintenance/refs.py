@@ -13,8 +13,9 @@ reconcile : ajoute à l'index les références nouvelles (statut « a_verifier �
             retire celles qui ne sont plus citées, rafraîchit les occurrences ;
             affiche le bilan, dont les entrées « verifie » qu'aucune marque de
             vérification des skills ne soutient plus (à revoir, jamais
-            rétrogradées en silence). Ne touche ni aux BOFiP, ni à la jurisprudence,
-            ni aux textes, pièges et échéances (tenus à la main).
+            rétrogradées en silence) ; relit la liste des pièges datés dans
+            socle-eca/references/pieges-dates.md. Ne touche ni aux BOFiP, ni à la
+            jurisprudence, ni aux textes et échéances (tenus à la main).
 render    : régénère la vue lisible .md à partir du .json.
 comparer  : après un allègement, liste ce que la nouvelle version a perdu
             (articles, décisions, BOFiP, textes, montants, taux, délais) avec la
@@ -324,6 +325,21 @@ def cmd_extract(d, out):
 def _iso(d):
     return datetime.datetime.strptime(d, '%d/%m/%Y').date().isoformat()
 
+def _pieges(idx_path):
+    """Rubriques de socle-eca/references/pieges-dates.md : la liste de l'index en
+    est tirée, elle ne se tient plus à la main."""
+    f = os.path.join(os.path.dirname(os.path.abspath(idx_path)), '..', 'socle-eca', 'references', 'pieges-dates.md')
+    if not os.path.exists(f):
+        return None
+    out = []
+    for bloc in re.split(r'\n(?=## )', open(f, encoding='utf-8').read())[1:]:
+        titre = bloc.split('\n', 1)[0][3:].strip()
+        v = re.search(r'\*\*Vérifié le (\d{2}/\d{2}/\d{4})\*\*(?: \(([^)]*(?:\([^)]*\)[^)]*)*)\))?', bloc)
+        s = re.search(r'^Source à relire : (.+)$', bloc, re.M)
+        out.append({'piege': titre, 'verifie': (v.group(1) + ((' — ' + v.group(2)) if v.group(2) else '')) if v else 'à vérifier',
+                    'sources': s.group(1).strip() if s else ''})
+    return out
+
 def cmd_reconcile(idx_path, ext_path, today=None):
     idx = json.load(open(idx_path, encoding='utf-8'))
     ext = json.load(open(ext_path, encoding='utf-8'))
@@ -346,7 +362,11 @@ def cmd_reconcile(idx_path, ext_path, today=None):
             idx['references'].append(r); new.append(k)
     gone = [k for k in cur if k not in seen and not any(o.get('ligne') is None for o in cur[k]['occurrences'])]
     idx['references'] = [r for r in idx['references'] if (r['code'], r['article']) not in set(gone)]
+    pieges = _pieges(idx_path)
+    if pieges:
+        idx['pieges_dates_socle'] = pieges
     json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('Pièges datés du socle :', len(idx['pieges_dates_socle']))
     print('Nouvelles références :', len(new)); [print('  +', c, a) for c, a in new]
     print('Références plus citées (retirées) :', len(gone)); [print('  -', c, a) for c, a in gone]
     dated = {(e['code'], e['article']) for e in ext if any(o.get('verifie') for o in e['occurrences'])}

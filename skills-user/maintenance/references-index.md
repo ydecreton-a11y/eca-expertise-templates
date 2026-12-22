@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**373 articles** (362 vérifiés, 11 à vérifier) · 22 BOFiP · 58 décisions · 12 textes · 10 pièges datés · 13 échéances
+**373 articles** (362 vérifiés, 11 à vérifier) · 22 BOFiP · 58 décisions · 12 textes · 13 pièges datés · 13 échéances
 
 ## Échéances annoncées
 
@@ -513,13 +513,16 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 
 | Piège | Vérifié | Sources |
 |---|---|---|
-| Prélèvements sociaux du patrimoine | 21/12/2026 — version en vigueur au 27/06/2026 (loi 2026-534) | CSS art. L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
-| LMNP — réintégration des amortissements | 21/12/2026 — version au 21/02/2026 | CGI art. 150 VB III, version à la date de cession |
+| Prélèvements sociaux du patrimoine | 21/12/2026 — version en vigueur au 27/06/2026, loi n° 2026-534, art. 65 | CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter |
+| LMNP : réintégration des amortissements | 21/12/2026 — versions au 16/02/2025 et au 21/02/2026 | CGI art. 150 VB III, version à la date de cession |
 | Barème usufruit / nue-propriété | 21/12/2026 | CGI art. 669 |
 | Droit de partage | 21/12/2026 | CGI art. 746 |
-| Information des salariés (cession titres / fonds) | 21/12/2026 — loi 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
-| Recodification de la TVA | 21/12/2026 | Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération |
+| Information des salariés (cession titres / fonds) | 21/12/2026 — loi n° 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
+| Recodification de la TVA | 21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus | Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération |
 | Délais de réclamation fiscale | 21/12/2026 | LPF R*196-1 et R*196-3 |
-| Pacte Dutreil | 21/12/2026 — version au 21/02/2026 | CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt |
-| Report 150-0 B ter + quotient | 21/12/2026 — position ECA ; jurisprudence relue | Base Positions ECA + checker |
-| Contribution différentielle (CDHR) | 21/12/2026 — version au 21/02/2026 (LF 2026 art. 2) | CGI art. 224 |
+| Pacte Dutreil | 21/12/2026 — ACTU-2026-00114 lue ; BOI-ENR-DMTG-10-20-40-10 lu aux § 1 à 190 et 300 | CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt |
+| Cession de titres à prépondérance immobilière : forme à peine de nullité | 21/12/2026 — textes et réponse lus en entier | C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; ordonnance n° 45-2138, art. 22, 2° ; loi n° 71-1130, art. 59 ; Rép. min. n° 17718, JOAN 08/12/2026, p. 11494 |
+| Taxe de 3 % sur les immeubles des entités juridiques | 21/12/2026 — loi n° 2026-534, art. 102 | CGI art. 990 D à 990 FA |
+| Conservation des pièces fiscales | 21/12/2026 — version au 01/01/2027 lue | LPF art. L. 102 B (loi n° 2026-534, art. 36) |
+| Report 150-0 B ter | 21/12/2026 — jugements, arrêt et art. 200 A lus | base Positions ECA ; rechercher toute décision postérieure, notamment du CE |
+| CDHR (contribution différentielle) | 21/12/2026 — version au 21/02/2026, LF 2026 art. 2 | CGI art. 224 |

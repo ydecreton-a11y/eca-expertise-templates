@@ -11214,12 +11214,12 @@
  "pieges_dates_socle": [
   {
    "piege": "Prélèvements sociaux du patrimoine",
-   "verifie": "21/12/2026 — version en vigueur au 27/06/2026 (loi 2026-534)",
-   "sources": "CSS art. L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter"
+   "verifie": "21/12/2026 — version en vigueur au 27/06/2026, loi n° 2026-534, art. 65",
+   "sources": "CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter"
   },
   {
-   "piege": "LMNP — réintégration des amortissements",
-   "verifie": "21/12/2026 — version au 21/02/2026",
+   "piege": "LMNP : réintégration des amortissements",
+   "verifie": "21/12/2026 — versions au 16/02/2025 et au 21/02/2026",
    "sources": "CGI art. 150 VB III, version à la date de cession"
   },
   {
@@ -11234,13 +11234,13 @@
   },
   {
    "piege": "Information des salariés (cession titres / fonds)",
-   "verifie": "21/12/2026 — loi 2026-403",
+   "verifie": "21/12/2026 — loi n° 2026-403",
    "sources": "C. com. art. L. 23-10-1 et L. 141-23"
   },
   {
    "piege": "Recodification de la TVA",
-   "verifie": "21/12/2026",
-   "sources": "Ordonnance n° 2025-1247 du 17/12/2025 ; statut de l'article cité à la date de l'opération"
+   "verifie": "21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus",
+   "sources": "Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération"
   },
   {
    "piege": "Délais de réclamation fiscale",
@@ -11249,17 +11249,32 @@
   },
   {
    "piege": "Pacte Dutreil",
-   "verifie": "21/12/2026 — version au 21/02/2026",
-   "sources": "CGI art. 787 B et 787 C ; dossier Dutreil 2026 du dépôt"
+   "verifie": "21/12/2026 — ACTU-2026-00114 lue ; BOI-ENR-DMTG-10-20-40-10 lu aux § 1 à 190 et 300",
+   "sources": "CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt"
   },
   {
-   "piege": "Report 150-0 B ter + quotient",
-   "verifie": "21/12/2026 — position ECA ; jurisprudence relue",
-   "sources": "Base Positions ECA + checker"
+   "piege": "Cession de titres à prépondérance immobilière : forme à peine de nullité",
+   "verifie": "21/12/2026 — textes et réponse lus en entier",
+   "sources": "C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; ordonnance n° 45-2138, art. 22, 2° ; loi n° 71-1130, art. 59 ; Rép. min. n° 17718, JOAN 08/12/2026, p. 11494"
   },
   {
-   "piege": "Contribution différentielle (CDHR)",
-   "verifie": "21/12/2026 — version au 21/02/2026 (LF 2026 art. 2)",
+   "piege": "Taxe de 3 % sur les immeubles des entités juridiques",
+   "verifie": "21/12/2026 — loi n° 2026-534, art. 102",
+   "sources": "CGI art. 990 D à 990 FA"
+  },
+  {
+   "piege": "Conservation des pièces fiscales",
+   "verifie": "21/12/2026 — version au 01/01/2027 lue",
+   "sources": "LPF art. L. 102 B (loi n° 2026-534, art. 36)"
+  },
+  {
+   "piege": "Report 150-0 B ter",
+   "verifie": "21/12/2026 — jugements, arrêt et art. 200 A lus",
+   "sources": "base Positions ECA ; rechercher toute décision postérieure, notamment du CE"
+  },
+  {
+   "piege": "CDHR (contribution différentielle)",
+   "verifie": "21/12/2026 — version au 21/02/2026, LF 2026 art. 2",
    "sources": "CGI art. 224"
   }
  ],

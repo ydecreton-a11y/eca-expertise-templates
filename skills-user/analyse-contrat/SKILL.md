@@ -9,13 +9,16 @@ Charger `socle-eca`. Lecture critique et stratégique, jamais un résumé : ce q
 chaque clause produira en cas de conflit, ce qu'elle coûte au client, ce qu'il
 faut écrire à la place.
 
-## 1. Camp et cadre
+## 1. Camp et contexte
 
 - **Camp** : qui ECA conseille. Inconnu et décisif : le demander. Recommandations
   et rédactions servent ce camp ; dire loyalement quelle clause favorable un juge
   risque d'écarter.
 - **Contexte** : qui a rédigé, rapport de force, enjeu réel du client (prix,
   continuité, responsabilité, sortie).
+
+## 2. Droit applicable et pièce reçue
+
 - **Droit applicable** : qualification du contrat, régime impératif, date de
   conclusion (contrat antérieur à la réforme de 2016 : droit ancien), ordre public
   sectoriel (consommation, commerce, travail, baux), droit de l'Union ou droit
@@ -26,16 +29,9 @@ faut écrire à la place.
   sur cette version ; traduction certifiée recommandée pour les clauses décisives
   avant signature ou litige ; vérifier la clause de langue applicable.
 
-## 2. Règles à charger selon le contrat
+## 3. Analyse
 
-### 3.2 Bail commercial, sous-traitance, assurance, propriété intellectuelle
-
-Lire la rubrique concernée de `references/contrats-speciaux.md` : réforme du bail
-commercial de 2026 (garanties, loyer mensuel, clause résolutoire, clause
-« tunnel », vente du local), vigilance du maître de l'ouvrage à compter du
-25/12/2026, résiliation des contrats d'assurance, cession de droits d'auteur.
-
-## 3. Points à examiner
+### 3.1 Points à examiner
 
 Seulement ceux que le contrat soulève, clauses absentes comprises :
 
@@ -55,6 +51,13 @@ Seulement ceux que le contrat soulève, clauses absentes comprises :
 - **fiscalité de tout flux** : qualification des sommes, TVA (exonération,
   autoliquidation, taux), droits d'enregistrement, prix anormal ou acte anormal de
   gestion, convention réglementée si un dirigeant est intéressé.
+
+### 3.2 Bail commercial, sous-traitance, assurance, propriété intellectuelle
+
+Lire en plus la rubrique concernée de `references/contrats-speciaux.md` : réforme du
+bail commercial de 2026 (garanties, loyer mensuel, clause résolutoire, clause
+« tunnel », vente du local), vigilance du maître de l'ouvrage à compter du
+25/12/2026, résiliation des contrats d'assurance, cession de droits d'auteur.
 
 ## 4. Restitution
 

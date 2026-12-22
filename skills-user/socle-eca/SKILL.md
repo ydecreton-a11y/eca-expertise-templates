@@ -75,7 +75,7 @@ deux) ; Consultations `cadd1870-11e1-4dfa-9298-7d5c5977f564` ; Clients
   de conclure ; BOFiP en une seule version ; droit de l'Union non consolidé ;
   conventions issues d'une reconnaissance optique. Quota épuisé : Connecteurs
   juridiques et LibreJustice.
-- **Connecteurs juridiques** : ni droit étranger ni CEDH ; forte sur une
+- **Connecteurs juridiques** : ni droit étranger ni CEDH ; recherche forte sur une
   expression exacte, faible sur une question large ; comparer deux versions du
   BOFiP donne les paragraphes changés, pas l'effet (lire les deux, contrôler les
   actualités liées et les documents éclatés). Il restitue Légifrance, Judilibre
@@ -173,8 +173,9 @@ Le dossier touche un de ces sujets : lire la rubrique correspondante de
   acte d'avocat ou acte d'expert-comptable habilité, depuis le 27/06/2026.
 - **Taxe de 3 %** : l'engagement n'exonère plus, déclaration annuelle au 15 mai.
 - **Conservation des pièces fiscales** : dix ans à compter du 01/01/2027.
-- **Report 150-0 B ter** : quotient écarté par la jurisprudence publiée ;
-  versions successives et jurisprudence de référence.
+- **Report 150-0 B ter** : quotient écarté par les décisions identifiées, sans
+  décision du Conseil d'État ; règles de réinvestissement selon la date de cession
+  des titres apportés.
 - **CDHR** : article 224 CGI (l'« article 150-0 F ter » n'existe pas) ; à
   chiffrer dans chaque scénario ; plafonnement global des niches.
 
@@ -271,9 +272,9 @@ poser cette seule question.
 ## 8. Charte et méthode Word
 
 - Partir du gabarit du dépôt (actes : gabarit de la forme sociale ; courriers et
-  consultations : « courrier ECA »), dépaqueter, injecter le corps avec les
-  styles natifs, rempaqueter. Jamais de document construit de zéro si un gabarit
-  existe.
+  consultations : « courrier ECA » et précédents de `11_Consultations`),
+  dépaqueter, injecter le corps avec les styles natifs, rempaqueter. Jamais de
+  document construit de zéro si un gabarit existe.
 - Couleurs : corps **noir** partout ; titres des **actes** en noir gras (rouge
   charte réservé aux courriers et consultations) ; bleu-gris #495864 pour le seul
   bloc destinataire ; signature des courriers en noir, centrée.
@@ -301,23 +302,25 @@ de contentieux. Exclus, sauf demande : réponses conversationnelles,
 - Sous-agent indisponible : le dire et faire la relecture en fil principal.
 
 **0. Contrôleur de livrable** (bloquant) : tout fichier .docx, .md ou .txt remis.
-Exécuter `skills-user/socle-eca/outils/controle_livrable.py` sur le fichier final
-(`--modele` et le modèle suivi, pour un PV, une décision ou une procuration).
+Exécuter `skills-user/socle-eca/outils/controle_livrable.py` sur le fichier final,
+avec `--modele` et le modèle suivi s'il y en a un (données du précédent restées dans
+l'acte ; ajouter `--fidelite` pour un pacte ou une clause reprise mot pour mot).
 - Anomalie bloquante : corriger et relancer jusqu'à zéro. Un projet circulant
   comme tel peut garder des champs vides, si Yoann le décide.
-- « À vérifier » : dire en une ligne ce qui a été fait. Écart au modèle : voulu
-  et justifié, ou corrigé ; toute donnée restée du précédent est vérifiée. Ne
-  jamais ajouter d'élément M&A à un acte de la vie sociale, ni réécrire une
-  citation de texte, pour lever une alerte.
+- « À vérifier » : traiter chaque point, signaler ceux qui restent douteux ;
+  toute donnée restée du précédent est vérifiée. Ne jamais ajouter d'élément M&A à
+  un acte de la vie sociale, ni réécrire une citation de texte, pour lever une
+  alerte.
 - L'inventaire des références va au checker. Le contrôleur ne juge ni le fond ni
   l'exactitude des références. Verdict présenté avec le livrable ; script
   inexécutable : le dire, contrôler à la main.
 
-**1. `legal-hallucination-checker`** : 100 % des références (bloquant).
-**2. `positions-eca`** : trois positions nouvellement tranchées au plus.
-**3. Synthèse de la relecture adverse**, présentée avec le livrable.
-**4. « Échéances »** : délai de recours, engagement, opposition, déclaration de
-suivi nés du dossier.
+**Puis**, dans cet ordre :
+- **1.** `legal-hallucination-checker` : 100 % des références (bloquant) ;
+- **2.** `positions-eca` : trois positions nouvellement tranchées au plus ;
+- **3.** synthèse de la relecture adverse, présentée avec le livrable ;
+- **4.** « Échéances » : délai de recours, engagement, opposition, déclaration de
+  suivi nés du dossier.
 
 Toute règle ou note nouvelle de Yoann s'écrit dans le second cerveau, datée et
 anonyme, par une demande de fusion que Claude fusionne lui-même.

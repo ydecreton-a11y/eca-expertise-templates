@@ -173,4 +173,4 @@ cession (§ 4.2, même fichier) : le rappeler au cédant dans la note.
 Faire précéder l'acte d'une **note d'intention à Yoann** : choix de primauté, points
 réitérés ou mis à jour, risques résiduels, pièces manquantes. Contrôle mécanique : chaque
 renvoi au protocole et à la GAP existe, chaque terme défini est identique ; prix définitif
-recalculé par script. Puis `socle-eca` § 9.
+recalculé par script, montants concordants en chiffres et en lettres. Puis `socle-eca` § 9.

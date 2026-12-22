@@ -242,7 +242,7 @@ def lancer(chemin, modele=None):
     sortie = tempfile.mktemp(suffix=".json")
     cmd = [sys.executable, "-I", SCRIPT, chemin, "--json", sortie, "--rapport", os.devnull]
     if modele:
-        cmd += ["--modele", modele]
+        cmd += ["--modele", modele, "--fidelite"]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode == 1:
         raise RuntimeError(r.stderr)
