@@ -143,7 +143,9 @@ statut.
 4. Démissions et décisions de nomination (`redaction-acte`).
 5. GAP signée et garantie constituée (`gap`).
 6. Mainlevées ou contre-garanties des cautions.
-7. Remboursement ou cession des comptes courants.
+7. Remboursement ou cession des comptes courants ; cible qui quitte un groupe : soldes de
+   trésorerie, garanties, prestations et intégration fiscale dénoués le même jour
+   (`conventions-intragroupe`).
 8. Preuve du paiement et quittance ; convention de séquestre signée.
 9. Remise des documents sociaux, registres, moyens de paiement et codes.
 
@@ -159,6 +161,7 @@ qualifiée :
 |---|---|
 | Enregistrement | Les actes portant cession d'actions ou de parts sociales s'enregistrent dans le délai d'un mois à compter de leur date (CGI art. 635, 2, 7°) ; droits : CGI art. 726 (taux et abattement à lire) |
 | Mutation sous condition suspensive | Le régime fiscal et les valeurs imposables s'apprécient à la date de réalisation de la condition (CGI art. 676) : calculer les droits à la date de levée, et articuler l'enregistrement du protocole et celui de l'acte définitif (aucun double paiement, aucun défaut d'enregistrement) |
+| Régime fiscal de la cible | SARL à l'IS réunie entre les mains d'une personne physique : option pour l'IS à notifier avant la fin du troisième mois (CGI 239, 1, vérifié 22/12/2026), sinon passage à l'IR et cessation : `redaction-acte`, F11 |
 | Dépôt au greffe (parts sociales, statuts modifiés) | Actes modificatifs déposés dans le délai d'un mois à compter de leur date, avec un exemplaire des statuts à jour certifié conforme (C. com. R. 123-105) |
 | Bénéficiaires effectifs | Obligation d'obtenir et de conserver des informations à jour (C. mon. fin. L. 561-45-1) ; déclaration au RCS (L. 561-46 ; version en vigueur jusqu'au 31/12/2028, remplacée au 01/01/2029 par la rédaction issue de l'ordonnance n° 2025-1091 du 19/11/2025, art. 28 — vérifié 23/10/2026 : relire le régime à la date de l'acte) |
 | Plus-value du cédant | CGI art. 150-0 A s. ; formulaire en vigueur ; renvoi `calcul-plus-value` |

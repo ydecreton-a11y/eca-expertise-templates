@@ -27,16 +27,16 @@ Tous les agents : `socle-eca`, `positions-eca`, `pieces-pseudonymisees` (si la p
 | Agent | Skills métier (principal en premier) |
 |---|---|
 | Orchestrateur | `router-eca`, `rdv-client`, `strategie-patrimoniale` (vue d'ensemble), `note-information-client` (assemblage) |
-| Sociétés & Corporate | `redaction-acte`, `professions-liberales`, `sci-patrimoniale`, `juridique-annuel`, `pacte-associes`, `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `due-diligence-juridique`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
+| Sociétés & Corporate | `constitution-societe`, `redaction-acte`, `operations-capital`, `conventions-intragroupe`, `professions-liberales`, `sci-patrimoniale`, `juridique-annuel`, `pacte-associes`, `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `due-diligence-juridique`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
 | Contrats & Commercial | `analyse-contrat`, `cession-fonds`, `lettre-intention` (fonds) |
-| Fiscalité des entreprises & TVA | `consultation-juridique`, `remuneration-dirigeant`, `flux-internationaux`, `contentieux-fiscal`, `restructurations` (volet fiscal), `holding-apport` (volet fiscal), `dissolution-liquidation-tup` (volet fiscal) |
+| Fiscalité des entreprises & TVA | `consultation-juridique`, `remuneration-dirigeant`, `flux-internationaux`, `contentieux-fiscal`, `restructurations`, `holding-apport`, `dissolution-liquidation-tup`, `operations-capital` et `conventions-intragroupe` (volet fiscal) |
 | Fiscalité des particuliers & internationale | `consultation-juridique`, `flux-internationaux`, `calcul-ifi`, `strategie-patrimoniale`, `calcul-plus-value` (régime), `holding-apport` (150-0 B ter) |
 | Fiscalité immobilière, locale & douanière | `consultation-juridique`, `sci-patrimoniale`, `calcul-plus-value` (immobilière), `contentieux-fiscal` |
 | Évaluation & Calculs fiscaux | `evaluation-titres-fonds`, `calcul-plus-value`, `calcul-ifi`, `remuneration-dirigeant` (chiffrage) |
 | Patrimoine & Droit de la famille | `strategie-patrimoniale`, `sci-patrimoniale`, `calcul-ifi`, `consultation-juridique` |
 | Immobilier & Baux | `analyse-contrat`, `consultation-juridique`, `cession-fonds` (volet bail) |
-| Banque, Finance & Assurance | `analyse-contrat`, `consultation-juridique` |
-| Droit social & Sécurité sociale | `consultation-juridique`, `remuneration-dirigeant` (affiliation), `professions-liberales` (volet social), `due-diligence-juridique` (volet social) |
+| Banque, Finance & Assurance | `analyse-contrat`, `conventions-intragroupe` (trésorerie, garanties), `consultation-juridique` |
+| Droit social & Sécurité sociale | `consultation-juridique`, `remuneration-dirigeant` (affiliation), `professions-liberales`, `due-diligence-juridique` et `conventions-intragroupe` (volet social) |
 | Comptabilité & Audit | `juridique-annuel` (comptes), `due-diligence-juridique` (volet comptable), `dissolution-liquidation-tup` (comptes de liquidation) |
 | Contentieux & Précontentieux | `contentieux-fiscal`, `consultation-juridique` |
 | Concurrence & Distribution, Propriété intellectuelle, Conformité & Réglementaire, Pénal des affaires, Droit public & International | `consultation-juridique`, `analyse-contrat`, `due-diligence-juridique` (volet de la matière) |

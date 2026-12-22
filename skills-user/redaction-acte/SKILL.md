@@ -1,13 +1,13 @@
 ---
 name: "redaction-acte"
-description: "Rédaction des actes de la vie sociale ECA EXPERTISE, dans la forme des modèles du dépôt et sans standard M&A : PV d'assemblée, actes unanimes, décisions d'associé unique, statuts et mises à jour, rapports de gérance, pouvoirs et procurations, et toute modification statutaire. Déclencher sur : PV, procès-verbal, AGE, décision de l'associé unique, acte unanime, statuts, procuration, pouvoir guichet unique, transfert de siège, changement de gérant ou de président, objet social, dénomination, date de clôture, prorogation, augmentation ou réduction de capital, transformation, toilettage des statuts. NE PAS utiliser pour les comptes annuels et dividendes (→ juridique-annuel), un pacte (→ pacte-associes), une cession de titres (→ protocole-cession), une holding ou un apport (→ holding-apport), une dissolution (→ dissolution-liquidation-tup) ou une question de fond non tranchée (→ consultation-juridique)."
+description: "Rédaction des actes de la vie sociale ECA EXPERTISE, dans la forme des modèles du dépôt et sans standard M&A : PV d'assemblée, actes unanimes, décisions d'associé unique, mise à jour des statuts, rapports de gérance, procurations. Déclencher sur : PV, AGE, décision de l'associé unique, acte unanime, procuration, transfert de siège, changement de gérant ou de président, objet social, dénomination, date de clôture, prorogation, transformation, toilettage des statuts, établissement secondaire, commissaire aux comptes, bénéficiaires effectifs, décès d'un associé, autorisation d'emprunt. NE PAS utiliser pour créer une société (→ constitution-societe), le capital (→ operations-capital), une convention entre sociétés liées (→ conventions-intragroupe), les comptes annuels (→ juridique-annuel), un pacte (→ pacte-associes), une cession de titres (→ protocole-cession), une holding (→ holding-apport), une dissolution (→ dissolution-liquidation-tup) ou une question de fond (→ consultation-juridique)."
 ---
 
 # Rédaction d'actes de la vie sociale
 
-Aussi **moteur commun** des skills d'actes (pacte-associes, juridique-annuel,
-holding-apport, restructurations, dissolution-liquidation-tup,
-acte-definitif-titres), qui renvoient à ses étapes 3 à 8.
+Aussi **moteur commun** des skills d'actes (constitution-societe, operations-capital,
+pacte-associes, juridique-annuel, holding-apport, restructurations,
+dissolution-liquidation-tup, acte-definitif-titres), qui renvoient à ses étapes 3 à 8.
 
 Charger `socle-eca` et lire en entier `00_Second_Cerveau/FORME-ACTES.md` : la
 présentation validée s'applique à la lettre, le texte est libre.
@@ -54,9 +54,13 @@ Lire `references/organes-formalites.md`, puis confronter aux statuts.
 
 Lire en entier, dans `references/fiches-modifications.md`, la fiche de **chaque**
 modification de l'acte : F1 dénomination, F2 siège, F3 objet, F4 clôture, F5 durée,
-F6 capital, F7 transformation, F8 dirigeants, F9 clauses et gouvernance (SAS), F10
-mise en harmonie, F11 associé unique, F12 décisions connexes oubliées. Chaque point
-utile va dans l'acte ou dans le message de remise.
+F8 dirigeants, F9 clauses et gouvernance (SAS), F10 mise en harmonie, F11 associé
+unique, F12 décisions connexes oubliées, F13 établissements, F14 commissaire aux
+comptes, F15 bénéficiaires effectifs, F16 décès, F17 autorisation d'emprunt ou de
+garantie. F7 transformation : `references/transformation.md`. F6 capital :
+`operations-capital`. Chaque point utile va dans l'acte ou dans le message de remise,
+effets indirects compris (fiscal, social, bail, banque, conjoint, engagements en
+cours) : c'est ce que le client n'a pas demandé et qu'il reprochera.
 
 ## Étape 5. Statuts et refontes
 

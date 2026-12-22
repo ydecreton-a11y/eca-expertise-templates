@@ -44,6 +44,11 @@ silence.
 | Accord préliminaire sur le prix → avant-contrat → réalisation (titres) | lettre-intention → protocole-cession → acte-definitif-titres |
 | Cession de titres signée en un temps | protocole-cession (cession simple) |
 | Cession d'un fonds, compromis ou acte définitif | cession-fonds |
+| Créer une société / modifier ses statuts, la transformer | constitution-societe / redaction-acte |
+| Créer une SEL ou une SPFPL / une SCI familiale / une holding par apport | professions-liberales / sci-patrimoniale / holding-apport, puis constitution-societe (statuts, formation) |
+| Augmenter ou réduire le capital, faire racheter un associé par la société / céder des titres entre associés | operations-capital / protocole-cession |
+| Capitaux propres sous la moitié du capital : décision annuelle / reconstitution | juridique-annuel / operations-capital |
+| Convention entre sociétés liées, avance à la SCI, garantie, abandon de créance / rémunération du dirigeant lui-même | conventions-intragroupe / remuneration-dirigeant |
 | Apport de titres par une personne physique / d'une branche par une société | holding-apport / restructurations |
 | Choix entre TUP et fusion / exécution de la TUP | restructurations / dissolution-liquidation-tup |
 | Régime d'une plus-value / montant de l'impôt | consultation-juridique / calcul-plus-value |
@@ -67,15 +72,18 @@ silence.
 | Acquisition de titres | lettre-intention → due-diligence-juridique → protocole-cession → gap → acte-definitif-titres |
 | Cession de titres (camp cédant) | calcul-plus-value → lettre-intention (analyse ou contre-proposition) → protocole-cession → gap → acte-definitif-titres |
 | Reprise d'un fonds | lettre-intention → due-diligence-juridique (allégée) → cession-fonds |
-| Sortie ou rachat d'un associé | evaluation-titres-fonds → calcul-plus-value (cédant) → protocole-cession (cession simple) ou redaction-acte (réduction de capital) |
-| Entrée d'un associé ou d'un salarié | consultation-juridique (mécanisme) → protocole-cession (cession simple) ou redaction-acte (augmentation) → pacte-associes |
+| Création à plusieurs | constitution-societe → pacte-associes → remuneration-dirigeant |
+| Sortie ou rachat d'un associé | evaluation-titres-fonds → calcul-plus-value (cédant) → protocole-cession (cession simple) ou operations-capital (rachat par la société) |
+| Entrée d'un associé ou d'un salarié | operations-capital (choix de l'outil, prix) → protocole-cession si cession → pacte-associes |
+| Société en perte | operations-capital → conventions-intragroupe (abandon, blocage) → juridique-annuel |
+| Groupe avec avances ou factures sans écrit | conventions-intragroupe → juridique-annuel (rapport, approbation) |
 | Simplification d'un groupe | restructurations (Phase 1) → dissolution-liquidation-tup si TUP retenue → redaction-acte (statuts de la bénéficiaire) |
 | Filialisation d'une activité exploitée par une société | restructurations (APA) → pacte-associes si entrée d'un tiers |
 | Clôture d'exercice avec distribution | remuneration-dirigeant (si arbitrage) → juridique-annuel |
 | SCI qui vend un immeuble, parts démembrées | sci-patrimoniale (qui reçoit, acte avant la vente) → calcul-plus-value → redaction-acte → calcul-ifi si foyer redevable |
-| Création ou changement de forme pour le statut du dirigeant | remuneration-dirigeant → redaction-acte |
-| Holding envisagée pour remonter la trésorerie | remuneration-dirigeant → holding-apport → calcul-ifi si immobilier logé dans le groupe |
-| Professionnel libéral qui passe en société | professions-liberales → evaluation-titres-fonds (patientèle) → calcul-plus-value → remuneration-dirigeant → redaction-acte |
+| Création ou changement de forme pour le statut du dirigeant | remuneration-dirigeant → constitution-societe ou redaction-acte (transformation) |
+| Holding envisagée pour remonter la trésorerie | remuneration-dirigeant → holding-apport → conventions-intragroupe → calcul-ifi si immobilier logé dans le groupe |
+| Professionnel libéral qui passe en société | professions-liberales → evaluation-titres-fonds (patientèle) → calcul-plus-value → remuneration-dirigeant → constitution-societe |
 | Patrimoine immobilier à transmettre | strategie-patrimoniale → sci-patrimoniale → calcul-ifi |
 | Rendez-vous client | rdv-client (préparation) → skill métier → rdv-client (compte rendu, devis) |
 | Réforme et clients concernés | veille-juridique → note-information-client |

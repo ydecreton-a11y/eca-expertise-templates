@@ -42,8 +42,10 @@ CODES = [
     (r'\bC\. ?assur\.', 'code-des-assurances'),
     (r'\bCIBS\b', 'code-des-impositions-sur-les-biens-et-services'),
     (r'\bC\. ?urb\.', 'code-de-l-urbanisme'),
+    (r'\bC\. ?env\.', 'code-de-l-environnement'),
+    (r'\bCCH\b', 'code-de-la-construction-et-de-l-habitation'),
 ]
-ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:AA|FA|A|B|C|D|E|F|G|H|O|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|duodecies|quaterdecies|quindecies)\b(?:\s(?:A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
+ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:AA|FA|A|B|C|D|E|F|G|H|O|[LNR](?!\.)|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies-0|terdecies|quaterdecies|quindecies)\b(?:\s(?:AA|AB|AC|A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
 REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-de-la-securite-sociale', '223 sexies'): (CGI, '223 sexies'),
          ('code-de-la-securite-sociale', '224'): (CGI, '224'),
@@ -59,6 +61,16 @@ REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-de-commerce', 'L. 188 A'): ('livre-des-procedures-fiscales', 'L. 188 A'),
          ('code-de-commerce', 'L. 188 B'): ('livre-des-procedures-fiscales', 'L. 188 B'),
          ('code-de-commerce', 'L. 188 AA'): ('livre-des-procedures-fiscales', 'L. 188 AA'),
+         ('code-de-commerce', 'L. 132-12'): ('code-des-assurances', 'L. 132-12'),
+         ('code-de-commerce', 'L. 137-13'): ('code-de-la-securite-sociale', 'L. 137-13'),
+         ('code-de-commerce', 'L. 312-2'): ('code-monetaire-et-financier', 'L. 312-2'),
+         ('code-de-commerce', 'L. 511-5'): ('code-monetaire-et-financier', 'L. 511-5'),
+         ('code-de-commerce', 'L. 511-6'): ('code-monetaire-et-financier', 'L. 511-6'),
+         ('code-de-commerce', 'R. 511-2-1-1'): ('code-monetaire-et-financier', 'R. 511-2-1-1'),
+         ('code-de-commerce', 'R. 511-2-1-2'): ('code-monetaire-et-financier', 'R. 511-2-1-2'),
+         ('livre-des-procedures-fiscales', 'L. 571-3'): ('code-monetaire-et-financier', 'L. 571-3'),
+         ('livre-des-procedures-fiscales', 'L. 574-5'): ('code-monetaire-et-financier', 'L. 574-5'),
+         ('code-de-la-securite-sociale', 'L. 223-18'): ('code-de-commerce', 'L. 223-18'),
          ('code-de-commerce', 'L. 151-4'): ('code-monetaire-et-financier', 'L. 151-4'),
          (CGI, 'L. 136-7'): ('code-de-la-securite-sociale', 'L. 136-7'),
          (CGI, 'L. 136-8'): ('code-de-la-securite-sociale', 'L. 136-8')}
@@ -66,7 +78,7 @@ DROP = {('code-de-commerce', '09-13'), ('code-de-commerce', '205'), ('code-civil
         ('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
         ('code-de-la-securite-sociale', '2026-534'), ('code-de-la-securite-sociale', '65'),
         ('livre-des-procedures-fiscales', '2026-692'), (CGI, '2'),
-        (CGI, '2026-403'), (CGI, '6'), (CGI, '3 bis'), (CGI, '2026-534'), (CGI, '102'),
+        (CGI, '2026-403'), (CGI, '6'), (CGI, '3 bis'), (CGI, '3'), (CGI, '2026-534'), (CGI, '102'),
         ('livre-des-procedures-fiscales', '2026-534'), ('livre-des-procedures-fiscales', '36'),
         ('code-de-commerce', '2025-229'),
         ('code-civil', '98-18'), ('code-de-commerce', 'L. 188'),
@@ -94,6 +106,8 @@ def _code_for(line, a_start, a_end, art):
                 continue
             if d < bd:
                 bd, best = d, slug
+    if best in (CGI, 'code-civil') and re.match(r'[LRD]\b', art):
+        best = None  # ces deux codes n'ont ni article L., ni R., ni D.
     if best:
         return best
     a = art.replace(' ', '').replace('.', '').replace('*', '')
@@ -141,6 +155,8 @@ def _files(d):
 ABBR = {'art', 'Art', 'civ', 'com', 'trav', 'mon', 'fin', 'prop', 'intell', 'conso',
         'assur', 'al', 's', 'cf', 'ex', 'Cass', 'n', 'req', 'éd', 'p', 'soc', 'crim', 'ass', 'plén'}
 DATED = re.compile(r"[vV]érifiée?s?(?:\s+(?:via|sur|à|au|dans)\s[^.;|()\n]{0,30}?)?\s*,?\s*(?:le\s+)?\(?(\d{2}/\d{2}/\d{4})")
+NUMERO = re.compile(r"n°s?\s*[\d][\w./-]*|\b\d{2}-\d{2}\.\d{3}\b")
+FICHIER_LU = re.compile(r"(?:[Tt]outes les r|\bR)éférences(?: de ce fichier)?(?: ont été)? lues à la source le (\d{2}/\d{2}/\d{4})")
 BARE = re.compile(r"(?<!non )\b[vV]érifiée?s?\b")
 NOT_VERIFIED_BEFORE = re.compile(r"\b[Ll]ire\b[^;|]{0,40}$")
 NOT_VERIFIED_AFTER = re.compile(r"^[^;|]{0,30}?\b(?:à lire|à vérifier)\b")
@@ -231,8 +247,11 @@ def extract(d):
     datée (« **Règle (vérifiée JJ/MM/AAAA)** : … »), dans tout le bloc ouvert
     par « **Vérifié … JJ/MM/AAAA** », ou dans un tableau placé sous un titre
     daté. Une référence précédée de « lire » ou suivie de « à lire » /
-    « à vérifier » n'est jamais réputée vérifiée. Un nombre précédé de « § »
-    (paragraphe BOFiP ou de skill) n'est jamais lu comme un article."""
+    « à vérifier » n'est jamais réputée vérifiée. À défaut de date plus proche, la
+    référence prend celle du titre de sa rubrique, puis celle du fichier quand il
+    annonce que toutes ses références ont été lues à la source à une date. Un
+    nombre précédé de « § » (paragraphe BOFiP ou de skill) n'est jamais lu comme un
+    article."""
     refs = collections.OrderedDict()
     def add(c, a, occ):
         refs.setdefault((c, a), []).append(occ)
@@ -241,12 +260,14 @@ def extract(d):
         lines = txt.split('\n')
         hdr = re.search(r'« vérifié\s+(\d{2}/\d{2}/\d{4})\s*»', txt)
         hdr_date = hdr.group(1) if hdr else None
+        tout = FICHIER_LU.search(re.sub(r'\s+(?:>\s*)?', ' ', txt))
+        file_date = tout.group(1) if tout else None
         first = 0
         if lines and lines[0].strip() == '---':
             for j in range(1, len(lines)):
                 if lines[j].strip() == '---':
                     first = j + 1; break
-        table_date, in_table = None, False
+        table_date, in_table, section_date = None, False, None
         for blk in _blocks(lines, first):
             text, owner = _join(lines, blk)
             head = lines[blk[0]].strip()
@@ -254,6 +275,7 @@ def extract(d):
             if head.startswith('#'):
                 m = DATED.search(head)
                 table_date, in_table = (m.group(1) if m else None), False
+                section_date = table_date
             elif is_row:
                 in_table = True
             else:
@@ -270,10 +292,15 @@ def extract(d):
                         lead_scope = (0, len(text))
                     else:
                         lead_scope = (0, _first_sentence_end(text, off + lm.end()))
+            numeros = [x.span() for x in NUMERO.finditer(text)]
             for m in ART.finditer(text):
                 art = m.group(1).strip()
                 pre = text[max(0, m.start() - 15):m.start() + 1]
                 if re.search(r'§\s*(?:\d+\s*(?:et|,|à|-)\s*)*$', text[max(0, m.start() - 30):m.start()]):
+                    continue
+                suite = text[m.end(1):m.end(1) + 12]
+                if any(a <= m.start(1) < b for a, b in numeros) or art == '000' \
+                        or re.match(r'\s\d{3}\b|\s?(?:€|%|k€|M€|m²|mois|ans|jours)', suite):
                     continue
                 if re.fullmatch(r'\d{1,2}', art) and not re.search(r'(art\.|Art\.|article)\s*$', text[max(0, m.start() - 12):m.start() + len(m.group(0)) - len(art)]):
                     continue
@@ -298,6 +325,8 @@ def extract(d):
                     vd = lead_date
                 if not vd and is_row and table_date:
                     vd = table_date
+                if not vd:
+                    vd = section_date or file_date
                 if vd and (NOT_VERIFIED_BEFORE.search(text[max(0, m.start(1) - 45):m.start(1)])
                            or NOT_VERIFIED_AFTER.search(text[m.end(1):m.end(1) + 40])):
                     vd = None

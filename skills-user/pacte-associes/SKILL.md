@@ -4,16 +4,17 @@ description: >
   Rédaction, refonte, analyse ou avenant d'un pacte d'associés (SAS, SARL,
   SEL, holding) pour ECA EXPERTISE, toujours pour un camp défini (fondateurs,
   majoritaires, minoritaires, investisseur, salariés entrants). Lecture
-  intégrale obligatoire des trois documents de référence du dépôt (modèle de
-  pacte, clauses de sanctions, guide de rédaction), qualification du profil,
-  tableau de décision article par article, questions avant rédaction, reprise
-  des clauses mot pour mot, contrôle de cohérence avec les statuts.
+  intégrale obligatoire des trois documents de référence du dépôt, qualification
+  du profil, tableau de décision article par article, questions avant rédaction,
+  reprise des clauses mot pour mot, cohérence avec les statuts.
   Déclencher sur : pacte d'associés, pacte d'actionnaires, avenant au pacte,
   clause de préemption, sortie conjointe, sortie forcée, drag-along, tag-along,
   good leaver, bad leaver, inaliénabilité, buy or sell, clause d'exclusion du
   pacte, promesse de cession, entrée d'un salarié au capital, le pacte de
-  Violaine. NE PAS utiliser pour des statuts seuls sans pacte (→ redaction-acte),
-  une cession de titres (→ protocole-cession) ou une GAP (→ gap).
+  Violaine. NE PAS utiliser pour des statuts seuls sans pacte
+  (→ constitution-societe, redaction-acte), choisir l'outil d'entrée au capital
+  (→ operations-capital), une cession de titres (→ protocole-cession) ou une GAP
+  (→ gap).
 ---
 
 # Pacte d'associés — ECA EXPERTISE
@@ -67,7 +68,9 @@ cotée exclue).
   (opérationnel, financier, salarié), apports d'industrie ou de compétences ;
 - **profil du guide** correspondant (un ou plusieurs) ; risque principal qu'il
   identifie ; instrument recommandé (statuts / pacte / les deux) ;
-- ajustements « selon la partie conseillée » applicables au camp défendu.
+- ajustements « selon la partie conseillée » applicables au camp défendu ;
+- entrée d'un investisseur ou d'un salarié : outil, prix, dilution et fiscalité
+  arrêtés d'abord avec `operations-capital`, pacte signé avant ou avec l'attribution.
 
 Appliquer les règles du rédacteur du guide : chaque clause protège un risque
 réel ; la gouvernance du pacte est la gouvernance réelle ; la sortie se prépare

@@ -1,6 +1,6 @@
 ---
 name: remuneration-dirigeant
-description: "Rémunération des dirigeants pour ECA EXPERTISE : statut social (gérant majoritaire TNS, gérant minoritaire ou président assimilé salarié), optimisation et arbitrage salaire ou dividendes chiffré par script, seuil de 10 %, option pour le barème, management fees et holding présidente, prime, régularité de la décision, risques URSSAF et fiscaux. Déclencher sur : rémunération du dirigeant, salaire ou dividendes, arbitrage, TNS ou assimilé salarié, SARL ou SAS pour le statut, prime de gérance, cotisations sur dividendes, combien me verser, management fees. NE PAS utiliser pour les actes annuels (→ juridique-annuel), créer la holding (→ holding-apport), les particularités d'une SEL ou d'un ordre (→ professions-liberales, en premier)."
+description: "Rémunération des dirigeants pour ECA EXPERTISE : statut social (gérant majoritaire TNS, gérant minoritaire ou président assimilé salarié), optimisation et arbitrage salaire ou dividendes chiffré par script, seuil de 10 %, option pour le barème, holding présidente, prime, régularité de la décision, risques URSSAF et fiscaux. Déclencher sur : rémunération du dirigeant, salaire ou dividendes, arbitrage, TNS ou assimilé salarié, SARL ou SAS pour le statut, prime de gérance, cotisations sur dividendes, combien me verser. NE PAS utiliser pour les actes annuels (→ juridique-annuel), créer la holding (→ holding-apport), rédiger une convention de prestations ou de management fees (→ conventions-intragroupe), les particularités d'une SEL ou d'un ordre (→ professions-liberales, en premier)."
 ---
 
 # Rémunération du dirigeant — ECA EXPERTISE
@@ -110,11 +110,10 @@ cession future et perte de protection, jamais sur le seul net.
 
 ## Phase 4 — Holding et management fees
 
-- Convention : prestations réelles, distinctes des fonctions du dirigeant,
-  prix justifié, facturation, autorisation. Sinon risques d'acte anormal de
-  gestion, d'absence de cause et de **requalification en rémunération** :
-  Cass. 2e civ. 04/06/2026 n° 23-20.189 (lu le 21/12/2026), sans que l'URSSAF
-  ait à suivre l'abus de droit.
+- Une convention de prestations n'est pas un mode de rémunération : payée pour les
+  fonctions du dirigeant, elle est **requalifiée**, sans que l'URSSAF ait à suivre
+  l'abus de droit (Cass. 2e civ. 04/06/2026 n° 23-20.189, lu le 21/12/2026). Contenu,
+  prix, preuves et rédaction : `conventions-intragroupe`.
 - Rémunération du dirigeant au niveau de la holding : décision de la holding,
   affiliation propre, refacturation et TVA. Mise en place : `holding-apport`.
 

@@ -7,7 +7,8 @@ description: "Évaluation de titres de société non cotée (100 % ou bloc) et d
 
 Charger `socle-eca`. Ce skill fournit la valeur motivée ; les skills d'opération
 (`lettre-intention`, `protocole-cession`, `cession-fonds`, `holding-apport`,
-`strategie-patrimoniale`, `calcul-plus-value`) l'appellent plutôt que de la recalculer.
+`operations-capital` pour une prime d'émission ou un rachat, `strategie-patrimoniale`,
+`calcul-plus-value`) l'appellent plutôt que de la recalculer.
 
 ## Principes
 

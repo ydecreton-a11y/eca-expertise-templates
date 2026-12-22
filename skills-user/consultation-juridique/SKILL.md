@@ -10,9 +10,11 @@ description: >
   NE PAS utiliser si : un contrat est fourni (→ analyse-contrat), phase exploratoire
   sans opération définie (→ strategie-patrimoniale), texte nouveau
   (→ veille-juridique), acte sans question de fond (→ redaction-acte), ou skill
-  spécialisé : IFI (→ calcul-ifi), SCI (→ sci-patrimoniale), rémunération du
-  dirigeant (→ remuneration-dirigeant), profession réglementée
-  (→ professions-liberales), flux avec l'étranger (→ flux-internationaux).
+  spécialisé : IFI (→ calcul-ifi), SCI (→ sci-patrimoniale), rémunération
+  (→ remuneration-dirigeant), profession réglementée
+  (→ professions-liberales), flux étranger (→ flux-internationaux), société à créer
+  (→ constitution-societe), capital (→ operations-capital), convention de groupe
+  (→ conventions-intragroupe).
 ---
 
 # Consultation juridique et fiscale

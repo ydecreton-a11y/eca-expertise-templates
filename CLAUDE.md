@@ -20,7 +20,7 @@ Toute source d'un livrable est lue avant tout retour ; règle complète : second
 4. Fin de livrable, `socle-eca` § 9 : relecture adverse, contrôleur de livrable,
    contrôle de 100 % des références, positions, échéances.
 
-## 2. Carte des skills (34)
+## 2. Carte des skills (37)
 
 | Couche | Skills |
 |---|---|
@@ -29,7 +29,7 @@ Toute source d'un livrable est lue avant tout retour ; règle complète : second
 | Analyse | `consultation-juridique` (fond), `strategie-patrimoniale` (transmission), `sci-patrimoniale`, `remuneration-dirigeant`, `professions-liberales` (SEL, SPFPL, ordres), `flux-internationaux`, `contentieux-fiscal`, `analyse-contrat`, `due-diligence-juridique` |
 | Calcul et valeur | `calcul-plus-value`, `calcul-ifi` (script), `evaluation-titres-fonds` (classeur) |
 | Cessions, toujours pour un camp | `lettre-intention`, `protocole-cession`, `acte-definitif-titres`, `gap`, `cession-fonds` |
-| Actes | `redaction-acte` (vie sociale), `pacte-associes`, `juridique-annuel`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
+| Actes | `constitution-societe`, `redaction-acte` (vie sociale, transformation), `operations-capital`, `conventions-intragroupe`, `pacte-associes`, `juridique-annuel`, `holding-apport`, `restructurations`, `dissolution-liquidation-tup` |
 | Sortie | `rdv-client`, `note-information-client`, `avocat-adverse`, `veille-juridique` |
 | Outillage | `darwin-skill` (audit et amélioration), `maintenance-skills` (références, règles) |
 

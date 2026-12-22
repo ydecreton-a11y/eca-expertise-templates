@@ -123,6 +123,9 @@ signalé.
 et par recherche sur le nom, jamais par un chemin écrit dans un skill.
 
 - Rédaction d'acte : partir d'un modèle du dépôt, sauf ordre contraire.
+- **Matrices et actes du service** (SharePoint juridique) : seconde source, pour
+  recenser les pièces et les usages. Leur niveau ne suffit pas (second cerveau § 5) :
+  jamais une base de rédaction, rien n'en est copié dans le dépôt.
 - Les actes issus de dossiers réels sont des **précédents** : n'en reprendre ni
   nom, ni chiffre, ni donnée d'un autre client.
 - Vérifier toutes les références légales du modèle ; signaler l'écart avec la
@@ -192,9 +195,13 @@ références et le signaler.
 
 **Gros actes → standard M&A international** (6.1 à 6.12) : lettre d'intention,
 protocole ou promesse de cession de titres, GAP, acte définitif de cession de
-titres, compromis et acte définitif de cession de fonds, traités de fusion,
-d'apport partiel d'actif et d'apport, transaction ou restructuration de même
-envergure (liste non limitative).
+titres, compromis et acte définitif de cession de fonds, protocole d'investissement, traités
+de fusion, d'apport partiel d'actif et d'apport, transaction ou restructuration de
+même envergure (liste non limitative).
+
+**Conventions durables entre sociétés liées, ou avec un associé ou un dirigeant**
+(22/12/2026) → même standard, proportionné à l'enjeu, sans l'appareil d'une cession ni
+annexe de vigilance dans l'acte signé : `conventions-intragroupe`.
 
 **Actes de la vie sociale → pas de standard M&A** (PV, actes unanimes, décisions
 d'associé unique, statuts, rapports de gérance, procurations) : ni définitions,
@@ -204,7 +211,8 @@ modèle, avec l'exigence de fond d'un avocat senior ; points de vigilance dans l
 message de remise, aucune note interne sauf demande. Détail : `redaction-acte`,
 Étape 6. Doute sur la catégorie : demander.
 
-Valent pour **tous** les actes : 6.3, 6.10, 6.11, 6.12 et § 3.
+Valent pour **tous** les actes : 6.3, 6.10, 6.11, 6.12, § 3 et la hauteur de vue du
+second cerveau § 5 (effets directs et indirects, repli, contentieux).
 
 ### 6.1 à 6.12 Gros actes
 
@@ -294,8 +302,10 @@ Ordre : rédaction, relecture adverse et ses suites, puis points 0 et 1 sur la
 
 **Relecture adverse** (décision du 16/11/2026) : lancée d'office, en un seul
 sous-agent, sur tout livrable écrit remis (fichier ou texte rédigé) par les
-skills d'analyse, de calcul, de cession, de restructuration, de pacte, d'audit et
-de contentieux. Exclus, sauf demande : réponses conversationnelles,
+skills d'analyse, de calcul, de cession, de restructuration, de pacte, de convention
+intragroupe, d'audit et de contentieux ; par `constitution-societe` et
+`operations-capital` quand des intérêts divergent (fondateurs, investisseur,
+minoritaire, rachat, accordéon). Exclus, sauf demande : réponses conversationnelles,
 `veille-juridique`, `note-information-client`, `rdv-client`, `redaction-acte`,
 `juridique-annuel`, skills d'outillage.
 - Il reçoit le livrable complet, les faits utiles, le camp défendu et le skill

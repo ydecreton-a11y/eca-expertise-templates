@@ -26,7 +26,10 @@ data room, jurisprudence sur les litiges identifiés.
 **Juridique** : historique du capital et des cessions ; agrément, préemption,
 inaliénabilité ; pacte (sortie conjointe, sortie forcée, droits préférentiels) ; litiges
 et menaces ; contrats essentiels, renouvellement, **changement de contrôle** ; conventions
-réglementées ; assurances ; conformité et données personnelles.
+réglementées et conventions du groupe vendeur (trésorerie, prestations, garanties,
+intégration fiscale : lecture hostile dans `conventions-intragroupe` § 1) ; opérations
+passées sur le capital (libération, rapports, droit préférentiel : `operations-capital`) ;
+assurances ; conformité et données personnelles.
 
 **Fiscal** : déclarations des exercices non prescrits (délais de reprise, cas allongés
 compris : § 2.4, `gap/references/fiscalite-delais.md`) ; contrôles en cours ou récents ;
@@ -42,7 +45,7 @@ attestations de vigilance, solidarité du donneur d'ordre et, pour les opératio
 L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire).
 
 **Actifs** : propriété ou bail (durée restante, loyers, garanties, commandements :
-`analyse-contrat/references/contrats-speciaux.md`) ; sûretés ; marques, brevets, logiciels
+`analyse-contrat/references/bail-commercial.md`) ; sûretés ; marques, brevets, logiciels
 et droits des salariés ou prestataires ; environnement et autorisations.
 
 **Data room incomplète** : lister les zones non documentées, écrire en tête « DD partielle,

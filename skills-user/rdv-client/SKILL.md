@@ -35,7 +35,8 @@ Client ambigu (homonyme, groupe) : demander lequel, une seule question.
 | Signal | Sujet | Skill |
 |---|---|---|
 | Mandat, prorogation ou approbation en retard | régularisation | juridique-annuel, redaction-acte |
-| Capitaux propres faibles, compte courant débiteur | risque immédiat | juridique-annuel |
+| Capitaux propres faibles, compte courant débiteur | risque immédiat | juridique-annuel, operations-capital |
+| Plusieurs sociétés, avances ou factures sans écrit | convention, preuve, fiscalité | conventions-intragroupe |
 | Trésorerie excédentaire, bénéfice stable | rémunération, holding | remuneration-dirigeant, holding-apport |
 | Dirigeant proche de la retraite, enfant dans la société | transmission | strategie-patrimoniale |
 | Immobilier important | IFI, SCI | calcul-ifi, sci-patrimoniale |

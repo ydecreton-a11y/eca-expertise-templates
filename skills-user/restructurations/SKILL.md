@@ -53,8 +53,10 @@ régime de transfert, accord ou formalité, risque) :
 - **Salariés** : contrats maintenus de plein droit (C. trav. L. 1224-1) ; CSE consulté
   avant la décision (C. trav. L. 2312-8, II, 2°) (vérifiés 23/10/2026) ; accords
   collectifs, représentants, épargne salariale.
-- **Comptes courants, dettes et conventions intragroupe** : confusion, conventions
-  réglementées à revoir.
+- **Comptes courants, dettes et conventions intragroupe** : confusion, conventions à
+  résilier ou à réécrire pour le groupe nouveau (`conventions-intragroupe`), sortie
+  d'intégration fiscale. Société absorbée ou absorbante en perte : assainir avant
+  (`operations-capital`).
 
 ## Phase 3. Régime fiscal
 

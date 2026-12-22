@@ -48,3 +48,37 @@ comme avant.
 `corpus.py` : 160 fichiers et un million de mots cherchés en moins d'une seconde
 après la première extraction (22 secondes) ; 8 documents scannés signalés, lisibles
 avec `--ocr`.
+
+## 5. Nouveaux skills (même jour)
+
+`constitution-societe`, `operations-capital`, `conventions-intragroupe`, fiches
+ajoutées à `redaction-acte` et `analyse-contrat`. Cinq demandes fictives de plus
+(cas 9 à 13), comparées à la version précédente des consignes :
+
+| Cas | Points avant | Points après |
+|---|---|---|
+| SAS à 50/50, bail signé avant l'immatriculation, époux commun en biens | 4/18 | 18/18 |
+| Avance à la SCI du gérant, holding qui facture la direction | 4/19 | 19/19 |
+| SARL en perte, minoritaire à faire sortir, compte courant à incorporer | 2/20 | 20/20 |
+| SARL en SAS avant cession, établissement, décès, commissaire aux comptes | 3/18 | 18/18 |
+| Cadre à associer, dividendes déjà versés | 0/12 | 12/12 |
+
+Les huit premiers cas ne perdent aucun point. `couverture.py --avant` charge
+désormais les mêmes fichiers dans les deux versions ; `charge_avant` ne sert que si
+un fichier n'existait pas encore.
+
+**Acte d'essai** : procès-verbal d'une SARL fictive (rachat des parts d'un associé et
+réduction de capital) rédigé avec `resolutions.md`. Contrôleur : ni anomalie
+bloquante, ni alerte de forme ; rendu relu, trois pages.
+
+**Défauts trouvés par ces essais, corrigés à la source** :
+
+- transfert de siège hors ressort : la première rédaction de la fiche F2 ne gardait
+  qu'un avis au lieu de deux ;
+- rachat laissant une seule personne physique dans une SARL à l'IS : passage à l'IR à
+  défaut d'option dans les trois mois, absent des fiches (F11, `operations-capital`) ;
+- précédent de réduction de capital du dépôt : deux actes distincts, donc droit de
+  cession sur le rachat ; signalé à `INDEX-MODELES.md`.
+
+**Références** : 579 articles à l'index, tous lus à la source ; 90 décisions des
+nouvelles fiches contrôlées une à une (date, numéro, publication, portée).

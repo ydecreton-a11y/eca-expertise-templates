@@ -36,7 +36,7 @@ Texte propre à la profession non lu : le dire, et ne pas conclure.
 | SCP | exercice en commun | responsabilité, fiscalité, retrait |
 | SEL (SELARL, SELAS) | exercer à l'IS, associer, transmettre | capital et votes réglementés |
 | SPFPL | détenir des SEL, s'endetter, remonter | objet limité par le texte |
-| SCI séparée | murs professionnels | bail et loyer de marché (→ `sci-patrimoniale`) |
+| SCI séparée | murs professionnels | bail et loyer de marché (→ `sci-patrimoniale` ; `analyse-contrat`, fiche bail) |
 
 ## Phase 2 — Règles de l'ordonnance n° 2023-77
 
@@ -69,8 +69,9 @@ statuts compatibles ; mention professionnelle exigée ; dossier ordinal prêt.
    Vérifié 21/12/2026.
 3. **Transmission familiale à titre gratuit** : CGI art. 41, donation notariée,
    poursuite d'activité, cumul à étudier avec la retraite et le Dutreil.
-4. **Date** : immatriculation après inscription ; reprise des actes ; aucun
-   exercice par la société avant l'accord de l'autorité.
+4. **Date** : immatriculation après inscription ; actes signés avant
+   l'immatriculation et leur reprise (`constitution-societe`, fiche société en
+   formation) ; aucun exercice par la société avant l'accord de l'autorité.
 5. **Contrats** : bail professionnel, matériel et crédits-baux, salariés,
    assurance, organismes sociaux, facturation. Un transfert oublié bloque la
    facturation le premier jour.
@@ -125,7 +126,9 @@ statuts compatibles ; mention professionnelle exigée ; dossier ordinal prêt.
 6. Calendrier : ordre → actes → greffe → organismes → impôt
 ```
 
-Actes : `redaction-acte` (vie sociale), `cession-fonds` (patientèle, en
-l'adaptant), `holding-apport` (SPFPL). Office ou donation : notaire.
+Actes : `constitution-societe` (statuts et formation, après les textes de la
+profession), `redaction-acte` (vie sociale), `cession-fonds` (patientèle, en
+l'adaptant), `holding-apport` (SPFPL), `conventions-intragroupe` (SPFPL et SEL).
+Office ou donation : notaire.
 
 Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

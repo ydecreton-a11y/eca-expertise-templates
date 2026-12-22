@@ -96,7 +96,7 @@ double imposition.
 |---|---|
 | Indépendant français, client étranger | lieu d'exécution, base fixe à l'étranger, crédit d'impôt, TVA du preneur, affiliation |
 | Commission versée à une société étrangère | réalité, contrat, 182 B, 238 A, convention, TVA autoliquidée |
-| Filiale étrangère d'une société cliente | direction effective, prix de transfert, remontée de dividendes, sortie, règles locales : correspondant sur place |
+| Filiale étrangère d'une société cliente | direction effective, prix de transfert, remontée de dividendes, sortie, règles locales : correspondant sur place ; contrat de prestations ou de prêt : clauses de `conventions-intragroupe`, à adapter |
 | Associé non résident d'une société française | dividende, liquidation, prélèvements sociaux selon affiliation, cession (→ `calcul-plus-value`) |
 | Dirigeant qui part travailler ailleurs | résidence, siège de direction, établissement stable, social, sécurité des données |
 | Plateforme ou vente de produits importés | importateur, TVA, douane, responsabilité du produit |
