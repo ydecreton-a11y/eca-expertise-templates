@@ -29,7 +29,9 @@ aucune question, décider selon le § 5 et tout consigner dans le rapport.
 
 ## 1. Préparation
 
-1. Cloner le dépôt avec droit d'écriture ; branche `maintenance/AAAAMMJJ`.
+1. Cloner le dépôt avec droit d'écriture ; branche `maintenance/AAAAMMJJ`
+   (corrections de fond) et, s'il y a lieu, `elagage/AAAAMMJJ`. La version du dépôt
+   prime sur la version installée de ce skill.
 2. Index : `skills-user/maintenance/references-index.json` (source) et `.md`
    (vue) ; outil `refs.py` à côté.
 3. `refs.py extract skills-user <sortie.json>`, puis `refs.py reconcile` :
@@ -177,19 +179,26 @@ mot pour mot dans `references/`. Un skill qui grossit de plus de 10 % sur une
 passe est justifié au rapport. Jamais retirés sans Yoann : règle de vérification,
 position ECA, forme d'acte validée, table de négociation, skill entier.
 
-Une seule branche par contrôle, messages de commit précis, retour par
-`git revert`, aucune donnée client (dépôt public). Ne pas modifier une tâche
+Élagage et corrections de fond : deux branches, car elles ne se fusionnent pas dans
+les mêmes conditions. Avant toute fusion : `refs.py comparer` (aucune référence utile
+perdue, aucun renvoi cassé) et `tests/couverture.py`. Messages de commit précis, retour
+par `git revert`, aucune donnée client (dépôt public). Ne pas modifier une tâche
 programmée. Écriture refusée : joindre au mail les fichiers corrigés et le rapport.
 
 ## 6. Cartes de mise à jour
 
-Pour chaque skill modifié, partir de la version de la branche, comparée à la
-version installée. SKILL.md seul : `propose_skills`, avec le texte complet ou les
-modifications, et la description d'origine (1 024 caractères au plus, sans
-chevrons). Fichier annexe ajouté ou changé (`references/`, `scripts/`) : envoyer le
-dossier complet du skill en fichier `.skill`, jamais une partie. Outil absent :
-joindre les fichiers au mail. Rappeler que valider une carte de fond suppose aussi
-de fusionner la demande.
+Yoann installe lui-même : ne lui demander que ce qui sert.
+- **Seuls des fichiers `references/` ou des scripts ont changé** : rien à installer,
+  les skills les lisent dans le dépôt (`socle-eca` § 4). Le dire au rapport.
+- **SKILL.md changé** : carte `propose_skills`, avec les modifications ou le texte
+  complet de la branche, comparé à la version installée, et la description d'origine
+  (1 024 caractères au plus, sans chevrons). Skill dont la copie installée contient des
+  fichiers `references/` et doit rester complète : dossier entier en fichier `.skill`,
+  jamais une partie.
+- **Écart déjà connu** entre dépôt et skills installés : le proposer au même moment.
+
+Outil absent : joindre les fichiers au mail. Valider une carte de fond suppose aussi de
+fusionner la demande.
 
 ## 7. Rapport et livraison
 

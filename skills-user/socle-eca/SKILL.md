@@ -15,7 +15,8 @@ pièges (§ 5) et les mentions « vérifié JJ/MM/AAAA » sont des alarmes daté
 **À chaque livrable** : lire en entier `00_Second_Cerveau/REGLES-ET-NOTES.md`
 dans le clone du dépôt (§ 4), puis le fichier du même dossier qu'il désigne pour
 l'acte en cause. Il prime sur les habitudes de rédaction et cède devant les
-textes en vigueur. Dépôt inaccessible : le dire et poursuivre avec la mémoire.
+textes en vigueur. Clone impossible : lire ces fichiers en ligne (dépôt public) ; à
+défaut, le dire, et ne pas mettre un acte en forme de mémoire.
 
 **Client, société ou personne nommés** :
 
@@ -126,6 +127,9 @@ et par recherche sur le nom, jamais par un chemin écrit dans un skill.
   nom, ni chiffre, ni donnée d'un autre client.
 - Vérifier toutes les références légales du modèle ; signaler l'écart avec la
   clause corrigée.
+- **Fichiers `references/` des skills** : les lire dans le clone
+  (`skills-user/<skill>/references/`), toujours à jour ; la copie installée ne sert
+  que si le dépôt est inaccessible.
 - Ressource attendue absente : « Ressource absente : [objet] », puis sources
   primaires.
 
