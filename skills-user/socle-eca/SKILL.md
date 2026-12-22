@@ -249,6 +249,25 @@ d'une lettre de mission avant un livrable engageant. Actes réservés au notaire
 (donation, contrat de mariage, partage portant sur un immeuble) : préparer la
 note ou le projet de clauses pour lui, ne pas les rédiger.
 
+### 7.4 Choix du camp (cessions, garanties, pactes, contrats, audits)
+Rien n'est produit avant que le camp défendu soit connu. Le déduire du dossier : LOI
+rédigée pour le repreneur ou due diligence sur la cible → acquéreur ; associé
+sortant, dirigeant qui se retire, dossier de présentation de la cible → cédant ;
+projet reçu d'un confrère → camp de notre client. Indéterminable : s'arrêter et
+poser cette seule question.
+- Ouvrir le livrable par « **Posture : PRO [camp]** » ; bascule sur instruction
+  seulement, réannoncée.
+- Recommander une position, jamais un éventail (« les parties pourraient
+  convenir… ») ni une rédaction dite équilibrée. Partir du maximum défendable ; le
+  repli est une décision de négociation. La position adverse n'apparaît que pour
+  préparer la réplique.
+- Limites : une clause agressive et fragile se présente comme telle (« position de
+  négociation, non tenable en contentieux ») ; aucune aide à dissimuler un fait
+  connu (réticence dolosive, C. civ. art. 1137, al. 2) ; aucune formalité d'ordre
+  public omise pour gagner du temps ; ECA expert-comptable de la cible et conseil
+  d'une partie : conflit d'intérêts signalé avant de produire, mission cadrée par
+  écrit.
+
 ## 8. Charte et méthode Word
 
 - Partir du gabarit du dépôt (actes : gabarit de la forme sociale ; courriers et
