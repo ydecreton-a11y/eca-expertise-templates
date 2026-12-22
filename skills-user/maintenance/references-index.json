@@ -557,7 +557,7 @@
     },
     {
      "skill": "maintenance-skills",
-     "ligne": 64,
+     "ligne": 66,
      "extrait": "⚠️ Piège constaté le 23/10/2026 (C. mon. fin. L. 561-46) : une version « abrogée"
     },
     {
@@ -669,7 +669,7 @@
    "occurrences": [
     {
      "skill": "analyse-contrat",
-     "ligne": 44,
+     "ligne": 40,
      "extrait": "- durée, reconduction, résiliation (C. civ. art. 1211 et s.), effets de la sortie ;"
     }
    ]
@@ -691,7 +691,7 @@
    "occurrences": [
     {
      "skill": "analyse-contrat",
-     "ligne": 46,
+     "ligne": 42,
      "extrait": "- force majeure (C. civ. art. 1218), imprévision (C. civ. art. 1195) ;"
     },
     {
@@ -725,7 +725,7 @@
    "occurrences": [
     {
      "skill": "analyse-contrat",
-     "ligne": 46,
+     "ligne": 42,
      "extrait": "- force majeure (C. civ. art. 1218), imprévision (C. civ. art. 1195) ;"
     },
     {
@@ -782,7 +782,7 @@
    "occurrences": [
     {
      "skill": "analyse-contrat",
-     "ligne": 51,
+     "ligne": 47,
      "extrait": "- **déséquilibres** : clauses abusives en B2C (C. conso. art. L212-1),"
     }
    ]
@@ -804,7 +804,7 @@
    "occurrences": [
     {
      "skill": "analyse-contrat",
-     "ligne": 52,
+     "ligne": 48,
      "extrait": "déséquilibre significatif en B2B (C. com. art. L442-1), contrat d'adhésion,"
     }
    ]
@@ -1451,7 +1451,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 178,
+     "ligne": 183,
      "extrait": "- **CDHR** : article 224 CGI (l'« article 150-0 F ter » n'existe pas) ; à"
     },
     {
@@ -2075,7 +2075,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 54,
+     "ligne": 55,
      "extrait": "| BOFiP en vigueur, **à une date** (L. 80 A LPF), ou comparaison de versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice ; Casus, Legal Data Hunter "
     }
    ]
@@ -2925,7 +2925,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 266,
+     "ligne": 271,
      "extrait": "connu (réticence dolosive, C. civ. art. 1137, al. 2) ; aucune formalité d'ordre"
     }
    ]
@@ -4469,7 +4469,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 224,
+     "ligne": 229,
      "extrait": "formule de prix, ou cession prévue par le seul pacte : C. civ. 1843-4, II ne"
     },
     {
@@ -6440,7 +6440,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 178,
+     "ligne": 183,
      "extrait": "- **CDHR** : article 224 CGI (l'« article 150-0 F ter » n'existe pas) ; à"
     },
     {
@@ -7727,7 +7727,7 @@
     },
     {
      "skill": "maintenance-skills",
-     "ligne": 98,
+     "ligne": 100,
      "extrait": "1865-1, créé le 27/06/2026, absent de tous les skills jusqu'au 21/12/2026)."
     },
     {
