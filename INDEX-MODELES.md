@@ -18,8 +18,8 @@
 | PV d'AGE de SARL | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` | Référence (`socle-eca` § 6, précédent « Glanworth ») |
 | Procuration / pouvoir guichet unique | `05_PV_Decisions/CELEFI_Pouvoir_guichet_unique_INPI.docx` | Référence (`socle-eca` § 6, précédent « CELEFI ») ; sert aussi au banc d'essai du contrôleur |
 | PV d'AGE de modifications statutaires (SAS) | `05_PV_Decisions/CELEFI_PV_AGE_modifications_statutaires.docx` | Proposé |
-| Réduction de capital (SARL) | `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` | Précédent |
-| Transformation de SARL | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` | Précédent |
+| Réduction de capital par rachat et annulation de parts (SARL), dossier complet | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` (AGE sous condition suspensive), puis `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` (décision de la gérante constatant la réalisation) ; crédit-vendeur et abandon de compte courant liés en `07_Sortie_Associe_Liquidation` | Précédent |
+| Transformation d'une SAS en SARL (aucun précédent de SARL en SAS au dépôt) | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` ; statuts : `01_Statuts/EvoaNord_-_Projet_Statuts.docx` | Précédent |
 | Décision d'associé unique : dissolution / liquidation | `05_PV_Decisions/Ambassade_-_DU_DISSO_02-2026.docx`, `Ambassade_-_DU_liquid_XX_03_26.docx` | Proposé |
 | Décision de distribution de dividendes | `05_PV_Decisions/DA_17_03_2026_-_distrib_15_Ke.docx` | Proposé |
 | PV unique : cessions et refonte des statuts (dossier complet) | `05_PV_Decisions/EVOA IDF - PV unique 12-10-2026 (cessions et refonte des statuts).docx`, avec statuts mis à jour, ordres de mouvement, 2759 et courrier SDE | Précédent |
@@ -32,10 +32,12 @@
 |---|---|---|
 | SAS | `Méhuna_-_Statuts_SAS.docx`, `Decostone_-_Statuts_SAS.docx`, `EVOA IDF - Statuts SAS.docx` | Proposé (à croiser avec `DEFAUTS_CONNUS_MODELES_SAS.md`) |
 | SAS avec clauses du pacte intégrées | `EVOA IDF - Statuts_maj_clauses_pactes.docx` | Précédent |
-| SAS (projets) | `Chante_brise_-_Projet_Statuts.docx`, `EvoaNord_-_Projet_Statuts.docx`, `Lyre - Projet Statuts.docx`, `MNB_-_Projet_Statuts.docx`, `Perle_-_Statuts_V1 DEF.docx` | Précédent |
+| SARL, constitution | `Lyre - Projet Statuts.docx` (numéraire) ; `Chante_brise_-_Projet_Statuts.docx` (numéraire, clauses de démembrement développées) ; `MNB_-_Projet_Statuts.docx` (apport de titres en nature) | Précédent |
+| SARL issue de la transformation d'une SAS | `EvoaNord_-_Projet_Statuts.docx` | Précédent |
+| SCI, clauses de démembrement développées | `Perle_-_Statuts_V1 DEF.docx` ; `MT_GERMAIN_-_Statuts.doc` | Précédent |
+| Société civile, clauses de démembrement développées | `ERDL PORT SOLEIL - Statuts.doc` | Précédent |
 | SELARL | `Selarl_-_statuts_CONSTIT.docx` | Proposé |
 | SPFPL (SAS) | `Statuts_SPPFL_-_SAS_constit.docx` | Proposé |
-| Autres (format .doc) | `ERDL PORT SOLEIL - Statuts.doc`, `MT_GERMAIN_-_Statuts.doc` | Précédent |
 
 ## Cessions de titres (`02_Cessions_Titres`)
 
