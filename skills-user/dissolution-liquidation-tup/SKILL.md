@@ -9,9 +9,8 @@ Ces opérations paraissent simples et ne le sont pas : le traitement fiscal du
 boni, l'attribution d'un immeuble, le sort des comptes courants et le calendrier
 des oppositions concentrent les erreurs.
 
-Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Les
-références marquées « vérifié 23/10/2026 » ont été lues à la source à cette
-date ; elles se relisent dans leur version applicable.
+Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Références
+« vérifié » : à relire dans leur version applicable.
 
 ---
 
@@ -60,8 +59,7 @@ sociales, salariés.
 
 Partir des précédents du dépôt (socle § 4 : décisions de dissolution, de
 liquidation, conventions d'abandon de compte courant, crédit-vendeur) ; à
-défaut ou s'ils sont en deçà du standard, hiérarchie de `redaction-acte`
-Étape 3 :
+défaut, `redaction-acte` Étape 3 :
 1. Décision de dissolution (ou de TUP) — forme des actes de la vie sociale
    (socle § 6.0), sans standard M&A.
 2. Nomination du liquidateur, siège de la liquidation.
@@ -80,8 +78,7 @@ Rétroplanning : publicité, délai d'opposition (TUP), arrêté des comptes,
 clôture, radiation, déclarations fiscales de cessation et de résultat de
 liquidation. Délais lus à la source, jours qualifiés.
 
-Puis relecture adverse en sous-agent (socle § 9) sur tout livrable écrit,
-`legal-hallucination-checker` (bloquant), `positions-eca`, « Échéances ».
+Fin de livrable : `socle-eca` § 9.
 
 ---
 

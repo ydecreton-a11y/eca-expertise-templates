@@ -5,10 +5,8 @@ description: "Fiscalité et facturation des flux transfrontaliers des clients d'
 
 # Flux internationaux — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, fin de livrable § 9). Aucun taux ni article de
-> convention n'est repris de mémoire : la convention se lit dans sa version
-> consolidée, avenants et instrument multilatéral compris.
+Charger `socle-eca`. La convention se lit dans sa version consolidée, avenants et
+instrument multilatéral compris.
 
 Un même paiement se qualifie **séparément** pour l'impôt sur le résultat, la
 TVA, la retenue à la source, les cotisations et les déclarations. Répondre sur
@@ -128,13 +126,4 @@ reprise, preuve manquante, régularisation possible.
 6. Points à confier à un conseil étranger
 ```
 
-## Checklist avant remise
-
-- [ ] Résidence établie sur pièces, à la bonne année
-- [ ] Droit interne lu avant la convention
-- [ ] Bon accord (ou les deux si deux niveaux d'impôt), avenants et entrée en vigueur contrôlés sur le texte officiel
-- [ ] TVA traitée séparément, version CGI ou CIBS selon la date
-- [ ] Retenue : taux interne, taux conventionnel, preuve à réunir
-- [ ] Aucune affirmation de droit étranger non sourcée
-- [ ] Déclarations et sanctions signalées
-- [ ] Fin de livrable du socle § 9 (relecture adverse comprise)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

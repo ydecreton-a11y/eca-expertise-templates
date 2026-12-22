@@ -17,10 +17,9 @@ description: >
 
 # Calcul de plus-value — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, Word, fin de livrable). Aucun taux, seuil,
-> abattement ou barème n'est repris de mémoire ni de ce skill : chacun se lit à
-> la source, **dans sa version applicable à la date de la cession**.
+Charger `socle-eca`. Aucun taux, seuil, abattement ou barème n'est repris de ce
+skill : chacun se lit à la source, **dans sa version applicable à la date de la
+cession**.
 
 Chaque type de plus-value obéit à un régime distinct et étanche. Confondre les
 régimes coûte des dizaines de milliers d'euros au client. Le calcul est
@@ -101,7 +100,8 @@ date de lecture. Ces paramètres alimentent le script de calcul.
      (seule thèse retenue par les jugements identifiés, socle § 5), avec quotient
      en variante argumentable ; rescrit recommandé ; jamais « acquis » ni
      « inapplicable » ;
-   - CDHR chiffrée dans **chaque** scénario comparé.
+   - CDHR chiffrée dans **chaque** scénario comparé ; plafonnement global des
+     niches : rubrique CDHR de `socle-eca/references/pieges-dates.md`.
 3. Comparaison de scénarios si pertinent : cession directe / apport-cession /
    donation avant cession / purge du report — mêmes hypothèses, mêmes années.
 
@@ -124,13 +124,4 @@ VII. POINTS D'INCERTITUDE et hypothèses à confirmer
 Droits de donation ou de succession demandés en complément → renvoi
 `strategie-patrimoniale` (le barème et les abattements se lisent à la source).
 
-## Checklist avant remise
-
-- [ ] Régime qualifié et justifié ; alternative chiffrée si doute
-- [ ] Chaque paramètre sourcé avec sa version et sa date de lecture
-- [ ] Calcul exécuté par script, résultat recoupé
-- [ ] Positions ECA appliquées (150-0 B ter ; CDHR dans chaque scénario)
-- [ ] Obligations déclaratives mentionnées
-- [ ] Incertitudes balisées
-- [ ] Fin de livrable du socle § 9 (relecture adverse en sous-agent sur tout
-      livrable écrit, puis checker bloquant, positions, échéances)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

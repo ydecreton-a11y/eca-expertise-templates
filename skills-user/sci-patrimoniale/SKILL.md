@@ -5,10 +5,8 @@ description: "Vie des SCI et sociétés patrimoniales pour ECA EXPERTISE : créa
 
 # SCI et sociétés patrimoniales — ECA EXPERTISE
 
-> **Socle** : charger `socle-eca` (ouverture du dossier, connecteurs,
-> vérification, pièges datés § 5, forme des actes § 6.0, garde-fous § 7.3 —
-> actes notariés). Aucun taux, seuil ou délai n'est écrit ici sans être à relire
-> à la source, à la date de l'opération.
+Charger `socle-eca` (actes notariés : § 7.3). Tout taux, seuil ou délai se relit à la
+source, à la date de l'opération.
 
 Le dossier SCI est le plus fréquent du cabinet et le plus trompeur : la règle
 applicable dépend presque toujours des **statuts** et de la **date**. Lire les
@@ -157,17 +155,9 @@ art. 1844-5) : prévoir vite un second associé.
 3. Chiffres réels du dossier (jamais une comparaison théorique)
 4. Recommandation, repli, clause proposée
 5. Actes à établir (skill), qui signe, ordre, échéances
+6. Effets sur l'IFI et la succession, avec le skill à charger
 ```
 
 Actes : `redaction-acte`, forme des modèles, sans standard M&A.
 
-## Checklist avant remise
-
-- [ ] Statuts à jour lus en entier ; clauses contraires à la règle supplétive
-      relevées
-- [ ] Régime fiscal constaté sur pièces, pas supposé
-- [ ] Démembrement : vote, flux, impôt et dette de restitution tous traités
-- [ ] Répartition de plus-value signée **et enregistrée** avant la vente
-- [ ] Forme de la cession ou de la donation de parts vérifiée à sa date
-- [ ] Conséquences IFI et succession signalées, avec renvoi au bon skill
-- [ ] Fin de livrable du socle § 9 (relecture adverse comprise)
+Fin de livrable : `socle-eca` § 9 (relecture adverse comprise).

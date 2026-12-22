@@ -5,10 +5,8 @@ description: "Lettre d'intention, term sheet ou offre indicative d'acquisition p
 
 # Lettre d'intention — ECA EXPERTISE
 
-Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Aucun
-article, taux, seuil ou délai n'est écrit de mémoire (socle § 3). Les
-références marquées « vérifié 23/10/2026 » ont été lues à la source à cette
-date ; elles se relisent dans leur version applicable avant d'être citées.
+Charger `socle-eca`. Rédaction : étapes 3 à 8 de `redaction-acte`. Références
+« vérifié » : à relire dans la version applicable avant d'être citées.
 
 > **Enjeu central.** La LOI ouvre une négociation sans la conclure. Les deux
 > risques symétriques : une LOI qui engage plus qu'on ne le voulait (accord
@@ -21,9 +19,7 @@ date ; elles se relisent dans leur version applicable avant d'être citées.
 
 ## Phase 0 — Porte de posture et d'objet (bloquante)
 
-1. **Camp** : qui est le client ? « Posture : conseil de l'[acquéreur /
-   cédant]. » Incertain → s'arrêter et demander. Pas de LOI « équilibrée »,
-   pas de « les parties pourraient convenir ».
+1. **Camp** et règles de posture : `socle-eca` § 7.4.
 2. **Objet** : titres (quotité, forme sociale) ou fonds (éléments visés) —
    détermine l'annexe applicable (A ou B ci-dessous).
 3. **Mode** :
@@ -146,7 +142,8 @@ décision de négociation à consigner dans la note d'intention.
   n° 2026-403, vérifié 23/10/2026) : au plus tard un mois avant la vente. La
   LOI n'est pas la vente, mais le **protocole** peut l'être : placer la
   notification au moins un mois avant la signature du protocole. Discordance
-  de L. 23-10-7 : voir `protocole-cession` § 2.3.
+  de L. 23-10-7 : voir § 2.3,
+  `protocole-cession/references/formalites-ordre-public.md`.
 - Comptes courants et cautions personnelles : annoncer leur traitement dès
   la LOI.
 - Mécanique de prix (locked box / comptes de closing) : annoncer le principe.
@@ -186,18 +183,10 @@ Une fois la LOI signée : ouvrir `protocole-cession` (titres) ou
 contrôle de cohérence inter-documents (prix, calendrier, exclusivité,
 conditions annoncées). Si une DD est prévue : `due-diligence-juridique`.
 
-## Contrôles avant remise
+## Remise
 
-- [ ] Posture et objet annoncés en tête
-- [ ] Chaque clause qualifiée ferme ou d'intention ; liste limitative des
-      clauses fermes cohérente avec le corps du texte
-- [ ] Test de requalification passé et consigné dans la note d'intention
-- [ ] Délais tous qualifiés (jours calendaires, ouvrés ou ouvrables, ou date
-      fixe) ; exclusivité et validité datées
-- [ ] Calendrier compatible avec l'information des salariés, l'agrément,
-      la préemption et l'accord du bailleur
-- [ ] Relecture adverse en sous-agent (socle § 9), puis
-      `legal-hallucination-checker` (bloquant) et `positions-eca`
-- [ ] Word ECA (socle § 8) ; aucune mention de modèle ni de précédent
-- [ ] Section « Échéances » : fin d'exclusivité, fin de validité, dates du
-      calendrier
+Note d'intention à Yoann : test de requalification, position sur chaque curseur, replis.
+Liste des clauses fermes cohérente avec le corps du texte ; exclusivité et validité datées ;
+calendrier compatible avec l'information des salariés, l'agrément, la préemption et
+l'accord du bailleur. « Échéances » : fin d'exclusivité, fin de validité, étapes. Puis
+`socle-eca` § 9.

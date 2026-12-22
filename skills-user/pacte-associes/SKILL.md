@@ -29,9 +29,8 @@ Charger `socle-eca` (ouverture du dossier, standard de rédaction, méthode Word
 
 1. Ouverture du dossier (socle § 1) : fiche mémoire, historique, statuts en
    vigueur, pacte existant et ses avenants, table de capitalisation.
-2. **Camp défendu** : le déduire du dossier (qui est le client ?) ; s'il reste
-   incertain, **s'arrêter et demander**. L'annoncer en une ligne :
-   « Posture : conseil de [camp]. »
+2. **Camp défendu** (fondateurs, majoritaires, minoritaires, investisseur,
+   salariés entrants) et règles de posture : `socle-eca` § 7.4.
 3. Mode :
    ```
    Aucun pacte                         → RÉDACTION
@@ -144,12 +143,9 @@ réponses de Yoann. Ne rien rédiger avant.**
 1. Pacte (et avenant / statuts modifiés) en Word ECA (socle § 8), plus une
    **note de synthèse** à Yoann : profil retenu, choix structurants, points
    ouverts.
-2. Relecture adverse en sous-agent (socle § 9) : le conseil du camp opposé.
-3. `legal-hallucination-checker` sur 100 % des références (bloquant), sur la
-   version qui intègre les suites données à la relecture adverse.
-4. `positions-eca` : proposer les positions nouvellement tranchées.
-5. « Échéances » : périodes d'inaliénabilité, dates de leaver, exercices de
+2. « Échéances » : périodes d'inaliénabilité, dates de leaver, exercices de
    promesses.
+3. `socle-eca` § 9 ; contradicteur : le conseil du camp opposé.
 
 ---
 

@@ -70,7 +70,8 @@ DROP = {('code-de-commerce', '09-13'), ('code-de-commerce', '205'), ('code-civil
         ('code-de-commerce', '2025-229'),
         ('code-civil', '98-18'), ('code-de-commerce', 'L. 188'),
         ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
-        ('code-des-impositions-sur-les-biens-et-services', '2026-671')}
+        ('code-des-impositions-sur-les-biens-et-services', '2026-671'),
+        ('code-de-commerce', '2023-171'), (CGI, '000')}
 INEXISTANTS = {(CGI, '150-0 F ter')}
 
 def _code_for(line, a_start, a_end, art):
