@@ -6,6 +6,7 @@
 
 ## 1. Règles communes
 
+- **Taille du texte** (23/12/2026) : corps en 10 pt pour tous les actes, même si le modèle ou le précédent est en 11. Les courriers gardent la taille de leur modèle.
 - **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
 - **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
   - Seule exception : énumération de **deux puces longues** (rappel 243 bis, conventions, pièces adressées au greffe) : une ligne vide entre les deux.
