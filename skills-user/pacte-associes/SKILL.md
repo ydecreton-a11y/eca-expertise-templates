@@ -93,8 +93,10 @@ Règles :
   contrôle en SAS) et la **majorité requise** pour les y insérer — à vérifier
   dans les textes en vigueur et dans les statuts actuels.
 
-**Point de contrôle : présenter le tableau et les questions, attendre les
-réponses de Yoann. Ne rien rédiger avant.**
+**Plan à valider, toujours** (gros acte, second cerveau § 1) : présenter le tableau,
+les questions et un plan numéroté (structure du pacte, clauses retenues, adaptées ou
+écartées, clauses à porter aux statuts, points à arbitrer), puis attendre la validation
+de Yoann. **Ne rien rédiger avant.**
 
 ## Phase 4 — Rédaction
 
@@ -163,8 +165,7 @@ réponses de Yoann. Ne rien rédiger avant.**
 
 - Article du modèle silencieusement exclu parce qu'absent du projet du client
   (assurance croisée) → le tableau de la phase 3 couvre **tout** le modèle.
-- Rédaction lancée avant d'avoir les réponses du client → point de contrôle
-  phase 3.
+- Rédaction lancée avant d'avoir les réponses du client → plan validé, phase 3.
 - Articles cités à tort après vérification (cession de créance, règle propre
   aux personnes physiques) → checker systématique.
 - Majorité d'insertion d'une clause statutaire mal qualifiée → vérifier le

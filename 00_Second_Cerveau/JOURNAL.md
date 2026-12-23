@@ -3,6 +3,8 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 23/12/2026 : le pacte d'associés est un gros acte, plan toujours validé par Yoann avant rédaction (`REGLES-ET-NOTES.md` § 1 et § 5, `OPENBOT.md`, `pacte-associes` phase 3) ; remplace, sur ce point, la règle du même jour qui l'en dispensait. Ne vaut pas passe mensuelle des règles.
+- 23/12/2026 : passe mensuelle allégée (seules les règles nouvelles ou modifiées sont traitées, élagage limité aux skills touchés, rien à livrer s'il n'y a rien de nouveau) ; maintenance trimestrielle livrée en brouillon, l'envoi direct restant réservé aux deux veilles (`maintenance-skills` § 2.8, § 5 à § 7). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : la veille du mercredi signale les textes qui touchent les skills et ne lance plus la maintenance ; Yoann décide (`veille-juridique`, `maintenance-skills` § 0). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : plan à valider réservé aux gros actes et au contentieux ; ailleurs, plan annoncé en deux lignes puis exécution (`REGLES-ET-NOTES.md` § 1, `OPENBOT.md`, `redaction-acte` étape 2). Ne vaut pas passe mensuelle des règles.
 - 22/12/2026 : chèque du greffe établi par le client, à l'ordre du greffe du tribunal de commerce ; mention dans les courriers au client et au greffe (`FORME-ACTES.md` § 5).

@@ -117,8 +117,10 @@ contrôlées par l'outil, **et aucune règle recopiée** : les skills renvoient 
 second cerveau.
 
 1. **Périmètre** : lire en entier `REGLES-ET-NOTES.md`, `FORME-ACTES.md` et
-   `JURIDIQUE-ANNUEL.md` ; dans `JOURNAL.md`, relever ce qui suit la dernière
-   ligne « Passe des règles du … » (à défaut, depuis le 16/12/2026).
+   `JURIDIQUE-ANNUEL.md` ; ne traiter que les règles ajoutées ou modifiées depuis la
+   dernière ligne « Passe des règles du … » de `JOURNAL.md` (journal et historique git
+   du dossier). Règle déjà intégrée le jour où Yoann l'a donnée : vérifier seulement
+   qu'aucun skill ne la contredit.
 2. **Mémoire** : si les préférences de Yoann sont visibles, les confronter au
    second cerveau. Règle absente du dépôt : l'y ajouter, anonyme. Contradiction :
    la signaler, ne jamais modifier la mémoire.
@@ -137,7 +139,8 @@ second cerveau.
    Yoann.
 5. **Modèles** : relancer le module H sur les modèles de référence
    (`INDEX-MODELES.md`) ; un écart est signalé avec la correction proposée.
-6. **Élagage** : § 5.
+6. **Élagage** (§ 5) : limité aux skills touchés par la passe ; l'élagage général
+   revient à la maintenance trimestrielle.
 7. **Écriture** : branche `regles/AAAAMMJJ`, demande de fusion ; une ligne en tête
    de `JOURNAL.md` : « Passe des règles du JJ/MM/AAAA : [règles intégrées, skills
    touchés, retraits, points soumis à Yoann] ». Règles déjà validées : Claude
@@ -183,7 +186,7 @@ position ECA, forme d'acte validée, table de négociation, skill entier.
 les mêmes conditions. Avant toute fusion : `refs.py comparer` (aucune référence utile
 perdue, aucun renvoi cassé) et `tests/couverture.py`. Messages de commit précis, retour
 par `git revert`, aucune donnée client (dépôt public). Ne pas modifier une tâche
-programmée. Écriture refusée : joindre au mail les fichiers corrigés et le rapport.
+programmée. Écriture refusée : remettre dans la session les fichiers corrigés et le rapport.
 
 ## 6. Cartes de mise à jour
 
@@ -197,8 +200,8 @@ Yoann installe lui-même : ne lui demander que ce qui sert.
   jamais une partie.
 - **Écart déjà connu** entre dépôt et skills installés : le proposer au même moment.
 
-Outil absent : joindre les fichiers au mail. Valider une carte de fond suppose aussi de
-fusionner la demande.
+Outil absent : remettre les fichiers dans la session. Valider une carte de fond suppose
+aussi de fusionner la demande.
 
 ## 7. Rapport et livraison
 
@@ -221,10 +224,11 @@ Contrôle des références des corrections : [rapport du checker]
 Mode Règles : règles examinées, skills modifiés, contrôles ajoutés au module H,
 contradictions corrigées, modèles non conformes, retraits, arbitrages.
 
-Livraison : un seul mail, à Yoann seul, objet « Maintenance des skills ECA –
-[date] – [n] corrections » (synthèse, actions, lien, rapport joint ; échec d'envoi
-→ brouillon) et une notification courte. Aucun changement : une ligne, sans
-branche.
+Livraison : un brouillon Outlook non envoyé, à Yoann seul (second cerveau § 6), objet
+« Maintenance des skills ECA – [date] – [n] corrections » (synthèse, actions, lien vers le
+rapport : le connecteur n'admet pas de pièce jointe), et une notification courte. Aucun
+changement : une ligne au journal ou au rapport et la notification, sans branche ni
+brouillon.
 
 ## 8. Exécution longue
 
