@@ -17,7 +17,7 @@
 
 ## 2. PV et décisions
 
-- **En-tête** : ligne « … RCS VILLE » centrée (PV, extrait et rapport), une ligne vide, puis le titre.
+- **En-tête** : coordonnées de la société (dénomination, forme, capital, siège) sur la première page seulement, centrées dans l'axe de la ligne RCS, même si le modèle les répète ou les aligne à gauche (23/12/2026) ; ligne « … RCS VILLE » centrée (PV, extrait et rapport), une ligne vide, puis le titre.
 - **Associé unique** : même rigueur de forme qu'une AG, aucune présentation propre (16/12/2026).
 - **Répartition du capital** : tableau sans bordures verticales (associé / pleine propriété / nue-propriété / total, numéros des parts en petit sous chaque nombre, ligne de total), suivi de « Soit … parts présentes, représentant la totalité… ». Usufruitiers en un paragraphe qui précise les numéros de parts de chaque nu-propriétaire.
 - **Affectation du résultat** : montants parfaitement alignés en colonne sur les tabulations (bénéfice, réserve légale, autres réserves) ; libellé du bénéfice en gras, montant non gras.
