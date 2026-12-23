@@ -2,10 +2,11 @@
 
 > À lire en entier avant de produire un PV, une décision (associé unique, acte unanime), une procuration, un rapport de gestion ou un courrier au client ou au greffe. Ces règles de forme, validées par Yoann, s'appliquent **à la lettre** et priment sur la présentation d'une trame N-1 ou d'un modèle.
 > Beaucoup sont contrôlées par le module H de `controle_livrable.py` ; le rendu page par page se contrôle à l'œil, sur le PDF.
-> Présentation : reprendre celle d'un dossier comparable déjà validé, ne pas en inventer une.
+> Structure et rédaction : reprendre celles d'un dossier comparable déjà validé. Mise en forme : les règles de ce fichier priment sur ce dossier (23/12/2026).
 
 ## 1. Règles communes
 
+- **Définitions courtes** (23/12/2026) : dans les PV, actes unanimes et décisions, définir au fil du texte, à la première mention, les quelques termes qui reviennent (« la Société », « l'Assemblée », « les Associés », « le Président »…), puis les employer partout avec la majuscule. Pas d'article de définitions ni de règles d'interprétation : ils restent réservés aux gros actes. Précise le `socle-eca` § 6.0.
 - **Taille du texte** (23/12/2026) : corps en 10 pt pour tous les actes, même si le modèle ou le précédent est en 11. Les courriers gardent la taille de leur modèle.
 - **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
 - **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
