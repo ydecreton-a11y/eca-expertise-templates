@@ -10,11 +10,11 @@
 - **Taille du texte** (23/12/2026) : corps en 10 pt pour tous les actes, même si le modèle ou le précédent est en 11. Les courriers gardent la taille de leur modèle.
 - **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
 - **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
-  - Seule exception : énumération de **deux puces longues** (rappel 243 bis, conventions, pièces adressées au greffe) : une ligne vide entre les deux.
+  - Seule exception : énumération de **deux puces longues** (conventions, pièces adressées au greffe) : une ligne vide entre les deux.
 - **Sauts de page** : aucun saut caché dans un paragraphe, aucune série de lignes vides servant de faux saut, aucun saut avant la première résolution ou décision, quelle que soit la forme (AG réellement tenue, associé unique, décisions unanimes) : elle suit directement le texte qui la précède (« … figurant à l'ordre du jour : ») (30/11/2026).
 - **Coupures** : aucun montant, mot ou chiffre isolé en fin ou début de ligne. Espaces insécables dans les montants, entre un nombre et « % » ou « € », à l'intérieur des guillemets « … » et avant le « : » des intertitres.
 - **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule. Total de pages du pied de page en champ, jamais en dur.
-- **Titres** de résolution ou de décision solidaires de leur texte.
+- **Titres** de résolution ou de décision (23/12/2026) : centrés, en gras souligné, suivis à la ligne d'une courte description centrée entre parenthèses, par exemple « (Affectation du résultat et distribution de dividendes) » ; l'ensemble reste solidaire de son texte.
 
 ## 2. PV et décisions
 

@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 23/12/2026 : titres de résolution centrés avec description entre parenthèses (`FORME-ACTES.md` § 1) ; rappel 243 bis en tableau et prélèvements sociaux sans taux chiffré dans le PV (`JURIDIQUE-ANNUEL.md` § 2 et § 3). Validé sur quatre actes fictifs. Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : définitions courtes au fil du texte dans les PV et décisions ; les dossiers validés servent de référence de structure et de rédaction, la mise en forme suit `FORME-ACTES.md` (§ 1). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : coordonnées de la société centrées et sur la première page seulement (`FORME-ACTES.md` § 2). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : corps en 10 pt pour tous les actes, comme pour les contrats (`FORME-ACTES.md` § 1). Ne vaut pas passe mensuelle des règles.
