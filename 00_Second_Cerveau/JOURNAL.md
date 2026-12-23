@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 23/12/2026 : coordonnées de la société centrées et sur la première page seulement (`FORME-ACTES.md` § 2). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : corps en 10 pt pour tous les actes, comme pour les contrats (`FORME-ACTES.md` § 1). Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : création de `CONTRATS.md` à la demande de Yoann. Mise en forme validée des contrats et gros actes (aucune coupure en bas de page, puces aérées, paragraphes justifiés) ; interprétation, procédure et délais inspirés du modèle de pacte pour tout contrat ; contrôle par cas concrets. Origine : la règle sur « ou », présente dans une quinzaine de documents du dépôt, avait été omise dans un acte de cession. Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : le pacte d'associés est un gros acte, plan toujours validé par Yoann avant rédaction (`REGLES-ET-NOTES.md` § 1 et § 5, `OPENBOT.md`, `pacte-associes` phase 3) ; remplace, sur ce point, la règle du même jour qui l'en dispensait. Ne vaut pas passe mensuelle des règles.
