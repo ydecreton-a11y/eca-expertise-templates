@@ -15,7 +15,7 @@
 
 ## 1. Méthode générale
 
-- **Plan validé** : pour une tâche non triviale (consultation, stratégie, défense, acte à standard M&A, pacte, restructuration), plan numéroté d'abord, validation de Yoann, puis rédaction. Dispense : question simple, consigne « fais directement », tâche programmée, acte de la vie sociale ou juridique annuel à partir d'un modèle (22/12/2026). Si la direction se révèle mauvaise en cours de route : s'arrêter et replanifier.
+- **Plan validé** (23/12/2026) : plan numéroté, puis validation de Yoann avant de rédiger, **uniquement pour les gros actes (§ 5) et le contentieux** (réponse à une proposition de rectification, réclamation, recours). Partout ailleurs, consultation, stratégie et pacte compris : annoncer le plan en deux lignes et poursuivre. Dispense, même dans ces deux cas : consigne « fais directement », tâche programmée. Un choix de fond qu'un skill soumet à Yoann (schéma de holding, type de restructuration, méthode d'évaluation) et les arrêts du `socle-eca` § 10 demeurent. Si la direction se révèle mauvaise en cours de route : s'arrêter et replanifier.
 - **Certitude** : distinguer toujours ce qui est certain, ce qui relève d'une position doctrinale ou jurisprudentielle, et ce qui est incertain.
 - **Anticiper** : proposer et rédiger d'emblée l'option la plus sécurisante (mécanisme en cascade, solution de repli), sans attendre la question.
 - **Challenger** le raisonnement de Yoann et ses propres formulations ; relever d'emblée les failles et les excès. Toute position fiscale ou juridique donnée par Yoann est vérifiée à la source avant d'être intégrée.

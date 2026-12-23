@@ -27,9 +27,9 @@ présentation validée s'applique à la lettre, le texte est libre.
 ## Étape 2. Plan
 
 Acte sur modèle : rédiger directement, en posant en une fois les questions qui
-bloquent (donnée manquante, signature électronique). Plan validé par Yoann avant
-rédaction seulement si l'opération engage une question de fond ou plusieurs actes
-liés (transformation, réduction de capital, refonte de statuts, entrée d'un tiers).
+bloquent (donnée manquante, signature électronique). Question de fond ou plusieurs
+actes liés (transformation, réduction de capital, refonte de statuts, entrée d'un
+tiers) : annoncer le plan en deux lignes, puis poursuivre (second cerveau § 1).
 
 ## Étape 3. Modèle
 
