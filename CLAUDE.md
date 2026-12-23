@@ -40,7 +40,7 @@ fichiers `references/` qu'il désigne ; ne jamais conclure qu'il n'existe pas.
 
 | Donnée | Où |
 |---|---|
-| Règles de Yoann | `00_Second_Cerveau/` : `REGLES-ET-NOTES.md` (toujours), `FORME-ACTES.md`, `JURIDIQUE-ANNUEL.md` |
+| Règles de Yoann | `00_Second_Cerveau/` : `REGLES-ET-NOTES.md` (toujours), `FORME-ACTES.md`, `CONTRATS.md`, `JURIDIQUE-ANNUEL.md` |
 | Taux, seuils, délais, articles | Source primaire au jour du livrable, jamais un skill |
 | Pièges datés | `skills-user/socle-eca/references/pieges-dates.md` |
 | Connecteurs, vérification, standard M&A, charte Word | `socle-eca` § 2, § 3, § 6, § 8 |
