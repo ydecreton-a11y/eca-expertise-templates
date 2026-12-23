@@ -20,8 +20,8 @@ qui les cite, corrige, et retire ce qui n'a plus d'objet. Charger `socle-eca`
 | Mode | Déclenchement | Périmètre |
 |---|---|---|
 | Complet | Tâche trimestrielle ; « maintenance complète » | Toutes les entrées de l'index, pièges datés, échéances du trimestre à venir |
-| Loi de finances | Lancé par la veille du mercredi ; demande | Dispositions du texte publié au JORF et entrées de l'index touchées |
-| Ciblé | Lancé par la veille ; demande sur une référence | Références listées et toutes leurs occurrences |
+| Loi de finances | Demande de Yoann, signalée ou non par la veille | Dispositions du texte publié au JORF et entrées de l'index touchées |
+| Ciblé | Demande de Yoann, signalée ou non par la veille | Références listées et toutes leurs occurrences |
 | Règles | Tâche mensuelle ; « intègre mes règles » | Second cerveau confronté aux skills et au contrôleur (§ 2.8) |
 
 Mode précisé par le message de lancement, à défaut complet. Sans surveillance :

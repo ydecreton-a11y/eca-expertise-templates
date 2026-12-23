@@ -78,7 +78,8 @@ et lien officiel.
   abroge ou renumérote une référence indexée, ou s'il s'agit d'une loi de
   finances, d'une loi de finances rectificative ou d'une LFSS : section
   « Impact skills » dans la synthèse (texte, références touchées, skills
-  concernés) et lancement de `maintenance-skills` en mode ciblé.
+  concernés, « maintenance conseillée »). Ne jamais lancer la maintenance :
+  Yoann décide (23/12/2026).
 
 ## Analyser un texte ou une décision
 
