@@ -17091,6 +17091,28 @@
    "derniere_verification": "2026-12-22",
    "statut_verification": "verifie",
    "etat": "rejet, inédit"
+  },
+  {
+   "id": "Cass. com. 16/12/2026 n° 25-18.171",
+   "skills": [
+    "pacte-associes",
+    "constitution-societe"
+   ],
+   "portee_retenue": "clause d'exclusion d'un associé valable seulement si elle est stipulée dans les statuts, non au seul pacte",
+   "derniere_verification": "2026-12-23",
+   "statut_verification": "verifie",
+   "etat": "cassation sans renvoi, publié",
+   "note": "arrêt rendu pour une SA ; visa C. civ. 1134 ancien et 1832, al. 1"
+  },
+  {
+   "id": "Cass. com. 06/05/2014 n° 13-17.349",
+   "skills": [
+    "pacte-associes"
+   ],
+   "portee_retenue": "option d'achat du pacte en cas de cessation des fonctions : promesse unilatérale de vente, non clause d'exclusion",
+   "derniere_verification": "2026-12-23",
+   "statut_verification": "verifie",
+   "etat": "rejet, inédit"
   }
  ],
  "textes": [

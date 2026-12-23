@@ -148,8 +148,12 @@ pécuniaires (L. 227-16). Écrire : motifs précis et vérifiables, organe et
 majorité, convocation et observations de l'intéressé, **maintien de son vote**,
 date de perte de la qualité d'associé, prix et délai de paiement. Prix décoté :
 seulement s'il est accepté d'avance et proportionné ; à défaut de modalités, prix
-d'accord ou article 1843-4 (L. 227-18). Rédaction développée :
-`08_Pacte_Associes` et `pacte-associes`.
+d'accord ou article 1843-4 (L. 227-18). La clause
+n'est valable que dans les statuts, jamais au seul pacte (Cass. com. 16/12/2026
+n° 25-18.171, publié, lu le 23/12/2026 ; arrêt rendu pour une SA, motif général) ;
+le modèle de pacte n'en contient pas. Rédactions à adapter, dans `01_Statuts` :
+`EVOA IDF - Statuts_maj_clauses_pactes.docx`, article 27, et
+`Decostone_-_Statuts_SAS.docx`, article 20.
 
 ### 2.6 Égalité à 50/50
 

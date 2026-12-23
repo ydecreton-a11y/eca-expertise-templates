@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**579 articles** (579 vérifiés, 0 à vérifier) · 27 BOFiP · 149 décisions · 17 textes · 13 pièges datés · 16 échéances
+**579 articles** (579 vérifiés, 0 à vérifier) · 27 BOFiP · 151 décisions · 17 textes · 13 pièges datés · 16 échéances
 
 ## Échéances annoncées
 
@@ -796,6 +796,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Cass. com. 18/12/2024 n° 23-21.435 | redaction-acte | droits selon la nature des titres au transfert de propriété | 2026-12-22 |  |
 | Cass. com. 19/06/2024 n° 22-19.624 | redaction-acte | transformation : approbation expresse du rapport | 2026-12-22 |  |
 | Cass. com. 27/03/2019 n° 17-23.886 | redaction-acte | héritier non agréé : ni convocation ni action en nullité | 2026-12-22 |  |
+| Cass. com. 16/12/2026 n° 25-18.171 | pacte-associes, constitution-societe | clause d'exclusion d'un associé valable seulement si elle est stipulée dans les statuts, non au seul pacte | 2026-12-23 | arrêt rendu pour une SA ; visa C. civ. 1134 ancien et 1832, al. 1 |
+| Cass. com. 06/05/2014 n° 13-17.349 | pacte-associes | option d'achat du pacte en cas de cessation des fonctions : promesse unilatérale de vente, non clause d'exclusion | 2026-12-23 |  |
 
 ## Textes
 
