@@ -118,8 +118,14 @@ réponses de Yoann. Ne rien rédiger avant.**
    → Un simple renvoi à 1843-4 ne suffit pas à sécuriser la clause : stipuler à
    la fois la formule de prix, la désignation d'un expert, un remplaçant et, à
    défaut d'accord, sa désignation par le juge (procédure à préciser). Pour une
-   sortie forcée ou une exclusion en SAS, doubler le pacte d'une clause
-   statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,
+   sortie forcée en SAS, doubler le pacte d'une clause statutaire (C. com.
+   L. 227-16 et L. 227-18). **Exclusion : dans les statuts, jamais au seul pacte**,
+   où elle n'est pas valable, même signée par l'associé (Cass. com. 16/12/2026
+   n° 25-18.171, publié ; arrêt rendu pour une SA, motif général tiré de C. civ.
+   1832) ; rédaction : `constitution-societe/references/clauses-statuts.md` § 2.5.
+   La promesse de vente en cas de départ reste au pacte : elle n'est pas une
+   exclusion (Cass. com. 06/05/2014 n° 13-17.349, inédit ; point non jugé par
+   l'arrêt de 2026). Dans tous les cas,
    vérifier la cohérence de toutes les clauses qui renvoient au prix (leaver,
    préemption, exclusion, décès).
 4. **Propagation** : toute modification d'un terme ou d'une clause par rapport
