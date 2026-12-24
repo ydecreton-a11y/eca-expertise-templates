@@ -52,3 +52,11 @@ Toujours sur l'en-tête ECA (modèle « courrier ECA » du dépôt), jamais sur 
 9. tout le texte en noir.
 
 **Chèque du greffe** (22/12/2026) : établi par le client, à l'ordre du greffe du tribunal de commerce ; le courrier au client le demande, le courrier au greffe précise qu'il émane de la société.
+
+## 6. Déclarations et procuration d'immatriculation (24/12/2026)
+
+Modèle validé, à données fictives : `10_Operationnel_Immatriculation/Pouvoir___attestation_domiciliation___attestation_non_condamnation.docx`. Trois actes courts, une page chacun, titre centré gras souligné suivi de sa description entre parenthèses, sans en-tête ECA.
+
+- **Non-condamnation et filiation** : une par dirigeant ; fondement C. com. art. A. 123-51 (vérifié 24/12/2026), jamais l'arrêté du 9 février 1988 ni le décret n° 84-406, cités par d'anciens actes. Inutile si le dirigeant figure déjà au K-bis en cette qualité.
+- **Mise à disposition du siège** : signée par celui qui dispose des locaux ; adapter « propriétaire » (locataire, société) et vérifier le bail et le règlement de copropriété. Siège chez le représentant légal malgré une clause contraire : `constitution-societe`, fiche `formalites-options.md` § 2.
+- **Procuration** : liste des formalités adaptée au dossier ; signature manuscrite avec « Bon pour pouvoir », ou mention eIDAS (§ 3).

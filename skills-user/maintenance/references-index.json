@@ -364,7 +364,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 53,
+     "ligne": 54,
      "extrait": "dans le mois (CGI 635) ; l'apport d'immeuble, de fonds ou de clientèle garde ses",
      "fichier": "references/formalites-options.md"
     },
@@ -1118,13 +1118,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 84,
+     "ligne": 90,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 84,
+     "ligne": 90,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     }
@@ -1207,7 +1207,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 83,
+     "ligne": 89,
      "extrait": "- **Versions de l'art. 150-0 B ter CGI** : condition de contrôle appréciée à la date de l'apport ; règles de réinvestissement dans la version à la date de la ce",
      "fichier": "references/pieges-dates.md"
     },
@@ -1302,7 +1302,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 14,
+     "ligne": 16,
      "extrait": "- **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule. Total de pages du pied de page en champ, jamais en dur.",
      "fichier": "FORME-ACTES.md"
     },
@@ -1314,7 +1314,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 28,
+     "ligne": 29,
      "extrait": "- le régime propre au contribuable (société à l'IS : CGI art. 39 et BOI-BIC directement, sans analogie BNC inutile) ;",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -1523,19 +1523,19 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 88,
+     "ligne": 94,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 90,
+     "ligne": 96,
      "extrait": "Source à relire : CGI art. 224",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 92,
+     "ligne": 98,
      "extrait": "**Plafonnement global des niches** (règle du 10/12/2026) : dans l'impôt sur le revenu retenu pour la contribution différentielle (CGI art. 224), ne pas ajouter ",
      "fichier": "references/pieges-dates.md"
     }
@@ -1599,7 +1599,7 @@
     },
     {
      "skill": "lettre-intention",
-     "ligne": 156,
+     "ligne": 154,
      "extrait": "- Information des salariés (C. com. L. 141-23 et L. 141-28, rédaction issue de"
     },
     {
@@ -1688,7 +1688,7 @@
     },
     {
      "skill": "lettre-intention",
-     "ligne": 156,
+     "ligne": 154,
      "extrait": "- Information des salariés (C. com. L. 141-23 et L. 141-28, rédaction issue de"
     },
     {
@@ -1732,12 +1732,12 @@
     },
     {
      "skill": "lettre-intention",
-     "ligne": 163,
+     "ligne": 161,
      "extrait": "- Salariés repris de plein droit (C. trav. L. 1224-1, vérifié 23/10/2026)."
     },
     {
      "skill": "restructurations",
-     "ligne": 53,
+     "ligne": 55,
      "extrait": "- **Salariés** : contrats maintenus de plein droit (C. trav. L. 1224-1) ; CSE consulté"
     }
    ]
@@ -1800,7 +1800,7 @@
     },
     {
      "skill": "restructurations",
-     "ligne": 46,
+     "ligne": 48,
      "extrait": "le tribunal peut substituer une garantie (C. com. L. 145-16, vérifié 23/10/2026)."
     }
    ]
@@ -1916,7 +1916,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 67,
+     "ligne": 68,
      "extrait": "- cession d'une activité libérale BNC : séquestre inutile dans une opération intrafamiliale ou à soi-même (OBO, passage en SEL) ; cédée à un tiers inconnu, la p",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -2076,7 +2076,7 @@
     },
     {
      "skill": "lettre-intention",
-     "ligne": 145,
+     "ligne": 143,
      "extrait": "de L. 23-10-7 : voir § 2.3,"
     },
     {
@@ -2875,12 +2875,12 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 91,
+     "ligne": 92,
      "extrait": "suivi des seuils de changement d'activité réelle (CGI art. 221, 5) et déficits"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 106,
+     "ligne": 107,
      "extrait": "accomplit ; « Échéances » (oppositions, dépôts, seuils de l'article 221, 5 du CGI,"
     },
     {
@@ -3039,7 +3039,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 279,
+     "ligne": 281,
      "extrait": "connu (réticence dolosive, C. civ. art. 1137, al. 2) ; aucune formalité d'ordre"
     }
    ]
@@ -3376,7 +3376,7 @@
     },
     {
      "skill": "restructurations",
-     "ligne": 83,
+     "ligne": 85,
      "extrait": "art. 210 B, 2)."
     },
     {
@@ -3558,7 +3558,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 110,
+     "ligne": 111,
      "extrait": "| Trois ans | Fin de l'engagement de conservation des titres (CGI 810) |",
      "fichier": "references/formalites-options.md"
     },
@@ -3626,7 +3626,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 184,
+     "ligne": 188,
      "extrait": "tiers (L. 223-18) : elles servent à engager sa responsabilité.",
      "fichier": "references/clauses-statuts.md"
     },
@@ -4295,12 +4295,12 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 31,
+     "ligne": 32,
      "extrait": "| Associé minoritaire, nouvel associé | Prix sans méthode, approbation omise | Conséquences à la charge du dirigeant ou de l'associé (L. 223-19, L. 227-10) ; re"
     },
     {
      "skill": "conventions-intragroupe",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| SARL | Rapport du gérant ou du commissaire aux comptes, puis vote sans l'intéressé ; approbation **préalable** si le gérant n'est pas associé et qu'il n'y a p"
     },
     {
@@ -4338,7 +4338,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 69,
+     "ligne": 70,
      "extrait": "| SARL | Rapport du gérant ou du commissaire aux comptes, puis vote sans l'intéressé ; approbation **préalable** si le gérant n'est pas associé et qu'il n'y a p"
     },
     {
@@ -4384,12 +4384,12 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 31,
+     "ligne": 32,
      "extrait": "| Associé minoritaire, nouvel associé | Prix sans méthode, approbation omise | Conséquences à la charge du dirigeant ou de l'associé (L. 223-19, L. 227-10) ; re"
     },
     {
      "skill": "conventions-intragroupe",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| SAS | Rapport du commissaire ou du président, puis vote : président, dirigeant, actionnaire de plus de 10 % des droits de vote, société qui le contrôle (L. 22"
     },
     {
@@ -4428,7 +4428,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| SA | Autorisation **préalable** et motivée du conseil (L. 225-38), sauf entre sociétés détenues à 100 % (L. 225-39) ; garanties autorisées par le conseil (L. "
     },
     {
@@ -4562,12 +4562,12 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| SAS | Rapport du commissaire ou du président, puis vote : président, dirigeant, actionnaire de plus de 10 % des droits de vote, société qui le contrôle (L. 22"
     },
     {
      "skill": "conventions-intragroupe",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| SA | Autorisation **préalable** et motivée du conseil (L. 225-38), sauf entre sociétés détenues à 100 % (L. 225-39) ; garanties autorisées par le conseil (L. "
     },
     {
@@ -4607,7 +4607,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "| SAS | Rapport du commissaire ou du président, puis vote : président, dirigeant, actionnaire de plus de 10 % des droits de vote, société qui le contrôle (L. 22"
     },
     {
@@ -4761,7 +4761,7 @@
    "occurrences": [
     {
      "skill": "lettre-intention",
-     "ligne": 141,
+     "ligne": 139,
      "extrait": "- Information des salariés (C. com. L. 23-10-1 s., rédaction issue de la loi"
     },
     {
@@ -4866,7 +4866,7 @@
     },
     {
      "skill": "pacte-associes",
-     "ligne": 106,
+     "ligne": 109,
      "extrait": "3. **Prix et valorisation** : l'article 1843-4, II C. civ. ne vise que les"
     },
     {
@@ -4882,12 +4882,12 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 237,
+     "ligne": 239,
      "extrait": "formule de prix, ou cession prévue par le seul pacte : C. civ. 1843-4, II ne"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 73,
+     "ligne": 75,
      "extrait": "- **Pactes et statuts** : toute modification d'un terme ou d'une clause oblige à anticiper ses répercussions sur tout le document et à proposer la rédaction la ",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -4917,13 +4917,13 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 181,
+     "ligne": 185,
      "extrait": "(L. 223-13 et L. 223-14).",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 231,
+     "ligne": 235,
      "extrait": "héritiers plus rigoureuse que l'article L. 223-14. Chacune est nulle ou réputée",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5059,7 +5059,7 @@
     },
     {
      "skill": "restructurations",
-     "ligne": 54,
+     "ligne": 56,
      "extrait": "avant la décision (C. trav. L. 2312-8, II, 2°) (vérifiés 23/10/2026) ; accords"
     }
    ]
@@ -5215,7 +5215,7 @@
    "occurrences": [
     {
      "skill": "pacte-associes",
-     "ligne": 116,
+     "ligne": 119,
      "extrait": "cession forcée issue du pacte au pacte et à C. civ. 1592 : faute de mode de"
     },
     {
@@ -5306,7 +5306,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 176,
+     "ligne": 180,
      "extrait": "représentés, renforçables sans aller jusqu'à l'unanimité (L. 223-30). Pour un",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5444,19 +5444,19 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 198,
+     "ligne": 202,
      "extrait": "- Sans clause, l'unanimité bloque tout (C. civ. 1836, 1852). Définir décisions",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 210,
+     "ligne": 214,
      "extrait": "engagement écrit dès l'origine (C. civ. 1836).",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 228,
+     "ligne": 232,
      "extrait": "(C. civ. 1844-1) ; engagement accru sans consentement (C. civ. 1836) ; renonciation",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5542,7 +5542,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 43,
+     "ligne": 44,
      "extrait": "signature des statuts (R. 210-3), avec les mentions de l'article R. 210-4 ; en",
      "fichier": "references/formalites-options.md"
     },
@@ -5602,7 +5602,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 64,
+     "ligne": 65,
      "extrait": "calendaires de tout fait qui la modifie (R. 561-55).",
      "fichier": "references/formalites-options.md"
     },
@@ -5674,7 +5674,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 90,
+     "ligne": 91,
      "extrait": "que… », tirés des fiches : accord ou information du bailleur (C. com. L. 145-47),"
     },
     {
@@ -6280,7 +6280,7 @@
    "occurrences": [
     {
      "skill": "restructurations",
-     "ligne": 22,
+     "ligne": 24,
      "extrait": "faveur ; l'absence de motif économique valable le fait présumer (CGI art. 210-0 A,"
     },
     {
@@ -6423,7 +6423,7 @@
    "occurrences": [
     {
      "skill": "restructurations",
-     "ligne": 45,
+     "ligne": 47,
      "extrait": "nonobstant toute stipulation contraire (fusion, scission, TUP, APA selon L. 236-27) ;"
     },
     {
@@ -6599,7 +6599,7 @@
    "occurrences": [
     {
      "skill": "restructurations",
-     "ligne": 48,
+     "ligne": 50,
      "extrait": "de fusion, préservée par C. com. L. 236-15, dernier alinéa (vérifié 23/10/2026) :"
     },
     {
@@ -6634,7 +6634,7 @@
    "occurrences": [
     {
      "skill": "restructurations",
-     "ligne": 78,
+     "ligne": 80,
      "extrait": "- Date d'effet hors des bornes de C. com. L. 236-4, ou date unique sans distinguer effet"
     },
     {
@@ -6729,7 +6729,7 @@
    "occurrences": [
     {
      "skill": "restructurations",
-     "ligne": 70,
+     "ligne": 72,
      "extrait": "mentions obligatoires du projet (R. 236-1), ossature du traité, actes d'accompagnement."
     },
     {
@@ -7112,7 +7112,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 88,
+     "ligne": 94,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     }
@@ -7279,7 +7279,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 202,
+     "ligne": 206,
      "extrait": "usufruitier participe aux décisions collectives (C. civ. 1844). Clause de",
      "fichier": "references/clauses-statuts.md"
     },
@@ -7469,6 +7469,11 @@
     "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
+    {
+     "skill": "pacte-associes",
+     "ligne": 128,
+     "extrait": "1832) ; rédaction : `constitution-societe/references/clauses-statuts.md` § 2.5."
+    },
     {
      "skill": "strategie-patrimoniale",
      "ligne": 76,
@@ -7991,7 +7996,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "signaler. Caution d'une personne physique : mention de C. civ. art. 2297."
     },
     {
@@ -8473,7 +8478,7 @@
     },
     {
      "skill": "lettre-intention",
-     "ligne": 159,
+     "ligne": 157,
      "extrait": "- Droit de préemption de la commune (C. urb. L. 214-1, vérifié 23/10/2026) :"
     }
    ]
@@ -8917,8 +8922,8 @@
     },
     {
      "skill": "pacte-associes",
-     "ligne": 122,
-     "extrait": "statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,"
+     "ligne": 125,
+     "extrait": "L. 227-16 et L. 227-18). **Exclusion : dans les statuts, jamais au seul pacte**,"
     },
     {
      "skill": "redaction-acte",
@@ -9095,13 +9100,13 @@
     {
      "skill": "constitution-societe",
      "ligne": 151,
-     "extrait": "d'accord ou article 1843-4 (L. 227-18). Rédaction développée :",
+     "extrait": "d'accord ou article 1843-4 (L. 227-18). La clause",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "pacte-associes",
-     "ligne": 122,
-     "extrait": "statutaire (C. com. L. 227-16 et L. 227-18). Dans tous les cas,"
+     "ligne": 125,
+     "extrait": "L. 227-16 et L. 227-18). **Exclusion : dans les statuts, jamais au seul pacte**,"
     }
    ]
   },
@@ -10685,7 +10690,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 76,
+     "ligne": 77,
      "extrait": "| Société de personnes ou EURL à l'IS | Avant la fin du troisième mois de l'exercice ; renonciation possible, puis irrévocable après le cinquième exercice | CGI",
      "fichier": "references/formalites-options.md"
     },
@@ -10825,7 +10830,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 204,
+     "ligne": 208,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10865,7 +10870,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 204,
+     "ligne": 208,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10904,7 +10909,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 207,
+     "ligne": 211,
      "extrait": "- Obligation aux dettes (C. civ. 1857) : informer chaque associé, prévoir une",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10976,7 +10981,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 26,
+     "ligne": 28,
      "extrait": "- SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature ",
      "fichier": "FORME-ACTES.md"
     }
@@ -10999,7 +11004,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 31,
+     "ligne": 33,
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
@@ -11022,7 +11027,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 31,
+     "ligne": 33,
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
@@ -11086,7 +11091,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 72,
+     "ligne": 73,
      "extrait": "| Société civile ayant une activité économique, association | Rapport et vote sur les conventions avec un dirigeant ou une société qu'il dirige (L. 612-5) | Ceu"
     },
     {
@@ -11784,7 +11789,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 174,
+     "ligne": 178,
      "extrait": "seconde consultation sauf clause contraire (L. 223-29) ; extraordinaire,",
      "fichier": "references/clauses-statuts.md"
     }
@@ -11807,7 +11812,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 198,
+     "ligne": 202,
      "extrait": "- Sans clause, l'unanimité bloque tout (C. civ. 1836, 1852). Définir décisions",
      "fichier": "references/clauses-statuts.md"
     }
@@ -11847,7 +11852,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 181,
+     "ligne": 185,
      "extrait": "(L. 223-13 et L. 223-14).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -11882,7 +11887,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 204,
+     "ligne": 208,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -11916,7 +11921,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 74,
+     "ligne": 75,
      "extrait": "| SARL ou SAS à l'IR (cinq exercices) | Société de moins de cinq ans, non cotée, activité éligible, moins de cinquante salariés, chiffre d'affaires ou bilan inf",
      "fichier": "references/formalites-options.md"
     },
@@ -11945,7 +11950,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "| SARL de famille à l'IR (sans terme) | Parents en ligne directe, frères et sœurs, conjoints ou partenaires ; activité industrielle, commerciale, artisanale ou ",
      "fichier": "references/formalites-options.md"
     }
@@ -12052,7 +12057,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 95,
+     "ligne": 96,
      "extrait": "sécurité sociale, rien à partir de ce plafond (CSS L. 131-6-4). Ne plus",
      "fichier": "references/formalites-options.md"
     }
@@ -12313,7 +12318,7 @@
     },
     {
      "skill": "conventions-intragroupe",
-     "ligne": 36,
+     "ligne": 37,
      "extrait": "| Juge pénal | Usage contraire à l'intérêt social | Abus de biens sociaux, cinq ans et 375 000 € (L. 241-3, L. 242-6), sauf effort demandé dans un intérêt commu"
     }
    ]
@@ -12360,7 +12365,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 228,
+     "ligne": 232,
      "extrait": "(C. civ. 1844-1) ; engagement accru sans consentement (C. civ. 1836) ; renonciation",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12556,7 +12561,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 183,
+     "ligne": 187,
      "extrait": "intérêts sans juste motif (L. 223-25). Limites de pouvoirs inopposables aux",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12574,7 +12579,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 229,
+     "ligne": 233,
      "extrait": "à l'action en responsabilité contre le gérant (L. 223-22) ; majorité plus sévère",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12611,7 +12616,7 @@
     {
      "skill": "constitution-societe",
      "ligne": 24,
-     "extrait": "- Titre d'occupation exigé : bail, propriété, contrat de domiciliation (L. 123-11).",
+     "extrait": "- Titre d'occupation exigé : bail, propriété, contrat de domiciliation (L. 123-11) ;",
      "fichier": "references/formalites-options.md"
     }
    ]
@@ -12628,7 +12633,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 25,
+     "ligne": 26,
      "extrait": "- **Chez le représentant légal** (L. 123-11-1) : possible sans limite de durée si",
      "fichier": "references/formalites-options.md"
     },
@@ -12652,7 +12657,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 37,
+     "ligne": 38,
      "extrait": "francs ouvrables (R. 123-54-1). Le proposer d'office, et n'écrire l'adresse",
      "fichier": "references/formalites-options.md"
     },
@@ -12676,7 +12681,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 43,
+     "ligne": 44,
      "extrait": "signature des statuts (R. 210-3), avec les mentions de l'article R. 210-4 ; en",
      "fichier": "references/formalites-options.md"
     }
@@ -12694,7 +12699,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "trois ans (C. civ. 1839) et responsabilité solidaire des fondateurs et premiers",
      "fichier": "references/formalites-options.md"
     }
@@ -12712,7 +12717,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "dirigeants (C. civ. 1840).",
      "fichier": "references/formalites-options.md"
     }
@@ -12730,7 +12735,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 61,
+     "ligne": 62,
      "extrait": "défaut, le représentant légal (C. mon. fin. R. 561-1). Démembrement, pacte et",
      "fichier": "references/formalites-options.md"
     },
@@ -12754,7 +12759,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 66,
+     "ligne": 67,
      "extrait": "trois mois (C. mon. fin. L. 561-47), délit puni, pour les personnes physiques, au",
      "fichier": "references/formalites-options.md"
     },
@@ -12778,7 +12783,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 67,
+     "ligne": 68,
      "extrait": "titre de l'article L. 574-5 (rédaction du 28/05/2026), avec interdiction de",
      "fichier": "references/formalites-options.md"
     },
@@ -12802,7 +12807,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 92,
+     "ligne": 93,
      "extrait": "créateurs relevant de certains publics (C. trav. L. 5141-1) ou s'installant dans",
      "fichier": "references/formalites-options.md"
     }
@@ -12838,7 +12843,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 34,
+     "ligne": 35,
      "extrait": "| Liquidateur | Flux sans écrit, sans intérêt, sans remboursement | Extension de la procédure (L. 621-2), nullités de la période suspecte (L. 632-1) |"
     }
    ]
@@ -12855,7 +12860,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 34,
+     "ligne": 35,
      "extrait": "| Liquidateur | Flux sans écrit, sans intérêt, sans remboursement | Extension de la procédure (L. 621-2), nullités de la période suspecte (L. 632-1) |"
     },
     {
@@ -12890,7 +12895,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 36,
+     "ligne": 37,
      "extrait": "| Juge pénal | Usage contraire à l'intérêt social | Abus de biens sociaux, cinq ans et 375 000 € (L. 241-3, L. 242-6), sauf effort demandé dans un intérêt commu"
     }
    ]
@@ -12907,7 +12912,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| SA | Autorisation **préalable** et motivée du conseil (L. 225-38), sauf entre sociétés détenues à 100 % (L. 225-39) ; garanties autorisées par le conseil (L. "
     }
    ]
@@ -12924,7 +12929,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "| SA | Autorisation **préalable** et motivée du conseil (L. 225-38), sauf entre sociétés détenues à 100 % (L. 225-39) ; garanties autorisées par le conseil (L. "
     },
     {
@@ -12947,7 +12952,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "conditions normales (L. 223-20, L. 227-11) ne se présume pas : par défaut,"
     }
    ]
@@ -12964,7 +12969,7 @@
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
-     "ligne": 75,
+     "ligne": 76,
      "extrait": "conditions normales (L. 223-20, L. 227-11) ne se présume pas : par défaut,"
     }
    ]
@@ -15320,6 +15325,42 @@
      "fichier": "references/fiches-modifications.md"
     }
    ]
+  },
+  {
+   "id": "code-de-commerce:R. 228-10",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "R. 228-10",
+   "cle_librejustice": "r228-10",
+   "statut_verification": "a_verifier",
+   "derniere_verification": null,
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "second-cerveau",
+     "ligne": 38,
+     "extrait": "**Procédure** : formes de notification admises, date d'envoi **et** de réception pour chacune (remise, recommandé, courriel avec heure limite), changement d'adr",
+     "fichier": "CONTRATS.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:A. 123-51",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "A. 123-51",
+   "cle_librejustice": "a123-51",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-24",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "second-cerveau",
+     "ligne": 60,
+     "extrait": "- **Non-condamnation et filiation** : une par dirigeant ; fondement C. com. art. A. 123-51 (vérifié 24/12/2026), jamais l'arrêté du 9 février 1988 ni le décret ",
+     "fichier": "FORME-ACTES.md"
+    }
+   ]
   }
  ],
  "bofip": [
@@ -17394,7 +17435,7 @@
   },
   {
    "piege": "Report 150-0 B ter",
-   "verifie": "21/12/2026 — jugements, arrêt et art. 200 A lus",
+   "verifie": "24/12/2026 — décisions, art. 163-0 A et 200 A lus",
    "sources": "base Positions ECA ; rechercher toute décision postérieure, notamment du CE"
   },
   {
