@@ -64,8 +64,8 @@ Calendrier ou étapes à suivre : fiche d'une page, `references/fiche-pratique.m
 ## Courriers et messages
 
 - **Administration** (enregistrement, SIE, greffe) : gabarit « courrier ECA »
-  (`socle-eca` § 8, `FORME-ACTES.md` § 5), objet précis, références du dossier, pièces
-  listées ; signature « Le Service Juridique » si Yoann le demande ; lieu à demander.
+  (`socle-eca` § 8) ; lieu, références et signature : `FORME-ACTES.md` § 5 (« Le Service
+  Juridique » si Yoann le demande) ; objet précis, pièces listées.
 - **Collègue** : réponse en une phrase, justification courte, références vérifiées, ce
   qu'il doit faire ; une simplification qui fausse la règle est interdite.
 - **Mail client** : brouillon seulement, forme du second cerveau § 6 à la lettre.

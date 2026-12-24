@@ -195,17 +195,18 @@ références et le signaler.
 
 **Gros actes → standard M&A international** (6.1 à 6.12) : lettre d'intention,
 protocole ou promesse de cession de titres, GAP, acte définitif de cession de
-titres, compromis et acte définitif de cession de fonds, protocole d'investissement, traités
-de fusion, d'apport partiel d'actif et d'apport, transaction ou restructuration de
-même envergure (liste non limitative).
+titres, compromis et acte définitif de cession de fonds, protocole d'investissement, pacte
+d'associés, traités de fusion, d'apport partiel d'actif et d'apport, transaction ou
+restructuration de même envergure (liste non limitative).
 
 **Conventions durables entre sociétés liées, ou avec un associé ou un dirigeant**
 (22/12/2026) → même standard, proportionné à l'enjeu, sans l'appareil d'une cession ni
 annexe de vigilance dans l'acte signé : `conventions-intragroupe`.
 
 **Actes de la vie sociale → pas de standard M&A** (PV, actes unanimes, décisions
-d'associé unique, statuts, rapports de gérance, procurations) : ni définitions,
-ni règles d'interprétation, ni clauses de style, ni annexe de vigilance.
+d'associé unique, statuts, rapports de gérance, procurations) : ni article de
+définitions (définitions courtes au fil du texte), ni règles d'interprétation, ni
+clauses de style.
 Présentation validée (`FORME-ACTES.md`), texte rédigé librement à partir du
 modèle, avec l'exigence de fond d'un avocat senior ; points de vigilance dans le
 message de remise, aucune note interne sauf demande. Détail : `redaction-acte`,
@@ -292,9 +293,10 @@ poser cette seule question.
   charte réservé aux courriers et consultations) ; bleu-gris #495864 pour le seul
   bloc destinataire ; signature des courriers en noir, centrée.
 - Police Raleway sur 100 % des runs, contrôlée dans le XML (l'aperçu ne prouve
-  rien) ; un acte de la vie sociale garde la police du précédent suivi.
-- Lieu de signature : à demander s'il manque. Signataires : YD et
-  l'expert-comptable du dossier.
+  rien), actes de la vie sociale compris, même si le modèle ou le précédent suivi est
+  dans une autre police ; corps des actes en 10 pt.
+- Courriers : lieu, références et signature selon `FORME-ACTES.md` § 5. Consultations :
+  signées YD et l'expert-comptable du dossier ; lieu à demander s'il manque.
 
 ## 9. Fin de livrable
 

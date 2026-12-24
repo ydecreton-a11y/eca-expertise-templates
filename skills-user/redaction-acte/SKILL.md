@@ -34,9 +34,11 @@ tiers) : annoncer le plan en deux lignes, puis poursuivre (second cerveau § 1).
 ## Étape 3. Modèle
 
 - `INDEX-MODELES.md`, puis lecture **intégrale** du modèle ou du précédent retenu
-  (corps, tableaux, notes, champs surlignés). Repères de forme : PV d'AGE de SARL
-  → précédent « Glanworth » ; procuration → précédent « CELEFI ». Autres sources :
-  dossier client connecté, conversations passées, fiches mémoire.
+  (corps, tableaux, notes, champs surlignés). Structure et rédaction : d'abord un acte
+  de même nature déjà validé par Yoann (dossiers que nomme sa mémoire, lus dans le
+  dossier connecté) ; à défaut, au dépôt, PV d'AGE de SARL → précédent « Glanworth »,
+  procuration → précédent « CELEFI ». Leur police et leur mise en page ne se reprennent
+  pas : `FORME-ACTES.md`.
 - C'est une base de travail : références relues et corrigées, coquilles
   supprimées, mentions obligatoires complétées, clauses ajoutées ou retirées selon
   le dossier. Aucune donnée d'un autre client.
@@ -73,7 +75,8 @@ elle est exclue, question ouverte.
 « L'an …, Le …, À … heures » ; lieu, forme, capital et convocation ; « SONT PRÉSENTS
 OU REPRÉSENTÉS » avec les parts de chacun et le total ; président de séance ; ordre
 du jour ; documents déposés et déclaration du président ; lecture du rapport ;
-résolutions en titre gras souligné (« PREMIÈRE RÉSOLUTION »…), une par décision,
+résolutions en titre centré, gras souligné (« PREMIÈRE RÉSOLUTION »…), avec leur courte
+description, une par décision,
 article modifié reproduit en italique entre guillemets ; résultat du vote ; levée de
 séance ; « De tout ce que dessus… » ; mention eIDAS si signature électronique ;
 signatures. Y figurent toujours : majorité statutaire, renonciation aux délais si

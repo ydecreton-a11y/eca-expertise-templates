@@ -1188,6 +1188,64 @@ def _paras_h(chemin):
     return paras, premiers
 
 
+def _polices_h(chemin):
+    """Nombre de caractères du corps (tableaux compris) par police et par taille, styles et thème résolus."""
+    with zipfile.ZipFile(chemin) as z:
+        noms = z.namelist()
+        corps = ET.fromstring(z.read("word/document.xml")).find(W + "body")
+        styles, defaut_par, base = {}, None, None
+        if "word/styles.xml" in noms:
+            rs = ET.fromstring(z.read("word/styles.xml"))
+            base = rs.find(W + "docDefaults/" + W + "rPrDefault/" + W + "rPr")
+            for st in rs.iter(W + "style"):
+                parent = st.find(W + "basedOn")
+                styles[st.get(W + "styleId", "")] = (st.find(W + "rPr"), parent.get(W + "val") if parent is not None else None)
+                if st.get(W + "type") == "paragraph" and st.get(W + "default") in ("1", "true"):
+                    defaut_par = st.get(W + "styleId", "")
+        theme = {}
+        fichier = next((n for n in noms if re.match(r"word/theme/theme\d*\.xml$", n)), None)
+        if fichier:
+            a = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+            rt = ET.fromstring(z.read(fichier))
+            for cle, balise in (("major", "majorFont"), ("minor", "minorFont")):
+                latin = rt.find(".//" + a + balise + "/" + a + "latin")
+                theme[cle] = latin.get("typeface", "") if latin is not None else ""
+
+    def police(rpr):
+        f = rpr.find(W + "rFonts") if rpr is not None else None
+        if f is None:
+            return None
+        th = f.get(W + "asciiTheme")
+        return theme.get("major" if th.startswith("major") else "minor") if th else f.get(W + "ascii")
+
+    def taille(rpr):
+        s = rpr.find(W + "sz") if rpr is not None else None
+        return s.get(W + "val") if s is not None else None
+
+    def chaine(ident):
+        vus = set()
+        while ident in styles and ident not in vus:
+            vus.add(ident)
+            yield styles[ident][0]
+            ident = styles[ident][1]
+
+    polices, tailles = {}, {}
+    for p in corps.iter(W + "p"):
+        for r in p.iter(W + "r"):
+            n = len(re.sub(r"\s", "", "".join((x.text or "") for x in r.findall(W + "t"))))
+            if not n:
+                continue
+            rpr = r.find(W + "rPr")
+            rst = rpr.find(W + "rStyle") if rpr is not None else None
+            sources = [rpr] + (list(chaine(rst.get(W + "val"))) if rst is not None else [])
+            sources += list(chaine(_style(p) or defaut_par)) + [base]
+            f = next((v for v in map(police, sources) if v), "police par défaut de Word")
+            s = next((v for v in map(taille, sources) if v), "20")
+            polices[f] = polices.get(f, 0) + n
+            tailles[s] = tailles.get(s, 0) + n
+    return polices, tailles
+
+
 def _lieu_h(par):
     return "corps, paragraphe %d (« %s »)" % (par.rang, _court(par.texte, 45)) if par.texte.strip() else "corps, paragraphe %d" % par.rang
 
@@ -1217,7 +1275,7 @@ def module_h(chemin, blocs, constats):
                 if deux_longues:
                     constats.append(Constat("H", "information", _lieu_h(items[0]),
                         "Deux puces longues séparées par une ligne vide",
-                        "Admis pour les énumérations de deux puces longues (rappel 243 bis, conventions, pièces au greffe) ; sinon, coller les puces."))
+                        "Admis pour les énumérations de deux puces longues (conventions, pièces au greffe) ; sinon, coller les puces."))
                 else:
                     constats.append(Constat("H", "bloquant" if len(items) >= 3 else "a_verifier", _lieu_h(items[0]),
                         "Ligne vide entre des puces (%d puces, %d ligne(s) vide(s))" % (len(items), vides_entre),
@@ -1272,12 +1330,28 @@ def module_h(chemin, blocs, constats):
                 "%d « 1er » non mis en exposant" % len(premiers),
                 "Exemples : " + " | ".join(_court(t, 40) for t in premiers[:4])))
 
+        # H9 — police et taille des actes (règle du 23/12/2026, précisée le 24/12/2026)
+        polices, tailles = _polices_h(chemin)
+        total = sum(polices.values())
+        autres = {f: n for f, n in polices.items() if not f.lower().startswith("raleway") and f not in ("Symbol", "Wingdings")}
+        if total and sum(autres.values()) > 0.01 * total:
+            constats.append(Constat("H", "a_verifier", "Document",
+                "Texte dans une autre police que Raleway : " + ", ".join(
+                    "%s (%d %%)" % (f, round(100.0 * n / total)) for f, n in sorted(autres.items(), key=lambda x: -x[1])[:3] if n >= 0.005 * total),
+                "Actes, courriers et consultations en Raleway, même si le modèle ou le précédent est dans une autre police."))
+        if total and any(RE_PREMIERE.match(p.texte) for p in paras):
+            dominante = max(tailles, key=tailles.get)
+            if dominante != "20":
+                constats.append(Constat("H", "a_verifier", "Document",
+                    "Corps du PV ou de la décision en %g pt" % (float(dominante) / 2),
+                    "Règle du 23/12/2026 : 10 pt pour tous les actes."))
+
     # Règles de texte (tous formats)
     regles = [
         (re.compile(r"\b39\s+,\s*4\b|\b39,\s+4\b"), "bloquant", "« 39,4 » écrit avec une espace",
          "Écrire « article 39,4 du CGI », sans espace après la virgule (16/11/2026)."),
         (re.compile(r"\bYD\s*/\s*YD\b"), "bloquant", "Références « YD/YD »",
-         "Références « LJ/YD » : expert-comptable signataire / Yoann (16/12/2026)."),
+         "Initiales de l'expert-comptable du dossier, puis « /YD » (16 et 24/12/2026)."),
         (re.compile(r"\banciennement\b", re.I), "a_verifier", "Mention « anciennement »",
          "Déclaration de confidentialité : seule la dénomination actuelle (16/11/2026)."),
     ]
