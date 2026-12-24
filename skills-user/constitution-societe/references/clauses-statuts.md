@@ -9,7 +9,8 @@ sanctionné par la nullité (agrément, inaliénabilité, exclusion, majorités,
 pouvoirs, droits attachés aux actions). Au pacte : ce qui est confidentiel ou
 propre à certains associés (prix de sortie, engagement de non-concurrence,
 reporting, sortie conjointe ou forcée). Même mécanisme dans les deux actes :
-rédaction identique, primauté écrite, modification simultanée.
+rédaction identique, primauté écrite dans le pacte seul, modification simultanée
+(`FORME-ACTES.md` § 7).
 
 Mentions obligatoires : forme, durée (99 ans au plus), dénomination, siège,
 objet, montant du capital (C. com. L. 210-2), apports et fonctionnement
@@ -170,7 +171,7 @@ provisoire, puis dissolution pour mésentente. Trois niveaux, à cumuler :
 > tout associé peut constater le blocage par lettre recommandée avec demande
 > d'avis de réception. Les associés saisissent alors [conciliateur désigné], qui
 > dispose de trente (30) jours calendaires pour proposer une solution. À défaut
-> d'accord dans ce délai, [mécanisme du pacte / solution retenue]. »
+> d'accord dans ce délai, [solution retenue, écrite en entier ; ne pas citer le pacte, les statuts sont publics]. »
 
 ## 3. SARL
 
