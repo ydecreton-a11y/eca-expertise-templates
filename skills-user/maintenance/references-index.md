@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**579 articles** (579 vérifiés, 0 à vérifier) · 27 BOFiP · 151 décisions · 17 textes · 13 pièges datés · 16 échéances
+**579 articles** (579 vérifiés, 0 à vérifier) · 28 BOFiP · 154 décisions · 17 textes · 13 pièges datés · 16 échéances
 
 ## Échéances annoncées
 
@@ -642,6 +642,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | BOI-RFPI-BASE-10-30 | analyse-contrat | 2026-12-22 | 12/09/2012, § 20 lu |
 | BOI-BIC-AMT-20-40-30 | analyse-contrat | 2026-12-22 | 12/09/2012, § 40 lu |
 | BOI-BIC-CESS-10-20-30 | redaction-acte | 2026-12-22 | 23/11/2022, § 350 lu : réunion des parts d'une SARL entre les mains d'une personne physique |
+| BOI-RPPM-PVBMI-30-20 | socle-eca | 2026-12-24 |  |
 
 ## Jurisprudence
 
@@ -649,10 +650,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 |---|---|---|---|---|
 | Cass. com. 12/02/2025 n° 23-11.410 | juridique-annuel | report à nouveau distribuable seulement par l'assemblée approuvant les comptes de l'exercice suivant | 2026-12-21 | visa C. com. L. 235-1, abrogé au 01/10/2025 |
 | CE 09/10/2024 n° 490685 | strategie-patrimoniale | usufruit temporaire, art. 13, 5 CGI : une « prorogation » onéreuse est une première cession | 2026-12-21 |  |
-| TA Bordeaux 19/12/2024 n° 2301446 | socle-eca | existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce | 2026-12-21 |  |
+| TA Bordeaux 19/12/2024 n° 2301446 | socle-eca | existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce | 2026-12-24 |  |
 | TA Bordeaux 13/11/2025 n° 2304900 | socle-eca | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-12-21 |  |
 | TA Paris 13/02/2025 n° 2212919 | socle-eca | quotient et gains d'acquisition d'actions gratuites imposés au barème (80 quaterdecies) ; plus-value de cession distincte, quotient refusé ; ne statue pas sur 150-0 B ter, n'est pas une décision contraire à TA Bordeaux 2301446 | 2026-12-21 |  |
-| TA Paris 17/12/2025 n° 2413796 | socle-eca | 150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446 | 2026-12-21 |  |
+| TA Paris 17/12/2025 n° 2413796 | socle-eca | 150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446 | 2026-12-24 |  |
 | Cons. const. n° 2016-538 QPC du 22/04/2016 | legal-hallucination-checker, socle-eca | porte sur 150-0 D, 1 ter et 1 quater (exclusion de l'abattement des plus-values en report avant le 01/01/2013) ; conformité sous réserves des cons. 11 et 15 ; ne porte ni sur 150-0 B ter ni sur 200 A, 2 ter | 2026-12-21 |  |
 | Cass. com. 28/05/2026 n° 25-12.612 | socle-eca | ISF (885 I bis), inédit, faisceau d'indices, sans seuil chiffré | 2026-12-21 |  |
 | Cass. soc. 10/07/2002 n° 00-45.135 (publié) | analyse-contrat | conditions de validité de la clause de non-concurrence | 2026-12-21 | salarié seulement |
@@ -668,7 +669,10 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | CE 03/07/2009 n° 301299 | evaluation-titres-fonds | pas d'abattement pour non-liquidité si un engagement de rachat à dire d'expert garantit une liquidité permanente ; décote de minorité non étayée écartée | 2026-12-21 |  |
 | Cass. com. 01/04/1997 n° 95-12.723 | evaluation-titres-fonds | incidence d'une clause d'agrément appréciée au regard de ses avantages et inconvénients (10 % retenus par les juges du fond) | 2026-12-21 |  |
 | CAA Bordeaux 22/11/2016 n° 14BX03020 | evaluation-titres-fonds | clause d'agrément n'affectant pas la cessibilité : pas d'abattement ; minorité prise en compte par la pondération ; décote générale portée de 30 à 40 % pour un homme-clé | 2026-12-21 |  |
-| CAA Nantes 22/10/2024 n° 24NT00326 | socle-eca | pt 15 : quotient écarté pour une plus-value 150-0 B ter imposable en 2016 ; inédit, aucun pourvoi trouvé | 2026-12-21 |  |
+| CAA Nantes 22/10/2024 n° 24NT00326 | socle-eca | pt 15 : quotient écarté pour une plus-value 150-0 B ter imposable en 2016 ; inédit, confirme TA Rennes 2101524 ; aucun pourvoi trouvé | 2026-12-24 |  |
+| TA Rennes 06/12/2023 n° 2101524 | socle-eca | 150-0 B ter : quotient écarté (taux spécifique du 2 ter de 200 A) ; confirmé par CAA Nantes 24NT00326 | 2026-12-24 |  |
+| CAA Nantes 07/07/2023 n° 22NT01643 | socle-eca | quotient accordé par l'administration elle-même, report 150-0 B ter expiré en 2015 ; ne juge pas la question | 2026-12-24 |  |
+| CAA Marseille 17/11/2022 n° 20MA03404 | socle-eca | quotient accordé à une plus-value de cession 2014 au barème ; ne statue pas sur 150-0 B ter | 2026-12-24 |  |
 | Cass. com. 04/11/2026 n° 25-17.110 (publié) | socle-eca | 787 B : prépondérance appréciée au jour du fait générateur, par faisceau d'indices | 2026-12-21 |  |
 | CE 24/04/2019 n° 412503, Fra SCI (Lebon) | dissolution-liquidation-tup | correctif Quémener en cas de dissolution sans liquidation (1844-5) | 2026-12-21 |  |
 | CE 30/03/2026 n° 502243 (tables) | strategie-patrimoniale | 13, 5 : règles applicables à la cession d'usufruit temporaire rémunérée par des titres | 2026-12-21 |  |
