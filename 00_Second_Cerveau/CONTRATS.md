@@ -1,6 +1,6 @@
 # Contrats et gros actes : forme validée et standard de rédaction
 
-> À lire en entier avant de rédiger un contrat, au sens large : cession de titres ou de fonds, protocole, garantie, pacte, traité de fusion ou d'apport, convention de prestations, de trésorerie ou d'animation, prêt, crédit-vendeur. Ne vaut pas pour les actes de la vie sociale (`FORME-ACTES.md`).
+> À lire en entier avant de rédiger un contrat, au sens large : cession de titres ou de fonds, protocole, garantie, pacte, traité de fusion ou d'apport, convention de prestations, de trésorerie ou d'animation, prêt, crédit-vendeur, bail (§ 5). Ne vaut pas pour les actes de la vie sociale (`FORME-ACTES.md`).
 > Règles posées par Yoann le 23/12/2026, sur un acte définitif de cession d'actions dont il a corrigé lui-même la mise en page.
 
 > **Aucune trame de fond figée** (24/12/2026) : un modèle, un précédent ou un acte déjà validé est un point de départ et un plancher, jamais un résultat à reproduire. À chaque acte, repenser la structure et chaque clause pour le dossier, le camp et le droit du jour, et chercher ce qui peut être mieux que la fois précédente. Seule la mise en forme du § 1 est fixe. Exception : le pacte d'associés garde sa règle propre (`REGLES-ET-NOTES.md` § 5, clauses reprises mot pour mot). Une amélioration réutilisable est signalée à la remise, puis inscrite ici une fois validée par Yoann, à la place de l'ancienne règle.
@@ -58,3 +58,13 @@ Tout article cité ici ou repris du modèle se relit à la source avant usage.
   4. Un fait nouveau survenu entre le protocole et la réalisation (litige, contrôle) se traite dans la garantie, l'acte définitif y renvoie.
 - **Quittance limitée** aux sommes versées ce jour, quand le prix reste à ajuster ; jamais « annule et remplace » : un prix ferme et quittancé peut mettre fin au protocole (Cass. com., 25/03/2014, n° 13-15.717, inédit, lu le 24/12/2026).
 - **Prix versé en totalité au séquestre**, puis remis aux cédants dès l'inscription des titres : solution à préférer côté acquéreur, le même circuit devant figurer au protocole, à l'acte et à la convention de séquestre.
+
+## 5. Baux (24/12/2026)
+
+- **Bail commercial ou professionnel** : forme du § 1 (en-tête ECA, page de garde, sommaire, signatures seules en dernière page), définitions, interprétation, délais et notifications du § 2, note interne séparée. Pas l'appareil d'une cession. Plan annoncé en deux lignes, à valider seulement pour un bail à fort enjeu (loyer élevé, construction, plusieurs preneurs). Rédigé pour un camp ; fond : `analyse-contrat`, `bail-commercial.md`.
+- **Bail d'habitation, résidence principale, nu ou meublé** : même sérieux de rédaction, sans habillage M&A.
+  - Le support est libre, le contenu non. Le bail « respecte » le contrat type (loi n° 89-462, art. 3 ; meublé : art. 25-3) ; celui-ci admet un autre support et des clauses particulières conformes à la loi (décret n° 2015-587, annexes 1 et 2, lues le 24/12/2026 dans leur version du 01/10/2026). Rédiger donc notre propre bail, puis le confronter rubrique par rubrique au contrat type en vigueur : toute mention requise y figure.
+  - Loi d'ordre public (art. 2 et 25-3) : contrôler chaque clause, d'abord avec la liste des clauses réputées non écrites (art. 4), puis avec la jurisprudence récente. Joindre la notice d'information et les diagnostics.
+  - Mention omise : pas de nullité du bail selon plusieurs cours d'appel (Versailles, 14/10/2025, n° 24/00974), mais chaque partie peut exiger un contrat conforme et le locataire, dans certains cas, une baisse de loyer (art. 3).
+  - Location hors résidence principale, logement de fonction, bail mobilité, saisonnier : régime propre, à qualifier d'abord.
+- **Avenant ou renouvellement simple** : acte court, sans page de garde ni sommaire. **Bail notarié** : projet de clauses pour le notaire.
