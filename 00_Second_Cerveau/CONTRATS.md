@@ -3,7 +3,7 @@
 > À lire en entier avant de rédiger un contrat, au sens large : cession de titres ou de fonds, protocole, garantie, pacte, traité de fusion ou d'apport, convention de prestations, de trésorerie ou d'animation, prêt, crédit-vendeur. Ne vaut pas pour les actes de la vie sociale (`FORME-ACTES.md`).
 > Règles posées par Yoann le 23/12/2026, sur un acte définitif de cession d'actions dont il a corrigé lui-même la mise en page.
 
-> **Aucune trame de fond figée** (24/12/2026) : un modèle, un précédent ou un acte déjà validé est un point de départ et un plancher, jamais un résultat à reproduire. À chaque acte, repenser la structure et chaque clause pour le dossier, le camp et le droit du jour, et chercher ce qui peut être mieux que la fois précédente. Seule la mise en forme du § 1 est fixe. Une amélioration réutilisable est signalée à la remise, puis inscrite ici une fois validée par Yoann, à la place de l'ancienne règle.
+> **Aucune trame de fond figée** (24/12/2026) : un modèle, un précédent ou un acte déjà validé est un point de départ et un plancher, jamais un résultat à reproduire. À chaque acte, repenser la structure et chaque clause pour le dossier, le camp et le droit du jour, et chercher ce qui peut être mieux que la fois précédente. Seule la mise en forme du § 1 est fixe. Exception : le pacte d'associés garde sa règle propre (`REGLES-ET-NOTES.md` § 5, clauses reprises mot pour mot). Une amélioration réutilisable est signalée à la remise, puis inscrite ici une fois validée par Yoann, à la place de l'ancienne règle.
 
 ## 1. Mise en forme
 
