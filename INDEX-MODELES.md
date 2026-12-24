@@ -32,6 +32,7 @@ La forme validée est dans `FORME-ACTES.md`. Les fichiers ci-dessous sont des pr
 
 | Forme | Fichier | Statut |
 |---|---|---|
+| Présentation de tous statuts (sommaire, définitions, délais) | `Modele - Statuts SAS deux associes (donnees fictives).docx` | Référence de forme, validé par Yoann le 24/12/2026 |
 | SAS | `Méhuna_-_Statuts_SAS.docx`, `Decostone_-_Statuts_SAS.docx`, `EVOA IDF - Statuts SAS.docx` | Proposé (à croiser avec `DEFAUTS_CONNUS_MODELES_SAS.md`) |
 | SAS avec clauses du pacte intégrées | `EVOA IDF - Statuts_maj_clauses_pactes.docx` | Précédent |
 | SARL, constitution | `Lyre - Projet Statuts.docx` (numéraire) ; `Chante_brise_-_Projet_Statuts.docx` (numéraire, clauses de démembrement développées) ; `MNB_-_Projet_Statuts.docx` (apport de titres en nature) | Précédent |
