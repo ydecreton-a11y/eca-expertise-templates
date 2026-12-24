@@ -15,6 +15,12 @@
 - Titres d'article en capitales grasses, sous-articles numérotés en gras.
 - **Contrôle** : rendu PDF regardé page par page avant remise. Le rendu de contrôle ne pagine pas exactement comme Word : les réglages ci-dessus garantissent l'absence de coupure, pas l'aperçu. Actualiser le sommaire après toute modification.
 
+### Forme selon le poids de l'acte (24/12/2026)
+
+- **Gros actes et restructurations** (cession, garantie, fusion, scission, APA, TUP) : en-tête ECA, page de garde, sommaire, comme ci-dessus.
+- **Actes intermédiaires** (convention de trésorerie, de prestations ou de compte courant, abandon de créance, avenant) : **pas d'en-tête ECA**. Titre entre deux filets et parties dès la première page ; ni page de garde ni sommaire, sauf acte long. Même police, mêmes marges, mêmes règles contre les coupures, même pied de page. Définitions limitées aux termes utiles ; la rigueur de fond ne baisse pas.
+- **Avenant** : ce qui change, à partir de quand, ce qui reste inchangé. Il précise l'absence de novation, la priorité sur le contrat modifié et l'approbation nécessaire, renvoie aux définitions du contrat et ne le recopie pas. Vérifier l'effet sur les garanties, les plafonds et les annexes.
+
 ## 2. Définitions, interprétation, procédure, délais
 
 Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, articles 1 (Définitions), 2 (Interprétation), 14 et 15 (notification, expertise), 16 (réalisation forcée) et 42 (Stipulations diverses). S'en inspirer, l'adapter au contrat et au camp défendu, sans recopier ce qui ne sert pas.

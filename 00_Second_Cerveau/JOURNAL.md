@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 24/12/2026 : actes intermédiaires et avenants sans en-tête ECA, forme fixée (`CONTRATS.md` § 1) ; restructurations internes sans camp à défendre, sauf trois cas (`REGLES-ET-NOTES.md` § 5) ; `restructurations` et `conventions-intragroupe` alignés. Validé sur des actes fictifs. Ne vaut pas passe mensuelle des règles.
 - 24/12/2026 : aucune trame de fond figée pour les contrats et gros actes, amélioration recherchée à chaque acte (`CONTRATS.md`, en tête). Ne vaut pas passe mensuelle des règles.
 - 24/12/2026 : points de vigilance ECA toujours en note interne séparée, jamais dans l'acte qui circule (`REGLES-ET-NOTES.md` § 5, `CONTRATS.md` § 3 ; `socle-eca`, `lettre-intention`, `pacte-associes`, `acte-definitif-titres` alignés) ; remplace l'annexe finale. Forme et niveau de rédaction des gros actes validés sur un protocole de cession fictif. Ne vaut pas passe mensuelle des règles.
 - 23/12/2026 : titres de résolution centrés avec description entre parenthèses (`FORME-ACTES.md` § 1) ; rappel 243 bis en tableau et prélèvements sociaux sans taux chiffré dans le PV (`JURIDIQUE-ANNUEL.md` § 2 et § 3). Validé sur quatre actes fictifs. Ne vaut pas passe mensuelle des règles.
