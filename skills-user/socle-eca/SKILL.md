@@ -285,8 +285,8 @@ poser cette seule question.
 
 ## 8. Charte et méthode Word
 
-- Partir du gabarit du dépôt (actes : gabarit de la forme sociale ; courriers et
-  consultations : « courrier ECA » et précédents de `11_Consultations`),
+- Forme : `FORME-ACTES.md` (vie sociale), `CONTRATS.md` § 1 (contrats et gros actes),
+  « courrier ECA » (courriers et consultations) ; partir du gabarit correspondant,
   dépaqueter, injecter le corps avec les styles natifs, rempaqueter. Jamais de
   document construit de zéro si un gabarit existe.
 - Couleurs : corps **noir** partout ; titres des **actes** en noir gras (rouge
