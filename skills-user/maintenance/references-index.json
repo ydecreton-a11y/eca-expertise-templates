@@ -15594,6 +15594,15 @@
    "derniere_verification": "2026-12-22",
    "statut_verification": "verifie",
    "etat": "en vigueur"
+  },
+  {
+   "id": "BOI-RPPM-PVBMI-30-20",
+   "skills": [
+    "socle-eca"
+   ],
+   "portee_retenue": "§ 255 (18/08/2025) : apport relevant de la directive « fusions », report expirant par la cession des titres reçus, règles d'assiette et de taux de la cession",
+   "derniere_verification": "2026-12-24",
+   "statut_verification": "verifie"
   }
  ],
  "jurisprudence": [
@@ -15624,7 +15633,7 @@
     "socle-eca"
    ],
    "portee_retenue": "existe ; point 8 : plus-values du I de 150-0 B ter au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision de TA inédite, application d'espèce",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-24",
    "statut_verification": "verifie",
    "etat": "existe, inédit, rejet ; aucun appel trouvé"
   },
@@ -15654,7 +15663,7 @@
     "socle-eca"
    ],
    "portee_retenue": "150-0 B ter : plus-value au taux spécifique du 2 ter de 200 A, quotient exclu (III de 163-0 A) ; décision convergente avec TA Bordeaux 2301446",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-24",
    "statut_verification": "verifie",
    "etat": "existe, inédit, rejet ; aucun appel trouvé"
   },
@@ -15817,8 +15826,35 @@
    "skills": [
     "socle-eca"
    ],
-   "portee_retenue": "pt 15 : quotient écarté pour une plus-value 150-0 B ter imposable en 2016 ; inédit, aucun pourvoi trouvé",
-   "derniere_verification": "2026-12-21",
+   "portee_retenue": "pt 15 : quotient écarté pour une plus-value 150-0 B ter imposable en 2016 ; inédit, confirme TA Rennes 2101524 ; aucun pourvoi trouvé",
+   "derniere_verification": "2026-12-24",
+   "statut_verification": "verifie"
+  },
+  {
+   "id": "TA Rennes 06/12/2023 n° 2101524",
+   "skills": [
+    "socle-eca"
+   ],
+   "portee_retenue": "150-0 B ter : quotient écarté (taux spécifique du 2 ter de 200 A) ; confirmé par CAA Nantes 24NT00326",
+   "derniere_verification": "2026-12-24",
+   "statut_verification": "verifie"
+  },
+  {
+   "id": "CAA Nantes 07/07/2023 n° 22NT01643",
+   "skills": [
+    "socle-eca"
+   ],
+   "portee_retenue": "quotient accordé par l'administration elle-même, report 150-0 B ter expiré en 2015 ; ne juge pas la question",
+   "derniere_verification": "2026-12-24",
+   "statut_verification": "verifie"
+  },
+  {
+   "id": "CAA Marseille 17/11/2022 n° 20MA03404",
+   "skills": [
+    "socle-eca"
+   ],
+   "portee_retenue": "quotient accordé à une plus-value de cession 2014 au barème ; ne statue pas sur 150-0 B ter",
+   "derniere_verification": "2026-12-24",
    "statut_verification": "verifie"
   },
   {
