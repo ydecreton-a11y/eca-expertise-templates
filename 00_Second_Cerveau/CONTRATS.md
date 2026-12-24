@@ -48,3 +48,13 @@ Tout article cité ici ou repris du modèle se relit à la source avant usage.
 - **Mot à mot** des termes déclencheurs : « transfert » couvre le décès et la donation, « vente » non ; « sommes dues » se précise (comptant ou à terme, principal, intérêts).
 - **Points de vigilance ECA** (24/12/2026) : note interne séparée, dans son propre fichier, marquée « Note interne – ne pas transmettre ». Jamais dans l'acte qui circule, ni en annexe : elle révélerait à l'autre partie nos replis et les points faibles de notre client. Contenu, en deux pages environ : camp défendu ; clauses qui seront contestées et replis ; ce qui est certain, avec les sources ; ce qui reste incertain ; vérifications avant signature.
 - **Texte déjà validé avec un tiers** : ne modifier que le nécessaire et donner, à la remise, la liste **complète** des changements, en séparant corrections, demandes du client et ajouts de Claude. Pas de version à modifications apparentes, sauf demande.
+
+## 4. Cession de titres : protocole, garantie, acte définitif (24/12/2026)
+
+- **La garantie d'actif et de passif est un acte à part entière** : page de garde, sommaire, comparution complète, exposé, définitions, notifications, différends, annexes et signatures propres. Jamais de simples articles insérés dans l'acte de cession, ni un texte qui ne se comprend qu'avec lui.
+  1. **Au protocole** : projet en annexe, qui vise le protocole.
+  2. **À la réalisation** : version définitive signée le même jour que l'acte définitif, qui vise le protocole et l'acte définitif, puis annexée à celui-ci. Jamais signée après la cession (condition fiscale : skill `gap`, `fiscalite-delais.md` § 2.3).
+  3. **Entre les deux** : le projet annexé est un texte arrêté, non une ébauche. Côté acquéreur, le protocole oblige les cédants à le signer et prévoit qu'il les engage de plein droit si la cession se réalise sans leur signature.
+  4. Un fait nouveau survenu entre le protocole et la réalisation (litige, contrôle) se traite dans la garantie, l'acte définitif y renvoie.
+- **Quittance limitée** aux sommes versées ce jour, quand le prix reste à ajuster ; jamais « annule et remplace » : un prix ferme et quittancé peut mettre fin au protocole (Cass. com., 25/03/2014, n° 13-15.717, inédit, lu le 24/12/2026).
+- **Prix versé en totalité au séquestre**, puis remis aux cédants dès l'inscription des titres : solution à préférer côté acquéreur, le même circuit devant figurer au protocole, à l'acte et à la convention de séquestre.

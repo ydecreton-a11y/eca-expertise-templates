@@ -49,10 +49,23 @@ Cass. com. 12/10/2022, n° 21-12.702, inédit — cassation pour défaut de rép
 aux conclusions qui invoquaient une comptabilité délibérément inexacte ;
 vérifié 26/10/2026).
 
-⚠️ INCERTAIN — portée exacte : aucune décision de principe propre à la GAP sur
-l'inopposabilité du plafond, de la franchise et du délai de notification en cas
-de dol n'a été trouvée le 26/10/2026 (Pourvoi, Légifrance). Rechercher la
-jurisprudence la plus récente avant de l'affirmer au client.
+**Dol** : l'action indemnitaire fondée sur le dol est délictuelle, et la clause
+limitative d'indemnisation de la garantie accessoire à la cession ne peut lui être
+opposée (Cass. 1re civ. 05/07/2017, n° 16-13.407, inédit, rejet — vérifié
+24/12/2026).
+⚠️ INCERTAIN — sur le terrain contractuel, effet du dol sur le délai de
+notification : une réclamation hors forme et hors délai a fait perdre la garantie
+malgré la dissimulation alléguée (Cass. com. 09/07/2013, n° 12-19.108, inédit —
+vérifié 24/12/2026). Fonder l'action sur le dol en plus de la garantie.
+
+**Connaissance du fait par l'acquéreur** : elle n'écarte pas la garantie si la
+convention ne le prévoit pas (Cass. com. 14/12/2010, n° 09-68.868 ; 12/05/2015,
+n° 14-13.234, inédits — vérifiés 24/12/2026).
+
+**Garantie solidaire et conjoint** : la garantie qui forme un tout avec la cession
+n'est pas un engagement unilatéral ; ni l'article 1326 ancien, ni l'article 1415 du
+Code civil ne s'y appliquent, même entre cédants solidaires (Cass. 1re civ.
+20/09/2012, n° 11-13.144, inédit, rejet — vérifié 24/12/2026).
 
 - *Pro cédant* — inutile de bâtir la stratégie sur une clause d'exclusivité de
   recours : elle a un effet dissuasif, pas un effet juridique en cas de dol.

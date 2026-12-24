@@ -88,10 +88,10 @@ style) ; points de vigilance en note interne séparée, jamais dans l'acte.
     protocole maintenu (expressément), exemple chiffré à jour.
 7.  Paiement — virement, séquestre (montant, séquestre désigné, libération),
     crédit-vendeur (échéancier, intérêts, déchéance du terme, sûretés :
-    nantissement des titres, caution) ; quittance correspondante.
+    nantissement des titres, caution) ; quittance limitée aux sommes versées.
 8.  Déclarations et garanties — réitération à la Date de Réalisation
     (« bring-down ») ou mise à jour de l'annexe de divulgation ; renvoi à la
-    GAP signée le même jour.
+    GAP, acte autonome signé le même jour (`CONTRATS.md` § 4).
 9.  Comptes courants — remboursement, cession de la créance (prix distinct ;
     C. civ. 1321 s., vérifié 23/10/2026 pour 1321 : consentement du débiteur
     cédé non requis sauf incessibilité ; lire 1322 à 1326 pour la forme et
@@ -109,7 +109,7 @@ style) ; points de vigilance en note interne séparée, jamais dans l'acte.
 15. Notifications, intégralité (à articuler avec la survie : l'intégralité ne
     doit jamais écraser le protocole), divisibilité, signature électronique.
 16. Loi applicable, juridiction (identiques au protocole).
-17. Annexes — tableau des conditions et pièces, ordre de mouvement, GAP,
+17. Annexes — tableau des conditions et pièces, ordre de mouvement, GAP signée,
     quittance, état des comptes courants, calcul du prix définitif.
 ```
 

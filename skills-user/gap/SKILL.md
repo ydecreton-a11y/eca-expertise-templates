@@ -41,7 +41,8 @@ garant.
    perd l'essentiel de son objet fiscal.
 3. **Durée fiscale et sociale** plus courte que le délai de reprise, ou courant de la
    signature et non du closing ; période de garantie confondue avec le délai pour agir.
-4. **Déchéance pour notification tardive** : elle s'applique si elle est expresse. Fait
+4. **Déchéance pour notification tardive** : elle s'applique si elle est expresse. Auteur de
+   la réclamation : le bénéficiaire, non la cible (Cass. com. 09/07/2013, n° 12-19.108). Fait
    générateur, forme, preuve et sanction à trancher.
 5. **Effet de la due diligence et de la divulgation** laissé au silence ; « à la
    connaissance du Cédant » accepté sur les comptes, la fiscalité ou les titres.
@@ -71,6 +72,9 @@ POSTURE ; signable en l'état ? conditions minimales
 ```
 
 ### 4.2 Projet à émettre
+
+Acte autonome : projet arrêté annexé au protocole, puis version définitive signée avec
+l'acte définitif et annexée à celui-ci (`CONTRATS.md` § 4).
 
 Texte intégral au standard du `socle-eca` § 6, renvois cohérents avec le protocole,
 précédé d'une note d'intention d'une page à Yoann (position sur chaque curseur, replis,
