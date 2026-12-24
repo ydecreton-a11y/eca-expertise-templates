@@ -230,7 +230,8 @@ second cerveau § 5 (effets directs et indirects, repli, contentieux).
 5. **Procédure** : notifications, règlement des différends, droit applicable.
 6. **Clauses de style** : intégralité, divisibilité, non-renonciation, frais,
    cession du contrat, exemplaires, signature électronique.
-7. **Annexe finale « Points de vigilance ECA »**, non contractuelle.
+7. **Note interne « Points de vigilance ECA »**, dans un fichier séparé : jamais dans
+   l'acte qui circule ni dans ses annexes (24/12/2026 ; contenu : `CONTRATS.md` § 3).
 8. **Niveau de détail** complet par défaut, calibré sur le risque réel.
 9. **Option la plus sécurisante d'emblée** : cascades et solutions de repli.
 10. **Répercussions** : toute clause modifiée est propagée dans tout l'acte (ex.

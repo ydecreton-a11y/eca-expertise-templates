@@ -68,7 +68,7 @@ Réalisation » sans exiger d'acte réitératif, l'acte définitif reste utile
 ## Phase 2 — Ossature imposée de l'acte de réitération
 
 Standard du socle § 6 (définitions, délais qualifiés, procédure, clauses de
-style, annexe « Points de vigilance ECA »).
+style) ; points de vigilance en note interne séparée, jamais dans l'acte.
 
 ```
 1.  Comparution et pouvoirs — mêmes parties qu'au protocole, ou substitué

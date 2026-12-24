@@ -130,8 +130,6 @@ décision de négociation à consigner dans la note d'intention.
     1114 C. civ. et ne forme ni vente ni promesse
 15. Durée de validité, acceptation, caducité
 16. Droit applicable, juridiction
-17. Annexe « Points de vigilance ECA » (document interne, retiré de la
-    version transmise à l'autre camp)
 ```
 
 ### Annexe A — Titres
@@ -185,7 +183,7 @@ conditions annoncées). Si une DD est prévue : `due-diligence-juridique`.
 
 ## Remise
 
-Note d'intention à Yoann : test de requalification, position sur chaque curseur, replis.
+Note interne « Points de vigilance ECA », dans un fichier séparé, à Yoann seul : test de requalification, position sur chaque curseur, replis.
 Liste des clauses fermes cohérente avec le corps du texte ; exclusivité et validité datées ;
 calendrier compatible avec l'information des salariés, l'agrément, la préemption et
 l'accord du bailleur. « Échéances » : fin d'exclusivité, fin de validité, étapes. Puis
