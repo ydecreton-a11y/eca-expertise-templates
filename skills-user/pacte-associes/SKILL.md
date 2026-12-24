@@ -104,7 +104,8 @@ de Yoann. **Ne rien rédiger avant.**
    définis du dossier et aux options retenues ; supprimer les options non
    retenues et les notes d'utilisation.
 2. Appliquer le standard du socle § 6 (définitions, interprétation, délais
-   qualifiés, procédure, clauses de style, annexe « Points de vigilance ECA »).
+   qualifiés, procédure, clauses de style) ; points de vigilance en note interne
+   séparée, jamais dans le pacte.
 3. **Prix et valorisation** : l'article 1843-4, II C. civ. ne vise que les
    cessions ou rachats prévus par **les statuts** sans valeur déterminée ni
    déterminable. Il ne joue pas de plein droit si une formule rend la valeur
