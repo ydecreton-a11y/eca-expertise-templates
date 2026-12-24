@@ -34,11 +34,9 @@ tiers) : annoncer le plan en deux lignes, puis poursuivre (second cerveau § 1).
 ## Étape 3. Modèle
 
 - `INDEX-MODELES.md`, puis lecture **intégrale** du modèle ou du précédent retenu
-  (corps, tableaux, notes, champs surlignés). Structure et rédaction : d'abord un acte
-  de même nature déjà validé par Yoann (dossiers que nomme sa mémoire, lus dans le
-  dossier connecté) ; à défaut, au dépôt, PV d'AGE de SARL → précédent « Glanworth »,
-  procuration → précédent « CELEFI ». Leur police et leur mise en page ne se reprennent
-  pas : `FORME-ACTES.md`.
+  (corps, tableaux, notes, champs surlignés). La forme est celle de
+  `FORME-ACTES.md`, jamais celle d'un modèle ; le contenu se rédige librement. Un acte
+  déjà validé par Yoann sert seulement à vérifier qu'aucune mention utile ne manque.
 - C'est une base de travail : références relues et corrigées, coquilles
   supprimées, mentions obligatoires complétées, clauses ajoutées ou retirées selon
   le dossier. Aucune donnée d'un autre client.
