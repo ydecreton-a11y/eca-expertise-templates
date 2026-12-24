@@ -100,6 +100,7 @@ Statut : séquences proposées comme référence de structure (Garages Lucas / D
 | Convention de commissionnement internationale (commettant belge) | `SERET_-_Contrat_2026.docx` | Précédent |
 | Convention d'exercice libéral en SEL | `SEL J. LECAT - Convent°_exercice libéral_ Dr Boniface.pdf` | Précédent |
 | Prêt de consommation d'une part | `SEL J. LECAT - Prêt_Consommation_1 part.pdf` | Précédent |
+| Convention de quasi-usufruit (réserves, substance des titres, prix de vente, usufruit successoral), trame à variantes avec bordereau, état annuel, mentions du PV et quittance | `Trame - Convention de quasi-usufruit.docx` ; choix des variantes et vigilance : `Note interne - Convention de quasi-usufruit - ne pas transmettre.docx` | Proposé (24/12/2026) |
 
 ## Opérationnel (`10_Operationnel_Immatriculation`)
 
