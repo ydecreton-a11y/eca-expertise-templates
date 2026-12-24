@@ -46,7 +46,8 @@ CODES = [
     (r'\bCCH\b', 'code-de-la-construction-et-de-l-habitation'),
 ]
 ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:AA|FA|A|B|C|D|E|F|G|H|O|[LNR](?!\.)|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies-0|terdecies|quaterdecies|quindecies)\b(?:\s(?:AA|AB|AC|A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
-REMAP = {('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
+REMAP = {('code-de-commerce', '123-51'): ('code-de-commerce', 'A. 123-51'),
+         ('code-civil', 'L. 221-14'): ('code-de-commerce', 'L. 221-14'),
          ('code-de-la-securite-sociale', '223 sexies'): (CGI, '223 sexies'),
          ('code-de-la-securite-sociale', '224'): (CGI, '224'),
          (CGI, 'L. 80 A'): ('livre-des-procedures-fiscales', 'L. 80 A'),

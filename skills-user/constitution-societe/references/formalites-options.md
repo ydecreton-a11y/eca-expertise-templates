@@ -21,7 +21,8 @@ dépositaire (L. 225-15) ; en SARL, ils portent mention du dépôt (R. 223-3).
 
 ## 2. Siège
 
-- Titre d'occupation exigé : bail, propriété, contrat de domiciliation (L. 123-11).
+- Titre d'occupation exigé : bail, propriété, contrat de domiciliation (L. 123-11) ;
+  attestation de mise à disposition, non-condamnation et procuration : `FORME-ACTES.md` § 6.
 - **Chez le représentant légal** (L. 123-11-1) : possible sans limite de durée si
   ni la loi, ni le bail, ni le règlement de copropriété ne s'y opposent ; sinon
   cinq ans au plus à compter de la création, sans dépasser le terme de

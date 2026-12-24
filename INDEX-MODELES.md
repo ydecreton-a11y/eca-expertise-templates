@@ -109,7 +109,7 @@ Statut : séquences à consulter, sans trame figée ; forme et standard : `CONTR
 | Usage | Fichier | Statut |
 |---|---|---|
 | Devis de constitution (charte ECA) | `Devis_ECA_Constitution_SAS.docx` | Référence de forme |
-| Pouvoir, attestation de domiciliation, de non-condamnation | `Pouvoir___attestation_domiciliation___attestation_non_condamnation.docx` | Proposé |
+| Déclaration de non-condamnation et de filiation, attestation de mise à disposition du siège, procuration guichet unique et greffe | `Pouvoir___attestation_domiciliation___attestation_non_condamnation.docx` | Référence, validé par Yoann le 24/12/2026 (données fictives) ; variantes : `FORME-ACTES.md` § 6 |
 | Courrier au greffe : paraphe du registre des mouvements de titres | `co greffe RMT.docx` | Proposé |
 | Guide création d'entreprise et chômage | `Guide_Creation_entreprise_chomage.md` | Documentation |
 

@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**579 articles** (579 vérifiés, 0 à vérifier) · 28 BOFiP · 154 décisions · 17 textes · 13 pièges datés · 16 échéances
+**581 articles** (580 vérifiés, 1 à vérifier) · 28 BOFiP · 154 décisions · 17 textes · 13 pièges datés · 16 échéances
 
 ## Échéances annoncées
 
@@ -64,7 +64,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1641 | 2026-12-21 | VIGUEUR | gap |
 | code-civil | 1690 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
 | code-civil | 1719 | 2026-12-22 |  | analyse-contrat |
-| code-civil | 1832 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-civil | 1832 | 2026-12-21 | VIGUEUR | pacte-associes, strategie-patrimoniale |
 | code-civil | 1832-1 | 2026-12-22 |  | constitution-societe |
 | code-civil | 1832-2 | 2026-12-21 | VIGUEUR | constitution-societe, operations-capital, redaction-acte, sci-patrimoniale |
 | code-civil | 1835 | 2026-12-22 |  | constitution-societe |
@@ -111,6 +111,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 893 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-civil | 929 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
 | code-civil | 930 | 2026-12-21 | VIGUEUR | strategie-patrimoniale |
+| code-de-commerce | A. 123-51 | 2026-12-24 |  | second-cerveau |
 | code-de-commerce | D. 230-1 | 2026-12-22 | VIGUEUR | second-cerveau |
 | code-de-commerce | L. 121-4 | 2026-12-22 |  | constitution-societe |
 | code-de-commerce | L. 121-8 | 2026-12-22 |  | constitution-societe |
@@ -358,6 +359,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | R. 225-166 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | R. 225-166-1 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | R. 225-64 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | R. 228-10 | à vérifier |  | second-cerveau |
 | code-de-commerce | R. 236-1 | 2026-12-21 | VIGUEUR | restructurations |
 | code-de-commerce | R. 236-11 | 2026-12-21 | VIGUEUR | restructurations |
 | code-de-commerce | R. 236-2 | 2026-12-21 | VIGUEUR | restructurations |
@@ -840,5 +842,5 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Cession de titres à prépondérance immobilière : forme à peine de nullité | 21/12/2026 — textes et réponse lus en entier | C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; ordonnance n° 45-2138, art. 22, 2° ; loi n° 71-1130, art. 59 ; Rép. min. n° 17718, JOAN 08/12/2026, p. 11494 |
 | Taxe de 3 % sur les immeubles des entités juridiques | 21/12/2026 — loi n° 2026-534, art. 102 | CGI art. 990 D à 990 FA |
 | Conservation des pièces fiscales | 21/12/2026 — version au 01/01/2027 lue | LPF art. L. 102 B (loi n° 2026-534, art. 36) |
-| Report 150-0 B ter | 21/12/2026 — jugements, arrêt et art. 200 A lus | base Positions ECA ; rechercher toute décision postérieure, notamment du CE |
+| Report 150-0 B ter | 24/12/2026 — décisions, art. 163-0 A et 200 A lus | base Positions ECA ; rechercher toute décision postérieure, notamment du CE |
 | CDHR (contribution différentielle) | 21/12/2026 — version au 21/02/2026, LF 2026 art. 2 | CGI art. 224 |
