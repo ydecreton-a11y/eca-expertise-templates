@@ -64,6 +64,9 @@ cours) : c'est ce que le client n'a pas demandé et qu'il reprochera.
 
 ## Étape 5. Statuts et refontes
 
+Refonte : présentation des statuts (`FORME-ACTES.md` § 7), pacte contrôlé en parallèle.
+Simple modification d'article : la présentation en place est conservée.
+
 Avant rédaction, tableau court : clause, option retenue, justification, risque si
 elle est exclue, question ouverte.
 

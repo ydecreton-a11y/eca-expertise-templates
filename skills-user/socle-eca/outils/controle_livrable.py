@@ -493,6 +493,7 @@ RE_DELAI = re.compile(
     % (LETTRE, MOT_NOMBRE_RE, MOT_NOMBRE_RE, LETTRE), re.IGNORECASE)
 RE_QUALIF = re.compile(r"^\s*(?:ouvr[ée]s?|ouvrables?|calendaires?|calendaire|francs?|pleins?\s+et\s+entiers|entiers\s+et\s+cons[ée]cutifs)\b",
                        re.IGNORECASE)
+RE_JOURS_TERME = re.compile(r"[«\"“]\s*Jours?\s*[»\"”]\s*[:–—-]?\s*[^.;]{0,60}\b(?:calendaires?|ouvr[ée]s?|ouvrables?)\b")
 RE_JOUR_DEFINI = re.compile(r"\bJours?\s+(Ouvr[ée]s?|Ouvrables?|Calendaires?)\b")
 
 
@@ -521,6 +522,9 @@ def module_a(blocs, constats):
             suite = b.texte[m.end():m.end() + 40]
             mot_jour = m.group(3)
             if RE_QUALIF.match(suite):
+                continue
+            if mot_jour[:1] == "J" and RE_JOURS_TERME.search(texte_total):
+                # « Jours », terme défini avec sa nature (statuts, FORME-ACTES § 7) : délai qualifié.
                 continue
             avant_m = b.texte[:m.start()]
             dans_citation = avant_m.count("«") > avant_m.count("»") or avant_m.count("“") > avant_m.count("”")
