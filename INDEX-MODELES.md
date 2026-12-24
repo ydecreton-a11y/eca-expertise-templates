@@ -15,8 +15,8 @@
 
 | Acte | Fichier | Statut |
 |---|---|---|
-| PV d'AGE de SARL | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` | Référence (`socle-eca` § 6, précédent « Glanworth ») |
-| Procuration / pouvoir guichet unique | `05_PV_Decisions/CELEFI_Pouvoir_guichet_unique_INPI.docx` | Référence (`socle-eca` § 6, précédent « CELEFI ») ; sert aussi au banc d'essai du contrôleur |
+| PV d'AGE de SARL | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` | Référence de structure à défaut d'un acte validé plus récent (`redaction-acte`, étape 3) ; police et mise en page : `FORME-ACTES.md` |
+| Procuration / pouvoir guichet unique | `05_PV_Decisions/CELEFI_Pouvoir_guichet_unique_INPI.docx` | Référence de structure à défaut d'un acte validé plus récent (`redaction-acte`, étape 3) ; police et mise en page : `FORME-ACTES.md` ; sert aussi au banc d'essai du contrôleur |
 | PV d'AGE de modifications statutaires (SAS) | `05_PV_Decisions/CELEFI_PV_AGE_modifications_statutaires.docx` | Proposé |
 | Réduction de capital par rachat et annulation de parts (SARL), dossier complet | `05_PV_Decisions/Glanworth_-_AGE_10_09_2025.docx` (AGE sous condition suspensive), puis `05_PV_Decisions/Glanworth_-_PV_réduc_k_soc.doc` (décision de la gérante constatant la réalisation) ; crédit-vendeur et abandon de compte courant liés en `07_Sortie_Associe_Liquidation` | Précédent ; rédactions à jour : `operations-capital`. Ne pas reprendre ses deux actes distincts (rachat, puis réduction), qui rendent le rachat passible du droit de cession |
 | Transformation d'une SAS en SARL (SARL en SAS : voir « Actes sans modèle ») | `05_PV_Decisions/EvoaNord_-_PV_transformation_SARL.docx` ; statuts : `01_Statuts/EvoaNord_-_Projet_Statuts.docx` | Précédent |

@@ -24,7 +24,7 @@
 - Œuvres d'artistes vivants (CGI 238 bis AB, vérifié 22/12/2026) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture de l'exercice suivant ; en cas de perte, dotation par le débit du report à nouveau débiteur, toutes autres possibilités d'imputation épuisées (BOFiP, § 120) ; ventilation par exercice jointe à la liasse.
 - Frais de greffe : montant saisi par Yoann après vérification, jamais repris de mémoire.
 - Courriers d'accompagnement (16/12/2026, consigne stricte permanente) : le courrier au client et le courrier au greffe sont toujours établis sur l'en-tête ECA (modèle « courrier ECA » du dépôt). Le rapport spécial sur les conventions n'est jamais oublié. Aucune note interne n'accompagne les actes, sauf demande de Yoann : les alertes figurent dans le message de remise.
-- Approbation des comptes d'une SARL ou SELARL (16/12/2026) : assemblée réellement tenue, selon la pratique de Yoann (pas d'acte unanime pour l'approbation). Dossiers dématérialisés : mêmes courriers (le cabinet avance les frais en cas de dépôt en ligne et les refacture).
+- Approbation des comptes d'une SARL ou SELARL (16/12/2026) : assemblée réellement tenue, selon la pratique de Yoann (pas d'acte unanime pour l'approbation). Dépôt des comptes : en principe sur papier, avec le chèque du client ; dépôt en ligne, rare : mêmes courriers, le cabinet avance les frais et les refacture.
 
 ## 3. Points de fond relevés à la source (30/11/2026)
 
@@ -38,7 +38,7 @@
 
 - Commissaire aux comptes : seuils de la société seule (D. 221-5 : 5 M€ de bilan, 10 M€ de chiffre d'affaires, 50 salariés, deux critères sur trois à la clôture d'un exercice) ; seuils de groupe en cumul (L. 821-43, D. 821-171) et seuils des sociétés contrôlées (D. 821-172 : 2,5 M€, 5 M€, 25 salariés) ; sociétés détenues par une même personne physique : chiffres additionnés et cas signalé « à analyser » (question non tranchée par les textes).
 - Conventions entre sociétés liées : rapprochement des deux comptabilités (loyers, intérêts, soldes de comptes courants) et procédure dans chacune.
-- Associé ou dirigeant salarié, créances rattachées à des participations, abondements d'épargne salariale, compte courant débiteur, conventions réglementées, mandats arrivant à échéance, capital à jour, seuils de confidentialité recalculés chaque année.
+- Associé ou dirigeant salarié (rémunération lue dans l'outil comptable, à défaut fiche de paie demandée), créances rattachées à des participations, abondements d'épargne salariale, compte courant débiteur, conventions réglementées, mandats arrivant à échéance, capital à jour, seuils de confidentialité recalculés chaque année.
 
 ## 5. Fonctionnement du suivi
 

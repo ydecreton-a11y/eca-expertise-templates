@@ -18,9 +18,25 @@ import tempfile
 import zipfile
 
 from docx import Document
+from docx.oxml.ns import qn
+from docx.shared import Pt
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(os.path.dirname(ICI), "controle_livrable.py")
+
+
+def en_raleway(d):
+    """Styles du document en Raleway 10 pt (règle du 23/12/2026), pour les versions propres."""
+    for st in d.styles:
+        rpr = st.element.find(qn("w:rPr"))
+        fontes = rpr.find(qn("w:rFonts")) if rpr is not None else None
+        if fontes is not None:
+            for a in list(fontes.attrib):
+                del fontes.attrib[a]
+            for a in ("ascii", "hAnsi", "eastAsia", "cs"):
+                fontes.set(qn("w:" + a), "Raleway")
+    d.styles["Normal"].font.name, d.styles["Normal"].font.size = "Raleway", Pt(10)
+    return d
 
 
 def doc_protocole(errone):
@@ -223,6 +239,7 @@ ATTENDU = {
         ("F", "bloquant", "Numérotation discontinue"), ("F", "a_verifier", "2.2 attendu"),
         ("F", "a_verifier", "article 7"), ("F", "a_verifier", "« Garantie » jamais utilisé"),
         ("F", "a_verifier", "« Prix » défini plusieurs fois"), ("F", "a_verifier", "« Date de Réalisation »"),
+        ("H", "a_verifier", "autre police que Raleway"),
     ],
     "pacte_errone.docx": [
         ("A", "bloquant", "trente jours"), ("D", "bloquant", "[PERSONNE_1]"),
@@ -260,11 +277,11 @@ def main():
         p_err = os.path.join(dossier, "%s_%s.docx" % (nom, suff_err))
         p_ok = os.path.join(dossier, "%s_propre.docx" % nom)
         fabrique(True).save(p_err)
-        fabrique(False).save(p_ok)
+        en_raleway(fabrique(False)).save(p_ok)
         if nom == "protocole":
             ajouter_suivi_et_commentaire(p_err)
     doc_structure(True).save(os.path.join(dossier, "structure_erronee.docx"))
-    doc_structure(False).save(os.path.join(dossier, "structure_propre.docx"))
+    en_raleway(doc_structure(False)).save(os.path.join(dossier, "structure_propre.docx"))
     modele = docs_modele(dossier)
 
     total, trouves, faux = 0, 0, []

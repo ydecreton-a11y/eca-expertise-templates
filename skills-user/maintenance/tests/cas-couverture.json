@@ -73,13 +73,15 @@
    "Pas de standard M&A": "re:pas de standard m&a|sans standard m&a|pas d'appareil formel m&a",
    "Modèle Glanworth": "glanworth",
    "Contrôleur avec le modèle": "--modele",
-   "Exposant": "1er » en exposant"
+   "Exposant": "1er » en exposant",
+   "Police et taille des actes": "raleway 10 pt"
   }
  },
  {
   "cas": "3. Projet de GAP reçu, camp acquéreur",
   "charge": [
    "00_Second_Cerveau/REGLES-ET-NOTES.md",
+   "00_Second_Cerveau/CONTRATS.md",
    "skills-user/socle-eca/SKILL.md",
    "skills-user/positions-eca/SKILL.md",
    "skills-user/legal-hallucination-checker/SKILL.md",
@@ -118,7 +120,10 @@
    "Conduite du contrôle fiscal": "conduite du controle fiscal",
    "Déclarations absentes": "clause balai",
    "Contrepartie de chaque concession": "re:contrepartie",
-   "Cohérence avec le protocole": "re:protocole ↔ gap|loi ↔ protocole"
+   "Cohérence avec le protocole": "re:protocole ↔ gap|loi ↔ protocole",
+   "Vigilance hors de l'acte qui circule": "note interne – ne pas transmettre",
+   "Aucune coupure en bas de page": "aucune coupure en bas de page",
+   "GAP : acte à part entière": "acte a part entiere"
   }
  },
  {
@@ -167,13 +172,16 @@
    "Libellé en gras, montant non gras": "montant non gras",
    "Trésorerie du dividende": "l. 232-13",
    "Signature électronique": "signe electroniquement",
-   "39,4 sans espace": "sans espace apres la virgule"
+   "39,4 sans espace": "sans espace apres la virgule",
+   "Courriers : lieu par défaut": "saint-nicolas, le",
+   "Courriers : initiales du dossier": "initiales de l'expert-comptable du dossier"
   }
  },
  {
   "cas": "5. Compromis de cession d'un fonds de commerce, camp acquéreur",
   "charge": [
    "00_Second_Cerveau/REGLES-ET-NOTES.md",
+   "00_Second_Cerveau/CONTRATS.md",
    "skills-user/socle-eca/SKILL.md",
    "skills-user/positions-eca/SKILL.md",
    "skills-user/legal-hallucination-checker/SKILL.md",
@@ -204,7 +212,9 @@
    "Date butoir": "date butoir",
    "Frais de conseil hors prix": "incorpores au prix",
    "Standard M&A": "standard m&a",
-   "Délais qualifiés": "re:ouvres"
+   "Délais qualifiés": "re:ouvres",
+   "Vigilance hors de l'acte qui circule": "note interne – ne pas transmettre",
+   "Aucune coupure en bas de page": "aucune coupure en bas de page"
   }
  },
  {

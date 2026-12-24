@@ -116,8 +116,9 @@ Objet : aucune règle de Yoann contredite par un skill, règles mécaniques
 contrôlées par l'outil, **et aucune règle recopiée** : les skills renvoient au
 second cerveau.
 
-1. **Périmètre** : lire en entier `REGLES-ET-NOTES.md`, `FORME-ACTES.md` et
-   `JURIDIQUE-ANNUEL.md` ; ne traiter que les règles ajoutées ou modifiées depuis la
+1. **Périmètre** : lire en entier `REGLES-ET-NOTES.md` et chaque fichier de règles que
+   son tableau désigne (`FORME-ACTES.md`, `CONTRATS.md`, `JURIDIQUE-ANNUEL.md`, et tout
+   fichier ajouté depuis) ; ne traiter que les règles ajoutées ou modifiées depuis la
    dernière ligne « Passe des règles du … » de `JOURNAL.md` (journal et historique git
    du dossier). Règle déjà intégrée le jour où Yoann l'a donnée : vérifier seulement
    qu'aucun skill ne la contredit.

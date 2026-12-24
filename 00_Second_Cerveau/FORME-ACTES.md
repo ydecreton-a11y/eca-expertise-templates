@@ -7,7 +7,7 @@
 ## 1. Règles communes
 
 - **Définitions courtes** (23/12/2026) : dans les PV, actes unanimes et décisions, définir au fil du texte, à la première mention, les quelques termes qui reviennent (« la Société », « l'Assemblée », « les Associés », « le Président »…), puis les employer partout avec la majuscule. Pas d'article de définitions ni de règles d'interprétation : ils restent réservés aux gros actes. Précise le `socle-eca` § 6.0.
-- **Taille du texte** (23/12/2026) : corps en 10 pt pour tous les actes, même si le modèle ou le précédent est en 11. Les courriers gardent la taille de leur modèle.
+- **Police et taille** (23/12/2026, précisé le 24/12/2026) : corps en Raleway 10 pt pour tous les actes, même si le modèle ou le précédent est dans une autre police (Times New Roman, Calibri) ou une autre taille. Les courriers gardent la police et la taille de leur modèle (« courrier ECA »).
 - **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
 - **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
   - Seule exception : énumération de **deux puces longues** (conventions, pièces adressées au greffe) : une ligne vide entre les deux.
@@ -43,7 +43,7 @@ Toujours sur l'en-tête ECA (modèle « courrier ECA » du dépôt), jamais sur 
 
 1. bloc destinataire : dénomination puis nom en style RALEWAYADRESSEGRAS, retrait gauche 5664 ; adresse en RALEWAYADRESSE ;
 2. une ligne vide ;
-3. références « LJ/YD » (LJ = expert-comptable signataire, YD = Yoann ; jamais « YD/YD »), tabulation gauche à 5664, « Saint-Nicolas, le … » ;
+3. références : initiales de l'expert-comptable du dossier, puis celles de Yoann (« LJ/YD » si LJ est l'expert-comptable du dossier, sinon les initiales du sien ; jamais « YD/YD »), tabulation gauche à 5664, « Saint-Nicolas, le … » par défaut, autre lieu si Yoann l'indique ou si le courrier est signé depuis un autre bureau (24/12/2026) ;
 4. deux lignes vides ;
 5. « Objet : » en gras, puis l'objet ;
 6. une ligne vide, puis la formule d'appel (« Madame la Présidente, », « Monsieur le Greffier, »…) ;
