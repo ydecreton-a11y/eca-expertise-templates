@@ -142,7 +142,9 @@ de Yoann. **Ne rien rédiger avant.**
 ## Phase 5 — Cohérence pacte / statuts / actes
 
 - Statuts : les clauses qui doivent y figurer y figurent-elles ? Majorités
-  d'adoption respectées ? Contradictions entre pacte et statuts ?
+  d'adoption respectées ? Contrôle croisé des deux documents, définitions, délais et
+  notifications identiques, primauté du pacte entre signataires et engagement de mettre
+  les statuts en conformité : `FORME-ACTES.md` § 7.
 - Mode AVENANT : chaque article modifié est cité, la version consolidée est
   proposée, les adhésions et signatures requises sont listées ; actes connexes
   (cession, agrément, ordres de mouvement) → protocole-cession, mode cession

@@ -6,7 +6,8 @@ description: "Création d'une société pour ECA EXPERTISE (SAS, SASU, SARL, EUR
 # Constitution d'une société
 
 Charger `socle-eca` et lire `00_Second_Cerveau/FORME-ACTES.md`. Les statuts
-sont un acte de la vie sociale : présentation validée, sans appareil M&A.
+sont un acte de la vie sociale, avec leur présentation propre (§ 7 : sommaire, définitions
+légères, délais et notifications, pacte, adaptation à la forme), sans appareil M&A.
 L'exigence porte sur le fond. Chaque clause est écrite pour le jour où un
 associé part, meurt, divorce, bloque ou vend ; chaque choix est relié à ses
 effets fiscaux, sociaux et patrimoniaux, et la remise les dit.

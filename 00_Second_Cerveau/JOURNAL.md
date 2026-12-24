@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 24/12/2026 : pacte et statuts, primauté du pacte entre signataires et ses limites, pacte jamais cité dans les statuts ; présentation des statuts adaptée à chaque forme (`FORME-ACTES.md` § 7). Remplace toute règle antérieure contraire. Ne vaut pas passe mensuelle des règles.
 - 24/12/2026 : statuts, sommaire et définitions légères, contrôle croisé obligatoire avec le pacte (`FORME-ACTES.md` § 7) ; dérogation voulue aux actes de la vie sociale. Ne vaut pas passe mensuelle des règles.
 - 24/12/2026 : déclaration de non-condamnation, attestation de mise à disposition du siège et procuration d'immatriculation, modèle à données fictives validé par Yoann ; remplace le précédent, aux fondements périmés (`FORME-ACTES.md` § 6, `INDEX-MODELES.md`). Ne vaut pas passe mensuelle des règles.
 - 24/12/2026 : report 150-0 B ter et quotient, les deux thèses ne se présentent plus à égalité ; chiffrer et déclarer sans quotient (`pieges-dates.md`, `calcul-plus-value` phase 3). Ne vaut pas passe mensuelle des règles.
