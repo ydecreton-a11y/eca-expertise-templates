@@ -7,7 +7,8 @@ description: "Conventions entre sociétés liées, et avec leurs associés ou di
 
 Charger `socle-eca`. Ces conventions suivent le standard contractuel des gros
 actes (`socle-eca` § 6), **proportionné** à l'enjeu : définitions, obligations,
-prix, durée, sortie, différends, sans l'appareil d'une cession. La décision qui
+prix, durée, sortie, différends, sans l'appareil d'une cession ; pas d'en-tête ECA
+(`CONTRATS.md`, forme selon le poids de l'acte). La décision qui
 les approuve reste un acte de la vie sociale (`FORME-ACTES.md`).
 
 Toutes les références de ce fichier ont été lues à la source le 22/12/2026 ;

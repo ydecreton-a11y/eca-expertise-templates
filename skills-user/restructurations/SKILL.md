@@ -15,7 +15,9 @@ latente, salarié, créancier qui s'oppose.
 ## Phase 0. Cadrage
 
 - **Client** : opération interne à un groupe à détention identique (conseil du groupe),
-  ou parité négociée entre actionnariats différents (camp : `socle-eca` § 7.4).
+  ou parité négociée entre actionnariats différents (camp : `socle-eca` § 7.4). Un camp
+  réapparaît aussi avec un minoritaire, ou si l'opération prépare une vente ou l'entrée
+  d'un tiers ; vérifier alors l'absence de conflit d'intérêts du cabinet.
 - **Objectif réel** en une ligne : simplifier, réunir ou isoler une activité, préparer
   une cession, remonter de la trésorerie, préserver des déficits, transmettre. Un
   objectif fiscal principal, ou l'un des objectifs principaux, exclut le régime de
