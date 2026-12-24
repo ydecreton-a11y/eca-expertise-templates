@@ -206,7 +206,7 @@ annexe de vigilance dans l'acte signé : `conventions-intragroupe`.
 **Actes de la vie sociale → pas de standard M&A** (PV, actes unanimes, décisions
 d'associé unique, statuts, rapports de gérance, procurations) : ni article de
 définitions (définitions courtes au fil du texte), ni règles d'interprétation, ni
-clauses de style.
+clauses de style. Exception voulue : statuts, `FORME-ACTES.md` § 7.
 Présentation validée (`FORME-ACTES.md`), texte rédigé librement à partir du
 modèle, avec l'exigence de fond d'un avocat senior ; points de vigilance dans le
 message de remise, aucune note interne sauf demande. Détail : `redaction-acte`,

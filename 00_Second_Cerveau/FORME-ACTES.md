@@ -6,7 +6,7 @@
 
 ## 1. Règles communes
 
-- **Définitions courtes** (23/12/2026) : dans les PV, actes unanimes et décisions, définir au fil du texte, à la première mention, les quelques termes qui reviennent (« la Société », « l'Assemblée », « les Associés », « le Président »…), puis les employer partout avec la majuscule. Pas d'article de définitions ni de règles d'interprétation : ils restent réservés aux gros actes. Précise le `socle-eca` § 6.0.
+- **Définitions courtes** (23/12/2026) : dans les PV, actes unanimes et décisions, définir au fil du texte, à la première mention, les quelques termes qui reviennent (« la Société », « l'Assemblée », « les Associés », « le Président »…), puis les employer partout avec la majuscule. Pas d'article de définitions ni de règles d'interprétation : ils restent réservés aux gros actes, sauf les statuts (§ 7). Précise le `socle-eca` § 6.0.
 - **Police et taille** (23/12/2026, précisé le 24/12/2026) : corps en Raleway 10 pt pour tous les actes, même si le modèle ou le précédent est dans une autre police (Times New Roman, Calibri) ou une autre taille. Les courriers gardent la police et la taille de leur modèle (« courrier ECA »).
 - **Paragraphes** : une ligne vide entre chaque paragraphe ; un seul retrait par paragraphe (pas de tabulation cumulée à un retrait de première ligne).
 - **Énumérations** (ordre du jour, documents mis à disposition, pièces…) : toujours en puces Word (paragraphe de liste), majuscule en tête, jamais de tirets tapés. Puces **collées entre elles**, sans ligne vide ni interligne (09/12/2026). Une ligne vide entre la phrase d'introduction et la première puce, une autre après la dernière puce.
@@ -60,3 +60,11 @@ Modèle validé, à données fictives : `10_Operationnel_Immatriculation/Pouvoir
 - **Non-condamnation et filiation** : une par dirigeant ; fondement C. com. art. A. 123-51 (vérifié 24/12/2026), jamais l'arrêté du 9 février 1988 ni le décret n° 84-406, cités par d'anciens actes. Inutile si le dirigeant figure déjà au K-bis en cette qualité.
 - **Mise à disposition du siège** : signée par celui qui dispose des locaux ; adapter « propriétaire » (locataire, société) et vérifier le bail et le règlement de copropriété. Siège chez le représentant légal malgré une clause contraire : `constitution-societe`, fiche `formalites-options.md` § 2.
 - **Procuration** : liste des formalités adaptée au dossier ; signature manuscrite avec « Bon pour pouvoir », ou mention eIDAS (§ 3).
+
+## 7. Statuts : dérogation voulue (24/12/2026)
+
+Sauf consigne contraire, toutes formes de sociétés : page de garde, **sommaire** automatique Word (jamais tapé), **article préliminaire de définitions légères**, puis ordre classique (forme, objet, dénomination, siège…). Le reste suit le § 1 ; ni règles d'interprétation, hors une ligne sur les délais, ni appareil d'un gros acte.
+
+- **Définitions** : 8 à 10 en SAS, 4 à 6 en SARL et société civile ; seulement des termes employés plusieurs fois et qui changent l'effet d'une clause (Titres, Transfert, Tiers, Contrôle, Notification, Jours). En SARL et société civile, aucune définition ne déroge à l'agrément ni aux majorités d'ordre public.
+- **Pacte existant ou prévu** : lire les deux documents en entier avant de rédiger ou de modifier l'un d'eux ; comparer terme à terme définitions, transferts, prix, majorités, exclusion, délais et durée ; un même mot garde le même sens partout. Tout écart est corrigé ou signalé dans le message de remise. Les statuts étant publics, ils ne mentionnent pas le pacte ; la clause d'articulation va au pacte.
+- **Modification d'une définition** : relever toutes les clauses qui emploient le terme et vérifier l'effet sur chacune avant de proposer la décision.
