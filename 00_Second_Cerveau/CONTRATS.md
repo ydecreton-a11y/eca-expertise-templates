@@ -18,6 +18,7 @@
 ### Forme selon le poids de l'acte (24/12/2026)
 
 - **Gros actes et restructurations** (cession, garantie, fusion, scission, APA, TUP) : en-tête ECA, page de garde, sommaire, comme ci-dessus.
+- **Traité d'apport de titres à une holding par une personne physique** (28/12/2026), sauf consigne contraire : acte interne, lourd mais moins qu'un protocole de cession. En-tête ECA, page de garde et sommaire ; définitions et règles d'interprétation légères ; pas d'appareil de cession. Fond : `holding-apport`.
 - **Actes intermédiaires** (convention de trésorerie, de prestations ou de compte courant, abandon de créance, avenant) : **pas d'en-tête ECA**. Titre entre deux filets et parties dès la première page ; ni page de garde ni sommaire, sauf acte long. Même police, mêmes marges, mêmes règles contre les coupures, même pied de page. Définitions limitées aux termes utiles ; la rigueur de fond ne baisse pas.
 - **Avenant** : ce qui change, à partir de quand, ce qui reste inchangé. Il précise l'absence de novation, la priorité sur le contrat modifié et l'approbation nécessaire, renvoie aux définitions du contrat et ne le recopie pas. Vérifier l'effet sur les garanties, les plafonds et les annexes.
 
