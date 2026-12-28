@@ -14,6 +14,7 @@
 - **Sauts de page** : aucun saut caché dans un paragraphe, aucune série de lignes vides servant de faux saut, aucun saut avant la première résolution ou décision, quelle que soit la forme (AG réellement tenue, associé unique, décisions unanimes) : elle suit directement le texte qui la précède (« … figurant à l'ordre du jour : ») (30/11/2026).
 - **Coupures** : aucun montant, mot ou chiffre isolé en fin ou début de ligne. Espaces insécables dans les montants, entre un nombre et « % » ou « € », à l'intérieur des guillemets « … » et avant le « : » des intertitres.
 - **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule. Total de pages du pied de page en champ, jamais en dur.
+- **Pied de page** des actes : numéro de page seul, centré, sur toutes les pages (28/12/2026).
 - **Titres** de résolution ou de décision (23/12/2026) : centrés, en gras souligné, suivis à la ligne d'une courte description centrée entre parenthèses, par exemple « (Affectation du résultat et distribution de dividendes) » ; l'ensemble reste solidaire de son texte.
 
 ## 2. PV et décisions
