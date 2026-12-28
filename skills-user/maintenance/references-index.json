@@ -15361,6 +15361,153 @@
      "fichier": "FORME-ACTES.md"
     }
    ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4127-259",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4127-259",
+   "cle_librejustice": "r4127-259",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2004-08-08"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 21,
+     "extrait": "| Chirurgien-dentiste | CSP R. 4127-259 | Les parties « doivent se soumettre à une tentative de conciliation » devant le président du conseil départemental | Au",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-rural:R. 242-39",
+   "type": "article",
+   "code": "code-rural",
+   "article": "R. 242-39",
+   "cle_librejustice": "r242-39",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2015-03-16"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 22,
+     "extrait": "| Vétérinaire | C. rur. R. 242-39 | Conciliation d'abord, puis médiation du président du conseil régional | Ne bloque pas le conseil de prud'hommes (CA Douai 03",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4127-56",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4127-56",
+   "cle_librejustice": "r4127-56",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-07-30"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 23,
+     "extrait": "| Médecin | CSP R. 4127-56 (depuis le 30/07/2026) | Rechercher un mode amiable, au besoin par le conseil départemental | Pas d'irrecevabilité (CA Caen 20/09/202",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4321-99",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4321-99",
+   "cle_librejustice": "r4321-99",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2008-11-06"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 24,
+     "extrait": "| Masseur-kinésithérapeute | CSP R. 4321-99 | Rechercher une conciliation | Pas d'irrecevabilité (CA Basse-Terre 01/02/2024 n° 22/00623) |",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4312-25",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4312-25",
+   "cle_librejustice": "r4312-25",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2016-11-28"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 25,
+     "extrait": "| Infirmier | CSP R. 4312-25 | Rechercher une conciliation | Pas d'irrecevabilité (CA Grenoble 02/05/2024 n° 23/03038, référé) |",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4127-338",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4127-338",
+   "cle_librejustice": "r4127-338",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2026-01-01"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 26,
+     "extrait": "| Sage-femme, pédicure-podologue | CSP R. 4127-338 ; CSP R. 4322-63 | Rechercher une solution amiable ; « d'abord » pour le pédicure-podologue | Aucune décision",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-la-sante-publique:R. 4322-63",
+   "type": "article",
+   "code": "code-de-la-sante-publique",
+   "article": "R. 4322-63",
+   "cle_librejustice": "r4322-63",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": {
+    "statut": "VIGUEUR",
+    "version_depuis": "2020-12-25"
+   },
+   "occurrences": [
+    {
+     "skill": "professions-liberales",
+     "ligne": 26,
+     "extrait": "| Sage-femme, pédicure-podologue | CSP R. 4127-338 ; CSP R. 4322-63 | Rechercher une solution amiable ; « d'abord » pour le pédicure-podologue | Aucune décision",
+     "fichier": "references/litiges-ordre.md"
+    }
+   ]
   }
  ],
  "bofip": [
@@ -17190,6 +17337,149 @@
    "derniere_verification": "2026-12-23",
    "statut_verification": "verifie",
    "etat": "rejet, inédit"
+  },
+  {
+   "id": "Cass. ch. mixte 12/12/2014 n° 13-19.684",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "clause de conciliation préalable obligatoire devant l'Ordre : irrecevabilité non régularisable en cours d'instance",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "publié, rejet",
+   "note": ""
+  },
+  {
+   "id": "Cass. 1re civ. 29/03/2017 n° 16-16.585",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "architectes : conciliation ordinale préalable, irrecevabilité même sans clause",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "publié, rejet",
+   "note": "rendu sur l'article 25 du décret n° 80-217 ; obligation reprise au 01/07/2026"
+  },
+  {
+   "id": "CA Paris 18/05/2022 n° 20/09287",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "architectes : pas de régularisation en cours d'instance",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": ""
+  },
+  {
+   "id": "Cass. 1re civ. 06/12/2023 n° 22-19.372",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "avocats : le bâtonnier peut prononcer la dissolution de la SCI des locaux professionnels",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "inédit, cassation sans renvoi",
+   "note": ""
+  },
+  {
+   "id": "Cass. 1re civ. 08/03/2023 n° 22-10.679",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "avocats, contrat de collaboration : conciliation omise avant l'arbitrage du bâtonnier, pas d'irrecevabilité",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "publié, cassation",
+   "note": ""
+  },
+  {
+   "id": "Cass. 1re civ. 21/10/2003 n° 00-21.832",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "notaires : règlement des différends par la chambre, fin de non-recevoir jusqu'au terme de la procédure",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "publié, rejet",
+   "note": ""
+  },
+  {
+   "id": "CA Paris 04/10/2023 n° 22/19157",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "notaires : la carence de la chambre rouvre l'accès au juge",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": ""
+  },
+  {
+   "id": "CA Douai 03/03/2023 n° 19/02128",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "vétérinaires : la conciliation ordinale ne bloque pas le conseil de prud'hommes",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": ""
+  },
+  {
+   "id": "CA Caen 20/09/2022 n° 21/03232",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "médecins : pas d'irrecevabilité",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": "rendu sur l'ancienne version de CSP R. 4127-56"
+  },
+  {
+   "id": "CA Basse-Terre 01/02/2024 n° 22/00623",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "kinésithérapeutes : pas d'irrecevabilité ; clause amiable sans modalités non obligatoire",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": ""
+  },
+  {
+   "id": "CA Grenoble 02/05/2024 n° 23/03038",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "infirmiers : simple obligation déontologique, pas d'irrecevabilité (référé)",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": ""
+  },
+  {
+   "id": "CA Montpellier 16/10/2025 n° 24/03318",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "experts-comptables entre confrères : pas de conciliation obligatoire avant le juge",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "aucune suite connue de la source au 28/12/2026",
+   "note": "rendu sur l'ancienne version de l'article 161 du décret n° 2012-432"
+  },
+  {
+   "id": "Cass. 1re civ. 14/09/2022 n° 21-18.211",
+   "skills": [
+    "professions-liberales"
+   ],
+   "portee_retenue": "experts-comptables, honoraires dus par un client : article 159, simple faculté",
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "inédit, cassation",
+   "note": ""
   }
  ],
  "textes": [
@@ -17375,6 +17665,76 @@
    "derniere_verification": "2026-12-22",
    "statut_verification": "verifie",
    "etat": "fiche du 05/09/2025"
+  },
+  {
+   "id": "Code de déontologie des architectes, art. 25",
+   "objet": "conciliation devant le conseil régional avant le juge",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "version du 01/07/2026, décret n° 2026-568"
+  },
+  {
+   "id": "Loi n° 71-1130 du 31/12/1971, art. 21, III, et décret n° 91-1197 du 27/11/1991, art. 179-1",
+   "objet": "différends entre avocats : arbitrage du bâtonnier",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "versions du 01/07/2022 et du 14/12/2009"
+  },
+  {
+   "id": "Ordonnance n° 45-2590 du 02/11/1945, art. 4, et décret n° 45-0117 du 19/12/1945, art. 24",
+   "objet": "différends entre notaires : la chambre concilie et tranche",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "versions du 01/07/2022 et du 27/11/2026"
+  },
+  {
+   "id": "Ordonnance n° 2016-728 du 02/06/2016, art. 15, 8°",
+   "objet": "différends entre commissaires de justice",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "version du 01/07/2022"
+  },
+  {
+   "id": "Décret n° 2012-432 du 30/03/2012, art. 159 et 161",
+   "objet": "experts-comptables : conciliation ou arbitrage du président du conseil régional",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "versions du 01/04/2012 et du 12/06/2025"
+  },
+  {
+   "id": "Loi n° 46-942 du 07/05/1946, art. 15, et décret n° 96-478 du 31/05/1996, art. 36",
+   "objet": "géomètres-experts : conciliation par le conseil régional",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "versions du 29/06/1994 et du 02/06/1996"
+  },
+  {
+   "id": "Décret n° 2026-156 du 03/03/2026",
+   "objet": "code de déontologie des pharmaciens réécrit : règle sur les différends entre confrères supprimée (ancien R. 4235-40)",
+   "skills": [
+    "professions-liberales"
+   ],
+   "derniere_verification": "2026-12-28",
+   "statut_verification": "verifie",
+   "etat": "en vigueur au 06/03/2026"
   }
  ],
  "pieges_dates_socle": [

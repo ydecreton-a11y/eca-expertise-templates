@@ -60,7 +60,7 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 
 **Délais** : règle de computation (CPC, art. 640 à 642), terme défini pour le jour retenu (« Jour Ouvré » si le samedi est exclu), point de départ et effet de chaque délai.
 
-**Procédure** : formes de notification admises, date d'envoi **et** de réception pour chacune (remise, recommandé, courriel avec heure limite), changement d'adresse ; expertise (désignation, remplacement, mission, délai, caractère définitif, frais) ; exécution forcée (séquestre du prix, remise à la société valant ordre de mouvement, C. com. art. R. 228-10) ; phase amiable, juridiction.
+**Procédure** : formes de notification admises, date d'envoi **et** de réception pour chacune (remise, recommandé, courriel avec heure limite), changement d'adresse ; expertise (désignation, remplacement, mission, délai, caractère définitif, frais) ; exécution forcée (séquestre du prix, remise à la société valant ordre de mouvement, C. com. art. R. 228-10) ; phase amiable, juridiction (partie membre d'un Ordre : `REGLES-ET-NOTES.md` § 1).
 
 **Clauses de style** : intégralité, modification, renonciation, nullité partielle, absence de solidarité, héritiers et restructurations, confidentialité, signature électronique, survie des clauses.
 

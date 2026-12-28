@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**581 articles** (580 vérifiés, 1 à vérifier) · 28 BOFiP · 154 décisions · 17 textes · 13 pièges datés · 16 échéances
+**588 articles** (587 vérifiés, 1 à vérifier) · 28 BOFiP · 167 décisions · 24 textes · 13 pièges datés · 16 échéances
 
 ## Échéances annoncées
 
@@ -373,6 +373,12 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-propriete-intellectuelle | L. 131-2 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 131-3 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-la-propriete-intellectuelle | L. 711-3 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-la-sante-publique | R. 4127-259 | 2026-12-28 | VIGUEUR | professions-liberales |
+| code-de-la-sante-publique | R. 4127-338 | 2026-12-28 | VIGUEUR | professions-liberales |
+| code-de-la-sante-publique | R. 4127-56 | 2026-12-28 | VIGUEUR | professions-liberales |
+| code-de-la-sante-publique | R. 4312-25 | 2026-12-28 | VIGUEUR | professions-liberales |
+| code-de-la-sante-publique | R. 4321-99 | 2026-12-28 | VIGUEUR | professions-liberales |
+| code-de-la-sante-publique | R. 4322-63 | 2026-12-28 | VIGUEUR | professions-liberales |
 | code-de-la-securite-sociale | D. 136-5 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | D. 613-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | D. 621-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
@@ -584,6 +590,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-monetaire-et-financier | R. 511-2-1-2 | 2026-12-22 |  | conventions-intragroupe |
 | code-monetaire-et-financier | R. 561-1 | 2026-12-22 |  | constitution-societe, redaction-acte |
 | code-monetaire-et-financier | R. 561-55 | 2026-12-21 | VIGUEUR | constitution-societe, redaction-acte |
+| code-rural | R. 242-39 | 2026-12-28 | VIGUEUR | professions-liberales |
 | livre-des-procedures-fiscales | L. 10 | 2026-12-21 | VIGUEUR | contentieux-fiscal |
 | livre-des-procedures-fiscales | L. 102 B | 2026-12-21 | VIGUEUR_DIFF | socle-eca |
 | livre-des-procedures-fiscales | L. 169 | 2026-12-21 | VIGUEUR | flux-internationaux, gap |
@@ -804,6 +811,19 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Cass. com. 27/03/2019 n° 17-23.886 | redaction-acte | héritier non agréé : ni convocation ni action en nullité | 2026-12-22 |  |
 | Cass. com. 16/12/2026 n° 25-18.171 | pacte-associes, constitution-societe | clause d'exclusion d'un associé valable seulement si elle est stipulée dans les statuts, non au seul pacte | 2026-12-23 | arrêt rendu pour une SA ; visa C. civ. 1134 ancien et 1832, al. 1 |
 | Cass. com. 06/05/2014 n° 13-17.349 | pacte-associes | option d'achat du pacte en cas de cessation des fonctions : promesse unilatérale de vente, non clause d'exclusion | 2026-12-23 |  |
+| Cass. ch. mixte 12/12/2014 n° 13-19.684 | professions-liberales | clause de conciliation préalable obligatoire devant l'Ordre : irrecevabilité non régularisable en cours d'instance | 2026-12-28 |  |
+| Cass. 1re civ. 29/03/2017 n° 16-16.585 | professions-liberales | architectes : conciliation ordinale préalable, irrecevabilité même sans clause | 2026-12-28 | rendu sur l'article 25 du décret n° 80-217 ; obligation reprise au 01/07/2026 |
+| CA Paris 18/05/2022 n° 20/09287 | professions-liberales | architectes : pas de régularisation en cours d'instance | 2026-12-28 |  |
+| Cass. 1re civ. 06/12/2023 n° 22-19.372 | professions-liberales | avocats : le bâtonnier peut prononcer la dissolution de la SCI des locaux professionnels | 2026-12-28 |  |
+| Cass. 1re civ. 08/03/2023 n° 22-10.679 | professions-liberales | avocats, contrat de collaboration : conciliation omise avant l'arbitrage du bâtonnier, pas d'irrecevabilité | 2026-12-28 |  |
+| Cass. 1re civ. 21/10/2003 n° 00-21.832 | professions-liberales | notaires : règlement des différends par la chambre, fin de non-recevoir jusqu'au terme de la procédure | 2026-12-28 |  |
+| CA Paris 04/10/2023 n° 22/19157 | professions-liberales | notaires : la carence de la chambre rouvre l'accès au juge | 2026-12-28 |  |
+| CA Douai 03/03/2023 n° 19/02128 | professions-liberales | vétérinaires : la conciliation ordinale ne bloque pas le conseil de prud'hommes | 2026-12-28 |  |
+| CA Caen 20/09/2022 n° 21/03232 | professions-liberales | médecins : pas d'irrecevabilité | 2026-12-28 | rendu sur l'ancienne version de CSP R. 4127-56 |
+| CA Basse-Terre 01/02/2024 n° 22/00623 | professions-liberales | kinésithérapeutes : pas d'irrecevabilité ; clause amiable sans modalités non obligatoire | 2026-12-28 |  |
+| CA Grenoble 02/05/2024 n° 23/03038 | professions-liberales | infirmiers : simple obligation déontologique, pas d'irrecevabilité (référé) | 2026-12-28 |  |
+| CA Montpellier 16/10/2025 n° 24/03318 | professions-liberales | experts-comptables entre confrères : pas de conciliation obligatoire avant le juge | 2026-12-28 | rendu sur l'ancienne version de l'article 161 du décret n° 2012-432 |
+| Cass. 1re civ. 14/09/2022 n° 21-18.211 | professions-liberales | experts-comptables, honoraires dus par un client : article 159, simple faculté | 2026-12-28 |  |
 
 ## Textes
 
@@ -826,6 +846,13 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Loi n° 2026-403 du 26/05/2026, art. 62 | bail commercial : ordre public et application dans le temps | analyse-contrat, cession-fonds | 2026-12-22 |
 | Décret n° 2022-1299 du 07/10/2022, art. 3 | facturation électronique : dates selon la taille et l'assujetti unique | conventions-intragroupe | 2026-12-22 |
 | Fiche officielle Service-Public F31479 (changer le siège social) | transfert hors du ressort : deux avis (ancien et nouveau siège), liste des sièges, nouvelle déclaration des bénéficiaires effectifs ; confirmé par le guide des formalités des greffes | redaction-acte | 2026-12-22 |
+| Code de déontologie des architectes, art. 25 | conciliation devant le conseil régional avant le juge | professions-liberales | 2026-12-28 |
+| Loi n° 71-1130 du 31/12/1971, art. 21, III, et décret n° 91-1197 du 27/11/1991, art. 179-1 | différends entre avocats : arbitrage du bâtonnier | professions-liberales | 2026-12-28 |
+| Ordonnance n° 45-2590 du 02/11/1945, art. 4, et décret n° 45-0117 du 19/12/1945, art. 24 | différends entre notaires : la chambre concilie et tranche | professions-liberales | 2026-12-28 |
+| Ordonnance n° 2016-728 du 02/06/2016, art. 15, 8° | différends entre commissaires de justice | professions-liberales | 2026-12-28 |
+| Décret n° 2012-432 du 30/03/2012, art. 159 et 161 | experts-comptables : conciliation ou arbitrage du président du conseil régional | professions-liberales | 2026-12-28 |
+| Loi n° 46-942 du 07/05/1946, art. 15, et décret n° 96-478 du 31/05/1996, art. 36 | géomètres-experts : conciliation par le conseil régional | professions-liberales | 2026-12-28 |
+| Décret n° 2026-156 du 03/03/2026 | code de déontologie des pharmaciens réécrit : règle sur les différends entre confrères supprimée (ancien R. 4235-40) | professions-liberales | 2026-12-28 |
 
 ## Pièges datés du socle (§ 5)
 
