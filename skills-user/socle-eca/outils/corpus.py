@@ -6,7 +6,7 @@ Trois commandes (Python 3, bibliothèque standard ; pdftotext pour les PDF ;
 LibreOffice et Tesseract, s'ils sont présents, pour les .doc et les scans) :
 
   corpus.py inventaire [--depuis AAAA-MM-JJ]
-  corpus.py chercher "terme|synonyme" "autre notion" [--max 15] [--extraits 1] [--dossier aurep]
+  corpus.py chercher "terme|synonyme" "autre notion" [--max 15] [--extraits 1] [--dossier aurep] [--ocr]
   corpus.py lire "fragment du nom" [--page 2] [--numerote] [--ocr]
 
 - La recherche porte sur 100 % du texte de tous les fichiers du dépôt, hors
@@ -15,9 +15,14 @@ LibreOffice et Tesseract, s'ils sont présents, pour les .doc et les scans) :
 - La lecture se fait par pages d'environ 24 000 caractères, jusqu'à la
   dernière : le bandeau dit combien de mots restent à lire.
 - Le texte extrait est gardé en cache ; un fichier modifié est réextrait.
-- Un PDF sans texte est signalé « SCAN » : le lire avec --ocr.
+- Un PDF sans texte est signalé « SCAN » : « lire --ocr » ou « chercher --ocr »
+  (environ une seconde par page, une seule fois par session ; les recherches
+  suivantes l'incluent d'office).
+- Un export de conversation avec un assistant est signalé : piste de recherche,
+  jamais un précédent.
 """
 import argparse, csv, datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile, unicodedata, zipfile
+from concurrent.futures import ThreadPoolExecutor
 
 RACINE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 CACHE = os.path.join(os.path.expanduser("~"), ".cache", "eca-corpus")
@@ -25,7 +30,8 @@ EXCLUS_DOSSIERS = {".git", "skills-user", "skills", "archives", "00_Second_Cerve
 EXCLUS_FICHIERS = {"CLAUDE.md", "README.md", "INDEX-MODELES.md", "AGENTS.md"}
 FORMATS = {".docx", ".doc", ".pdf", ".md", ".txt", ".xlsx", ".csv", ".pptx", ".rtf", ".odt"}
 TAILLE_PAGE = 24000
-VERSION = 2
+VERSION = 3
+EXPORT = re.compile(r"Generated on .{5,60}?\s+User\s*:", re.S)
 
 
 def sans_accent(t):
@@ -119,13 +125,13 @@ def _libreoffice(p, ext="txt:Text (encoded):UTF8"):
 def _ocr(p):
     if not (shutil.which("pdftoppm") and shutil.which("tesseract")):
         return None
-    out = []
+    env = dict(os.environ, OMP_THREAD_LIMIT="1")  # une page par cœur : deux fois plus rapide
+    page = lambda f: subprocess.run(["tesseract", f, "-", "-l", "fra"], capture_output=True, env=env).stdout.decode("utf-8", "ignore")
     with tempfile.TemporaryDirectory() as d:
         subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", p, os.path.join(d, "p")], check=True)
-        for f in sorted(os.listdir(d)):
-            r = subprocess.run(["tesseract", os.path.join(d, f), "-", "-l", "fra"], capture_output=True)
-            out.append(r.stdout.decode("utf-8", "ignore"))
-    return "\n\f".join(out)
+        with ThreadPoolExecutor(os.cpu_count() or 1) as ex:
+            out = list(ex.map(page, [os.path.join(d, f) for f in sorted(os.listdir(d))]))
+    return "\n".join("[page PDF %d]\n%s" % (i, t) for i, t in enumerate(out, 1)) if any(t.strip() for t in out) else None
 
 
 def _brut(p, ext, ocr):
@@ -154,10 +160,14 @@ def _brut(p, ext, ocr):
     return (t or ""), None, "" if t else "ILLISIBLE : conversion impossible"
 
 
-def texte(p, ocr=False, numerote=False):
+def _cache(p, ocr=False, numerote=False):
     s = os.stat(p)
     cle = hashlib.sha1(("%s|%d|%d|%s|%s|%d" % (os.path.relpath(p, RACINE), s.st_size, int(s.st_mtime), ocr, numerote, VERSION)).encode()).hexdigest()
-    f = os.path.join(CACHE, cle + ".json")
+    return os.path.join(CACHE, cle + ".json")
+
+
+def texte(p, ocr=False, numerote=False):
+    f = _cache(p, ocr, numerote)
     if os.path.exists(f):
         return json.load(open(f, encoding="utf-8"))
     ext = os.path.splitext(p)[1].lower()
@@ -171,6 +181,8 @@ def texte(p, ocr=False, numerote=False):
             r = {"texte": t, "pages": pages, "note": note}
     except Exception as e:  # fichier abîmé : signalé, jamais passé sous silence
         r = {"texte": "", "pages": None, "note": "ILLISIBLE : %s" % str(e)[:80]}
+    if not r["note"] and EXPORT.search(r["texte"][:1500]):
+        r["note"] = "EXPORT D'ASSISTANT : piste de recherche, jamais un précédent"
     r["mots"] = len(r["texte"].split())
     os.makedirs(CACHE, exist_ok=True)
     json.dump(r, open(f, "w", encoding="utf-8"), ensure_ascii=False)
@@ -215,6 +227,8 @@ def chercher(a):
             continue
         n += 1
         r = texte(p)
+        if r["note"].startswith("SCAN") and (a.ocr or os.path.exists(_cache(p, ocr=True))):
+            r = texte(p, ocr=True)
         if r["note"].startswith(("SCAN", "ILLISIBLE")):
             muets.append("%s [%s]" % (rel, r["note"]))
             if not r["mots"]:
@@ -237,7 +251,7 @@ def chercher(a):
                 e = re.sub(r"\s+", " ", src[max(0, i - 90): i + 170]).strip()
                 print("   · …%s…" % e)
     if muets:
-        print("\nNon cherchés faute de texte (à ouvrir avec « lire --ocr » si le titre touche la demande) :")
+        print("\nNon cherchés faute de texte (relancer la même recherche avec --ocr si le sujet peut s'y trouver) :")
         for m in muets:
             print("  - " + m)
 
@@ -281,6 +295,7 @@ def main():
     x = sp.add_parser("inventaire"); x.add_argument("--depuis", help="AAAA-MM-JJ : seuls les fichiers modifiés depuis cette date")
     x = sp.add_parser("chercher"); x.add_argument("termes", nargs="+"); x.add_argument("--max", type=int, default=15)
     x.add_argument("--extraits", type=int, default=1); x.add_argument("--dossier")
+    x.add_argument("--ocr", action="store_true", help="cherche aussi dans les scans (reconnaissance optique)")
     x = sp.add_parser("lire"); x.add_argument("fichier"); x.add_argument("--page", type=int, default=1)
     x.add_argument("--ocr", action="store_true"); x.add_argument("--numerote", action="store_true", help="affiche la numérotation automatique des articles (.docx, .doc)")
     a = ap.parse_args()
