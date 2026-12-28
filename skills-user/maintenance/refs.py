@@ -44,6 +44,8 @@ CODES = [
     (r'\bC\. ?urb\.', 'code-de-l-urbanisme'),
     (r'\bC\. ?env\.', 'code-de-l-environnement'),
     (r'\bCCH\b', 'code-de-la-construction-et-de-l-habitation'),
+    (r'\bCSP\b', 'code-de-la-sante-publique'),
+    (r'\bC\. ?rur\.', 'code-rural'),
 ]
 ART = re.compile(r"(?<![\w/-])(?:(?:art\.|Art\.|articles?|Article)\s*)?((?:[LRD]\.?\s?\*?\s?)?\d{1,4}(?:-\d{1,3}){0,3}(?:\s(?:AA|FA|A|B|C|D|E|F|G|H|O|[LNR](?!\.)|bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies-0|terdecies|quaterdecies|quindecies)\b(?:\s(?:AA|AB|AC|A|B|C|D|E|F|G|H|bis|ter|quater))?)?)(?=[\s,.;:)»|\]\"]|$)")
 REMAP = {('code-de-commerce', '123-51'): ('code-de-commerce', 'A. 123-51'),

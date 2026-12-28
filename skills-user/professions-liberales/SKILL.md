@@ -112,7 +112,8 @@ statuts compatibles ; mention professionnelle exigée ; dossier ordinal prêt.
 - Modification du règlement intérieur ou de la rémunération : majorité, votants
   admis, accord de l'associé visé. Le refus de signer n'a pas le même effet
   selon que la clause est statutaire, contractuelle ou collective.
-- Conflit : conciliation ordinale à vérifier avant le juge.
+- Conflit : conciliation ou arbitrage de l'Ordre avant le juge, portée et sanction par
+  profession dans `references/litiges-ordre.md`.
 
 ## Phase 6 — Sortie
 
