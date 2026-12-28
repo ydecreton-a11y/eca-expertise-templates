@@ -55,6 +55,7 @@
 
 - Livrables clients : aucune mention de modèle ou d'auteur tiers (Yoann est le rédacteur), ni dans le texte, ni en commentaire, ni dans les métadonnées ; pas d'appréciation de « friction » dans les commentaires.
 - Délais toujours qualifiés (calendaires, ouvrés, ouvrables, ou terme défini) ; jamais « jours » seul.
+- **Intitulés** (28/12/2026), dans tous les livrables, actes lourds, intermédiaires ou légers, même si le modèle suivi fait autrement : l'intitulé d'un sous-article ou d'une rubrique est seul sur sa ligne, en gras, et le texte commence en dessous, jamais à la suite sur la même ligne. Exemple : « 3.5 Procès-verbal de transmission. », puis le texte au paragraphe suivant. L'intitulé reste solidaire de son texte. Les définitions (« Terme » : …) et les énumérations (a), (b) restent en ligne.
 - Note de synthèse client : 2 à 3 pages maximum (distincte d'une consultation, plus longue et développée).
 - Évaluations de titres ou de fonds : livrable par défaut = tableau Excel seul (document de travail interne) ; pas de brouillon de mail automatique ; Word ou PowerPoint à en-tête ECA uniquement sur consigne expresse.
 - Présentations aux clients : type d'artefact Design de Claude par défaut.
