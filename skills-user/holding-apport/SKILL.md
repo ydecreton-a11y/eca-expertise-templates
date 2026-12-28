@@ -72,7 +72,7 @@ report, nomination du commissaire, statuts de holding) :
    `constitution-societe`.
 2. Décision de nomination du commissaire aux apports (ou décision de dispense
    motivée, si permise, avec l'avertissement de responsabilité).
-3. **Traité d'apport** (standard M&A, socle § 6) : parties, définitions, désignation des titres, origine
+3. **Traité d'apport** (forme allégée, sauf consigne contraire : second cerveau, `CONTRATS.md` § 1 ; rigueur du socle § 6 sur les délais, les renvois et la note interne) : parties, définitions, désignation des titres, origine
    de propriété, valeur et méthode, rémunération (titres émis, soulte limitée),
    date d'effet, déclarations et garanties de l'apporteur, régime fiscal
    (report, engagements), conditions suspensives, pouvoirs.
