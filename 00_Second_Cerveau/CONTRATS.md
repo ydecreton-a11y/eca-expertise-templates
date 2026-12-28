@@ -12,7 +12,7 @@
 - **Aucune coupure en bas de page** : ni paragraphe, ni énumération, ni ligne de tableau à cheval sur deux pages, ni titre séparé de son texte. Réglages : « lignes solidaires » sur chaque paragraphe, « paragraphes solidaires » sur les titres et les phrases d'introduction, lignes de tableau insécables. Un blanc en bas de page est préférable à une coupure.
 - Paragraphes **justifiés**, 8 pt après. Énumérations (a), (b) en retrait, justifiées, 5 pt entre elles.
 - **Puces aérées** : vraies puces Word, 4 pt entre elles, jamais collées (la règle des puces collées reste propre à `FORME-ACTES.md`).
-- Titres d'article en capitales grasses, sous-articles numérotés en gras.
+- Titres d'article en capitales grasses, sous-articles numérotés en gras, intitulé seul sur sa ligne (`REGLES-ET-NOTES.md` § 4).
 - **Contrôle** : rendu PDF regardé page par page avant remise. Le rendu de contrôle ne pagine pas exactement comme Word : les réglages ci-dessus garantissent l'absence de coupure, pas l'aperçu. Actualiser le sommaire après toute modification.
 
 ### Forme selon le poids de l'acte (24/12/2026)
