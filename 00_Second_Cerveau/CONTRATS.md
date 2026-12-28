@@ -32,6 +32,7 @@ Validé par Yoann sur un contrat de prestations, un protocole et une garantie à
 | Compromis de fonds de commerce | Prix et inventaire du stock, séquestre, conditions suspensives, réalisation |
 | Acte définitif de fonds | Séquestre et oppositions ; stock s'il reste à arrêter |
 | Acte définitif de titres | Aucun, sauf s'il organise lui-même le paiement ou la libération du séquestre |
+| Cession simple de parts ou d'actions, sans protocole (§ 4) | Aucun, sauf l'article qui garde un complément ou un ajustement de prix |
 | Fusion, scission, APA entre sociétés liées | Aucun : actif et passif en tableaux, engagements fiscaux en liste (a), (b) |
 | Fusion, scission, APA entre sociétés non liées, avec un minoritaire ou avant une vente | Ajustement de la parité, conditions suspensives, réalisation |
 | Lettre d'intention, apport de titres à une holding, bail, statuts, actes intermédiaires | Aucun |
@@ -82,6 +83,14 @@ Tout article cité ici ou repris du modèle se relit à la source avant usage.
   4. Un fait nouveau survenu entre le protocole et la réalisation (litige, contrôle) se traite dans la garantie, l'acte définitif y renvoie.
 - **Quittance limitée** aux sommes versées ce jour, quand le prix reste à ajuster ; jamais « annule et remplace » : un prix ferme et quittancé peut mettre fin au protocole (Cass. com., 25/03/2014, n° 13-15.717, inédit, lu le 24/12/2026).
 - **Prix versé en totalité au séquestre**, puis remis aux cédants dès l'inscription des titres : solution à préférer côté acquéreur, le même circuit devant figurer au protocole, à l'acte et à la convention de séquestre.
+
+### Cession simple, signée en une fois, sans protocole ni lettre d'intention (28/12/2026)
+
+- **Forme** : habillage d'un gros acte (en-tête ECA, page de garde, sommaire), écriture aérée, deux niveaux de numéros. La signature, le paiement et le transfert ont lieu le même jour : aucune procédure à découper.
+- **Contenu** : l'acte porte seul ce qu'un protocole aurait réglé. Trame de départ en 14 articles, à adapter : définitions et interprétation (8 à 10 termes) ; cession et répartition des titres ; prix, paiement et quittance ; propriété, jouissance et dividendes ; agrément et conjoint ; déclarations du cédant ; déclarations du cessionnaire ; garantie ou son absence ; comptes courants et cautions ; fonctions, non-concurrence et adhésion au pacte ; documents remis et formalités ; fiscalité et frais ; notifications ; stipulations générales, différends et signature. Regrouper les articles d'une ou deux phrases que les précédents multiplient.
+- **Ce qui s'exécute après la signature sort de l'acte** : prix à terme dans une convention de crédit-vendeur, vraie garantie dans une GAP. Un complément ou un ajustement de prix peut rester dans l'acte ; son article passe alors à trois niveaux.
+- **Conditions suspensives, ajustement de prix et garantie réunis** : ce n'est plus une cession simple, proposer un protocole.
+- **Parts ou actions** : même forme ; seuls changent le transfert (opposabilité ou inscription en compte), l'agrément et l'intervention du conjoint.
 
 ## 5. Baux (24/12/2026)
 
