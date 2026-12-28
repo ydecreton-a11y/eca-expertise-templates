@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 28/12/2026 : cession simple de titres sans protocole, forme et trame en 14 articles (`CONTRATS.md` § 1 et § 4) ; modèle de statuts de SAS à deux associés et trame de quasi-usufruit aérés (82 paragraphes scindés, aucun mot changé, sommaire des statuts recalé). Ne vaut pas passe mensuelle des règles.
 - 28/12/2026 : contrats, gros actes et statuts, écriture aérée (une phrase par paragraphe, listes (a), (b), mécanismes en étapes) ; deux niveaux de numéros par défaut, trois dans les seuls articles de procédure, tableau par acte ; TUP rendue à la forme des actes de la vie sociale, contradiction levée (`CONTRATS.md` § 1, `REGLES-ET-NOTES.md` § 4 et § 5, `FORME-ACTES.md` § 7, `socle-eca` § 6). Ne vaut pas passe mensuelle des règles.
 - 28/12/2026 : modèle de statuts de SAS à deux associés et trame de quasi-usufruit alignés sur la règle des intitulés du même jour (19 intitulés isolés, aucun mot changé, sommaire des statuts recalé). Ne vaut pas passe mensuelle des règles.
 - 28/12/2026 : intitulé de sous-article ou de rubrique seul sur sa ligne, texte en dessous, dans tous les livrables (`REGLES-ET-NOTES.md` § 4, renvoi dans `CONTRATS.md` § 1) ; prime sur la présentation des modèles. Ne vaut pas passe mensuelle des règles.
