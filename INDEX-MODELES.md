@@ -47,8 +47,13 @@ La forme validée est dans `FORME-ACTES.md`. Les fichiers ci-dessous sont des pr
 | Acte | Fichier | Statut |
 |---|---|---|
 | Lettre d'intention d'achat de parts | `Coussemacq - L.O.I V6.docx` (V6, à préférer) ; `Coussemacq - L.O.1 V1 Matton.docx` (V1) | Proposé (V6) |
-| Acte de cession d'actions | `NCB_-_Acte_cession_actions__03-2026.docx`, `Ecotek_-_Acte_cession_actions__02-2026.docx` | Proposé (le plus récent : NCB) |
-| Acte de cession de parts sociales | `Vapote_-_Acte_cess_parts_02-26.docx`, `Sokalski_-_Cession_02-2026.docx`, `Roclincourt_-_Acte_cess_parts_12-24.docx`, `Initial_-_Cession_parts_V1.docx`, `Cohetif_-_Proj_cess_parts_GLUCHOWSKI.docx` | Proposé (le plus récent : Vapote) |
+| Cession d'actions, cas courant (prix issu d'un rapport d'évaluation, cédant qui reste associé) | `NCB_-_Acte_cession_actions__03-2026.docx` | Proposé |
+| Cession d'actions, sortie complète d'un associé : prix symbolique motivé, cautions maintenues, abandon de compte courant | `Ecotek_-_Acte_cession_actions__02-2026.docx` | Précédent (clauses seulement : projet inachevé, relire comparution et notifications) |
+| Cession d'actions en exécution d'un protocole : réitération sans novation, cession échelonnée, crédit-vendeur annexé | `Sokalski_-_Cession_02-2026.docx` (actions, et non parts sociales) | Proposé |
+| Cession de parts de SARL, **à préférer** : la plus complète (conjoint et partenaire pacsé, mainlevée de caution et contre-garantie, remboursement échelonné du compte courant, pouvoirs bancaires, passage en EURL) | `Roclincourt_-_Acte_cess_parts_12-24.docx` | Proposé ; information des salariés à réécrire (régime modifié en 2026, `pieges-dates.md`) |
+| Cession de parts de SARL, cas simple entre associés (consentement du conjoint du cédant, sans dette ni caution) | `Vapote_-_Acte_cess_parts_02-26.docx` | Proposé |
+| Cession de parts de société civile à prépondérance immobilière (emprunts, préemption, hypothèques, prix inscrit en compte courant) | `Initial_-_Cession_parts_V1.docx` | Précédent ; antérieur au 27/06/2026 : forme désormais imposée à peine de nullité (`pieges-dates.md`) |
+| Cession de parts de SCM entre praticiens (plusieurs cédants, bail, règlement intérieur, arrêté comptable, communication à l'Ordre) | `Cohetif_-_Proj_cess_parts_GLUCHOWSKI.docx`, indissociable de `03_Fonds_Commerce/Les_cohetifs_-_cession_patientèle.docx` | Précédent |
 | Cession d'une action de SELAS | `SELAS_ODONTOPOLE_cession_1_action_dr_nafash.docx` | Précédent |
 | AGE d'agrément et mise à jour des statuts liée à une cession | `Cohetifs_-_AGE_cession_parts___MAJ_statuts.docx` | Précédent |
 | Clause de promesse unilatérale de vente de parts (à insérer dans un pacte ou des statuts) | `promesse_vente_parts_securisee.docx` | Proposé |
@@ -116,11 +121,13 @@ Statut : séquences à consulter, sans trame figée ; forme et standard : `CONTR
 
 ## Consultations (`11_Consultations`)
 
-Précédents de forme et de méthode (gabarit : `courrier ECA.docx`). Thèmes : transmission familiale (PIGACHE, DENOYELLE), patrimoine (CAVILLON), holding et AGA (CROMI), international (France-Québec, Maroc), LMNP et SCI, régime mère-fille en SEL, cumul de missions de CAC et transformation, notes de préparation et de synthèse de rendez-vous.
+Précédents de forme et de méthode (gabarit : `courrier ECA.docx`). Thèmes : transmission familiale (PIGACHE, DENOYELLE), patrimoine (CAVILLON), holding et AGA (CROMI), international (France-Québec, Maroc), LMNP et SCI, notes de préparation et de synthèse de rendez-vous.
+
+**Pas des consultations ECA** : `régime mère fille sel holding.pdf` et `Cumul Missions CAC - L228-15 et Transformation.docx` sont des exports de conversations avec un assistant. Pistes de recherche seulement : aucune conclusion ni référence n'en est reprise sans lecture à la source, et ils ne valent ni précédent de forme ni position du cabinet.
 
 ## Évaluation (`12_évaluation_entreprise`)
 
-Voir le `README.md` du dossier.
+Sommaire détaillé (sujets, numéros du Mémento, pages, professions du barème) : `README.md` du dossier. Deux scans, lus avec `corpus.py … --ocr`.
 
 ## Actes sans modèle au dépôt
 
@@ -135,6 +142,10 @@ Rédactions à jour dans les fiches des skills (`skills-user/<skill>/references/
 | Autorisation d'emprunt, d'acquisition ou de garantie | `redaction-acte` : `fiches-modifications.md`, F17 |
 | Trésorerie, prestations, animation, intégration fiscale, compte courant bloqué, abandon, garantie | `conventions-intragroupe` : `clauses.md` et la fiche du sujet |
 | Bail commercial, avenant, renouvellement | `analyse-contrat` : `bail-commercial.md` |
+
+## Extraits partiels écartés le 28/12/2026
+
+- `évaluation 2 société.pdf` à `évaluation 7 société.pdf` : sections déjà contenues dans `évaluation 1 société.pdf`, déplacées dans `archives/evaluation-extraits-partiels/`.
 
 ## Doublons supprimés le 02/12/2026 (contenu identique octet par octet, récupérables dans l'historique Git)
 
