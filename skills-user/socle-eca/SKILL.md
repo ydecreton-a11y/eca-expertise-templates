@@ -221,8 +221,8 @@ second cerveau § 5 (effets directs et indirects, repli, contentieux).
    titres non interprétatifs, singulier et pluriel, référence à un texte = version
    en vigueur, « notamment » non limitatif, primauté du corps sur les annexes,
    computation des délais.
-2. **Structure** : articles et sous-articles numérotés, paragraphes en bloc
-   justifié, renvois internes vérifiés.
+2. **Structure** : articles et sous-articles numérotés, une phrase par paragraphe,
+   listes (a), (b), renvois automatiques ; niveaux de numéros : `CONTRATS.md` § 1.
 3. **Délais** : jamais « jours » seul (calendaires, ouvrés, ouvrables ou terme
    défini) ; point de départ et mode de notification précisés.
 4. **Déclarations et garanties** par rubrique (titre, capacité, situation,
