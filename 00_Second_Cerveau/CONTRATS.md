@@ -10,14 +10,37 @@
 - Gabarit à en-tête ECA (première page complète, petit logo ensuite), marges de 2,5 cm, Raleway 10, corps noir, interligne 1,08, pied de page « titre de l'acte – société » et « Page X/Y ».
 - **Page de garde** : date, parties et titre placés haut, juste sous l'en-tête, sans grand blanc au-dessus. Sommaire seul sur sa page. Tableau des signatures d'un seul tenant, seul sur la dernière page.
 - **Aucune coupure en bas de page** : ni paragraphe, ni énumération, ni ligne de tableau à cheval sur deux pages, ni titre séparé de son texte. Réglages : « lignes solidaires » sur chaque paragraphe, « paragraphes solidaires » sur les titres et les phrases d'introduction, lignes de tableau insécables. Un blanc en bas de page est préférable à une coupure.
-- Paragraphes **justifiés**, 8 pt après. Énumérations (a), (b) en retrait, justifiées, 5 pt entre elles.
+- Paragraphes **justifiés**, 8 pt après, une phrase par paragraphe (« Écriture aérée » ci-dessous). Énumérations (a), (b) en retrait, justifiées, 5 pt entre elles.
 - **Puces aérées** : vraies puces Word, 4 pt entre elles, jamais collées (la règle des puces collées reste propre à `FORME-ACTES.md`).
 - Titres d'article en capitales grasses, sous-articles numérotés en gras, intitulé seul sur sa ligne (`REGLES-ET-NOTES.md` § 4).
 - **Contrôle** : rendu PDF regardé page par page avant remise. Le rendu de contrôle ne pagine pas exactement comme Word : les réglages ci-dessus garantissent l'absence de coupure, pas l'aperçu. Actualiser le sommaire après toute modification.
 
+### Écriture aérée et niveaux de numéros (28/12/2026)
+
+Validé par Yoann sur un contrat de prestations, un protocole et une garantie à données fictives. Vaut pour tous les contrats, conventions, gros actes et statuts rédigés ou refondus. Ne vaut pas pour les actes de la vie sociale autres que les statuts, ni pour les consultations, notes, courriers et mails. S'abstenir aussi sur le projet d'un confrère ou quand un seul article est modifié. Pacte d'associés : aération seulement, texte repris mot pour mot.
+
+- **Une phrase, un paragraphe**, séparé du précédent par un espace. Une phrase très courte (moins d'une demi-ligne) reste avec celle qui la précède, deux phrases au plus par paragraphe. Jamais de fusion pour une phrase qui annonce une liste.
+- **Listes** : une phrase qui réunit plusieurs conditions, hypothèses ou obligations devient une liste (a), (b). Une énumération courte reste dans la phrase. Les lettres continuent dans un même sous-article, pour que chaque renvoi soit unique.
+- **Ordre** : un mécanisme suit ses étapes (principe, notification, délai, réalisation, exception, sanction), chacune dans un sous-article titré. L'obligation et sa sanction sont au même endroit.
+- **Numéros et renvois automatiques** Word (champs), jamais tapés. Aucun intitulé, ni phrase ou ligne de liste, isolé en haut ou en bas de page.
+- **Deux niveaux de numéros par défaut** (8, 8.4). **Troisième niveau** (8.4.1, une règle par numéro) dans les seuls articles qui organisent une procédure en plusieurs étapes, avec des délais, et dont quelqu'un devra invoquer une étape précise après la signature. L'article concerné est alors numéroté en entier ; les lettres repartent à (a) sous chaque numéro. Le troisième niveau aide à citer la bonne règle, il ne donne pas plus de force à la clause.
+
+| Acte | Articles à trois niveaux |
+|---|---|
+| Protocole de cession de titres | Prix, paiement et séquestre, complément de prix, conditions suspensives, réalisation, expertise |
+| Garantie d'actif et de passif | Réclamations, réclamations de tiers, paiement de l'indemnité |
+| Compromis de fonds de commerce | Prix et inventaire du stock, séquestre, conditions suspensives, réalisation |
+| Acte définitif de fonds | Séquestre et oppositions ; stock s'il reste à arrêter |
+| Acte définitif de titres | Aucun, sauf s'il organise lui-même le paiement ou la libération du séquestre |
+| Fusion, scission, APA entre sociétés liées | Aucun : actif et passif en tableaux, engagements fiscaux en liste (a), (b) |
+| Fusion, scission, APA entre sociétés non liées, avec un minoritaire ou avant une vente | Ajustement de la parité, conditions suspensives, réalisation |
+| Lettre d'intention, apport de titres à une holding, bail, statuts, actes intermédiaires | Aucun |
+| Pacte d'associés | Numérotation du modèle, reprise telle quelle |
+
 ### Forme selon le poids de l'acte (24/12/2026)
 
-- **Gros actes et restructurations** (cession, garantie, fusion, scission, APA, TUP) : en-tête ECA, page de garde, sommaire, comme ci-dessus.
+- **Gros actes et restructurations** (cession, garantie, fusion, scission, APA) : en-tête ECA, page de garde, sommaire, comme ci-dessus.
+- **TUP** (28/12/2026) : décision d'associé unique, dans la forme des actes de la vie sociale (`FORME-ACTES.md` § 2) ; ni en-tête ECA, ni page de garde, ni sommaire. Fond : `dissolution-liquidation-tup`.
 - **Traité d'apport de titres à une holding par une personne physique** (28/12/2026), sauf consigne contraire : acte interne, lourd mais moins qu'un protocole de cession. En-tête ECA, page de garde et sommaire ; définitions et règles d'interprétation légères ; pas d'appareil de cession. Fond : `holding-apport`.
 - **Actes intermédiaires** (convention de trésorerie, de prestations ou de compte courant, abandon de créance, avenant) : **pas d'en-tête ECA**. Titre entre deux filets et parties dès la première page ; ni page de garde ni sommaire, sauf acte long. Même police, mêmes marges, mêmes règles contre les coupures, même pied de page. Définitions limitées aux termes utiles ; la rigueur de fond ne baisse pas.
 - **Avenant** : ce qui change, à partir de quand, ce qui reste inchangé. Il précise l'absence de novation, la priorité sur le contrat modifié et l'approbation nécessaire, renvoie aux définitions du contrat et ne le recopie pas. Vérifier l'effet sur les garanties, les plafonds et les annexes.
