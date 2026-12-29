@@ -3,6 +3,7 @@
 > Historique daté (anonymisé) ; **ne se lit pas pour traiter un dossier** : les règles en vigueur sont dans les autres fichiers de ce dossier. Ajouter en tête, une ligne par changement. `maintenance-skills` (mode Règles) y relève la dernière ligne « Passe des règles du … ».
 > Extrait de `REGLES-ET-NOTES.md` § 8 le 22/12/2026.
 
+- 29/12/2026 : actes de la vie sociale, aucune coupure en bas de page et intitulés seuls sur leur ligne, rapports compris (`FORME-ACTES.md` § 1) ; règle jusque-là écrite pour les seuls contrats, oubliée dans un rapport et des décisions. Ne vaut pas passe mensuelle des règles.
 - 29/12/2026 : actions gratuites et de préférence, un seul plan, pas de protection non imposée par la loi ni de procédure de repli superflue, opération calée sur le dernier bilan (`REGLES-ET-NOTES.md` § 5). Ne vaut pas passe mensuelle des règles.
 - 29/12/2026 : audit de cible, recherche des discordances entre les pièces de la data room, chacune portée au rapport avec son instruction de négociation (`due-diligence-juridique`). Ne vaut pas passe mensuelle des règles.
 - 28/12/2026 : partie membre d'un Ordre, conciliation ou arbitrage ordinal à vérifier d'office avant toute clause de différends et toute assignation ; rien dans l'acte si l'application est incertaine (`REGLES-ET-NOTES.md` § 1, renvoi dans `CONTRATS.md` § 2 ; tableau par profession dans `professions-liberales`, `references/litiges-ordre.md`). Origine : règle propre aux architectes omise dans un acte de cession. Ne vaut pas passe mensuelle des règles.
