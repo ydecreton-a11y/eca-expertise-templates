@@ -1,6 +1,6 @@
 # Actions de préférence, bons, actions gratuites, salariés au capital
 
-> Toutes les références de ce fichier ont été lues à la source le 22/12/2026. Les relire à la date de l'émission. Réservé aux sociétés par actions : en SARL et en société civile, passer par une cession, une augmentation de capital ou une transformation préalable.
+> Toutes les références de ce fichier ont été lues à la source le 22/12/2026 (§ 2 relu et corrigé le 29/12/2026). Les relire à la date de l'émission. Réservé aux sociétés par actions : en SARL et en société civile, passer par une cession, une augmentation de capital ou une transformation préalable.
 
 ## 1. Choisir
 
@@ -30,11 +30,27 @@ promesse de cession et pacte signés **avant** l'attribution, ne pas attribuer
   il évalue chaque droit (L. 228-15, R. 225-136). Le titulaire d'actions à convertir
   ne vote pas, sauf conversion de toutes les actions, à peine de nullité et sans que le
   juge puisse apprécier l'influence de son vote (L. 228-15).
-- **SAS** : l'article L. 225-99 sur l'assemblée spéciale des titulaires est écarté par
-  l'article L. 227-1. Sans clause, les droits de la catégorie peuvent être modifiés
-  par la collectivité des associés : écrire l'accord de la catégorie.
-- Conversion : parité, cas et date écrits ; une conversion qui réduit le capital ouvre
+- **SAS, modification des droits de la catégorie** (corrigé le 29/12/2026) : l'assemblée
+  spéciale de l'article L. 225-99 est écartée par l'article L. 227-1, mais la collectivité
+  des associés ne peut pas pour autant décider seule. **Si les statuts sont muets, l'accord
+  individuel de chaque titulaire est requis** (Cass. com. 10/07/2024 n° 22-15.836, publié).
+  Toujours écrire la règle dans les statuts, avant l'entrée du premier titulaire :
+  assemblée spéciale, ou décision des seules actions ordinaires sans accord de la catégorie.
+  La seconde clause se déduit de l'arrêt (qui ne vise que les statuts muets) et de la liberté
+  statutaire ; ⚠️ INCERTAIN — aucune décision identifiée ne la valide expressément. Y
+  réserver l'augmentation des engagements (C. civ. 1836) et prévoir une consultation de
+  repli si un texte impératif l'exige.
+- **Modifier les droits, c'est convertir** : rapport spécial du commissaire aux comptes
+  (L. 228-12) et titulaires concernés exclus du vote à peine de nullité, même si la
+  catégorie garde son nom (L. 228-15, al. 2 ; même arrêt).
+- **Conversion** : parité, cas et date écrits. Elle peut être automatique (vente, fusion,
+  échéance) si les statuts en fixent les modalités (L. 228-12, I ; L. 228-14) : rapport du
+  dirigeant, avis du commissaire aux comptes, et mise à disposition de leurs rapports
+  décrite dans les statuts (R. 228-20). Une conversion qui réduit le capital ouvre
   l'opposition des créanciers (L. 228-14).
+- **Fusion ou scission** : sans échange contre des droits équivalents, l'article L. 228-17
+  exige l'approbation d'une assemblée spéciale. Prévoir la conversion juste avant la
+  réalisation, ou l'échange équivalent.
 
 ## 3. Valeurs donnant accès au capital (bons, obligations convertibles)
 

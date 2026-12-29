@@ -285,7 +285,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 53,
+     "ligne": 54,
      "extrait": "| Époux commun en biens | Actions négociables : ni revendication de la qualité d'associé (C. civ. 1832-2), ni accord du conjoint pour céder (C. civ. 1424) ; leu"
     },
     {
@@ -369,6 +369,16 @@
      "fichier": "references/formalites-options.md"
     },
     {
+     "skill": "holding-apport",
+     "ligne": 57,
+     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif). **Holding existante** : l'acte constatant l'augmentation de capi"
+    },
+    {
+     "skill": "holding-apport",
+     "ligne": 57,
+     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif). **Holding existante** : l'acte constatant l'augmentation de capi"
+    },
+    {
      "skill": "operations-capital",
      "ligne": 103,
      "extrait": "| Enregistrement | Numéraire et incorporation hors formalité obligatoire, apport en nature à présenter (CGI 635, 1, 5°) ; réduction gratuite (CGI 814 C), droits"
@@ -428,7 +438,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 55,
+     "ligne": 56,
      "extrait": "| Droits de cession (CGI 726) | 0,1 % | 3 % après abattement de 23 000 € rapporté aux parts | 3 %, même abattement |"
     },
     {
@@ -1196,8 +1206,13 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 44,
+     "ligne": 48,
      "extrait": "| Report d'imposition | Condition de contrôle de la holding, obligations de conservation, cession dans le délai et réinvestissement (quotité, nature, délai), dé"
+    },
+    {
+     "skill": "holding-apport",
+     "ligne": 55,
+     "extrait": "| Donation ultérieure des titres de la holding | **Si une transmission est envisagée, apport réalisé à compter du 01/01/2027** : la loi de finances pour 2027, a"
     },
     {
      "skill": "protocole-cession",
@@ -1303,18 +1318,18 @@
     {
      "skill": "second-cerveau",
      "ligne": 16,
-     "extrait": "- **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule. Total de pages du pied de page en champ, jamais en dur.",
+     "extrait": "- **Écriture** : « 1er » en exposant ; « article 39,4 du CGI » sans espace après la virgule.",
      "fichier": "FORME-ACTES.md"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 10,
+     "ligne": 11,
      "extrait": "- Charges non déductibles de l'article 39,4 du CGI (08/12/2026) : vérification systématique à chaque exercice pour les sociétés à l'IS (véhicules, dépenses somp",
      "fichier": "JURIDIQUE-ANNUEL.md"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 29,
+     "ligne": 30,
      "extrait": "- le régime propre au contribuable (société à l'IS : CGI art. 39 et BOI-BIC directement, sans analogie BNC inutile) ;",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -1430,7 +1445,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 68,
+     "ligne": 69,
      "extrait": "- **Capital libéré en partie** : il ferme le taux réduit d'IS (CGI 219, I, b),"
     },
     {
@@ -1491,7 +1506,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 45,
+     "ligne": 49,
      "extrait": "| Coût global | Purge vs report, CEHR et CDHR des années concernées | Renvoi `calcul-plus-value` ; CGI art. 223 sexies et 224 |"
     }
    ]
@@ -1513,7 +1528,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 45,
+     "ligne": 49,
      "extrait": "| Coût global | Purge vs report, CEHR et CDHR des années concernées | Renvoi `calcul-plus-value` ; CGI art. 223 sexies et 224 |"
     },
     {
@@ -1916,7 +1931,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 68,
+     "ligne": 70,
      "extrait": "- cession d'une activité libérale BNC : séquestre inutile dans une opération intrafamiliale ou à soi-même (OBO, passage en SEL) ; cédée à un tiers inconnu, la p",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -2215,7 +2230,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 46,
+     "ligne": 50,
      "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
    ]
@@ -2803,7 +2818,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 53,
+     "ligne": 59,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -2842,7 +2857,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 53,
+     "ligne": 59,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -2875,12 +2890,12 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 92,
+     "ligne": 95,
      "extrait": "suivi des seuils de changement d'activité réelle (CGI art. 221, 5) et déficits"
     },
     {
      "skill": "redaction-acte",
-     "ligne": 107,
+     "ligne": 110,
      "extrait": "accomplit ; « Échéances » (oppositions, dépôts, seuils de l'article 221, 5 du CGI,"
     },
     {
@@ -3421,7 +3436,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 46,
+     "ligne": 50,
      "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
    ]
@@ -3456,7 +3471,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     },
     {
@@ -3484,7 +3499,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     },
     {
@@ -3524,8 +3539,8 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 51,
-     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |"
+     "ligne": 57,
+     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif). **Holding existante** : l'acte constatant l'augmentation de capi"
     },
     {
      "skill": "operations-capital",
@@ -3564,8 +3579,13 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 51,
-     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif) | CGI art. 809 et 810 |"
+     "ligne": 57,
+     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif). **Holding existante** : l'acte constatant l'augmentation de capi"
+    },
+    {
+     "skill": "holding-apport",
+     "ligne": 57,
+     "extrait": "| Droits d'enregistrement | Apport pur et simple / à titre onéreux (prise en charge de passif). **Holding existante** : l'acte constatant l'augmentation de capi"
     },
     {
      "skill": "operations-capital",
@@ -3598,7 +3618,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 52,
+     "ligne": 58,
      "extrait": "| Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une"
     }
    ]
@@ -3621,12 +3641,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Dirigeant et statut social | Président, personne physique ou morale ; régime général (CSS L. 311-3, 23°) | Gérant personne physique (L. 223-18) ; régime génér"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 188,
+     "ligne": 189,
      "extrait": "tiers (L. 223-18) : elles servent à engager sa responsabilité.",
      "fichier": "references/clauses-statuts.md"
     },
@@ -3638,7 +3658,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 52,
+     "ligne": 58,
      "extrait": "| Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une"
     },
     {
@@ -3701,7 +3721,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 53,
+     "ligne": 59,
      "extrait": "| Remontée de dividendes | Régime mère-fille (taux de détention, conservation), quote-part de frais et charges ; intégration fiscale | CGI art. 145 et 216 ; art"
     },
     {
@@ -3775,7 +3795,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 32,
+     "ligne": 34,
      "extrait": "- Courrier au greffe : le rapport de gestion n'est pas déposé (C. com. L. 232-22 pour les SARL ; L. 232-23 pour les sociétés par actions non cotées) ; il est se",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -3816,7 +3836,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 32,
+     "ligne": 34,
      "extrait": "- Courrier au greffe : le rapport de gestion n'est pas déposé (C. com. L. 232-22 pour les SARL ; L. 232-23 pour les sociétés par actions non cotées) ; il est se",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -3984,12 +4004,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "(L. 227-9). Le reste est libre, sous une limite : une décision n'est adoptée que",
      "fichier": "references/clauses-statuts.md"
     },
@@ -4097,6 +4117,11 @@
     "classement": "INCHANGE"
    },
    "occurrences": [
+    {
+     "skill": "holding-apport",
+     "ligne": 56,
+     "extrait": "| Prime d'apport | **Si une prime est prévue** : son remboursement met fin au report, à proportion ; l'encadrer au traité et le rappeler à l'approbation des com"
+    },
     {
      "skill": "juridique-annuel",
      "ligne": 11,
@@ -4232,13 +4257,13 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 22,
+     "ligne": 24,
      "extrait": "- Dividendes : tableau par associé (identité, adresse, titres, brut, prélèvement de l'article 117 quater CGI avec ou sans dispense, prélèvements sociaux, net, p",
      "fichier": "JURIDIQUE-ANNUEL.md"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 34,
+     "ligne": 36,
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -4486,7 +4511,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 33,
+     "ligne": 35,
      "extrait": "- Capitaux propres inférieurs à la moitié du capital (C. com. L. 223-42 et L. 225-248, depuis la loi 2023-171) : à défaut de reconstitution à l'échéance, réduct",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -4539,7 +4564,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 33,
+     "ligne": 35,
      "extrait": "- Capitaux propres inférieurs à la moitié du capital (C. com. L. 223-42 et L. 225-248, depuis la loi 2023-171) : à défaut de reconstitution à l'échéance, réduct",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -4673,6 +4698,12 @@
      "ligne": 19,
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation",
      "fichier": "references/controles.md"
+    },
+    {
+     "skill": "second-cerveau",
+     "ligne": 23,
+     "extrait": "- Petite entreprise dotée d'un commissaire aux comptes qui demande la confidentialité de son compte de résultat (28/12/2026) : joindre à la déclaration de confi",
+     "fichier": "JURIDIQUE-ANNUEL.md"
     }
    ]
   },
@@ -4887,7 +4918,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 75,
+     "ligne": 77,
      "extrait": "- **Pactes et statuts** : toute modification d'un terme ou d'une clause oblige à anticiper ses répercussions sur tout le document et à proposer la rédaction la ",
      "fichier": "REGLES-ET-NOTES.md"
     }
@@ -4912,18 +4943,18 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 185,
+     "ligne": 186,
      "extrait": "(L. 223-13 et L. 223-14).",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 235,
+     "ligne": 236,
      "extrait": "héritiers plus rigoureuse que l'article L. 223-14. Chacune est nulle ou réputée",
      "fichier": "references/clauses-statuts.md"
     },
@@ -4932,6 +4963,11 @@
      "ligne": 65,
      "extrait": "- **Position à motiver :** la procédure légale de la SARL (C. com. art. L. 223-14 — vérifié 28/10/2026 ; prix fixé selon C. civ. art. 1843-4 — vérifié 28/10/202",
      "fichier": "references/methodes.md"
+    },
+    {
+     "skill": "holding-apport",
+     "ligne": 54,
+     "extrait": "| Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte. **SARL à plusieurs associés, holding encore étrangère à la société** :"
     },
     {
      "skill": "operations-capital",
@@ -5296,17 +5332,17 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 58,
+     "ligne": 59,
      "extrait": "| Décision irrégulière | Statuts violés : nullité seulement si les statuts la prévoient (L. 227-20-1) | Règles des articles L. 223-29 et L. 223-30 violées : déc"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 180,
+     "ligne": 181,
      "extrait": "représentés, renforçables sans aller jusqu'à l'unanimité (L. 223-30). Pour un",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5362,13 +5398,13 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 117,
+     "ligne": 118,
      "extrait": "conditions des statuts (L. 227-19).",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 142,
+     "ligne": 143,
      "extrait": "(L. 227-19).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5428,7 +5464,7 @@
    "article": "1836",
    "cle_librejustice": "1836",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-29",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "1978-07-01",
@@ -5439,24 +5475,24 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 202,
+     "ligne": 203,
      "extrait": "- Sans clause, l'unanimité bloque tout (C. civ. 1836, 1852). Définir décisions",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 214,
+     "ligne": 215,
      "extrait": "engagement écrit dès l'origine (C. civ. 1836).",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 232,
+     "ligne": 233,
      "extrait": "(C. civ. 1844-1) ; engagement accru sans consentement (C. civ. 1836) ; renonciation",
      "fichier": "references/clauses-statuts.md"
     },
@@ -5469,6 +5505,12 @@
      "skill": "operations-capital",
      "ligne": 82,
      "extrait": "| Décision | Deux tiers des parts des présents, quorum du quart puis du cinquième (trois quarts des parts avant la loi du 2 août 2005) ; incorporation : moitié "
+    },
+    {
+     "skill": "operations-capital",
+     "ligne": 41,
+     "extrait": "réserver l'augmentation des engagements (C. civ. 1836) et prévoir une consultation de",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
     },
     {
      "skill": "redaction-acte",
@@ -5674,7 +5716,7 @@
     },
     {
      "skill": "redaction-acte",
-     "ligne": 91,
+     "ligne": 94,
      "extrait": "que… », tirés des fiches : accord ou information du bailleur (C. com. L. 145-47),"
     },
     {
@@ -5767,7 +5809,7 @@
     },
     {
      "skill": "operations-capital",
-     "ligne": 103,
+     "ligne": 119,
      "extrait": "en numéraire (L. 225-129-6) : la soumettre, même pour la rejeter.",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -5780,7 +5822,7 @@
    "article": "L. 227-1",
    "cle_librejustice": "l227-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-29",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2025-01-01",
@@ -5790,7 +5832,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 49,
+     "ligne": 50,
      "extrait": "| Dettes sociales | Limitées aux apports (L. 227-1) | Limitées aux apports (L. 223-1) | Obligation indéfinie, à proportion du capital (C. civ. 1857) |"
     },
     {
@@ -5813,7 +5855,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     },
     {
@@ -5825,7 +5867,7 @@
     {
      "skill": "operations-capital",
      "ligne": 34,
-     "extrait": "l'article L. 227-1. Sans clause, les droits de la catégorie peuvent être modifiés",
+     "extrait": "spéciale de l'article L. 225-99 est écartée par l'article L. 227-1, mais la collectivité",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     },
     {
@@ -5859,7 +5901,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     },
     {
@@ -6174,12 +6216,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 140,
+     "ligne": 141,
      "extrait": "(L. 227-18). Compléter, si besoin : inaliénabilité (dix ans au plus, L. 227-13) et",
      "fichier": "references/clauses-statuts.md"
     },
@@ -6214,7 +6256,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
@@ -6247,7 +6289,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
@@ -7273,13 +7315,13 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 97,
+     "ligne": 98,
      "extrait": "(C. civ. 1844), reste sanctionnée. Avec ou sans clause, la nullité suppose un",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 206,
+     "ligne": 207,
      "extrait": "usufruitier participe aux décisions collectives (C. civ. 1844). Clause de",
      "fichier": "references/clauses-statuts.md"
     },
@@ -7755,7 +7797,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 21,
+     "ligne": 22,
      "extrait": "- Abandon de compte courant : convention non datée, date surlignée en jaune, jamais antidatée ; situation matrimoniale de l'associé demandée (C. civ. 1422) ; cl",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -8215,13 +8257,13 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -8378,13 +8420,13 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 11,
+     "ligne": 12,
      "extrait": "- Article 243 bis du CGI (08/12/2026) : les dividendes versés à un associé personne morale restent ventilés en « revenus éligibles à l'abattement de 40 % » (éli",
      "fichier": "JURIDIQUE-ANNUEL.md"
     },
     {
      "skill": "second-cerveau",
-     "ligne": 31,
+     "ligne": 33,
      "extrait": "- Article 243 bis du CGI : rappel des dividendes des trois exercices précédents dans toute résolution d'affectation d'une société à l'IS, même sans distribution",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -8412,12 +8454,12 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 56,
+     "ligne": 57,
      "extrait": "| Prépondérance immobilière | 5 % et acte authentique, d'avocat ou d'expert-comptable habilité, à peine de nullité (C. civ. 1865-1) | Idem | Idem |"
     },
     {
      "skill": "holding-apport",
-     "ligne": 49,
+     "ligne": 53,
      "extrait": "| Titres à prépondérance immobilière apportés | Forme à peine de nullité (acte authentique, avocat ou expert-comptable habilité) ; application à l'apport déduit"
     },
     {
@@ -8525,7 +8567,7 @@
     },
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     }
    ]
@@ -8545,7 +8587,7 @@
    "occurrences": [
     {
      "skill": "holding-apport",
-     "ligne": 48,
+     "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     },
     {
@@ -8637,7 +8679,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -8664,7 +8706,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -8708,12 +8750,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 58,
+     "ligne": 59,
      "extrait": "| Décision irrégulière | Statuts violés : nullité seulement si les statuts la prévoient (L. 227-20-1) | Règles des articles L. 223-29 et L. 223-30 violées : déc"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 93,
+     "ligne": 94,
      "extrait": "la loi ou, en SAS, **les statuts eux-mêmes** le prévoient (C. civ. 1844-10 ;",
      "fichier": "references/clauses-statuts.md"
     },
@@ -8740,7 +8782,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 116,
+     "ligne": 117,
      "extrait": "(L. 227-15) ; la clause s'adopte et se modifie par décision collective, dans les",
      "fichier": "references/clauses-statuts.md"
     },
@@ -8878,12 +8920,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 141,
+     "ligne": 142,
      "extrait": "changement de contrôle d'un associé personne morale (L. 227-17), à l'unanimité",
      "fichier": "references/clauses-statuts.md"
     },
@@ -8916,7 +8958,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 147,
+     "ligne": 148,
      "extrait": "pécuniaires (L. 227-16). Écrire : motifs précis et vérifiables, organe et",
      "fichier": "references/clauses-statuts.md"
     },
@@ -9093,13 +9135,13 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 140,
+     "ligne": 141,
      "extrait": "(L. 227-18). Compléter, si besoin : inaliénabilité (dix ans au plus, L. 227-13) et",
      "fichier": "references/clauses-statuts.md"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 151,
+     "ligne": 152,
      "extrait": "d'accord ou article 1843-4 (L. 227-18). La clause",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10362,12 +10404,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Dirigeant et statut social | Président, personne physique ou morale ; régime général (CSS L. 311-3, 23°) | Gérant personne physique (L. 223-18) ; régime génér"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Dirigeant et statut social | Président, personne physique ou morale ; régime général (CSS L. 311-3, 23°) | Gérant personne physique (L. 223-18) ; régime génér"
     },
     {
@@ -10685,7 +10727,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
@@ -10780,7 +10822,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 53,
+     "ligne": 54,
      "extrait": "| Époux commun en biens | Actions négociables : ni revendication de la qualité d'associé (C. civ. 1832-2), ni accord du conjoint pour céder (C. civ. 1424) ; leu"
     },
     {
@@ -10825,12 +10867,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 54,
+     "ligne": 55,
      "extrait": "| Décès | Transmission libre, sauf clause visant expressément la succession | Libre, sauf clause d'agrément (L. 223-13) | Continuation avec les héritiers, sauf "
     },
     {
      "skill": "constitution-societe",
-     "ligne": 208,
+     "ligne": 209,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10870,7 +10912,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 208,
+     "ligne": 209,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10904,12 +10946,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 49,
+     "ligne": 50,
      "extrait": "| Dettes sociales | Limitées aux apports (L. 227-1) | Limitées aux apports (L. 223-1) | Obligation indéfinie, à proportion du capital (C. civ. 1857) |"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 211,
+     "ligne": 212,
      "extrait": "- Obligation aux dettes (C. civ. 1857) : informer chaque associé, prévoir une",
      "fichier": "references/clauses-statuts.md"
     },
@@ -10981,7 +11023,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 28,
+     "ligne": 29,
      "extrait": "- SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature ",
      "fichier": "FORME-ACTES.md"
     }
@@ -11004,7 +11046,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 33,
+     "ligne": 34,
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
@@ -11027,7 +11069,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 33,
+     "ligne": 34,
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
@@ -11050,7 +11092,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11073,7 +11115,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 16,
+     "ligne": 17,
      "extrait": "- Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une ac",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11096,7 +11138,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 16,
+     "ligne": 17,
      "extrait": "- Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une ac",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11119,7 +11161,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 34,
+     "ligne": 36,
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11142,7 +11184,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 34,
+     "ligne": 36,
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11165,7 +11207,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 35,
+     "ligne": 37,
      "extrait": "- Convocation des associés de SARL : documents adressés quinze jours calendaires au moins avant l'assemblée (C. com. R. 223-18).",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11189,7 +11231,7 @@
     },
     {
      "skill": "second-cerveau",
-     "ligne": 39,
+     "ligne": 41,
      "extrait": "- Commissaire aux comptes : seuils de la société seule (D. 221-5 : 5 M€ de bilan, 10 M€ de chiffre d'affaires, 50 salariés, deux critères sur trois à la clôture",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -11705,7 +11747,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 37,
+     "ligne": 38,
      "extrait": "demeure (C. trav. L. 1222-5)."
     }
    ]
@@ -11722,7 +11764,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 49,
+     "ligne": 50,
      "extrait": "| Dettes sociales | Limitées aux apports (L. 227-1) | Limitées aux apports (L. 223-1) | Obligation indéfinie, à proportion du capital (C. civ. 1857) |"
     }
    ]
@@ -11739,7 +11781,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 50,
+     "ligne": 51,
      "extrait": "| Dirigeant et statut social | Président, personne physique ou morale ; régime général (CSS L. 311-3, 23°) | Gérant personne physique (L. 223-18) ; régime génér"
     },
     {
@@ -11762,7 +11804,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     }
    ]
@@ -11779,17 +11821,17 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 58,
+     "ligne": 59,
      "extrait": "| Décision irrégulière | Statuts violés : nullité seulement si les statuts la prévoient (L. 227-20-1) | Règles des articles L. 223-29 et L. 223-30 violées : déc"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 178,
+     "ligne": 179,
      "extrait": "seconde consultation sauf clause contraire (L. 223-29) ; extraordinaire,",
      "fichier": "references/clauses-statuts.md"
     }
@@ -11807,12 +11849,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 202,
+     "ligne": 203,
      "extrait": "- Sans clause, l'unanimité bloque tout (C. civ. 1836, 1852). Définir décisions",
      "fichier": "references/clauses-statuts.md"
     }
@@ -11830,7 +11872,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 51,
+     "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     }
    ]
@@ -11847,12 +11889,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 54,
+     "ligne": 55,
      "extrait": "| Décès | Transmission libre, sauf clause visant expressément la succession | Libre, sauf clause d'agrément (L. 223-13) | Continuation avec les héritiers, sauf "
     },
     {
      "skill": "constitution-societe",
-     "ligne": 185,
+     "ligne": 186,
      "extrait": "(L. 223-13 et L. 223-14).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -11882,12 +11924,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 54,
+     "ligne": 55,
      "extrait": "| Décès | Transmission libre, sauf clause visant expressément la succession | Libre, sauf clause d'agrément (L. 223-13) | Continuation avec les héritiers, sauf "
     },
     {
      "skill": "constitution-societe",
-     "ligne": 208,
+     "ligne": 209,
      "extrait": "- Retrait (C. civ. 1869), décès (C. civ. 1870 et 1870-1) : date de perte de la",
      "fichier": "references/clauses-statuts.md"
     },
@@ -11911,12 +11953,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
@@ -11945,7 +11987,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 57,
+     "ligne": 58,
      "extrait": "| Impôt | IS ; option temporaire pour l'IR (CGI 239 bis AB) | IS ; IR de plein droit si l'associé unique est une personne physique (CGI art. 8) ; options 239 bi"
     },
     {
@@ -11968,12 +12010,12 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 58,
+     "ligne": 59,
      "extrait": "| Décision irrégulière | Statuts violés : nullité seulement si les statuts la prévoient (L. 227-20-1) | Règles des articles L. 223-29 et L. 223-30 violées : déc"
     },
     {
      "skill": "constitution-societe",
-     "ligne": 94,
+     "ligne": 95,
      "extrait": "L. 227-20-1). Sans clause, la violation d'une règle purement statutaire (majorité",
      "fichier": "references/clauses-statuts.md"
     },
@@ -11996,7 +12038,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 70,
+     "ligne": 71,
      "extrait": "augmentation en numéraire, à peine de nullité en SARL (L. 223-7), interdite en"
     },
     {
@@ -12024,7 +12066,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 71,
+     "ligne": 72,
      "extrait": "SAS (L. 225-131). Recommander la libération intégrale."
     },
     {
@@ -12052,7 +12094,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 96,
+     "ligne": 97,
      "extrait": "| Social | Affiliation du dirigeant ; conjoint participant à l'activité ; exonération de début d'activité, réservée depuis 2026 à certains publics et zones, sur"
     },
     {
@@ -12075,7 +12117,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 97,
+     "ligne": 98,
      "extrait": "| Fiscal | Régime d'imposition et de TVA, CFE, réduction d'impôt des souscripteurs (CGI 199 terdecies-0 A), apport d'une entreprise individuelle (CGI 151 octies"
     },
     {
@@ -12109,7 +12151,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 97,
+     "ligne": 98,
      "extrait": "| Fiscal | Régime d'imposition et de TVA, CFE, réduction d'impôt des souscripteurs (CGI 199 terdecies-0 A), apport d'une entreprise individuelle (CGI 151 octies"
     },
     {
@@ -12156,7 +12198,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 17,
+     "ligne": 18,
      "extrait": "en SARL (R. 223-3).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -12365,7 +12407,7 @@
     },
     {
      "skill": "constitution-societe",
-     "ligne": 232,
+     "ligne": 233,
      "extrait": "(C. civ. 1844-1) ; engagement accru sans consentement (C. civ. 1836) ; renonciation",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12455,7 +12497,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 15,
+     "ligne": 16,
      "extrait": "objet, montant du capital (C. com. L. 210-2), apports et fonctionnement",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12473,7 +12515,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 16,
+     "ligne": 17,
      "extrait": "(C. civ. 1835), évaluation des apports en nature et mention du dépôt des fonds",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12491,7 +12533,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 99,
+     "ligne": 100,
      "extrait": "l'intérêt social (C. civ. 1844-12-1) ; elle se prescrit par deux ans (C. civ.",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12509,7 +12551,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 100,
+     "ligne": 101,
      "extrait": "1844-14), trois mois pour une augmentation de capital (L. 225-149-4).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -12532,7 +12574,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 100,
+     "ligne": 101,
      "extrait": "1844-14), trois mois pour une augmentation de capital (L. 225-149-4).",
      "fichier": "references/clauses-statuts.md"
     },
@@ -12561,7 +12603,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 187,
+     "ligne": 188,
      "extrait": "intérêts sans juste motif (L. 223-25). Limites de pouvoirs inopposables aux",
      "fichier": "references/clauses-statuts.md"
     }
@@ -12579,7 +12621,7 @@
    "occurrences": [
     {
      "skill": "constitution-societe",
-     "ligne": 233,
+     "ligne": 234,
      "extrait": "à l'action en responsabilité contre le gérant (L. 223-22) ; majorité plus sévère",
      "fichier": "references/clauses-statuts.md"
     }
@@ -13620,7 +13662,7 @@
     },
     {
      "skill": "operations-capital",
-     "ligne": 46,
+     "ligne": 62,
      "extrait": "distribution de réserves ou de modification du bénéfice (L. 228-98, L. 228-99,",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14411,7 +14453,7 @@
     },
     {
      "skill": "operations-capital",
-     "ligne": 72,
+     "ligne": 88,
      "extrait": "rachat préalable (L. 225-208).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14615,7 +14657,7 @@
     },
     {
      "skill": "operations-capital",
-     "ligne": 63,
+     "ligne": 79,
      "extrait": "le mois suivant (CSS L. 137-13). Exonération des PME et entreprises de taille",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14628,7 +14670,7 @@
    "article": "L. 228-11",
    "cle_librejustice": "l228-11",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
+   "derniere_verification": "2026-12-29",
    "etat_source": null,
    "occurrences": [
     {
@@ -14646,13 +14688,25 @@
    "article": "L. 228-12",
    "cle_librejustice": "l228-12",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
+   "derniere_verification": "2026-12-29",
    "etat_source": null,
    "occurrences": [
     {
      "skill": "operations-capital",
      "ligne": 28,
      "extrait": "(L. 228-12). Émises au profit de personnes désignées : commissaire aux apports",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    },
+    {
+     "skill": "operations-capital",
+     "ligne": 44,
+     "extrait": "(L. 228-12) et titulaires concernés exclus du vote à peine de nullité, même si la",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    },
+    {
+     "skill": "operations-capital",
+     "ligne": 47,
+     "extrait": "échéance) si les statuts en fixent les modalités (L. 228-12, I ; L. 228-14) : rapport du",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
    ]
@@ -14664,7 +14718,7 @@
    "article": "L. 228-15",
    "cle_librejustice": "l228-15",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
+   "derniere_verification": "2026-12-29",
    "etat_source": null,
    "occurrences": [
     {
@@ -14677,6 +14731,12 @@
      "skill": "operations-capital",
      "ligne": 32,
      "extrait": "juge puisse apprécier l'influence de son vote (L. 228-15).",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    },
+    {
+     "skill": "operations-capital",
+     "ligne": 45,
+     "extrait": "catégorie garde son nom (L. 228-15, al. 2 ; même arrêt).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
    ]
@@ -14693,8 +14753,8 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 33,
-     "extrait": "- **SAS** : l'article L. 225-99 sur l'assemblée spéciale des titulaires est écarté par",
+     "ligne": 34,
+     "extrait": "spéciale de l'article L. 225-99 est écartée par l'article L. 227-1, mais la collectivité",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
    ]
@@ -14706,12 +14766,18 @@
    "article": "L. 228-14",
    "cle_librejustice": "l228-14",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
+   "derniere_verification": "2026-12-29",
    "etat_source": null,
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 37,
+     "ligne": 47,
+     "extrait": "échéance) si les statuts en fixent les modalités (L. 228-12, I ; L. 228-14) : rapport du",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    },
+    {
+     "skill": "operations-capital",
+     "ligne": 50,
      "extrait": "l'opposition des créanciers (L. 228-14).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14729,7 +14795,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 42,
+     "ligne": 58,
      "extrait": "droit préférentiel des associés, sauf suppression (L. 228-92).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14747,7 +14813,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 46,
+     "ligne": 62,
      "extrait": "distribution de réserves ou de modification du bénéfice (L. 228-98, L. 228-99,",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     },
@@ -14771,7 +14837,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 47,
+     "ligne": 63,
      "extrait": "L. 228-103).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14789,7 +14855,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 51,
+     "ligne": 67,
      "extrait": "## 4. Actions gratuites (L. 225-197-1 à L. 225-197-5)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14807,7 +14873,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 51,
+     "ligne": 67,
      "extrait": "## 4. Actions gratuites (L. 225-197-1 à L. 225-197-5)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14825,7 +14891,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 69,
+     "ligne": 85,
      "extrait": "l'article 200 A, 3, jusqu'à 300 000 € par an (CGI 80 quaterdecies) ; gain de cession",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14843,13 +14909,13 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 70,
+     "ligne": 86,
      "extrait": "en plus-value, sous l'article 163 bis H.",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     },
     {
      "skill": "operations-capital",
-     "ligne": 87,
+     "ligne": 103,
      "extrait": "## 6. Plafond des gains de dirigeants et salariés (CGI 163 bis H)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14867,7 +14933,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 74,
+     "ligne": 90,
      "extrait": "## 5. BSPCE (CGI 163 bis G, version du 21/02/2026)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14885,7 +14951,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 93,
+     "ligne": 109,
      "extrait": "de 10 % (CSS L. 137-42). La limite est **diminuée** des dividendes et des sommes reçues",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -14903,7 +14969,7 @@
    "occurrences": [
     {
      "skill": "operations-capital",
-     "ligne": 104,
+     "ligne": 120,
      "extrait": "- Rapport annuel spécial sur les actions gratuites (L. 225-197-4).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
@@ -15274,7 +15340,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 24,
+     "ligne": 26,
      "extrait": "- Œuvres d'artistes vivants (CGI 238 bis AB, vérifié 22/12/2026) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
@@ -15338,7 +15404,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 38,
+     "ligne": 63,
      "extrait": "**Procédure** : formes de notification admises, date d'envoi **et** de réception pour chacune (remise, recommandé, courriel avec heure limite), changement d'adr",
      "fichier": "CONTRATS.md"
     }
@@ -15356,7 +15422,7 @@
    "occurrences": [
     {
      "skill": "second-cerveau",
-     "ligne": 60,
+     "ligne": 61,
      "extrait": "- **Non-condamnation et filiation** : une par dirigeant ; fondement C. com. art. A. 123-51 (vérifié 24/12/2026), jamais l'arrêté du 9 février 1988 ni le décret ",
      "fichier": "FORME-ACTES.md"
     }
@@ -15506,6 +15572,100 @@
      "ligne": 26,
      "extrait": "| Sage-femme, pédicure-podologue | CSP R. 4127-338 ; CSP R. 4322-63 | Rechercher une solution amiable ; « d'abord » pour le pédicure-podologue | Aucune décision",
      "fichier": "references/litiges-ordre.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:R. 223-11",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "R. 223-11",
+   "cle_librejustice": "r223-11",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "holding-apport",
+     "ligne": 54,
+     "extrait": "| Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte. **SARL à plusieurs associés, holding encore étrangère à la société** :"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:R. 223-12",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "R. 223-12",
+   "cle_librejustice": "r223-12",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "holding-apport",
+     "ligne": 54,
+     "extrait": "| Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte. **SARL à plusieurs associés, holding encore étrangère à la société** :"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:R. 228-20",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "R. 228-20",
+   "cle_librejustice": "r228-20",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-29",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "operations-capital",
+     "ligne": 49,
+     "extrait": "décrite dans les statuts (R. 228-20). Une conversion qui réduit le capital ouvre",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 228-17",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 228-17",
+   "cle_librejustice": "l228-17",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-29",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "operations-capital",
+     "ligne": 51,
+     "extrait": "- **Fusion ou scission** : sans échange contre des droits équivalents, l'article L. 228-17",
+     "fichier": "references/titres-donnant-acces-et-salaries.md"
+    }
+   ]
+  },
+  {
+   "id": "code-de-commerce:L. 232-26",
+   "type": "article",
+   "code": "code-de-commerce",
+   "article": "L. 232-26",
+   "cle_librejustice": "l232-26",
+   "statut_verification": "verifie",
+   "derniere_verification": "2026-12-28",
+   "etat_source": null,
+   "occurrences": [
+    {
+     "skill": "second-cerveau",
+     "ligne": 23,
+     "extrait": "- Petite entreprise dotée d'un commissaire aux comptes qui demande la confidentialité de son compte de résultat (28/12/2026) : joindre à la déclaration de confi",
+     "fichier": "JURIDIQUE-ANNUEL.md"
+    },
+    {
+     "skill": "second-cerveau",
+     "ligne": 23,
+     "extrait": "- Petite entreprise dotée d'un commissaire aux comptes qui demande la confidentialité de son compte de résultat (28/12/2026) : joindre à la déclaration de confi",
+     "fichier": "JURIDIQUE-ANNUEL.md"
     }
    ]
   }
@@ -17480,6 +17640,17 @@
    "statut_verification": "verifie",
    "etat": "inédit, cassation",
    "note": ""
+  },
+  {
+   "id": "Cass. com. 10/07/2024 n° 22-15.836 (publié)",
+   "skills": [
+    "operations-capital"
+   ],
+   "portee_retenue": "SAS, statuts muets : la modification des droits attachés aux actions de préférence exige l'accord individuel de chaque titulaire ; toute modification de ces droits est une conversion (L. 228-15, al. 2), titulaires exclus du vote à peine de nullité",
+   "derniere_verification": "2026-12-29",
+   "statut_verification": "verifie",
+   "etat": "publié au Bulletin, cassation",
+   "note": "ne statue pas sur une clause statutaire écartant tout accord de la catégorie"
   }
  ],
  "textes": [
