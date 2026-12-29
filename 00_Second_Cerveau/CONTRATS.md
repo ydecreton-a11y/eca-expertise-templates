@@ -115,4 +115,3 @@ Arbitrages de Yoann, côté associé majoritaire, à proposer d'emblée dans le 
 - **Violation du pacte** : jamais mêlée à la décote de départ, qui tomberait avec elle (CA Rennes 2026) ; le manquement reproché doit relever de la qualité d'associé, pas du contrat de travail (CA Paris 25/04/2024 n° 23/03132). Au besoin, clause pénale séparée, sur des obligations précises (C. civ. 1231-5).
 - **Repli** : si un juge écarte la décote dans un cas, seul ce cas passe au plein prix, et le rachat reste acquis.
 - **Cohérence** : taux, cas de départ et formule identiques dans le pacte, le règlement du plan d'actions gratuites et l'acceptation du salarié. Sortie forcée à 100 % sans décote.
-- **Erreur du modèle de pacte** : aux articles 11.6.1 et 13.6.1, la condition résolutoire vise « la réalisation » de la revente ; écrire « l'absence de réalisation » (C. civ. 1304).
