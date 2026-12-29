@@ -177,7 +177,7 @@ de Yoann. **Ne rien rédiger avant.**
 ## Erreurs déjà commises sur des pactes du cabinet — à ne pas reproduire
 
 - **Erreur du modèle, à corriger dans tout pacte, sans nouvelle analyse** (C. civ. 1304, lu le
-  29/12/2026) : ses articles 11.6.1 et 13.6.1 prévoient une condition résolutoire « de la
+  29/12/2026) : ses articles 11.6.1, 12.6.1 et 13.6.1 prévoient une condition résolutoire « de la
   réalisation » de la revente, qui anéantirait la vente quand la revente réussit. Écrire « de
   **l'absence de** réalisation » et le porter à la liste des écarts.
 - Article du modèle silencieusement exclu parce qu'absent du projet du client
