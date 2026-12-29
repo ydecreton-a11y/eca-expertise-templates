@@ -46,7 +46,7 @@ La forme validée est dans `FORME-ACTES.md`. Les fichiers ci-dessous sont des pr
 
 | Acte | Fichier | Statut |
 |---|---|---|
-| Lettre d'intention d'achat de parts | `Coussemacq - L.O.I V6.docx` (V6, à préférer) ; `Coussemacq - L.O.1 V1 Matton.docx` (V1) | Proposé (V6) |
+| Lettre d'intention d'achat de parts | `Coussemacq - L.O.I V6.docx` (V6, à préférer) ; `Coussemacq - L.O.1 V1 Matton.docx` (V1) | Référence de forme de toute LOI, validée par Yoann le 30/12/2026 (V6) ; son § 1.2 sur « ou » est à remplacer (`CONTRATS.md` § 2) |
 | Cession d'actions, cas courant (prix issu d'un rapport d'évaluation, cédant qui reste associé) | `NCB_-_Acte_cession_actions__03-2026.docx` | Proposé |
 | Cession d'actions, sortie complète d'un associé : prix symbolique motivé, cautions maintenues, abandon de compte courant | `Ecotek_-_Acte_cession_actions__02-2026.docx` | Précédent (clauses seulement : projet inachevé, relire comparution et notifications) |
 | Cession d'actions en exécution d'un protocole : réitération sans novation, cession échelonnée, crédit-vendeur annexé | `Sokalski_-_Cession_02-2026.docx` (actions, et non parts sociales) | Proposé |
