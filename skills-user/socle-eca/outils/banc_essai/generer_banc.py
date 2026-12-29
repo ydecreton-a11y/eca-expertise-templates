@@ -36,6 +36,44 @@ def en_raleway(d):
             for a in ("ascii", "hAnsi", "eastAsia", "cs"):
                 fontes.set(qn("w:" + a), "Raleway")
     d.styles["Normal"].font.name, d.styles["Normal"].font.size = "Raleway", Pt(10)
+    d.styles["Normal"].paragraph_format.keep_together = True   # aucune coupure en bas de page (29/12/2026)
+    return d
+
+
+def doc_coupures(errone):
+    """Module H : intitulé sur la ligne du texte, paragraphe, titre, annonce et liste sécables."""
+    d = Document()
+    d.core_properties.author = "Yoann Decreton"
+    long_ = ("La société ATELIER FICTIF, représentée par son gérant, Monsieur Paul FICTIF, prend les décisions suivantes "
+             "dans les conditions prévues par les statuts en vigueur à ce jour.")
+
+    def para(texte="", gras="", solidaire=False, style=None):
+        p = d.add_paragraph(style=style)
+        if gras:
+            p.add_run(gras).bold = True
+        p.add_run(texte)
+        p.paragraph_format.keep_with_next = solidaire and not errone or None
+        return p
+
+    para(gras="DÉCISIONS DE L’ASSOCIÉE UNIQUE")
+    para(long_)
+    para(gras="PREMIÈRE DÉCISION", solidaire=True)
+    para("(Autorisation donnée au Président)", solidaire=True)
+    para(solidaire=True)
+    if errone:
+        para(" Le Président choisit les bénéficiaires parmi les salariés de la société.", gras="Bénéficiaires.")   # H10
+    else:
+        para(gras="Bénéficiaires", solidaire=True)
+        para("Le Président choisit les bénéficiaires parmi les salariés de la société.")
+    para("L’Actionnaire : la société HORIZON BOIS, telle que désignée ci-dessus.".split(" : ")[1], gras="Actionnaire : ")   # définition admise en ligne
+    para("Les documents remis sont les suivants :", solidaire=True)
+    para(solidaire=True)
+    para("Les statuts à jour ;", solidaire=True, style="List Bullet")
+    para("Le rapport du Président ;", solidaire=True, style="List Bullet")
+    para("Les comptes annuels.", style="List Bullet")
+    para()
+    para("La répartition du capital est la suivante :", solidaire=True)
+    d.add_table(rows=1, cols=2)
     return d
 
 
@@ -241,6 +279,11 @@ ATTENDU = {
         ("F", "a_verifier", "« Prix » défini plusieurs fois"), ("F", "a_verifier", "« Date de Réalisation »"),
         ("H", "a_verifier", "autre police que Raleway"),
     ],
+    "coupures_erronees.docx": [
+        ("H", "bloquant", "intitulé(s) suivi(s) de leur texte"), ("H", "bloquant", "sécable(s) en bas de page"),
+        ("H", "bloquant", "séparable(s) de leur texte"), ("H", "bloquant", "phrase(s) d'introduction séparable(s)"),
+        ("H", "bloquant", "liste sécable"),
+    ],
     "pacte_errone.docx": [
         ("A", "bloquant", "trente jours"), ("D", "bloquant", "[PERSONNE_1]"),
         ("B", "a_verifier", "150-0 D"), ("B", "a_verifier", "50 %"),
@@ -282,6 +325,8 @@ def main():
             ajouter_suivi_et_commentaire(p_err)
     doc_structure(True).save(os.path.join(dossier, "structure_erronee.docx"))
     en_raleway(doc_structure(False)).save(os.path.join(dossier, "structure_propre.docx"))
+    doc_coupures(True).save(os.path.join(dossier, "coupures_erronees.docx"))
+    en_raleway(doc_coupures(False)).save(os.path.join(dossier, "coupures_propre.docx"))
     modele = docs_modele(dossier)
 
     total, trouves, faux = 0, 0, []

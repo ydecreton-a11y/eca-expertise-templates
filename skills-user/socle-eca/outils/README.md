@@ -4,7 +4,7 @@
   documentaire du dépôt (`socle-eca` § 4 bis ; aide en tête du script).
 - `controle_livrable.py` : contrôleur de livrable, décrit ci-dessous.
 
-# Contrôleur de livrable ECA — version 3.1
+# Contrôleur de livrable ECA — version 3.2
 
 Contrôle mécanique de forme d'un livrable avant remise (`socle-eca` § 9). Il
 repère, il ne certifie pas : ni l'exactitude juridique, ni le contenu des
@@ -40,7 +40,7 @@ bloquante subsiste, `0` sinon, `1` si le contrôle a échoué (ne jamais conclur
 | D | Champs non remplis, suivi des modifications, commentaires, texte masqué, surlignages, métadonnées hors auteurs autorisés | Bloquant, à vérifier ou information |
 | E | Montant ou nombre en chiffres discordant avec sa forme en lettres | Bloquant |
 | F | Numérotation des articles (y compris numérotation automatique de Word, tables des matières écartées), sous-numérotation, renvois internes vers un article inexistant, termes définis jamais utilisés ou définis deux fois, expressions en majuscules employées sans définition (10 au plus par document) | Bloquant pour une numérotation saisie discontinue ou un renvoi au-delà du dernier article d'une structure fiable ; à vérifier sinon |
-| H | Règles de forme validées par Yoann (second cerveau § 5) : ligne vide entre des puces Word (exception : deux puces longues), tirets ou puces tapés à la main, saut de page avant la première résolution ou décision, phrase d'introduction collée à la première puce, trois lignes vides consécutives, saut de page manuel dans un paragraphe de texte, « 1er » sans exposant, « 39, 4 », « YD/YD », « anciennement », espace ordinaire là où une insécable est attendue (nombre et « % » ou « € », guillemets, « : » d'un intertitre), police autre que Raleway, corps d'un PV ou d'une décision autre que 10 pt | Bloquant pour les puces espacées (trois ou plus), les tirets tapés, le saut de page avant la première résolution, « 39, 4 » et « YD/YD » ; à vérifier sinon |
+| H | Règles de forme validées par Yoann (second cerveau § 5) : ligne vide entre des puces Word (exception : deux puces longues), tirets ou puces tapés à la main, saut de page avant la première résolution ou décision, phrase d'introduction collée à la première puce, trois lignes vides consécutives, saut de page manuel dans un paragraphe de texte, « 1er » sans exposant, « 39, 4 », « YD/YD », « anciennement », espace ordinaire là où une insécable est attendue (nombre et « % » ou « € », guillemets, « : » d'un intertitre), police autre que Raleway, corps d'un PV ou d'une décision autre que 10 pt, intitulé suivi de son texte sur la même ligne, paragraphe, titre, phrase d'introduction ou liste que Word peut couper en bas de page, ligne de tableau sécable | Dans un acte, bloquant pour l'intitulé et les coupures (à vérifier dans une consultation, une note ou un courrier, et pour les tableaux). Bloquant pour les puces espacées (trois ou plus), les tirets tapés, le saut de page avant la première résolution, « 39, 4 » et « YD/YD » ; à vérifier sinon |
 | G | Avec `--modele` : données du précédent restées dans le livrable (à vérifier), bilan des écarts de rédaction (information). Avec `--modele … --fidelite` : détail de chaque paragraphe modifié, ajouté ou supprimé, hors données du dossier. À réserver au pacte d'associés et aux clauses reprises mot pour mot : ailleurs, la rédaction est libre (second cerveau § 5) | À vérifier ou information |
 
 ## Banc d'essai (05/11/2026)
@@ -70,7 +70,8 @@ des alertes « à vérifier » justifiées.
 Limites du module H : il lit les paragraphes de premier niveau du corps (les
 tableaux sont exclus des règles d'espacement) ; il ne voit pas le rendu de
 page (signature isolée, titre séparé de son texte, montant coupé en fin de
-ligne) : le contrôle du rendu page par page reste obligatoire ; le « : »
+ligne) : le contrôle du rendu page par page reste obligatoire (depuis la version 3.2,
+les réglages qui empêchent les coupures sont, eux, contrôlés) ; le « : »
 d'intertitre est repéré sur les paragraphes courts terminés par « : », ce
 qui peut viser une phrase d'introduction.
 
@@ -91,3 +92,24 @@ signalait chaque écart au modèle alors que la rédaction est libre depuis le
 02/12/2026. Le module donne désormais un bilan ; le détail se demande avec
 `--fidelite`. Les données d'un précédent restées dans l'acte sont toujours
 relevées une à une. Banc d'essai relancé avec `--fidelite` : résultat inchangé.
+
+## Version 3.2 (29/12/2026)
+
+Demandée par Yoann après des actes remis avec des phrases coupées en bas de page
+et des intitulés sur la ligne de leur texte. Trois contrôles ajoutés au module H :
+
+- **H10, intitulés** (règle du 28/12/2026) : gras de tête terminé par un point,
+  suivi du texte. Les définitions, annexes et énumérations restent admises en
+  ligne ; « Libellé : Texte » n'est signalé que pour vérification.
+- **H11, paragraphes** : « lignes solidaires » absent sur un paragraphe de plus
+  d'une ligne.
+- **H12, titres, phrases d'introduction, listes** : « paragraphes solidaires »
+  absent, ligne vide intermédiaire comprise. Une liste de plus d'une page n'est
+  plus exigée d'un seul tenant ; un titre placé après un saut de page est ignoré.
+
+Le contrôle porte sur les réglages de Word, styles compris, et non sur le rendu :
+il vaut quel que soit l'ordinateur qui ouvre le fichier. Banc d'essai : 40 erreurs
+détectées sur 40, aucune alerte bloquante sur les versions propres. Essai sur les
+97 fichiers .docx du dépôt : aucun échec de lecture. Beaucoup d'actes et de modèles
+antérieurs à la règle sont bloqués : les réglages s'ajoutent à la génération, sans
+reprendre ceux du modèle.
