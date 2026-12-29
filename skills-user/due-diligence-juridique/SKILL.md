@@ -48,6 +48,13 @@ L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire).
 `analyse-contrat/references/bail-commercial.md`) ; sûretés ; marques, brevets, logiciels
 et droits des salariés ou prestataires ; environnement et autorisations.
 
+**Discordances entre pièces** : confronter les pièces entre elles, et pas seulement au
+droit (statuts, registre des mouvements et registre public ; comptes, déclarations et
+contrats ; procès-verbaux et actes qu'ils autorisent ; affirmations du cédant et pièces).
+Chaque discordance est un constat du rapport : les deux passages cités, ce qu'elle change,
+la pièce à demander, l'instruction qui en découle. Ne jamais retenir en silence la version
+la plus vraisemblable.
+
 **Data room incomplète** : lister les zones non documentées, écrire en tête « DD partielle,
 zones non documentées : […] » et demander les compléments avant la signature du protocole
 ou du compromis.
@@ -56,7 +63,7 @@ ou du compromis.
 
 ```
 SYNTHÈSE : risque global 🔴/🟠/🟢 ; points bloquants ; points à garantir ;
-           zones non documentées
+           discordances entre pièces ; zones non documentées
 1. Périmètre et méthode
 2. Juridique   3. Fiscal   4. Social   5. Actifs
    Par constat : fait, pièce, texte, exposition chiffrée, criticité
