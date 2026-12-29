@@ -102,7 +102,10 @@ de Yoann. **Ne rien rédiger avant.**
 
 1. **Reprendre les clauses du modèle mot pour mot**, adaptées aux seuls termes
    définis du dossier et aux options retenues ; supprimer les options non
-   retenues et les notes d'utilisation.
+   retenues et les notes d'utilisation. Une demande de faire court ou « sans
+   empilement » porte sur le nombre de clauses, jamais sur leur rédaction ; dans le
+   doute, poser la question. Un article commun du modèle (notification de transfert,
+   expertise, réalisation forcée) reste commun à toutes les clauses qui y renvoient.
 2. Appliquer le standard du socle § 6 (définitions, interprétation, délais
    qualifiés, procédure, clauses de style) ; points de vigilance en note interne
    séparée, jamais dans le pacte.
@@ -161,6 +164,11 @@ de Yoann. **Ne rien rédiger avant.**
    promesses.
 3. `socle-eca` § 9 (contrôleur avec `--modele` et `--fidelite`) ; contradicteur : le
    conseil du camp opposé.
+4. **Fidélité au modèle, bloquante** (29/12/2026) : chaque clause réécrite, ajoutée ou
+   supprimée est soit remise au texte du modèle, soit justifiée. Aucune remise avant.
+5. **Liste des écarts**, remise avec le pacte dans la note interne : article, ce que dit
+   le modèle, ce qui est retenu, motif (arbitrage de Yoann, fait du dossier, texte ou
+   décision postérieurs au modèle). Les clauses sans objet sont regroupées sur une ligne.
 
 ---
 
@@ -169,6 +177,8 @@ de Yoann. **Ne rien rédiger avant.**
 - Article du modèle silencieusement exclu parce qu'absent du projet du client
   (assurance croisée) → le tableau de la phase 3 couvre **tout** le modèle.
 - Rédaction lancée avant d'avoir les réponses du client → plan validé, phase 3.
+- Clauses condensées et réécrites au lieu d'être reprises, écarts relevés par le
+  contrôleur mais tus à la remise → phase 6, points 4 et 5.
 - Articles cités à tort après vérification (cession de créance, règle propre
   aux personnes physiques) → checker systématique.
 - Majorité d'insertion d'une clause statutaire mal qualifiée → vérifier le
