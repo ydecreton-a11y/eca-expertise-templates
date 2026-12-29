@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-21. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**588 articles** (587 vérifiés, 1 à vérifier) · 28 BOFiP · 167 décisions · 24 textes · 13 pièges datés · 16 échéances
+**593 articles** (592 vérifiés, 1 à vérifier) · 28 BOFiP · 168 décisions · 24 textes · 13 pièges datés · 16 échéances
 
 ## Échéances annoncées
 
@@ -68,7 +68,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-civil | 1832-1 | 2026-12-22 |  | constitution-societe |
 | code-civil | 1832-2 | 2026-12-21 | VIGUEUR | constitution-societe, operations-capital, redaction-acte, sci-patrimoniale |
 | code-civil | 1835 | 2026-12-22 |  | constitution-societe |
-| code-civil | 1836 | 2026-12-21 | VIGUEUR | constitution-societe, operations-capital, redaction-acte |
+| code-civil | 1836 | 2026-12-29 | VIGUEUR | constitution-societe, operations-capital, redaction-acte |
 | code-civil | 1839 | 2026-12-22 |  | constitution-societe |
 | code-civil | 1840 | 2026-12-22 |  | constitution-societe |
 | code-civil | 1843 | 2026-12-22 |  | constitution-societe |
@@ -153,7 +153,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 221-14 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
 | code-de-commerce | L. 223-1 | 2026-12-22 |  | constitution-societe |
 | code-de-commerce | L. 223-13 | 2026-12-22 |  | constitution-societe, redaction-acte |
-| code-de-commerce | L. 223-14 | 2026-12-21 | VIGUEUR | constitution-societe, evaluation-titres-fonds, operations-capital, protocole-cession, redaction-acte |
+| code-de-commerce | L. 223-14 | 2026-12-21 | VIGUEUR | constitution-societe, evaluation-titres-fonds, holding-apport, operations-capital, protocole-cession, redaction-acte |
 | code-de-commerce | L. 223-17 | 2026-12-21 | VIGUEUR | acte-definitif-titres, protocole-cession |
 | code-de-commerce | L. 223-18 | 2026-12-21 | VIGUEUR | constitution-societe, conventions-intragroupe, holding-apport, redaction-acte, remuneration-dirigeant |
 | code-de-commerce | L. 223-19 | 2026-12-21 | VIGUEUR | conventions-intragroupe, juridique-annuel, remuneration-dirigeant |
@@ -220,7 +220,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 225-39 | 2026-12-22 |  | conventions-intragroupe |
 | code-de-commerce | L. 225-43 | 2026-12-21 | VIGUEUR | conventions-intragroupe, juridique-annuel |
 | code-de-commerce | L. 225-99 | 2026-12-22 |  | operations-capital |
-| code-de-commerce | L. 227-1 | 2026-12-21 | VIGUEUR | constitution-societe, holding-apport, operations-capital, redaction-acte, restructurations |
+| code-de-commerce | L. 227-1 | 2026-12-29 | VIGUEUR | constitution-societe, holding-apport, operations-capital, redaction-acte, restructurations |
 | code-de-commerce | L. 227-10 | 2026-12-21 | VIGUEUR | conventions-intragroupe, juridique-annuel, remuneration-dirigeant |
 | code-de-commerce | L. 227-11 | 2026-12-22 |  | conventions-intragroupe |
 | code-de-commerce | L. 227-12 | 2026-12-21 | VIGUEUR | conventions-intragroupe, juridique-annuel |
@@ -240,10 +240,11 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 227-9 | 2026-12-21 | VIGUEUR | constitution-societe, juridique-annuel, operations-capital, redaction-acte |
 | code-de-commerce | L. 228-1 | 2026-12-21 | VIGUEUR | acte-definitif-titres |
 | code-de-commerce | L. 228-103 | 2026-12-22 |  | operations-capital |
-| code-de-commerce | L. 228-11 | 2026-12-22 |  | operations-capital |
-| code-de-commerce | L. 228-12 | 2026-12-22 |  | operations-capital |
-| code-de-commerce | L. 228-14 | 2026-12-22 |  | operations-capital |
-| code-de-commerce | L. 228-15 | 2026-12-22 |  | operations-capital |
+| code-de-commerce | L. 228-11 | 2026-12-29 |  | operations-capital |
+| code-de-commerce | L. 228-12 | 2026-12-29 |  | operations-capital |
+| code-de-commerce | L. 228-14 | 2026-12-29 |  | operations-capital |
+| code-de-commerce | L. 228-15 | 2026-12-29 |  | operations-capital |
+| code-de-commerce | L. 228-17 | 2026-12-29 |  | operations-capital |
 | code-de-commerce | L. 228-23 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-de-commerce | L. 228-24 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | L. 228-27 | 2026-12-22 |  | constitution-societe |
@@ -260,14 +261,15 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 231-5 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | L. 231-6 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | L. 232-1 | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | juridique-annuel, second-cerveau |
-| code-de-commerce | L. 232-10 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-10 | 2026-12-21 | VIGUEUR | holding-apport, juridique-annuel |
 | code-de-commerce | L. 232-11 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 232-12 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 232-13 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 232-21 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 232-22 | 2026-12-21 | VIGUEUR | juridique-annuel, second-cerveau |
 | code-de-commerce | L. 232-23 | 2026-12-21 | VIGUEUR | juridique-annuel, second-cerveau |
-| code-de-commerce | L. 232-25 | 2026-12-21 | VIGUEUR | juridique-annuel |
+| code-de-commerce | L. 232-25 | 2026-12-21 | VIGUEUR | juridique-annuel, second-cerveau |
+| code-de-commerce | L. 232-26 | 2026-12-28 |  | second-cerveau |
 | code-de-commerce | L. 233-16 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 233-3 | 2026-12-22 |  | conventions-intragroupe |
 | code-de-commerce | L. 233-6 | 2026-12-21 | VIGUEUR | juridique-annuel |
@@ -327,6 +329,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | R. 210-5 | 2026-12-21 | VIGUEUR | constitution-societe, juridique-annuel |
 | code-de-commerce | R. 210-6 | 2026-12-21 | VIGUEUR | constitution-societe, juridique-annuel |
 | code-de-commerce | R. 210-9 | 2026-12-21 | VIGUEUR | redaction-acte |
+| code-de-commerce | R. 223-11 | 2026-12-28 |  | holding-apport |
+| code-de-commerce | R. 223-12 | 2026-12-28 |  | holding-apport |
 | code-de-commerce | R. 223-18 | 2026-12-22 | VIGUEUR | second-cerveau |
 | code-de-commerce | R. 223-18-1 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | R. 223-24 | 2026-12-22 | VIGUEUR | second-cerveau |
@@ -360,6 +364,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | R. 225-166-1 | 2026-12-22 |  | operations-capital |
 | code-de-commerce | R. 225-64 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | R. 228-10 | à vérifier |  | second-cerveau |
+| code-de-commerce | R. 228-20 | 2026-12-29 |  | operations-capital |
 | code-de-commerce | R. 236-1 | 2026-12-21 | VIGUEUR | restructurations |
 | code-de-commerce | R. 236-11 | 2026-12-21 | VIGUEUR | restructurations |
 | code-de-commerce | R. 236-2 | 2026-12-21 | VIGUEUR | restructurations |
@@ -526,7 +531,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 54 septies | 2026-12-21 | VIGUEUR | restructurations |
 | code-general-des-impots | 57 | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 62 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
-| code-general-des-impots | 635 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, constitution-societe, operations-capital, protocole-cession, redaction-acte |
+| code-general-des-impots | 635 | 2026-12-21 | VIGUEUR | acte-definitif-titres, cession-fonds, constitution-societe, holding-apport, operations-capital, protocole-cession, redaction-acte |
 | code-general-des-impots | 635-0 A | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-general-des-impots | 638 A | 2026-12-22 |  | operations-capital |
 | code-general-des-impots | 641 | 2026-12-21 | VIGUEUR | note-information-client |
@@ -824,6 +829,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | CA Grenoble 02/05/2024 n° 23/03038 | professions-liberales | infirmiers : simple obligation déontologique, pas d'irrecevabilité (référé) | 2026-12-28 |  |
 | CA Montpellier 16/10/2025 n° 24/03318 | professions-liberales | experts-comptables entre confrères : pas de conciliation obligatoire avant le juge | 2026-12-28 | rendu sur l'ancienne version de l'article 161 du décret n° 2012-432 |
 | Cass. 1re civ. 14/09/2022 n° 21-18.211 | professions-liberales | experts-comptables, honoraires dus par un client : article 159, simple faculté | 2026-12-28 |  |
+| Cass. com. 10/07/2024 n° 22-15.836 (publié) | operations-capital | SAS, statuts muets : la modification des droits attachés aux actions de préférence exige l'accord individuel de chaque titulaire ; toute modification de ces droits est une conversion (L. 228-15, al. 2), titulaires exclus du vote à peine de nullité | 2026-12-29 | ne statue pas sur une clause statutaire écartant tout accord de la catégorie |
 
 ## Textes
 
