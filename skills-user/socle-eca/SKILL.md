@@ -217,10 +217,12 @@ second cerveau § 5 (effets directs et indirects, repli, contentieux).
 
 ### 6.1 à 6.12 Gros actes
 
-1. **Article 1, définitions et interprétation** : termes définis en majuscules ;
-   titres non interprétatifs, singulier et pluriel, référence à un texte = version
-   en vigueur, « notamment » non limitatif, primauté du corps sur les annexes,
-   computation des délais.
+1. **Article 1, définitions et interprétation** : `CONTRATS.md` § 2. Version complète
+   (texte de l'article 2 du modèle de pacte, adapté) pour les gros actes, mot pour mot
+   dans un pacte ; version courte pour la LOI, la cession simple et l'apport à une
+   holding. Une définition n'est reprise que si le terme sert dans plusieurs articles
+   et change la portée d'une clause. C. civ. 1186, 1190, 1195, 1223 et 1226 : tranchés selon le camp,
+   jamais écartés en bloc hors du pacte ; motif en note interne.
 2. **Structure** : articles et sous-articles numérotés, une phrase par paragraphe,
    listes (a), (b), renvois automatiques ; niveaux de numéros : `CONTRATS.md` § 1.
 3. **Délais** : jamais « jours » seul (calendaires, ouvrés, ouvrables ou terme
@@ -285,7 +287,8 @@ poser cette seule question.
 
 ## 8. Charte et méthode Word
 
-- Forme : `FORME-ACTES.md` (vie sociale), `CONTRATS.md` § 1 (contrats et gros actes),
+- Forme : `FORME-ACTES.md` (vie sociale), `CONTRATS.md` § 1 (contrats et gros actes ;
+  LOI : présentation propre, sans en-tête ECA ni sommaire),
   « courrier ECA » (courriers et consultations) ; partir du gabarit correspondant,
   dépaqueter, injecter le corps avec les styles natifs, rempaqueter. Jamais de
   document construit de zéro si un gabarit existe.

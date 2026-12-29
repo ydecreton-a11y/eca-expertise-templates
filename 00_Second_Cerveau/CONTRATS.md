@@ -1,9 +1,9 @@
 # Contrats et gros actes : forme validée et standard de rédaction
 
-> À lire en entier avant de rédiger un contrat, au sens large : cession de titres ou de fonds, protocole, garantie, pacte, traité de fusion ou d'apport, convention de prestations, de trésorerie ou d'animation, prêt, crédit-vendeur, bail (§ 5). Ne vaut pas pour les actes de la vie sociale (`FORME-ACTES.md`).
+> À lire en entier avant de rédiger un contrat, au sens large : lettre d'intention, cession de titres ou de fonds, protocole, garantie, pacte, traité de fusion ou d'apport, convention de prestations, de trésorerie ou d'animation, prêt, crédit-vendeur, bail (§ 5). Ne vaut pas pour les actes de la vie sociale (`FORME-ACTES.md`).
 > Règles posées par Yoann le 23/12/2026, sur un acte définitif de cession d'actions dont il a corrigé lui-même la mise en page.
 
-> **Aucune trame de fond figée** (24/12/2026) : un modèle, un précédent ou un acte déjà validé est un point de départ et un plancher, jamais un résultat à reproduire. À chaque acte, repenser la structure et chaque clause pour le dossier, le camp et le droit du jour, et chercher ce qui peut être mieux que la fois précédente. Seule la mise en forme du § 1 est fixe. Exception : le pacte d'associés garde sa règle propre (`REGLES-ET-NOTES.md` § 5, clauses reprises mot pour mot). Une amélioration réutilisable est signalée à la remise, puis inscrite ici une fois validée par Yoann, à la place de l'ancienne règle.
+> **Aucune trame de fond figée** (24/12/2026) : un modèle, un précédent ou un acte déjà validé est un point de départ et un plancher, jamais un résultat à reproduire. À chaque acte, repenser la structure et chaque clause pour le dossier, le camp et le droit du jour, et chercher ce qui peut être mieux que la fois précédente. Seules la mise en forme du § 1 et les règles d'interprétation du § 2 sont fixes. Exception : le pacte d'associés garde sa règle propre (`REGLES-ET-NOTES.md` § 5, clauses reprises mot pour mot). Une amélioration réutilisable est signalée à la remise, puis inscrite ici une fois validée par Yoann, à la place de l'ancienne règle.
 
 ## 1. Mise en forme
 
@@ -41,22 +41,62 @@ Validé par Yoann sur un contrat de prestations, un protocole et une garantie à
 ### Forme selon le poids de l'acte (24/12/2026)
 
 - **Gros actes et restructurations** (cession, garantie, fusion, scission, APA) : en-tête ECA, page de garde, sommaire, comme ci-dessus.
+- **Lettre d'intention** (30/12/2026) : exception à l'habillage des gros actes, titres comme fonds. La lettre émane de l'acquéreur, même quand le cabinet la rédige : **ni en-tête ECA, ni page de garde, ni sommaire, ni mention du cabinet**, dans le texte comme en pied de page. Présentation de la V6 du dépôt (`INDEX-MODELES.md`, « Lettre d'intention d'achat de parts ») :
+  - titre encadré ; émetteur ; destinataires ; « Fait à » ; objet ; forme ; puis « D'une part », « D'autre part » et, s'il y a lieu, « En présence de » la société ;
+  - clauses qui engagent, listées dès la première page, avant le § 1 ;
+  - corps en « § 1. — », puis 1.1, 1.2 ; définitions en gras suivies de deux-points ; règles d'interprétation en puces ; notifications au § 1 ;
+  - calendrier en tableau de trois colonnes (diligence, partie en charge, date) ; tableau des signatures avec « Bon pour accord avec exclusivité de négociation » ; pied de page « Page X/Y ».
+  - Écriture aérée ci-dessus et version courte de l'interprétation (§ 2), qui remplacent celles de la V6.
 - **TUP** (28/12/2026) : décision d'associé unique, dans la forme des actes de la vie sociale (`FORME-ACTES.md` § 2) ; ni en-tête ECA, ni page de garde, ni sommaire. Fond : `dissolution-liquidation-tup`.
-- **Traité d'apport de titres à une holding par une personne physique** (28/12/2026), sauf consigne contraire : acte interne, lourd mais moins qu'un protocole de cession. En-tête ECA, page de garde et sommaire ; définitions et règles d'interprétation légères ; pas d'appareil de cession. Fond : `holding-apport`.
+- **Traité d'apport de titres à une holding par une personne physique** (28/12/2026), sauf consigne contraire : acte interne, lourd mais moins qu'un protocole de cession. En-tête ECA, page de garde et sommaire ; définitions limitées aux termes utiles et version courte de l'interprétation (§ 2) ; pas d'appareil de cession. Fond : `holding-apport`.
 - **Actes intermédiaires** (convention de trésorerie, de prestations ou de compte courant, abandon de créance, avenant) : **pas d'en-tête ECA**. Titre entre deux filets et parties dès la première page ; ni page de garde ni sommaire, sauf acte long. Même police, mêmes marges, mêmes règles contre les coupures, même pied de page. Définitions limitées aux termes utiles ; la rigueur de fond ne baisse pas.
 - **Avenant** : ce qui change, à partir de quand, ce qui reste inchangé. Il précise l'absence de novation, la priorité sur le contrat modifié et l'approbation nécessaire, renvoie aux définitions du contrat et ne le recopie pas. Vérifier l'effet sur les garanties, les plafonds et les annexes.
 
 ## 2. Définitions, interprétation, procédure, délais
 
-Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, articles 1 (Définitions), 2 (Interprétation), 14 et 15 (notification, expertise), 16 (réalisation forcée) et 42 (Stipulations diverses). S'en inspirer, l'adapter au contrat et au camp défendu, sans recopier ce qui ne sert pas.
+Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, articles 1 (Définitions), 2 (Interprétation), 14 et 15 (notification, expertise), 16 (réalisation forcée) et 42 (Stipulations diverses). S'en inspirer, l'adapter au contrat et au camp défendu, sans recopier ce qui ne sert pas. L'interprétation suit la règle particulière ci-dessous.
 
-**Interprétation** : passer en revue, à chaque contrat, chacune de ces règles.
-- « ou » est **disjonctif, mais non exclusif** (il se lit « et/ou », sauf si le contexte impose un choix). Ne pas ajouter « non conjonctif », qui contredirait « et/ou ».
-- Genre et nombre ; mots de même racine qu'un terme défini (Transfert, Transférer).
-- « notamment », « y compris » et termes similaires : non limitatifs. Intitulés sans valeur interprétative.
-- Préambule et annexes intégrés au contrat ; ordre de priorité entre les documents d'une même opération.
-- Texte cité : version à la date du contrat, puis version modifiée si elle s'applique. Autre document cité : tel que modifié ou remplacé.
-- Contrat de gré à gré négocié et rédigé conjointement ; sort des articles 1186, 1190, 1195, 1223 et 1226 du Code civil : à décider selon le camp, après vérification de la loi et de la jurisprudence.
+### Interprétation : deux versions (30/12/2026)
+
+| Version | Actes |
+|---|---|
+| **Complète** | Protocole ou promesse de cession, GAP, acte définitif de titres, compromis et acte définitif de fonds, protocole d'investissement, fusion, scission, APA |
+| **Courte** | Lettre d'intention, cession simple sans protocole, apport de titres à une holding |
+| Texte du modèle, mot pour mot | Pacte d'associés |
+| Règles utiles seulement, tirées de la version courte | Autres contrats : baux, conventions, actes intermédiaires |
+
+**Version complète.** Repartir du texte de l'article 2 du modèle, adapté à l'acte, et non d'une reformulation. Toute règle supprimée ou modifiée sur le fond est motivée dans la note interne ; les simples ajustements de mots ne le sont pas. Le modèle couvre : délais ; acte, préambule et annexes formant un tout ; genre et nombre ; « notamment » non limitatif ; « mis à disposition » ; « ou » ; titres sans valeur interprétative ; textes et documents cités dans leur version modifiée ; rédaction conjointe ; sort des articles du Code civil (tableau ci-dessous). Y ajouter, si l'opération s'y prête :
+- mots de même racine qu'un terme défini (Contrôle, Contrôler) ;
+- **ordre de priorité** entre les documents de l'opération (protocole, GAP, acte définitif, annexes). Deux garanties contradictoires, sans règle pour les départager : le tribunal a appliqué celle qui était plafonnée, contre l'acquéreur (T. com. Toulouse, 22/06/2026, n° J2024000012, première instance, lu le 29/12/2026) ;
+- sens de « à la connaissance de » ; obligation de moyens ou de résultat ; arrondis.
+
+**Version courte.** Même contenu pour ses trois actes, avec les termes propres à chacun :
+- les titres n'affectent pas l'interprétation ;
+- genre et nombre ;
+- « notamment », « en particulier » et « y compris » introduisent une énumération non limitative ;
+- « ou » est disjonctif, mais non exclusif ;
+- un texte cité s'entend dans sa version à la date de l'acte, puis dans sa version modifiée si elle est applicable ;
+- délais en jours calendaires ou en Jours Ouvrés, computés selon les articles 640 à 642 du Code de procédure civile ;
+- rédaction conjointe et sort de l'article 1190 du Code civil, selon le camp.
+
+**« ou »** : toujours « **disjonctif, mais non exclusif** » (il se lit « et/ou », sauf si le contexte impose un choix). Ne pas écrire « non conjonctif », qui contredirait « et/ou ».
+
+**Définitions.** Une définition du modèle n'est reprise que si le terme est employé dans plusieurs articles et change la portée d'une clause. « Transfert » est réservé aux pactes, aux statuts et aux cessions où le cédant reste associé : dans une cession totale, écrire en toutes lettres ce qui est interdit (céder, apporter, donner, grever d'un droit). Un terme employé une seule fois se définit sur place.
+
+**Articles du Code civil à trancher selon le camp**, jamais en bloc comme dans le pacte ; motif en note interne. Points de départ, à confronter au dossier (articles lus le 30/12/2026) :
+
+| Article | Côté acquéreur | Côté cédant |
+|---|---|---|
+| 1190 : dans le doute, contre le créancier (gré à gré) | Y faire renoncer, surtout dans la GAP, dont il est le créancier. La GAP porte sa propre clause | Ne pas proposer la renonciation dans la GAP : le doute lui profite |
+| 1186 : caducité des contrats d'une même opération | Conserver | Demander la renonciation, au moins après la réalisation |
+| 1195 : imprévision | Renonciation réciproque, sans toucher à la clause de changement défavorable significatif | Renonciation réciproque |
+| 1223 : réduction du prix pour exécution imparfaite | Conserver | Demander la renonciation |
+| 1226 : résolution par notification | Conserver ; y faire renoncer le cédant après la réalisation | Conserver tant que le prix n'est pas entièrement payé |
+
+- **Actions** : l'article 1195 est déjà écarté par la loi pour les opérations sur titres financiers (C. mon. fin. art. L. 211-40-1) ; la renonciation garde son utilité pour les parts sociales, les fonds et les autres obligations de l'acte.
+- ⚠️ INCERTAIN : aucune décision trouvée sur la validité d'une renonciation à 1190 ou à 1226 (recherches du 29/12/2026). Elle aide sans garantir : la première protection reste une clause claire et des documents concordants.
+
+### Délais, procédure, clauses de style
 
 **Délais** : règle de computation (CPC, art. 640 à 642), terme défini pour le jour retenu (« Jour Ouvré » si le samedi est exclu), point de départ et effet de chaque délai.
 
@@ -87,7 +127,7 @@ Tout article cité ici ou repris du modèle se relit à la source avant usage.
 ### Cession simple, signée en une fois, sans protocole ni lettre d'intention (28/12/2026)
 
 - **Forme** : habillage d'un gros acte (en-tête ECA, page de garde, sommaire), écriture aérée, deux niveaux de numéros. La signature, le paiement et le transfert ont lieu le même jour : aucune procédure à découper.
-- **Contenu** : l'acte porte seul ce qu'un protocole aurait réglé. Trame de départ en 14 articles, à adapter : définitions et interprétation (8 à 10 termes) ; cession et répartition des titres ; prix, paiement et quittance ; propriété, jouissance et dividendes ; agrément et conjoint ; déclarations du cédant ; déclarations du cessionnaire ; garantie ou son absence ; comptes courants et cautions ; fonctions, non-concurrence et adhésion au pacte ; documents remis et formalités ; fiscalité et frais ; notifications ; stipulations générales, différends et signature. Regrouper les articles d'une ou deux phrases que les précédents multiplient.
+- **Contenu** : l'acte porte seul ce qu'un protocole aurait réglé. Trame de départ en 14 articles, à adapter : définitions (8 à 10 termes) et interprétation (version courte, § 2) ; cession et répartition des titres ; prix, paiement et quittance ; propriété, jouissance et dividendes ; agrément et conjoint ; déclarations du cédant ; déclarations du cessionnaire ; garantie ou son absence ; comptes courants et cautions ; fonctions, non-concurrence et adhésion au pacte ; documents remis et formalités ; fiscalité et frais ; notifications ; stipulations générales, différends et signature. Regrouper les articles d'une ou deux phrases que les précédents multiplient.
 - **Ce qui s'exécute après la signature sort de l'acte** : prix à terme dans une convention de crédit-vendeur, vraie garantie dans une GAP. Un complément ou un ajustement de prix peut rester dans l'acte ; son article passe alors à trois niveaux.
 - **Conditions suspensives, ajustement de prix et garantie réunis** : ce n'est plus une cession simple, proposer un protocole.
 - **Parts ou actions** : même forme ; seuls changent le transfert (opposabilité ou inscription en compte), l'agrément et l'intervention du conjoint.

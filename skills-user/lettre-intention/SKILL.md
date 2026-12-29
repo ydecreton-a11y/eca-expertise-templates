@@ -110,10 +110,16 @@ décision de négociation à consigner dans la note d'intention.
 
 ## Phase 4 — Ossature (standard du socle § 6, proportionné à l'enjeu)
 
+**Présentation** (second cerveau, `CONTRATS.md` § 1, « Lettre d'intention », à lire
+avant de rédiger) : la lettre émane de l'acquéreur. Ni en-tête ECA, ni page de garde,
+ni sommaire, ni mention du cabinet, sur des titres comme sur un fonds. Les clauses
+fermes sont listées dès la première page, avant le § 1. Le plan ci-dessous donne le
+contenu ; l'ordre s'adapte.
+
 ```
 1.  Parties, qualités, pouvoirs ; acquéreur substituable (le cas échéant)
 2.  Contexte et objet de la lettre
-3.  Définitions et interprétation (version courte)
+3.  Définitions, interprétation (version courte, `CONTRATS.md` § 2) et notifications
 4.  Opération envisagée — Annexe A (titres) ou B (fonds)
 5.  Prix indicatif, méthode, modalités de paiement envisagées
     (séquestre, crédit-vendeur, complément de prix)
@@ -125,7 +131,7 @@ décision de négociation à consigner dans la note d'intention.
 11. Exclusivité (clause ferme) — durée qualifiée, périmètre, sanction
 12. Confidentialité (clause ferme) — survie, restitution
 13. Frais (clause ferme)
-14. Caractère engageant — liste limitative des clauses fermes ; tout le reste
+14. Caractère engageant (en première page) — liste limitative des clauses fermes ; le reste
     exprime une intention, ne constitue pas une offre au sens de l'article
     1114 C. civ. et ne forme ni vente ni promesse
 15. Durée de validité, acceptation, caducité
@@ -184,7 +190,7 @@ conditions annoncées). Si une DD est prévue : `due-diligence-juridique`.
 ## Remise
 
 Note interne « Points de vigilance ECA », dans un fichier séparé, à Yoann seul : test de requalification, position sur chaque curseur, replis.
-Liste des clauses fermes cohérente avec le corps du texte ; exclusivité et validité datées ;
+Aucune trace du cabinet dans la lettre, métadonnées comprises. Liste des clauses fermes cohérente avec le corps du texte ; exclusivité et validité datées ;
 calendrier compatible avec l'information des salariés, l'agrément, la préemption et
 l'accord du bailleur. « Échéances » : fin d'exclusivité, fin de validité, étapes. Puis
 `socle-eca` § 9.
