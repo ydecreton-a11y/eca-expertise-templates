@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Contrôleur de livrable ECA EXPERTISE — version 3 (modules A à H).
+Contrôleur de livrable ECA EXPERTISE — version 3.2 (modules A à H).
 
 Contrôles mécaniques d'un livrable Word (.docx), texte (.txt) ou Markdown (.md)
 avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pas.
@@ -27,7 +27,9 @@ avant remise. Le contrôleur ne juge pas le fond : il repère, il ne certifie pa
   H. Règles de forme validées par Yoann (second cerveau § 5) : puces
      séparées par une ligne vide, tirets tapés, saut de page avant la
      première résolution, lignes vides en série, « 1er » sans exposant,
-     « 39, 4 », « YD/YD », « anciennement », espaces insécables manquantes.
+     « 39, 4 », « YD/YD », « anciennement », espaces insécables manquantes,
+     intitulé suivi de son texte sur la même ligne, paragraphe, titre ou liste
+     que Word peut couper en bas de page.
 
 Usage :
   python3 controle_livrable.py LIVRABLE.docx [--config fichier.json]
@@ -197,6 +199,19 @@ class Numerotation:
                     cur, vu = base.get(cur), vu + 1
                 if cur and cur in self.styles and sid not in self.styles:
                     self.styles[sid] = self.styles[cur]
+
+    def format_liste(self, p):
+        """Format de numérotation du paragraphe (« bullet », « decimal »…), ou None hors liste."""
+        num_id, ilvl = self.styles.get(_style(p), (None, 0))
+        np_ = p.find(W + "pPr/" + W + "numPr")
+        if np_ is not None:
+            ni, il = np_.find(W + "numId"), np_.find(W + "ilvl")
+            num_id = ni.get(W + "val") if ni is not None else num_id
+            ilvl = int(il.get(W + "val", "0")) if il is not None else ilvl
+        if not num_id or num_id not in self.nums:
+            return None
+        niveau = self.abstraits.get(self.nums[num_id][0], {}).get(ilvl)
+        return niveau[1] if niveau else None
 
     def label(self, p):
         num_id, ilvl = None, 0
@@ -1254,6 +1269,189 @@ def _lieu_h(par):
     return "corps, paragraphe %d (« %s »)" % (par.rang, _court(par.texte, 45)) if par.texte.strip() else "corps, paragraphe %d" % par.rang
 
 
+# Titres en capitales qui désignent un acte : les règles de coupure y sont bloquantes.
+RE_ACTE = re.compile(r"\b(PROC[ÈE]S[- ]VERBAL|D[ÉE]CISIONS?|ACTE|PROTOCOLE|PACTE|CONVENTION|CONTRAT|CESSION|GARANTIE|BAIL|"
+                     r"AVENANT|TRAIT[ÉE]|STATUTS|RAPPORT|PROCURATION|POUVOIR|R[ÈE]GLEMENT|PROMESSE|LETTRE D.INTENTION)\b")
+RE_ENUM_TAPEE = re.compile(r"^\s*(?:\(?[a-z]{1,4}\)|[-–—•·▪*]\s)")
+RE_LIBELLE_ADMIS = re.compile(r"^\s*(?:«|Annexe\b|Objet\b|R[ée]f|N/R[ée]f|V/R[ée]f|P\.?J|Par (?:mail|courriel))", re.I)
+DEUX_LIGNES = 95       # caractères : au-delà, un paragraphe en 10 pt occupe au moins deux lignes
+LISTE_SOLIDAIRE = 2500  # caractères : au-delà, une liste peut dépasser une page, elle n'est plus exigée d'un seul tenant
+
+
+class ParaMep:
+    """Paragraphe de premier niveau, avec ses réglages de mise en page (styles résolus)."""
+
+    def __init__(self, rang, texte, gras="", fmt=None, lignes_solidaires=True, solidaire=False, titre=False,
+                 sommaire=False, saut_avant=False, tableau=False):
+        self.rang, self.texte, self.gras, self.fmt = rang, texte, gras, fmt
+        self.lignes_solidaires, self.solidaire = lignes_solidaires, solidaire
+        self.titre, self.sommaire, self.saut_avant, self.tableau = titre, sommaire, saut_avant, tableau
+
+    @property
+    def vide(self):
+        return not self.texte.strip()
+
+    @property
+    def tout_gras(self):
+        return bool(self.gras.strip()) and len(re.sub(r"\s", "", self.gras)) == len(re.sub(r"\s", "", self.texte))
+
+    @property
+    def enumeration(self):
+        return self.fmt in ("bullet", "lowerLetter", "lowerRoman") or bool(RE_ENUM_TAPEE.match(self.texte))
+
+
+def _paras_mep(chemin):
+    """Paragraphes du corps avec gras de tête et réglages de coupure ; nombre de lignes de tableau sécables."""
+    with zipfile.ZipFile(chemin) as z:
+        noms = z.namelist()
+        corps = ET.fromstring(z.read("word/document.xml")).find(W + "body")
+        num = Numerotation(z, noms)
+        styles, defaut, base_r, base_p = {}, None, None, None
+        if "word/styles.xml" in noms:
+            rs = ET.fromstring(z.read("word/styles.xml"))
+            base_r = rs.find(W + "docDefaults/" + W + "rPrDefault/" + W + "rPr")
+            base_p = rs.find(W + "docDefaults/" + W + "pPrDefault/" + W + "pPr")
+            for st in rs.iter(W + "style"):
+                parent = st.find(W + "basedOn")
+                styles[st.get(W + "styleId", "")] = (st.find(W + "pPr"), st.find(W + "rPr"),
+                                                     parent.get(W + "val") if parent is not None else None)
+                if st.get(W + "type") == "paragraph" and st.get(W + "default") in ("1", "true"):
+                    defaut = st.get(W + "styleId", "")
+
+    def chaine(ident, rang):
+        vus = set()
+        while ident in styles and ident not in vus:
+            vus.add(ident)
+            yield styles[ident][rang]
+            ident = styles[ident][2]
+
+    def actif(sources, balise):
+        for src in sources:
+            e = src.find(W + balise) if src is not None else None
+            if e is not None:
+                return e.get(W + "val", "true") not in ("0", "false", "off")
+        return False
+
+    paras, rang = [], 0
+    for p in corps:
+        if p.tag == W + "tbl":   # un tableau est une « suite », jamais un paragraphe à contrôler
+            paras.append(ParaMep(rang, "[tableau]", tableau=True))
+            continue
+        if p.tag != W + "p":
+            continue
+        rang += 1
+        st = _style(p) or defaut
+        sp = [p.find(W + "pPr")] + list(chaine(st, 0)) + [base_p]
+        gras, tete = [], True
+        for r in p.iter(W + "r"):
+            t = "".join((x.text or "") if x.tag == W + "t" else "\t" if x.tag == W + "tab" else "-"
+                        for x in r if x.tag in (W + "t", W + "tab", W + "noBreakHyphen"))
+            if not t:
+                continue
+            rpr = r.find(W + "rPr")
+            rst = rpr.find(W + "rStyle") if rpr is not None else None
+            sr = [rpr] + (list(chaine(rst.get(W + "val"), 1)) if rst is not None else []) + list(chaine(st, 1)) + [base_r]
+            if t.strip() and not actif(sr, "b"):
+                tete = False
+            if tete:
+                gras.append(t)
+        texte = _texte_paragraphe(p)
+        paras.append(ParaMep(rang, texte, "".join(gras), num.format_liste(p), actif(sp, "keepLines"), actif(sp, "keepNext"),
+                             _est_titre(p, texte), bool(re.match(r"(toc|tm|sommaire)", (st or "").lower())),
+                             actif(sp, "pageBreakBefore") or any(b.get(W + "type") == "page" for b in p.iter(W + "br"))))
+    secables = 0
+    for t in corps.findall(W + "tbl"):
+        lignes = t.findall(W + "tr")
+        if len(lignes) > 1:
+            secables += sum(1 for l in lignes if l.find(W + "trPr/" + W + "cantSplit") is None
+                            and len(_texte_paragraphe(l)) > DEUX_LIGNES)
+    return paras, secables
+
+
+def _regles_mise_en_page(chemin, constats):
+    """H10 à H12 : intitulés seuls sur leur ligne (28/12/2026), aucune coupure en bas de page (23 et 29/12/2026).
+    Contrôle des réglages de Word, qui valent quel que soit le rendu ; il ne remplace pas la lecture du PDF."""
+    paras, secables = _paras_mep(chemin)
+    pleins = [p for p in paras if not p.vide and not p.sommaire and not p.tableau]
+    acte = any(RE_PREMIERE.match(p.texte) for p in pleins) or any(
+        p.texte.upper() == p.texte and RE_ACTE.search(p.texte) for p in pleins[:25])
+    grav = "bloquant" if acte else "a_verifier"
+
+    def exemples(liste):
+        return " Exemples : " + " | ".join(_court(p.texte, 45) for p in liste[:4])
+
+    # H10 — intitulé en gras suivi de son texte sur la même ligne. « Prix. Le prix est… » est certain ;
+    # « Prix : … » peut être une définition ou une énumération, qui restent en ligne : à vérifier seulement.
+    certains, douteux = [], []
+    for p in pleins:
+        g, suite = p.gras.strip(), p.texte[len(p.gras):] if p.texte.startswith(p.gras) else ""
+        if p.enumeration or not 3 <= len(g) <= 90 or len(suite.strip()) < 40 or "\t" in suite[:3] or RE_LIBELLE_ADMIS.match(p.texte):
+            continue
+        if g.endswith(".") or re.match(r"\s*\.\s", suite):
+            certains.append(p)
+        elif (g.endswith(":") or re.match(r"\s*:\s", suite)) and not re.match(r"[\s\u00a0:]*(?:[a-zà-öø-ÿ«(]|D[ée]signe|\d)", suite):
+            douteux.append(p)
+    for liste, g10 in ((certains, grav), (douteux, "a_verifier")):
+        if liste:
+            constats.append(Constat("H", g10, _lieu_h(liste[0]),
+                "%d intitulé(s) suivi(s) de leur texte sur la même ligne" % len(liste),
+                "Règle du 28/12/2026 : intitulé seul sur sa ligne, en gras, texte en dessous." + exemples(liste)))
+
+    # H11 — paragraphe que Word peut couper entre deux pages
+    coupables = [p for p in pleins if len(p.texte) > DEUX_LIGNES and not p.lignes_solidaires]
+    if coupables:
+        constats.append(Constat("H", grav, _lieu_h(coupables[0]),
+            "%d paragraphe(s) sécable(s) en bas de page" % len(coupables),
+            "Règle du 29/12/2026 : aucune phrase coupée en bas de page. Cocher « Lignes solidaires »." + exemples(coupables)))
+
+    # H12 — titre, phrase d'introduction ou liste séparables de la suite
+    debut = next((n for n, p in enumerate(paras) if len(p.texte) > DEUX_LIGNES), len(paras))   # après l'en-tête
+    titres, annonces, listes = [], [], []
+    precedent_titre = haut_de_page = False
+    for n in range(debut, len(paras)):
+        p = paras[n]
+        haut_de_page = haut_de_page or p.saut_avant   # titres placés juste après un saut de page : aucun risque
+        if p.vide or p.sommaire:
+            continue
+        if p.tableau:
+            precedent_titre = haut_de_page = False
+            continue
+        k = n + 1
+        while k < len(paras) and paras[k].vide:
+            k += 1
+        if k >= len(paras):
+            break
+        suite = paras[k]
+        solidaire = all(x.solidaire for x in paras[n:k])
+        description = precedent_titre and re.match(r"^\s*\(.*\)\s*$", p.texte) is not None
+        titre = not p.enumeration and 3 < len(p.texte.strip()) <= 140 and not p.texte.rstrip().endswith(",") and not suite.sommaire and (
+            p.titre or description or (p.tout_gras and not (suite.tout_gras and not suite.titre and suite.fmt is None)))
+        if titre and not solidaire and not haut_de_page:
+            titres.append(p)
+        elif not titre and p.texte.rstrip(" \u00a0»").endswith(":") and not solidaire:
+            annonces.append(p)
+        elif p.fmt in ("bullet", "lowerLetter", "lowerRoman") and suite.fmt == p.fmt and not solidaire:
+            a = n
+            while a > 0 and (paras[a - 1].fmt == p.fmt or paras[a - 1].vide):
+                a -= 1
+            b = k
+            while b < len(paras) and (paras[b].fmt == p.fmt or paras[b].vide):
+                b += 1
+            if sum(len(x.texte) for x in paras[a:b]) <= LISTE_SOLIDAIRE:
+                listes.append(p)
+        precedent_titre = titre
+        haut_de_page = haut_de_page and (titre or p.tout_gras)
+    for liste, objet in ((titres, "titre(s) ou intitulé(s) séparable(s) de leur texte"),
+                         (annonces, "phrase(s) d'introduction séparable(s) de la suite"),
+                         (listes, "puce(s) ou lettre(s) d'une liste sécable en bas de page")):
+        if liste:
+            constats.append(Constat("H", grav, _lieu_h(liste[0]), "%d %s" % (len(liste), objet),
+                "Règle du 29/12/2026 : cocher « Paragraphes solidaires », ligne vide intermédiaire comprise." + exemples(liste)))
+    if secables:
+        constats.append(Constat("H", "a_verifier", "Tableaux", "%d ligne(s) de tableau sécable(s) en bas de page" % secables,
+            "Règle du 23/12/2026 : décocher « Autoriser le fractionnement des lignes sur plusieurs pages »."))
+
+
 def module_h(chemin, blocs, constats):
     """Règles de forme ECA vérifiables mécaniquement. Les citations entre guillemets ne sont pas exclues :
     chaque alerte « à vérifier » se tranche à la lecture."""
@@ -1349,6 +1547,9 @@ def module_h(chemin, blocs, constats):
                 constats.append(Constat("H", "a_verifier", "Document",
                     "Corps du PV ou de la décision en %g pt" % (float(dominante) / 2),
                     "Règle du 23/12/2026 : 10 pt pour tous les actes."))
+
+        # H10 à H12 — intitulés et coupures en bas de page
+        _regles_mise_en_page(chemin, constats)
 
     # Règles de texte (tous formats)
     regles = [
