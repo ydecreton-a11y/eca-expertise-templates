@@ -101,3 +101,18 @@ Tout article cité ici ou repris du modèle se relit à la source avant usage.
   - Mention omise : pas de nullité du bail selon plusieurs cours d'appel (Versailles, 14/10/2025, n° 24/00974), mais chaque partie peut exiger un contrat conforme et le locataire, dans certains cas, une baisse de loyer (art. 3).
   - Location hors résidence principale, logement de fonction, bail mobilité, saisonnier : régime propre, à qualifier d'abord.
 - **Avenant ou renouvellement simple** : acte court, sans page de garde ni sommaire. **Bail notarié** : projet de clauses pour le notaire.
+
+## 6. Pacte avec un salarié : départ et prix (29/12/2026)
+
+Arbitrages de Yoann, côté associé majoritaire, à proposer d'emblée dans le plan. Décisions lues le 29/12/2026, à relire à la source avant toute citation.
+
+- **Mécanisme** : promesse unilatérale de vente consentie par le salarié, option levée par le majoritaire. Jamais une exclusion : elle n'est valable que dans les statuts, même si le pacte vise la perte de la qualité de salarié (Cass. com. 16/12/2026 n° 25-18.171, publié). L'option d'achat en cas de départ est une promesse de vente (Cass. com. 06/05/2014 n° 13-17.349, inédit) ; l'arrêt de 2026 ne se prononce pas sur elle, le signaler en note interne.
+- **Décote** : même taux pour la démission et tous les licenciements, économique compris, sans aucun lien avec une faute. C'est ce périmètre qui écarte la sanction pécuniaire interdite (C. trav. L. 1331-2), pas le taux : Cass. com. 07/06/2016 n° 14-17.978, publié ; a contrario CA Rennes 13/01/2026 n° 24/06322. Ne jamais graduer selon la faute.
+- **Taux** : 30 % retenu par prudence. 50 % a déjà été appliqué (arrêt de 2016 ; CA Versailles 20/03/2025 n° 23/01515), sans que la Cour de cassation se prononce sur le taux ; 25 % : Cass. com. 03/05/2018 n° 16-18.719, rejet non motivé. Une formule de prix déjà basse rend toute décote attaquable. Limite dans le temps non obligatoire et écartée par Yoann, à signaler en note.
+- **Plein prix** : rupture conventionnelle, retraite, décès, invalidité de 2e ou 3e catégorie, licenciement jugé nul et **toute inaptitude, professionnelle ou non**. Distinguer selon l'origine expose à la discrimination (C. trav. L. 1132-1, qui vise la distribution d'actions ; Cass. soc. 08/10/2014 n° 13-11.789 et 09/12/2020 n° 19-17.092, publiés, sur des accords collectifs ; en sens inverse, Cass. soc. 16/11/2017 n° 16-17.243).
+- **Prise d'acte et résiliation judiciaire** : coefficient de la rupture dont le juge lui fait produire les effets. Risque à signaler : CA Paris 28/11/2024 n° 23/05673.
+- **Mots** : ni « bad leaver », ni « départ fautif » dans l'acte ; « Départ Ordinaire » et « Départ Exceptionnel ».
+- **Violation du pacte** : jamais mêlée à la décote de départ, qui tomberait avec elle (CA Rennes 2026) ; le manquement reproché doit relever de la qualité d'associé, pas du contrat de travail (CA Paris 25/04/2024 n° 23/03132). Au besoin, clause pénale séparée, sur des obligations précises (C. civ. 1231-5).
+- **Repli** : si un juge écarte la décote dans un cas, seul ce cas passe au plein prix, et le rachat reste acquis.
+- **Cohérence** : taux, cas de départ et formule identiques dans le pacte, le règlement du plan d'actions gratuites et l'acceptation du salarié. Sortie forcée à 100 % sans décote.
+- **Erreur du modèle de pacte** : aux articles 11.6.1 et 13.6.1, la condition résolutoire vise « la réalisation » de la revente ; écrire « l'absence de réalisation » (C. civ. 1304).
