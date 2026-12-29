@@ -81,7 +81,14 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 
 **« ou »** : toujours « **disjonctif, mais non exclusif** » (il se lit « et/ou », sauf si le contexte impose un choix). Ne pas écrire « non conjonctif », qui contredirait « et/ou ».
 
-**Définitions.** Une définition du modèle n'est reprise que si le terme est employé dans plusieurs articles et change la portée d'une clause. « Transfert » est réservé aux pactes, aux statuts et aux cessions où le cédant reste associé : dans une cession totale, écrire en toutes lettres ce qui est interdit (céder, apporter, donner, grever d'un droit). Un terme employé une seule fois se définit sur place.
+**Définitions, selon le dossier** (30/12/2026). « Entité », « Tiers », « Titres » et « Transfert » ne sont ni repris ni écartés d'office. À chaque acte, décider terme par terme (tous, un seul ou aucun) d'après les clauses qu'il contient, y compris dans une cession totale. Critère : le terme change la portée d'une clause, même s'il ne sert que dans une seule. À défaut, le mot courant suffit.
+
+| Terme | Clauses qui peuvent le justifier | Précaution |
+|---|---|---|
+| Entité | Non-concurrence, non-sollicitation, substitution, prix fixe avec interdiction de sorties de valeur (« locked box ») | Atteint les fonds, sociétés en participation et structures étrangères que « société » ou « entreprise » laisserait discuter |
+| Tiers | Exclusivité, confidentialité, réclamations de tiers dans la GAP | Exclut les Parties et la Société. Ne suffit pas pour une locked box, qui vise d'abord les cédants et leurs proches : définir aussi les personnes liées |
+| Titres | Locked box (rachat, émission), gestion intercalaire, exclusivité | Vise les titres de la Société : pour une non-concurrence, écrire « titres d'une Entité concurrente » |
+| Transfert | Locked box, interdiction de disposer avant la réalisation, cédant qui reste associé, crédit-vendeur ou complément de prix en cours | Excepter la cession prévue par l'acte et régler le décès. Ne pas employer le mot pour le passage de propriété des titres vendus |
 
 **Articles du Code civil à trancher selon le camp**, jamais en bloc comme dans le pacte ; motif en note interne. Points de départ, à confronter au dossier (articles lus le 30/12/2026) :
 
