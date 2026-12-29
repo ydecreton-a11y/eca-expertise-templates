@@ -71,6 +71,8 @@ cotée exclue).
 - ajustements « selon la partie conseillée » applicables au camp défendu ;
 - entrée d'un investisseur ou d'un salarié : outil, prix, dilution et fiscalité
   arrêtés d'abord avec `operations-capital`, pacte signé avant ou avec l'attribution.
+- **associé salarié** : lire `00_Second_Cerveau/CONTRATS.md` § 6 (promesse de vente, décote,
+  cas au plein prix, inaptitude, violation du pacte) avant le tableau de la phase 3.
 
 Appliquer les règles du rédacteur du guide : chaque clause protège un risque
 réel ; la gouvernance du pacte est la gouvernance réelle ; la sortie se prépare
