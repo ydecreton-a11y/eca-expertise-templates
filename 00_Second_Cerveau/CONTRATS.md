@@ -61,19 +61,22 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 | Version | Actes |
 |---|---|
 | **Complète** | Protocole ou promesse de cession, GAP, acte définitif de titres, compromis et acte définitif de fonds, protocole d'investissement, fusion, scission, APA |
-| **Courte** | Lettre d'intention, cession simple sans protocole, apport de titres à une holding |
+| **Courte** | Lettre d'intention, cession simple sans protocole, apport de titres à une holding ; contrat durable à obligations réciproques (prestations, dans un groupe ou non, trésorerie, animation) |
 | Texte du modèle, mot pour mot | Pacte d'associés |
-| **Aucune par défaut** | Actes intermédiaires (§ 1) |
+| **Aucune par défaut** | Acte ponctuel (abandon de créance, avenant, blocage de compte courant) |
 | Règles utiles seulement, tirées de la version courte | Autres contrats, dont les baux commerciaux |
 
-**Actes intermédiaires.** Pas d'article d'interprétation : définitions limitées aux termes utiles et délais qualifiés dans la clause elle-même. En cas de doute, la loi s'applique seule : commune intention des parties, puis interprétation contre le créancier (C. civ. art. 1188 et 1190, lus le 30/12/2026). Exception, si le dossier le justifie (client prêteur ou créancier, montant élevé) : ajouter la seule règle utile, le plus souvent sur l'article 1190, et le signaler à la remise.
+**Le critère est la durée et la réciprocité, pas le nom de l'acte** (30/12/2026) :
+- **Contrat durable à obligations réciproques** : définitions courtes, version courte de l'interprétation, règle de calcul des délais et formes de notification. Y ajouter l'ordre de priorité entre le contrat, ses annexes et les commandes.
+- **Acte ponctuel** : pas d'article d'interprétation ; définitions utiles et délais qualifiés dans la clause elle-même. Le doute se règle par la loi : commune intention, puis interprétation contre le créancier (C. civ. art. 1188 et 1190). Exception, si le dossier le justifie (client prêteur ou créancier, montant élevé) : ajouter la seule règle utile et le signaler à la remise.
+- **Version longue sur demande expresse de Yoann**, pour un dossier donné : le contrat est alors traité comme un gros acte, version complète comprise. Jamais d'office, et sans valoir pour les dossiers suivants.
 
 **Version complète.** Repartir du texte de l'article 2 du modèle, adapté à l'acte, et non d'une reformulation. Toute règle supprimée ou modifiée sur le fond est motivée dans la note interne ; les simples ajustements de mots ne le sont pas. Le modèle couvre : délais ; acte, préambule et annexes formant un tout ; genre et nombre ; « notamment » non limitatif ; « mis à disposition » ; « ou » ; titres sans valeur interprétative ; textes et documents cités dans leur version modifiée ; rédaction conjointe ; sort des articles du Code civil (tableau ci-dessous). Y ajouter, si l'opération s'y prête :
 - mots de même racine qu'un terme défini (Contrôle, Contrôler) ;
 - **ordre de priorité** entre les documents de l'opération (protocole, GAP, acte définitif, annexes). Deux garanties contradictoires, sans règle pour les départager : le tribunal a appliqué celle qui était plafonnée, contre l'acquéreur (T. com. Toulouse, 22/06/2026, n° J2024000012, première instance, lu le 29/12/2026) ;
 - sens de « à la connaissance de » ; obligation de moyens ou de résultat ; arrondis.
 
-**Version courte.** Même contenu pour ses trois actes, avec les termes propres à chacun :
+**Version courte.** Même contenu pour tous ses actes, avec les termes propres à chacun :
 - les titres n'affectent pas l'interprétation ;
 - genre et nombre ;
 - « notamment », « en particulier » et « y compris » introduisent une énumération non limitative ;
@@ -104,6 +107,13 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 | 1223 : réduction du prix pour exécution imparfaite | Conserver | Demander la renonciation |
 | 1226 : résolution par notification | Conserver ; y faire renoncer le cédant après la réalisation | Conserver tant que le prix n'est pas entièrement payé |
 
+- **Contrat de prestations** (articles lus le 30/12/2026), jamais de renonciation en bloc :
+  - 1195 : toujours trancher, par une renonciation ou par une renégociation organisée, jamais les deux ;
+  - 1223 : à écarter pour le prestataire, à conserver pour le client ;
+  - 1226 : à conserver en général ;
+  - 1190 : au cas par cas, chaque partie étant créancière d'une obligation et débitrice d'une autre ;
+  - contrat imposé sans négociation : une renonciation qui crée un déséquilibre significatif est réputée non écrite (art. 1171) ;
+  - dans un groupe, sans camp à défendre : renonciations réciproques seulement. Ces clauses ne remplacent pas les preuves des services rendus et du prix.
 - **Actions** : l'article 1195 est déjà écarté par la loi pour les opérations sur titres financiers (C. mon. fin. art. L. 211-40-1) ; la renonciation garde son utilité pour les parts sociales, les fonds et les autres obligations de l'acte.
 - ⚠️ INCERTAIN : aucune décision trouvée sur la validité d'une renonciation à 1190 ou à 1226 (recherches du 29/12/2026). Article 1602 : non impératif (Cass. 1re civ. 26/06/1990 n° 89-12.186, inédit) et appliqué à une cession d'actions (CA Poitiers 04/04/2023 n° 21/03638) ; clause d'une cession de titres écartant ensemble 1190 et 1602, lue sans être remise en cause, mais sa validité n'était pas discutée (CA Paris 15/09/2026 n° 23/07523 ; décisions lues le 30/12/2026). La renonciation aide sans garantir : la première protection reste une clause claire et des documents concordants.
 
