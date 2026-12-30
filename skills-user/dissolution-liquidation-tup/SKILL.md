@@ -51,7 +51,7 @@ sociales, salariés.
 | Boni — associé personne morale | Régime mère-fille sur la fraction distribuée, plus-value / moins-value sur titres | CGI art. 145, 216, 219 |
 | SCI à l'IR | Correctif de calcul de la plus-value sur parts (quotes-parts imposées / déficits) | CE 16/02/2000 n° 133296, SA Établissements Quemener (Lebon) ; CE 24/04/2019 n° 412503, Fra SCI (Lebon), en cas de dissolution sans liquidation (C. civ. 1844-5) ; BOI-RFPI-SPI-20, § 30 (extension aux particuliers) — vérifiés 21/12/2026 |
 | SCI à l'IS | Imposition du boni et de l'actif réévalué, partage d'un immeuble | CGI art. 221 ; droits de partage art. 746 |
-| Associés non-résidents | Retenue à la source, convention fiscale applicable | Casus ou Connecteurs juridiques (convention fiscale, à contrôler sur le PDF officiel) ; CGI art. 119 bis |
+| Associés non-résidents | Retenue à la source, convention fiscale applicable | Connecteurs juridiques, à défaut Casus (convention fiscale, à contrôler sur le PDF officiel) ; CGI art. 119 bis |
 | Droits d'enregistrement | Dissolution, partage, attribution | CGI art. 811, 746 et s. |
 | Formalités | Publicité, dépôt, radiation, déclaration de cessation | Formalités en vigueur (guichet unique) |
 

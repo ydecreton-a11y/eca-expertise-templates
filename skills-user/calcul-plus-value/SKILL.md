@@ -36,8 +36,8 @@ Question de régime à trancher d'abord                       → consultation-j
 ```
 
 Données à réunir (socle § 1 ; Pennylane si client du cabinet ; Data.gouv
-(valeurs foncières) pour étayer une valeur immobilière ; Casus pour la lecture
-des articles à la date de la cession, du BOFiP par identifiant et d'une
+(valeurs foncières) pour étayer une valeur immobilière ; LibreJustice pour les
+articles à la date de la cession ; Connecteurs juridiques pour le BOFiP et une
 convention fiscale, à contrôler sur le PDF officiel ; Legal Data Hunter en
 recoupement) :
 - cédant : personne physique / société IR / société IS ; résidence fiscale ;
@@ -83,7 +83,7 @@ chiffrer les deux.
 | Report / sursis | CGI art. 150-0 B, 150-0 B ter ; état de suivi annuel | BOI-RPPM-PVBMI-30-10-60-10 à 40, version à la date utile (refonte du 10/08/2026) |
 | PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |
 | PV à l'IS | CGI art. 219 I a quinquies (titres de participation) ; taux d'IS en vigueur | BOFiP IS-BASE |
-| Non-résidents | CGI art. 244 bis A, 244 bis B ; convention fiscale | Casus (convention fiscale, à contrôler sur le PDF officiel) ; Legal Data Hunter |
+| Non-résidents | CGI art. 244 bis A, 244 bis B ; convention fiscale | Connecteurs juridiques (convention fiscale, à contrôler sur le PDF officiel) ; Legal Data Hunter |
 | Contributions | CEHR art. 223 sexies ; CDHR art. 224 ; prélèvements sociaux CSS L. 136-8 | — |
 | Crypto-actifs | CGI art. 150 VH bis ; crypto-actifs uniques et non fongibles (NFT) : art. 150 VH ter, régime du bien ou droit représenté, cessions à compter du 01/01/2026 (vérifié 21/12/2026) | BOFiP, version à la date de cession |
 | Exit tax | CGI art. 167 bis | BOFiP |

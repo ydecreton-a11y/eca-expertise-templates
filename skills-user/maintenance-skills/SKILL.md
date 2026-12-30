@@ -48,8 +48,8 @@ aucune question, décider selon le § 5 et tout consigner dans le rapport.
 ### 2.1 Articles de code
 
 LibreJustice (statut, versions, textes modificateurs) ; recoupement Connecteurs
-juridiques, Légifrance, Casus (contrôle en lot ; « indéterminée à la date » se
-tranche dans LibreJustice). Classer par rapport à la dernière vérification :
+juridiques, Légifrance. Casus : jamais en balayage de l'index, seulement pour un
+point resté non tranché (second cerveau § 2). Classer par rapport à la dernière vérification :
 
 | Constat | Classement | Suite |
 |---|---|---|
@@ -83,7 +83,7 @@ Demander d'abord la **liste des versions** (Connecteurs juridiques) : une versio
 postérieure impose de comparer puis de lire les deux textes. Contrôler les
 sous-documents et les actualités liées. Le 21/12/2026, deux documents remplacés le
 10/08/2026 étaient encore cités dans leur ancienne version, dont un marqué
-« vérifié ». Repli : LibreJustice, Casus, Legal Data Hunter.
+« vérifié ». Repli : LibreJustice, Legal Data Hunter, Casus en dernier.
 
 ### 2.4 Jurisprudence
 
@@ -259,5 +259,4 @@ Ordre : échéances proches ; entrées jamais vérifiées, en commençant par ce
 citées dans le plus de skills ; pièges datés ; entrées déjà vérifiées. Lots de 20
 références au plus, index enregistré après chaque lot (commit sur `main`) : une
 exécution interrompue reprend au premier lot non traité, signalé au rapport.
-Article renuméroté : rubrique « ancien article » de LibreJustice. Quota Casus
-épuisé : continuer sur les autres connecteurs.
+Article renuméroté : rubrique « ancien article » de LibreJustice.

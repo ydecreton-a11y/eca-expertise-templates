@@ -52,14 +52,14 @@ au suivant, sans baisser le niveau de contrôle.
 | Article de code, loi, décret, JO | Légifrance | LibreJustice, Connecteurs juridiques, Casus |
 | Article **à une date donnée** (fait générateur) | LibreJustice | Connecteurs juridiques (avec le texte modificateur), Légifrance |
 | Décrets attendus, travaux préparatoires ; recensement de tout ce qui cite un article ou une expression | Connecteurs juridiques | Légifrance ; LibreJustice (filtre par article cité) |
-| BOFiP en vigueur, **à une date** (L. 80 A LPF), ou comparaison de versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice ; Casus, Legal Data Hunter (version en vigueur) |
-| Jurisprudence fiscale (CE, CAA, TA) | Connecteurs juridiques depuis 2021 (conclusions du rapporteur public) ; Légifrance avant | LibreJustice, Casus, Legal Data Hunter |
+| BOFiP en vigueur, **à une date** (L. 80 A LPF), ou comparaison de versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice ; Legal Data Hunter, Casus (version en vigueur) |
+| Jurisprudence fiscale (CE, CAA, TA) | Connecteurs juridiques depuis 2021 (conclusions du rapporteur public) ; Légifrance avant | LibreJustice, Legal Data Hunter, Casus |
 | Jurisprudence judiciaire | Pourvoi (portée, parcours procédural) | Connecteurs juridiques (Judilibre, rapport, avis), LibreJustice, Légifrance |
 | Droit de l'Union, CJUE, TVA, mère-fille | OpenEU | Connecteurs juridiques (versions consolidées), Pourvoi, LibreJustice |
 | Droit étranger | Legal Data Hunter | — |
-| Conventions fiscales | Casus, puis texte officiel | Connecteurs juridiques (Modèle et doctrine OCDE) |
+| Conventions fiscales | Connecteurs juridiques (Modèle et doctrine OCDE compris), puis texte officiel | Casus |
 | Réponses ministérielles, avis du CADF, BOSS, guide DGFiP d'évaluation, PCG et ANC, normes des CAC | Connecteurs juridiques | Casus (réponses ministérielles), BOSS en ligne, dépôt |
-| Question ouverte à défricher ; contrôle en lot des références d'un texte | Casus | Source primaire de chaque référence |
+| Question ouverte à défricher ; contrôle des références d'un texte | LibreJustice, Connecteurs juridiques | Source primaire de chaque référence |
 | Conventions collectives | Légifrance | Connecteurs juridiques |
 | Société : du cabinet / toute autre | Juriacte / Radar | Radar / data.gouv |
 | Valeurs immobilières (DVF) | data.gouv | — |
@@ -74,8 +74,9 @@ deux) ; Consultations `cadd1870-11e1-4dfa-9298-7d5c5977f564` ; Clients
 - **Casus** : « absent du corpus » ne vaut pas « inexistant » (retard
   d'intégration daté dans chaque réponse) ; « indéterminée à la date » interdit
   de conclure ; BOFiP en une seule version ; droit de l'Union non consolidé ;
-  conventions issues d'une reconnaissance optique. Quota épuisé : Connecteurs
-  juridiques et LibreJustice.
+  conventions issues d'une reconnaissance optique. **En dernier recours**, quota
+  mensuel limité (second cerveau § 2) : point nécessaire introuvable ailleurs ou
+  point décisif à recouper, références groupées en un appel.
 - **Connecteurs juridiques** : ni droit étranger ni CEDH ; recherche forte sur une
   expression exacte, faible sur une question large ; comparer deux versions du
   BOFiP donne les paragraphes changés, pas l'effet (lire les deux, contrôler les
