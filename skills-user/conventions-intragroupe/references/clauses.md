@@ -4,8 +4,8 @@
 
 ## 1. Ossature commune
 
-Parties et pouvoirs des signataires · exposé · définitions utiles (pas d'article
-d'interprétation par défaut : `CONTRATS.md` § 2) ·
+Parties et pouvoirs des signataires · exposé · définitions et interprétation (version
+courte ; aucune pour un acte ponctuel : `CONTRATS.md` § 2) ·
 objet · obligations de chacune · prix, facturation, révision · information et
 preuves · durée · **sortie du groupe** · inexécution, suspension, résolution ·
 confidentialité · cession interdite sans accord · imprévision · notifications ·

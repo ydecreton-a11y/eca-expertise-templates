@@ -217,12 +217,10 @@ second cerveau § 5 (effets directs et indirects, repli, contentieux).
 
 ### 6.1 à 6.12 Gros actes
 
-1. **Article 1, définitions et interprétation** : `CONTRATS.md` § 2. Version complète
-   (texte de l'article 2 du modèle de pacte, adapté) pour les gros actes, mot pour mot
-   dans un pacte ; version courte pour la LOI, la cession simple et l'apport à une
-   holding. Entité, Tiers, Titres, Transfert : retenus ou non, terme par terme, selon
-   les clauses du dossier, jamais repris ni écartés d'office. C. civ. 1186, 1190, 1195, 1223 et 1226 : tranchés selon le camp,
-   jamais écartés en bloc hors du pacte ; motif en note interne.
+1. **Article 1, définitions et interprétation** : `CONTRATS.md` § 2, seule source
+   (version complète, courte ou aucune, selon l'acte ; mot pour mot dans un pacte). Entité, Tiers, Titres, Transfert : retenus ou non, terme par terme, selon
+   les clauses du dossier, jamais repris ni écartés d'office. Articles du Code
+   civil à écarter ou non : tranchés selon le camp, jamais en bloc hors du pacte ; motif en note interne.
 2. **Structure** : articles et sous-articles numérotés, une phrase par paragraphe,
    listes (a), (b), renvois automatiques ; niveaux de numéros : `CONTRATS.md` § 1.
 3. **Délais** : jamais « jours » seul (calendaires, ouvrés, ouvrables ou terme
