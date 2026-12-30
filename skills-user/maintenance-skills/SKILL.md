@@ -19,7 +19,7 @@ qui les cite, corrige, et retire ce qui n'a plus d'objet. Charger `socle-eca`
 
 | Mode | Déclenchement | Périmètre |
 |---|---|---|
-| Complet | Tâche trimestrielle ; « maintenance complète » | Toutes les entrées de l'index, pièges datés, échéances du trimestre à venir |
+| Complet | Tâche trimestrielle ; « maintenance complète » | Toutes les entrées de l'index, pièges datés, échéances du trimestre à venir, veilles du mercredi (§ 2.9) |
 | Loi de finances | Demande de Yoann, signalée ou non par la veille | Dispositions du texte publié au JORF et entrées de l'index touchées |
 | Ciblé | Demande de Yoann, signalée ou non par la veille | Références listées et toutes leurs occurrences |
 | Règles | Tâche mensuelle ; « intègre mes règles » | Second cerveau confronté aux skills et au contrôleur (§ 2.8) |
@@ -148,6 +148,27 @@ second cerveau.
    fusionne et le signale (consigne du 02/11/2026). Rien de nouveau : une ligne au
    journal et une notification, sans branche.
 
+### 2.9 Reprise des veilles du mercredi (mode complet, 30/12/2026)
+
+Les veilles relèvent des changements que l'index ne voit pas (régime nommé sans
+article, règle nouvelle). Les reprendre à chaque passage, sans message de Yoann :
+
+1. **Période** : depuis le dernier rapport « mode complet » de `rapports/`, non
+   depuis la date de l'index, qu'un autre passage peut avancer.
+2. **À lire**, en lecture seule : fiches de la base Notion Veille (`socle-eca` § 2)
+   dont la « Date détection » tombe dans la période ; section « Impact skills » des
+   mails de la veille du mercredi.
+3. **Tri** : chercher dans tous les skills les articles, textes et régimes visés.
+   Retenir ce qui rend un passage faux ou incomplet, ou crée une règle qu'un skill
+   devrait citer ; écarter le reste.
+4. **Correction** : la fiche est une piste, jamais une source ; relire le texte à la
+   source primaire, puis § 3 et § 5. Référence ajoutée : l'inscrire à l'index.
+5. **Loi de finances, rectificative ou de financement de la sécurité sociale** publiée
+   dans la période : la traiter au même passage (§ 2.2).
+
+Les mails de veille nomment des clients : n'en reprendre que « Impact skills »
+(dépôt public).
+
 ## 3. Effet sur chaque passage
 
 Relire chaque occurrence avec son contexte (l'extrait de l'index sert d'ancre),
@@ -216,6 +237,7 @@ Désynchronisation dépôt / skills installés : [néant / liste]
 Corrections
 | Référence | Skill (passage) | Changement à la source | Effet | Correction | Statut |
 Taille avant / après, retraits
+Reprise des veilles : [semaines, éléments retenus et skill, écartés en une ligne, non lus]
 Échéances avant le prochain contrôle
 Points ⚠️ INCERTAIN
 Actions demandées à Yoann : cartes, demande de fusion, arbitrages
