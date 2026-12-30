@@ -63,7 +63,10 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 | **Complète** | Protocole ou promesse de cession, GAP, acte définitif de titres, compromis et acte définitif de fonds, protocole d'investissement, fusion, scission, APA |
 | **Courte** | Lettre d'intention, cession simple sans protocole, apport de titres à une holding |
 | Texte du modèle, mot pour mot | Pacte d'associés |
-| Règles utiles seulement, tirées de la version courte | Autres contrats : baux, conventions, actes intermédiaires |
+| **Aucune par défaut** | Actes intermédiaires (§ 1) |
+| Règles utiles seulement, tirées de la version courte | Autres contrats, dont les baux commerciaux |
+
+**Actes intermédiaires.** Pas d'article d'interprétation : définitions limitées aux termes utiles et délais qualifiés dans la clause elle-même. En cas de doute, la loi s'applique seule : commune intention des parties, puis interprétation contre le créancier (C. civ. art. 1188 et 1190, lus le 30/12/2026). Exception, si le dossier le justifie (client prêteur ou créancier, montant élevé) : ajouter la seule règle utile, le plus souvent sur l'article 1190, et le signaler à la remise.
 
 **Version complète.** Repartir du texte de l'article 2 du modèle, adapté à l'acte, et non d'une reformulation. Toute règle supprimée ou modifiée sur le fond est motivée dans la note interne ; les simples ajustements de mots ne le sont pas. Le modèle couvre : délais ; acte, préambule et annexes formant un tout ; genre et nombre ; « notamment » non limitatif ; « mis à disposition » ; « ou » ; titres sans valeur interprétative ; textes et documents cités dans leur version modifiée ; rédaction conjointe ; sort des articles du Code civil (tableau ci-dessous). Y ajouter, si l'opération s'y prête :
 - mots de même racine qu'un terme défini (Contrôle, Contrôler) ;
@@ -77,7 +80,7 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 - « ou » est disjonctif, mais non exclusif ;
 - un texte cité s'entend dans sa version à la date de l'acte, puis dans sa version modifiée si elle est applicable ;
 - délais en jours calendaires ou en Jours Ouvrés, computés selon les articles 640 à 642 du Code de procédure civile ;
-- rédaction conjointe et sort de l'article 1190 du Code civil, selon le camp.
+- rédaction conjointe et sort de l'article 1190 du Code civil, et de l'article 1602, alinéa 2, s'il s'agit d'une vente, selon le camp.
 
 **« ou »** : toujours « **disjonctif, mais non exclusif** » (il se lit « et/ou », sauf si le contexte impose un choix). Ne pas écrire « non conjonctif », qui contredirait « et/ou ».
 
@@ -95,13 +98,14 @@ Référence pour tout contrat : `08_Pacte_Associes/Modèle_de_pacte.docx`, artic
 | Article | Côté acquéreur | Côté cédant |
 |---|---|---|
 | 1190 : dans le doute, contre le créancier (gré à gré) | Y faire renoncer, surtout dans la GAP, dont il est le créancier. La GAP porte sa propre clause | Ne pas proposer la renonciation dans la GAP : le doute lui profite |
+| 1602, al. 2 : pacte obscur ou ambigu, contre le vendeur (ventes de titres ou de fonds seulement) | Ne pas en parler dans l'acte ; signaler à Yoann toute clause adverse qui l'écarte | Proposer de l'écarter dans l'acte. Écarter 1190 seul ne suffit pas : le doute jouerait encore contre le vendeur |
 | 1186 : caducité des contrats d'une même opération | Conserver | Demander la renonciation, au moins après la réalisation |
 | 1195 : imprévision | Renonciation réciproque, sans toucher à la clause de changement défavorable significatif | Renonciation réciproque |
 | 1223 : réduction du prix pour exécution imparfaite | Conserver | Demander la renonciation |
 | 1226 : résolution par notification | Conserver ; y faire renoncer le cédant après la réalisation | Conserver tant que le prix n'est pas entièrement payé |
 
 - **Actions** : l'article 1195 est déjà écarté par la loi pour les opérations sur titres financiers (C. mon. fin. art. L. 211-40-1) ; la renonciation garde son utilité pour les parts sociales, les fonds et les autres obligations de l'acte.
-- ⚠️ INCERTAIN : aucune décision trouvée sur la validité d'une renonciation à 1190 ou à 1226 (recherches du 29/12/2026). Elle aide sans garantir : la première protection reste une clause claire et des documents concordants.
+- ⚠️ INCERTAIN : aucune décision trouvée sur la validité d'une renonciation à 1190 ou à 1226 (recherches du 29/12/2026). Article 1602 : non impératif (Cass. 1re civ. 26/06/1990 n° 89-12.186, inédit) et appliqué à une cession d'actions (CA Poitiers 04/04/2023 n° 21/03638) ; clause d'une cession de titres écartant ensemble 1190 et 1602, lue sans être remise en cause, mais sa validité n'était pas discutée (CA Paris 15/09/2026 n° 23/07523 ; décisions lues le 30/12/2026). La renonciation aide sans garantir : la première protection reste une clause claire et des documents concordants.
 
 ### Délais, procédure, clauses de style
 
