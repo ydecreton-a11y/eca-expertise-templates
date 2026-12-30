@@ -45,7 +45,7 @@ restitution, contenu d'une analyse). S'y ajoutent, à ne pas manquer :
 
 ## Recherche
 
-- Question ouverte : Casus d'abord (quota épuisé : LibreJustice) pour repérer
+- Question ouverte : LibreJustice et Connecteurs juridiques pour repérer
   ensemble articles, BOFiP, jurisprudence et réponses ministérielles, puis lecture
   intégrale de chaque résultat retenu.
 - Textes et BOFiP dans la version du fait générateur ; relever le paragraphe et la

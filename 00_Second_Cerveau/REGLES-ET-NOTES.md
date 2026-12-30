@@ -38,10 +38,11 @@
 
 ## 2. Vérification
 
-- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Connecteurs juridiques, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU ; Casus est une source primaire au même titre que les autres). Aucun article n'est dispensé parce que « stable » ou « connu ».
+- Aucun article, décision, taux, seuil, montant ou délai de mémoire : lecture à la source primaire en vigueur au jour du livrable (Légifrance, LibreJustice, Connecteurs juridiques, Legal Data Hunter / BOFiP, Casus, Pourvoi, OpenEU ; Casus, source primaire comme les autres, ne s'interroge qu'en dernier, voir ci-dessous). Aucun article n'est dispensé parce que « stable » ou « connu ».
 - 100 % des références contrôlées avant remise (`legal-hallucination-checker`), y compris celles reprises d'un modèle d'acte : tout écart est signalé avec la clause corrigée. Une référence non lue en entier dans la session est relue avant remise ou marquée « non vérifiée ».
 - Un point essentiel à la demande n'est jamais rendu « non vérifié » (03/12/2026) : autre connecteur, autre requête, source officielle en ligne ; Yoann ne doit pas avoir à relancer. Seul ce qui reste impossible à vérifier après essai de tous les outils compétents est signalé, avec les outils essayés et la raison.
 - Recoupement (21/12/2026) : tout est lu une fois à la source ; seuls les points décisifs sont contrôlés sur deux connecteurs (définition : `socle-eca` § 2). Pas d'appels redondants, quotas respectés ; connecteur expiré ou épuisé : passer à un autre qui couvre la même source, sans bloquer.
+- **Casus, à économiser** (30/12/2026) : 200 appels par mois, toutes conversations et tâches comprises, à faire durer jusqu'au renouvellement suivant. Chercher d'abord dans les autres sources ; n'appeler Casus que pour un point strictement nécessaire introuvable ailleurs, ou pour recouper un point décisif. Quota épuisé en décembre 2026 : aucun appel avant le 03/01/2027. Cette économie ne réduit jamais le contrôle des références.
 - Vérifié ou raisonné (10/12/2026) : ne jamais présenter comme vérifié un point seulement déduit. Distinguer ce qui a été lu à la source (référence précise) de la déduction, signalée comme telle. Le contrôle d'un point voisin (réintégration d'un avantage) ne couvre pas le point suivant (sort du plafonnement global).
 
 ### 2.1 Règles fiscales de calcul relevées à la source
