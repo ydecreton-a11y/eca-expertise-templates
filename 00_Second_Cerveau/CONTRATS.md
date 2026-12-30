@@ -9,7 +9,7 @@
 
 - Gabarit à en-tête ECA (première page complète, petit logo ensuite), marges de 2,5 cm, Raleway 10, corps noir, interligne 1,08, pied de page « titre de l'acte – société » et « Page X/Y ».
 - **Page de garde** : date, parties et titre placés haut, juste sous l'en-tête, sans grand blanc au-dessus. Sommaire seul sur sa page. Tableau des signatures d'un seul tenant, seul sur la dernière page.
-- **Aucune coupure en bas de page** : ni paragraphe, ni énumération, ni ligne de tableau à cheval sur deux pages, ni titre séparé de son texte. Réglages : « lignes solidaires » sur chaque paragraphe, « paragraphes solidaires » sur les titres et les phrases d'introduction, lignes de tableau insécables. Un blanc en bas de page est préférable à une coupure.
+- **Aucune coupure en bas de page** : ni paragraphe, ni énumération, ni ligne de tableau à cheval sur deux pages, ni titre séparé de son texte. Réglages : « lignes solidaires » sur chaque paragraphe, « paragraphes solidaires » sur les titres et les phrases d'introduction, lignes de tableau insécables. Une page finit toujours sur une phrase terminée par un point, sans grand blanc : paragraphe long scindé entre deux phrases (`FORME-ACTES.md` § 1, « Bas de page »).
 - Paragraphes **justifiés**, 8 pt après, une phrase par paragraphe (« Écriture aérée » ci-dessous). Énumérations (a), (b) en retrait, justifiées, 5 pt entre elles.
 - **Puces aérées** : vraies puces Word, 4 pt entre elles, jamais collées (la règle des puces collées reste propre à `FORME-ACTES.md`).
 - Titres d'article en capitales grasses, sous-articles numérotés en gras, intitulé seul sur sa ligne (`REGLES-ET-NOTES.md` § 4).
