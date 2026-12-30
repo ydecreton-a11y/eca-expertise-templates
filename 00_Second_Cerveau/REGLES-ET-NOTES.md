@@ -6,8 +6,8 @@
 
 | Fichier de `00_Second_Cerveau` | Quand le lire |
 |---|---|
-| `FORME-ACTES.md` | En entier avant de produire un PV, une décision, une procuration, un rapport de gestion, un courrier au client ou au greffe |
-| `CONTRATS.md` | En entier avant de rédiger un contrat ou un gros acte (§ 5) : cession, protocole, garantie, pacte, traité, convention |
+| `FORME-ACTES.md` | En entier avant de produire un PV, une décision (TUP comprise), une procuration, un rapport de gestion, un courrier au client ou au greffe, ou des statuts (§ 7 ; lire aussi `CONTRATS.md` § 1, « Écriture aérée ») |
+| `CONTRATS.md` | En entier avant de rédiger un contrat ou un gros acte (§ 5) : lettre d'intention, cession, protocole, garantie, pacte, traité, convention, prêt, bail, avenant |
 | `JURIDIQUE-ANNUEL.md` | En entier pour l'approbation des comptes, les dividendes, les conventions, les capitaux propres ou le dépôt des comptes |
 | `OPENBOT.md` | Uniquement sous OpenBot |
 | `JOURNAL.md` | Jamais pour traiter un dossier : historique des décisions de méthode |

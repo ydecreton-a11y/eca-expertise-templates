@@ -1,6 +1,6 @@
 # Forme des actes de la vie sociale et des courriers
 
-> À lire en entier avant de produire un PV, une décision (associé unique, acte unanime), une procuration, un rapport de gestion ou un courrier au client ou au greffe. Ces règles de forme, validées par Yoann, s'appliquent **à la lettre** et priment sur la présentation d'une trame N-1 ou d'un modèle.
+> À lire en entier avant de produire un PV, une décision (associé unique, acte unanime), une procuration, un rapport de gestion, un courrier au client ou au greffe, ou des statuts (§ 7). Ces règles de forme, validées par Yoann, s'appliquent **à la lettre** et priment sur la présentation d'une trame N-1 ou d'un modèle.
 > Beaucoup sont contrôlées par le module H de `controle_livrable.py` ; le rendu page par page se contrôle à l'œil, sur le PDF.
 > Forme : ce fichier, et lui seul. Contenu : rédaction libre ; un dossier comparable déjà validé sert de point de comparaison, jamais de modèle de forme (24/12/2026).
 
