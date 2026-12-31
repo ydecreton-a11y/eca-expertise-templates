@@ -47,16 +47,25 @@ net, elle est fiscalement différée.
    → Clause d'information et de coopération : le cessionnaire informe le cédant
    de tout événement rendant le versement définitif et lui remet les pièces.
 
-**Transaction après un grief de dol (CAA Versailles 29/12/2026, n° 24VE01970, inédit, lu en
-entier le 31/12/2026 ; recours possible, à vérifier).** La somme versée par le cédant ne
-réduit pas sa plus-value, faute d'être versée « en exécution » de la garantie : indemnité
-forfaitaire globale, née d'un grief de dissimulation dolosive, supérieure au plafond de la
-garantie (500 000 € pour 240 000 €). La doctrine est écartée pour le même motif, et les frais
-du protocole ne se déduisent pas non plus.
-→ *Pro cédant* : dans le protocole transactionnel, isoler la somme due au titre de la garantie
-(clause visée, passif couvert, plafond respecté) de celle qui répare un autre préjudice, si
-cette ventilation correspond à la réalité ; chiffrer l'offre en tenant compte de l'impôt non
-récupéré. La charge de la preuve pèse sur le cédant imposé selon sa déclaration.
+**Transaction avec l'acquéreur : jurisprudence concordante (décisions lues en entier le 31/12/2026).**
+- **Règle** : le reversement doit intervenir en exécution d'une clause du contrat de cession dont
+  l'objet tend exclusivement à compenser une dette antérieure ou une surestimation d'actif
+  (CE, 3e-8e ch. réunies, 26/09/2018, n° 407339, inédit). Le Conseil d'État n'a pas rendu de
+  décision motivée sur le cas de la transaction ; il a refusé d'admettre un pourvoi (CE
+  15/10/2025, n° 503653, contre Nantes n° 24NT01480), ce qui ne vaut pas approbation du motif.
+- **Transaction forfaitaire : réduction refusée** par quatre cours : Marseille 25/02/2016,
+  n° 14MA04876 ; Paris 17/02/2022, n° 20PA01452 (grief de dol) ; Nantes 18/02/2025, n° 24NT01480,
+  et 23/12/2025, n° 25NT00509 ; Versailles 29/12/2026, n° 24VE01970 (grief de dol, somme
+  supérieure au plafond ; recours possible). Motifs récurrents : aucun passif précis et chiffré,
+  prix d'une renonciation à agir, absence de reconnaissance de la garantie, franchise, plafond ou
+  mode de paiement de la garantie non respectés. L'intitulé « avenant à la garantie » ne suffit pas.
+- **Réduction admise, pour la seule part qui relève de la garantie** : CAA Douai 03/02/2009,
+  n° 08DA00500 (dette fiscale antérieure retenue au prorata ; demande faite après l'expiration de
+  la garantie écartée).
+→ *Pro cédant* : faire exécuter la garantie avant de transiger. À défaut, le protocole vise la
+clause, identifie et chiffre chaque passif antérieur, applique franchise, plafond et mode de
+paiement, et isole la somme qui répare un autre préjudice, si cela correspond à la réalité.
+Chiffrer l'offre en tenant compte de l'impôt non récupéré.
 
 **Hors de ce régime (vérifiés 26/10/2026) :**
 - **Cédant soumis à l'IS** (holding) : l'article 150-0 D, 14 ne s'applique pas ;
