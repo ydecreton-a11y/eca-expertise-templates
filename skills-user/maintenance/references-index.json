@@ -510,7 +510,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 130,
+     "ligne": 131,
      "extrait": "| **Acquéreur salarié, parts sociales** : droits à **0,1 %** | PME ; ni actions, ni prépondérance immobilière, ni pure gestion mobilière ; conservation et direc",
      "fichier": "references/pieges-dates.md"
     }
@@ -739,13 +739,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 141,
+     "ligne": 142,
      "extrait": "**Vérifié le 31/12/2026 au JO** (LF 2027, art. 14). CGI 1681 F, I bis étendu au cédant qui consent un crédit-vendeur au repreneur, personne physique ou morale. ",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 144,
+     "ligne": 145,
      "extrait": "Source à relire : CGI art. 1681 F, I bis et III",
      "fichier": "references/pieges-dates.md"
     }
@@ -1224,13 +1224,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 120,
+     "ligne": 121,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 120,
+     "ligne": 121,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     }
@@ -1265,13 +1265,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 128,
+     "ligne": 129,
      "extrait": "| **Cédant** : abattement de départ à la retraite porté à **1 000 000 €** | Conditions ordinaires remplies ; vente à un ou des salariés, ou à une société qu'ils",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 160,
+     "ligne": 161,
      "extrait": "| Départ à la retraite, titres de SEL | L'exercice de la **profession** compte ; il faut aussi cesser de l'exercer (CGI 150-0 D ter, II, 2°) ; cessions dès le 0",
      "fichier": "references/pieges-dates.md"
     }
@@ -1345,7 +1345,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 119,
+     "ligne": 120,
      "extrait": "- **Versions de l'art. 150-0 B ter CGI** : condition de contrôle appréciée à la date de l'apport ; règles de réinvestissement dans la version à la date de la ce",
      "fichier": "references/pieges-dates.md"
     },
@@ -1379,7 +1379,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 53,
+     "ligne": 64,
      "extrait": "au cours d'un exercice postérieur relève du 9 de l'article 39 duodecies du CGI",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -1421,7 +1421,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 58,
+     "ligne": 69,
      "extrait": "ne pas être déductible — sanctions et pénalités (CGI art. 39, 2), impôt sur",
      "fichier": "references/fiscalite-delais.md"
     },
@@ -1672,19 +1672,19 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 175,
+     "ligne": 190,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 177,
+     "ligne": 192,
      "extrait": "Source à relire : CGI art. 224",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 179,
+     "ligne": 194,
      "extrait": "**Plafonnement global des niches** (règle du 10/12/2026) : dans l'impôt sur le revenu retenu pour la contribution différentielle (CGI art. 224), ne pas ajouter ",
      "fichier": "references/pieges-dates.md"
     }
@@ -1714,7 +1714,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 104,
+     "ligne": 105,
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
@@ -7465,7 +7465,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 175,
+     "ligne": 190,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     }
@@ -7776,7 +7776,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 158,
+     "ligne": 159,
      "extrait": "| Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès",
      "fichier": "references/pieges-dates.md"
     },
@@ -7982,7 +7982,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 82,
+     "ligne": 93,
      "extrait": "| IR, IS | Fin de la troisième année suivant celle au titre de laquelle l'imposition est due | Dix ans : activité occulte, fausse domiciliation fiscale à l'étra",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -8014,7 +8014,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 83,
+     "ligne": 94,
      "extrait": "| TVA | Fin de la troisième année suivant celle de l'exigibilité de la taxe | Dix ans : activité occulte, flagrance fiscale | LPF art. L. 176 (vérifié 26/10/202",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -8039,7 +8039,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 84,
+     "ligne": 95,
      "extrait": "| Cotisations et contributions sociales | Trois ans à compter de la fin de l'année civile au titre de laquelle elles sont dues (travailleurs indépendants : à co",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -8302,7 +8302,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 57,
+     "ligne": 68,
      "extrait": "imposable de la cible à l'IS (CGI art. 38, 2), alors que le passif couvert peut",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -8327,7 +8327,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 59,
+     "ligne": 70,
      "extrait": "les sociétés (CGI art. 213). Le paiement à la cible crée alors un surcoût",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -8867,7 +8867,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 164,
+     "ligne": 165,
      "extrait": "| Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé pa",
      "fichier": "references/pieges-dates.md"
     },
@@ -9310,7 +9310,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 164,
+     "ligne": 165,
      "extrait": "| Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé pa",
      "fichier": "references/pieges-dates.md"
     }
@@ -9870,13 +9870,13 @@
     },
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     },
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -9903,7 +9903,7 @@
     },
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -9930,13 +9930,13 @@
     },
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     },
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -10055,6 +10055,12 @@
      "skill": "due-diligence-juridique",
      "ligne": 45,
      "extrait": "L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire) ; privilège de"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 185,
+     "extrait": "| Travail dissimulé | Majoration de 35, 50 ou 60 % ; réitération dans les cinq ans : 45, 60 ou 70 %. Réduction de vingt points si paiement ou échéancier accepté",
+     "fichier": "references/pieges-dates.md"
     }
    ],
    "controle_versions": "2026-12-31"
@@ -10102,7 +10108,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 85,
+     "ligne": 96,
      "extrait": "| Impôts locaux | Règle générale (dont taxe foncière) : fin de l'année suivant celle de l'imposition. CFE, CVAE, taxe d'habitation sur les résidences secondaire",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -10126,13 +10132,13 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 85,
+     "ligne": 96,
      "extrait": "| Impôts locaux | Règle générale (dont taxe foncière) : fin de l'année suivant celle de l'imposition. CFE, CVAE, taxe d'habitation sur les résidences secondaire",
      "fichier": "references/fiscalite-delais.md"
     },
     {
      "skill": "gap",
-     "ligne": 85,
+     "ligne": 96,
      "extrait": "| Impôts locaux | Règle générale (dont taxe foncière) : fin de l'année suivant celle de l'imposition. CFE, CVAE, taxe d'habitation sur les résidences secondaire",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -10154,7 +10160,7 @@
    "occurrences": [
     {
      "skill": "gap",
-     "ligne": 86,
+     "ligne": 97,
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
@@ -11036,6 +11042,12 @@
      "skill": "remuneration-dirigeant",
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
+    },
+    {
+     "skill": "socle-eca",
+     "ligne": 186,
+     "extrait": "| Cotisation maladie (indemnités journalières) des indépendants | Professions libérales : 0,40 %, artisans et commerçants : 0,50 %, périodes dès le 01/01/2027 |",
+     "fichier": "references/pieges-dates.md"
     }
    ],
    "controle_versions": "2026-12-31"
@@ -12073,7 +12085,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 165,
+     "ligne": 166,
      "extrait": "| TVA | Ordonnances n° 2025-1247 et n° 2026-671 ratifiées et retouchées (loyers sur option : accord exprès du preneur non assujetti, CIBS L. 231-28) | 62 à 67 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -12731,8 +12743,8 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 161,
-     "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
+     "ligne": 162,
+     "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Titres reçus **cédés** sous leur valeur d'apport : moins-value imputable, par dérogation à 1",
      "fichier": "references/pieges-dates.md"
     }
    ],
@@ -15653,7 +15665,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 159,
+     "ligne": 160,
      "extrait": "| Gains de dirigeants et salariés (CGI 163 bis H) | Le multiple de performance n'est plus de 3 : 1 à l'origine, plus 1 par an à partir de la troisième année éco",
      "fichier": "references/pieges-dates.md"
     }
@@ -16573,7 +16585,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 129,
+     "ligne": 130,
      "extrait": "| **Acquéreur salarié, fonds ou clientèle** : droits à **0,1 %** au-delà de 23 000 € | PME ; ancienneté ci-dessus ; exploitation et conservation cinq ans ; plaf",
      "fichier": "references/pieges-dates.md"
     }
@@ -16623,7 +16635,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 104,
+     "ligne": 105,
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
@@ -16673,13 +16685,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 148,
+     "ligne": 149,
      "extrait": "**Vérifié le 31/12/2026 au JO.** Impôt : l'ensemble des indemnités de rupture visées n'est exonéré que dans la limite d'**un plafond annuel de la sécurité socia",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 150,
+     "ligne": 151,
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
@@ -16707,13 +16719,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 148,
+     "ligne": 149,
      "extrait": "**Vérifié le 31/12/2026 au JO.** Impôt : l'ensemble des indemnités de rupture visées n'est exonéré que dans la limite d'**un plafond annuel de la sécurité socia",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 150,
+     "ligne": 151,
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
@@ -16793,7 +16805,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 158,
+     "ligne": 159,
      "extrait": "| Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès",
      "fichier": "references/pieges-dates.md"
     }
@@ -16816,8 +16828,8 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 161,
-     "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
+     "ligne": 162,
+     "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Titres reçus **cédés** sous leur valeur d'apport : moins-value imputable, par dérogation à 1",
      "fichier": "references/pieges-dates.md"
     }
    ],
@@ -16839,7 +16851,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 166,
+     "ligne": 167,
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -16862,7 +16874,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 169,
+     "ligne": 170,
      "extrait": "| Investissement industriel des PME et ETI | Déduction exceptionnelle (CGI 39 decies H), acquisitions 2027-2029 | 35 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -17004,7 +17016,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 131,
+     "ligne": 132,
      "extrait": "| **Entreprise cédée** : déduction de **60 %** (micro) ou **30 %** (PME, biens listés) des investissements postérieurs | Activité de cinq ans au moins ; vente d",
      "fichier": "references/pieges-dates.md"
     }
@@ -17027,7 +17039,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 166,
+     "ligne": 167,
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -19430,6 +19442,11 @@
   },
   {
    "piege": "Loi de finances pour 2027 : autres mesures",
+   "verifie": "à vérifier",
+   "sources": ""
+  },
+  {
+   "piege": "Sécurité sociale et social : mesures de fin 2026",
    "verifie": "à vérifier",
    "sources": ""
   },

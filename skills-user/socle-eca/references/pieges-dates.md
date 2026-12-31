@@ -2,7 +2,7 @@
 
 > Rubriques d'alerte du `socle-eca` § 5. Lire la rubrique du sujet traité, puis relire la source dans sa version au fait générateur **avant tout usage chiffré**. Chaque date est celle de la dernière lecture à la source. Source modifiée : corriger la rubrique, l'index des références (`maintenance-skills`) et le signaler.
 
-**Sommaire** : Prélèvements sociaux du patrimoine · LMNP : amortissements plafonnés, réintégrés, remploi · Dons de sommes d'argent en 2027 · Barème usufruit / nue-propriété · Droit de partage · Information des salariés (cession titres / fonds) · Recodification de la TVA · Délais de réclamation fiscale · Pacte Dutreil · Cession de titres à prépondérance immobilière : forme à peine de nullité · Taxe de 3 % sur les immeubles des entités juridiques · Conservation des pièces fiscales · Report 150-0 B ter · Reprise par les salariés et cessions 2027-2029 (« pacte Papin ») · Crédit-vendeur et étalement de l'impôt · Indemnités de rupture et de révocation · Loi de finances pour 2027 : autres mesures · CDHR (contribution différentielle)
+**Sommaire** : Prélèvements sociaux du patrimoine · LMNP : amortissements plafonnés, réintégrés, remploi · Dons de sommes d'argent en 2027 · Barème usufruit / nue-propriété · Droit de partage · Information des salariés (cession titres / fonds) · Recodification de la TVA · Délais de réclamation fiscale · Pacte Dutreil · Cession de titres à prépondérance immobilière : forme à peine de nullité · Taxe de 3 % sur les immeubles des entités juridiques · Conservation des pièces fiscales · Report 150-0 B ter · Reprise par les salariés et cessions 2027-2029 (« pacte Papin ») · Crédit-vendeur et étalement de l'impôt · Indemnités de rupture et de révocation · Loi de finances pour 2027 : autres mesures · Sécurité sociale et social : mesures de fin 2026 · CDHR (contribution différentielle)
 
 ## Prélèvements sociaux du patrimoine
 
@@ -170,6 +170,20 @@ Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consoli
 | Investissement industriel des PME et ETI | Déduction exceptionnelle (CGI 39 decies H), acquisitions 2027-2029 | 35 |
 
 Censurés, donc à ne pas citer : articles 95, 100, 166, 167, 169 et 180, et parties des articles 80 et 147.
+
+## Sécurité sociale et social : mesures de fin 2026
+
+**Lues le 31/12/2026 au JO** (LFSS 2027, loi n° 2026-1331 ; loi n° 2026-1299 du 29/12/2026). Alertes : relire le texte avant usage.
+
+| Sujet | Changement | Source |
+|---|---|---|
+| CSG sur les allocations de chômage et préretraites | Taux réduit de 6,2 % supprimé : taux de droit commun de 9,2 %, versements dès le 01/01/2027. À intégrer au net d'un dirigeant ou d'un salarié sortant | LFSS, article vingt |
+| CSG sur les indemnités journalières de maladie et d'accident du travail | 9,2 % au lieu de 6,2 %, versements dès le 01/01/2027 ; maternité et paternité inchangées | Loi de finances, article deux, II et IV |
+| Impôt sur les indemnités journalières | Accident du travail : imposables en totalité ; affection de longue durée : pour moitié | Loi de finances, article deux |
+| Allocation de solidarité aux personnes âgées (ASPA) | Récupération sur la succession supprimée, remplacée par une réduction de l'allocation si le bénéficiaire est propriétaire de son logement ou logé gratuitement ; option de six mois pour les bénéficiaires actuels ; date fixée par décret, neuf mois au plus après la loi | LFSS, article cinquante-neuf |
+| Épargne salariale : déblocage exceptionnel | 7 500 € nets de prélèvements sociaux au plus, en une fois, pour un achat ou une prestation, avoirs affectés avant le 01/01/2027, demande jusqu'au 29/12/2027 ; retraite et fonds solidaires exclus ; accord ou décision de l'employeur nécessaire pour les titres de l'entreprise. **L'employeur informe les bénéficiaires dans les deux mois de la promulgation (fin février 2027)** | Loi n° 2026-1299, article premier |
+| Travail dissimulé | Majoration de 35, 50 ou 60 % ; réitération dans les cinq ans : 45, 60 ou 70 %. Réduction de vingt points si paiement ou échéancier accepté sous trente jours, sauf réitération | CSS L. 243-7-7, version au 25/12/2026 |
+| Cotisation maladie (indemnités journalières) des indépendants | Professions libérales : 0,40 %, artisans et commerçants : 0,50 %, périodes dès le 01/01/2027 | CSS D. 621-3, version au 17/12/2026 |
 
 ## CDHR (contribution différentielle)
 

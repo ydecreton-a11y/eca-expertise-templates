@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-31. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**616 articles** (616 vérifiés, 0 à vérifier) · 28 BOFiP · 168 décisions · 31 textes · 18 pièges datés · 24 échéances
+**616 articles** (616 vérifiés, 0 à vérifier) · 28 BOFiP · 168 décisions · 31 textes · 19 pièges datés · 24 échéances
 
 ## Échéances annoncées
 
@@ -400,7 +400,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-securite-sociale | D. 136-5 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | D. 613-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | D. 621-1 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
-| code-de-la-securite-sociale | D. 621-3 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
+| code-de-la-securite-sociale | D. 621-3 | 2026-12-21 | VIGUEUR | remuneration-dirigeant, socle-eca |
 | code-de-la-securite-sociale | D. 633-3 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | D. 635-7 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | L. 131-6 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
@@ -413,7 +413,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, remuneration-dirigeant, socle-eca |
 | code-de-la-securite-sociale | L. 137-13 | 2026-12-22 |  | operations-capital |
 | code-de-la-securite-sociale | L. 137-42 | 2026-12-22 |  | operations-capital |
-| code-de-la-securite-sociale | L. 243-7-7 | 2026-12-31 | VERSION NOUVELLE | due-diligence-juridique |
+| code-de-la-securite-sociale | L. 243-7-7 | 2026-12-31 | VERSION NOUVELLE | due-diligence-juridique, socle-eca |
 | code-de-la-securite-sociale | L. 244-3 | 2026-12-21 | VIGUEUR | gap |
 | code-de-la-securite-sociale | L. 311-3 | 2026-12-31 | VERSION NOUVELLE | constitution-societe, operations-capital, remuneration-dirigeant |
 | code-de-la-securite-sociale | L. 611-1 | 2026-12-21 |  | remuneration-dirigeant |
@@ -919,4 +919,5 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Crédit-vendeur et étalement de l'impôt | à vérifier | CGI art. 1681 F, I bis et III |
 | Indemnités de rupture et de révocation | à vérifier | CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées |
 | Loi de finances pour 2027 : autres mesures | à vérifier |  |
+| Sécurité sociale et social : mesures de fin 2026 | à vérifier |  |
 | CDHR (contribution différentielle) | 21/12/2026 — version au 21/02/2026, LF 2026 art. 2 | CGI art. 224 |

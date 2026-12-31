@@ -47,6 +47,17 @@ net, elle est fiscalement différée.
    → Clause d'information et de coopération : le cessionnaire informe le cédant
    de tout événement rendant le versement définitif et lui remet les pièces.
 
+**Transaction après un grief de dol (CAA Versailles 29/12/2026, n° 24VE01970, inédit, lu en
+entier le 31/12/2026 ; recours possible, à vérifier).** La somme versée par le cédant ne
+réduit pas sa plus-value, faute d'être versée « en exécution » de la garantie : indemnité
+forfaitaire globale, née d'un grief de dissimulation dolosive, supérieure au plafond de la
+garantie (500 000 € pour 240 000 €). La doctrine est écartée pour le même motif, et les frais
+du protocole ne se déduisent pas non plus.
+→ *Pro cédant* : dans le protocole transactionnel, isoler la somme due au titre de la garantie
+(clause visée, passif couvert, plafond respecté) de celle qui répare un autre préjudice, si
+cette ventilation correspond à la réalité ; chiffrer l'offre en tenant compte de l'impôt non
+récupéré. La charge de la preuve pèse sur le cédant imposé selon sa déclaration.
+
 **Hors de ce régime (vérifiés 26/10/2026) :**
 - **Cédant soumis à l'IS** (holding) : l'article 150-0 D, 14 ne s'applique pas ;
   la réduction du prix de cession d'un élément de l'actif immobilisé intervenant
