@@ -35,7 +35,8 @@
      "ligne": 44,
      "extrait": "Le protocole synallagmatique **est la vente** (C. civ. art. 1583), sous conditions"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1304-3",
@@ -69,7 +70,8 @@
      "extrait": "⚠️ **Art. 1304-3 C. civ.** — la condition est réputée accomplie si celui qui y",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-1",
@@ -91,7 +93,8 @@
      "ligne": 58,
      "extrait": "| SAS / SA | Inscription des titres au compte de l'acquéreur | Ordre de mouvement + mise à jour du registre des mouvements et des comptes d'actionnaires ; acte "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 211-15",
@@ -113,7 +116,8 @@
      "ligne": 58,
      "extrait": "| SAS / SA | Inscription des titres au compte de l'acquéreur | Ordre de mouvement + mise à jour du registre des mouvements et des comptes d'actionnaires ; acte "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 211-17",
@@ -135,7 +139,8 @@
      "ligne": 58,
      "extrait": "| SAS / SA | Inscription des titres au compte de l'acquéreur | Ordre de mouvement + mise à jour du registre des mouvements et des comptes d'actionnaires ; acte "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-17",
@@ -163,7 +168,8 @@
      "extrait": "| SARL | Art. L. 223-14 C. com. — agrément légal pour les cessions à tiers | Écrit ; opposabilité à la société par signification (C. civ. 1690) ou dépôt d'un or",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 221-14",
@@ -192,7 +198,8 @@
      "extrait": "| SARL | Art. L. 223-14 C. com. — agrément légal pour les cessions à tiers | Écrit ; opposabilité à la société par signification (C. civ. 1690) ou dépôt d'un or",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1690",
@@ -221,7 +228,8 @@
      "extrait": "| SARL | Art. L. 223-14 C. com. — agrément légal pour les cessions à tiers | Écrit ; opposabilité à la société par signification (C. civ. 1690) ou dépôt d'un or",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1865",
@@ -243,7 +251,8 @@
      "ligne": 60,
      "extrait": "| Sociétés civiles | Écrit ; opposabilité à la société par signification ou, si les statuts le prévoient, par transfert sur les registres ; opposabilité aux tie"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1424",
@@ -300,7 +309,8 @@
      "extrait": "| Conjoint | Plus de revendication de la qualité d'associé sur des actions (C. civ. 1832-2) ; accord pour céder écarté (C. civ. 1424) | Informer ; l'écrire si l",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1321",
@@ -328,7 +338,8 @@
      "ligne": 96,
      "extrait": "C. civ. 1321 s., vérifié 23/10/2026 pour 1321 : consentement du débiteur"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:635",
@@ -413,7 +424,8 @@
      "extrait": "| Enregistrement | Acte à présenter dans le mois (CGI 635, 1, 5°), droit fixe des actes innommés, 125 € (CGI 680) | Échéancier |",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:726",
@@ -502,7 +514,8 @@
      "extrait": "| **Acquéreur salarié, parts sociales** : droits à **0,1 %** | PME ; ni actions, ni prépondérance immobilière, ni pure gestion mobilière ; conservation et direc",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:676",
@@ -541,7 +554,8 @@
      "extrait": "s'apprécient à la date de réalisation de la condition (CGI art. 676). Prévoir",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-105",
@@ -570,7 +584,8 @@
      "extrait": "| Dépôt des actes | Actes, délibérations ou décisions modifiant les pièces déposées : dépôt dans le délai d'un mois à compter de leur date, avec un exemplaire d",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 561-45-1",
@@ -593,7 +608,8 @@
      "ligne": 166,
      "extrait": "| Bénéficiaires effectifs | Obligation d'obtenir et de conserver des informations à jour (C. mon. fin. L. 561-45-1) ; déclaration au RCS (L. 561-46 ; version en"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 561-46",
@@ -634,7 +650,8 @@
      "extrait": "| Bénéficiaires effectifs | Inscription modificative dans les trente jours calendaires suivant tout fait ou acte modifiant les informations déclarées ; radiatio",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 A",
@@ -673,7 +690,8 @@
      "extrait": "| Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par l",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1681 F",
@@ -731,7 +749,8 @@
      "extrait": "Source à relire : CGI art. 1681 F, I bis et III",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1211",
@@ -753,7 +772,8 @@
      "ligne": 40,
      "extrait": "- durée, reconduction, résiliation (C. civ. art. 1211 et s.), effets de la sortie ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1218",
@@ -787,7 +807,8 @@
      "extrait": "empêchant l'exécution de son obligation par le débiteur (Art. 1218 C. civ.).",
      "fichier": "references/clauses-types.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1195",
@@ -821,7 +842,8 @@
      "extrait": "**Vigilance** : l'Art. 1195 C. civ. est supplétif — il peut être écarté par",
      "fichier": "references/clauses-types.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-propriete-intellectuelle:L. 131-3",
@@ -844,7 +866,8 @@
      "extrait": "droit cédé, étendue, destination, lieu et durée (Art. L131-3 CPI) — vérifiés",
      "fichier": "references/contrats-speciaux.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-consommation:L. 212-1",
@@ -866,7 +889,8 @@
      "ligne": 47,
      "extrait": "- **déséquilibres** : clauses abusives en B2C (C. conso. art. L212-1),"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 442-1",
@@ -888,7 +912,8 @@
      "ligne": 48,
      "extrait": "déséquilibre significatif en B2B (C. com. art. L442-1), contrat d'adhésion,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150 U",
@@ -939,7 +964,8 @@
      "extrait": "Source à relire : CGI art. 39 C, 150 U, V et 150 VB, III, version à la date utile ; loi n° 2026-1330, art. 17, 23 et 105 ; BOFiP à paraître",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150 VH",
@@ -989,7 +1015,8 @@
      "extrait": "Source à relire : CGI art. 39 C, 150 U, V et 150 VB, III, version à la date utile ; loi n° 2026-1330, art. 17, 23 et 105 ; BOFiP à paraître",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150 VB",
@@ -1022,7 +1049,8 @@
      "ligne": 79,
      "extrait": "protège plus. CGI art. 150 VF, II, et doctrine à relire ; ne jamais antidater."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1609 nonies G",
@@ -1045,7 +1073,8 @@
      "ligne": 80,
      "extrait": "| PV immobilière PP | CGI art. 150 U à 150 VH ; surtaxe art. 1609 nonies G ; prélèvements sociaux CSS L. 136-7 et L. 136-8 | BOFiP RFPI-PVI, version à la date d"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 136-7",
@@ -1090,7 +1119,8 @@
      "extrait": "Source à relire : CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 136-8",
@@ -1134,7 +1164,8 @@
      "extrait": "Source à relire : CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 E",
@@ -1156,7 +1187,8 @@
      "ligne": 82,
      "extrait": "| PV mobilière PP | CGI art. 150-0 A à 150-0 E, 200 A ; abattements éventuels (dont départ à la retraite art. 150-0 D ter : montant relevé si vente à un salarié"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:200 A",
@@ -1202,7 +1234,8 @@
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 D ter",
@@ -1237,7 +1270,8 @@
      "extrait": "| Départ à la retraite, titres de SEL | L'exercice de la **profession** compte ; il faut aussi cesser de l'exercer (CGI 150-0 D ter, II, 2°) ; cessions dès le 0",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 B",
@@ -1259,7 +1293,8 @@
      "ligne": 83,
      "extrait": "| Report / sursis | CGI art. 150-0 B, 150-0 B ter (donation après cession : I, 5°, apports à compter du 01/01/2027 ; étalement, art. 1681 G) ; état de suivi ann"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 B ter",
@@ -1314,7 +1349,8 @@
      "ligne": 75,
      "extrait": "| Cession avant ou après donation | Purge de la plus-value par la donation | Antériorité réelle de la donation, absence de cession déjà engagée ; holding ayant "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39 duodecies",
@@ -1342,7 +1378,8 @@
      "extrait": "au cours d'un exercice postérieur relève du 9 de l'article 39 duodecies du CGI",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39",
@@ -1417,7 +1454,8 @@
      "extrait": "- le régime propre au contribuable (société à l'IS : CGI art. 39 et BOI-BIC directement, sans analogie BNC inutile) ;",
      "fichier": "REGLES-ET-NOTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:151 septies",
@@ -1439,7 +1477,8 @@
      "ligne": 84,
      "extrait": "| PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:151 septies A",
@@ -1461,7 +1500,8 @@
      "ligne": 84,
      "extrait": "| PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:238 quindecies",
@@ -1484,7 +1524,8 @@
      "ligne": 84,
      "extrait": "| PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:151 nonies",
@@ -1506,7 +1547,8 @@
      "ligne": 84,
      "extrait": "| PV professionnelle | CGI art. 39 duodecies s. ; exonérations art. 151 septies, 151 septies A, 238 quindecies, 151 nonies selon le cas | BOFiP BIC-PVMV |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:219",
@@ -1572,7 +1614,8 @@
      "ligne": 61,
      "extrait": "| Impôt sur les sociétés, taux réduit et ses conditions | CGI art. 219 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 sexies",
@@ -1594,7 +1637,8 @@
      "ligne": 49,
      "extrait": "| Coût global | Purge vs report, CEHR et CDHR des années concernées | Renvoi `calcul-plus-value` ; CGI art. 223 sexies et 224 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:224",
@@ -1639,7 +1683,8 @@
      "extrait": "**Plafonnement global des niches** (règle du 10/12/2026) : dans l'impôt sur le revenu retenu pour la contribution différentielle (CGI art. 224), ne pas ajouter ",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:167 bis",
@@ -1668,7 +1713,8 @@
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 141-23",
@@ -1715,7 +1761,8 @@
      "extrait": "Source à relire : C. com. art. L. 23-10-1 et L. 141-23",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 141-27",
@@ -1739,7 +1786,8 @@
      "extrait": "| Information des salariés (entreprises sans obligation de CSE à attributions élargies) | Information au plus tard un mois avant la vente ; vente possible avant",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 2314-9",
@@ -1804,7 +1852,8 @@
      "extrait": "L. 141-28 et vise « tout projet de vente d'un **fonds de commerce** », tout",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 1224-1",
@@ -1910,7 +1959,8 @@
      "ligne": 48,
      "extrait": "le tribunal peut substituer une garantie (C. com. L. 145-16, vérifié 23/10/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-16-2",
@@ -1940,7 +1990,8 @@
      "extrait": "| Bail commercial | Clauses de cession, intervention du bailleur ; la garantie du cédant au profit du bailleur n'est invocable que pendant trois ans à compter d",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 141-12",
@@ -1964,7 +2015,8 @@
      "extrait": "| Publicité de la vente | Publication dans la quinzaine de sa date, à la diligence de l'acquéreur, sur un support d'annonces légales et au BODACC ; le texte vis",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 141-14",
@@ -1988,7 +2040,8 @@
      "extrait": "| Oppositions des créanciers | Délai courant de la dernière publication, forme à peine de nullité, inopposabilité de tout transport du prix aux opposants → séqu",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1684",
@@ -2027,7 +2080,8 @@
      "extrait": "- cession d'une activité libérale BNC : séquestre inutile dans une opération intrafamiliale ou à soi-même (OBO, passage en SEL) ; cédée à un tiers inconnu, la p",
      "fichier": "REGLES-ET-NOTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:201",
@@ -2063,7 +2117,8 @@
      "extrait": "| Obligations déclaratives | État de suivi des plus-values en sursis (lire CGI art. 54 septies), déclaration de cessation et de résultat de la société absorbée ",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:719",
@@ -2086,7 +2141,8 @@
      "extrait": "| Droits d'enregistrement | Barème par fractions, assiette (achalandage, droit au bail, objets mobiliers ; inventaire détaillé et estimatif) ; marchandises neuv",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:723",
@@ -2115,7 +2171,8 @@
      "extrait": "| Droits d'enregistrement | Barème par fractions, assiette (achalandage, droit au bail, objets mobiliers ; inventaire détaillé et estimatif) ; marchandises neuv",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:257 bis",
@@ -2158,7 +2215,8 @@
      "extrait": "**Vérifié le 21/12/2026** (CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus). Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 23-10-7",
@@ -2198,7 +2256,8 @@
      "extrait": "28/05/2026). Les articles L. 23-10-1 et L. 23-10-7 C. com. ont été réécrits",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1304-2",
@@ -2232,7 +2291,8 @@
      "extrait": "⚠️ **Art. 1304-2 C. civ.** — est nulle **l'obligation** contractée sous une",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 80 A",
@@ -2264,7 +2324,8 @@
      "ligne": 55,
      "extrait": "| BOFiP en vigueur, **à une date** (L. 80 A LPF), ou comparaison de versions | Connecteurs juridiques | BOFiP en ligne, LibreJustice ; Legal Data Hunter, Casus "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1727",
@@ -2292,7 +2353,8 @@
      "ligne": 84,
      "extrait": "(CGI art. 1727 et s.), abus de droit (LPF L. 64, but exclusivement fiscal ; L. 64 A,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 64",
@@ -2325,7 +2387,8 @@
      "ligne": 50,
      "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 57",
@@ -2347,7 +2410,8 @@
      "ligne": 15,
      "extrait": "| Proposition de rectification | A | Réponse dans le délai légal, prorogeable sur demande expresse (LPF L. 57 et R*57-1) |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*57-1",
@@ -2369,7 +2433,8 @@
      "ligne": 15,
      "extrait": "| Proposition de rectification | A | Réponse dans le délai légal, prorogeable sur demande expresse (LPF L. 57 et R*57-1) |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 10",
@@ -2391,7 +2456,8 @@
      "ligne": 16,
      "extrait": "| Réponse aux observations | B | Recours hiérarchique, puis interlocuteur départemental ou régional (charte du contribuable vérifié, opposable : LPF L. 10) ; co"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*199-1",
@@ -2413,7 +2479,8 @@
      "ligne": 18,
      "extrait": "| Rejet ou silence sur la réclamation | D | Recours devant le TA ou le TJ selon l'impôt, délai du LPF (R*199-1), sans confusion avec le droit commun |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 190",
@@ -2442,7 +2509,8 @@
      "extrait": "En application des articles L. 190 et R*196-1 [ou R*196-3] du LPF, [contribuable]",
      "fichier": "references/modeles-actes.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*196-1",
@@ -2494,7 +2562,8 @@
      "extrait": "Source à relire : LPF R*196-1 et R*196-3",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*196-2",
@@ -2516,7 +2585,8 @@
      "ligne": 26,
      "extrait": "souvent plus long, à vérifier toujours ; autres délais : R*196-2 et suivants."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*196-3",
@@ -2551,7 +2621,8 @@
      "extrait": "Source à relire : LPF R*196-1 et R*196-3",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 59",
@@ -2590,7 +2661,8 @@
      "extrait": "application de l'article L. 59 du LPF, eu égard au désaccord persistant",
      "fichier": "references/modeles-actes.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:R*59-1",
@@ -2612,7 +2684,8 @@
      "ligne": 89,
      "extrait": "consultatif) lus dans L. 59 s. et R*59-1. Compétence (LPF L. 59 A, vérifié 26/10/2026 ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-5",
@@ -2661,7 +2734,8 @@
      "ligne": 151,
      "extrait": "art. 1844-5) : prévoir vite un second associé."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:210 A",
@@ -2690,7 +2764,8 @@
      "extrait": "| Régime de faveur | CGI art. 210 A : engagements de l'absorbante ou de la bénéficiaire, à reproduire intégralement dans le traité (lire le texte en vigueur ava",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-7",
@@ -2712,7 +2787,8 @@
      "ligne": 47,
      "extrait": "| Dissolution anticipée | Organe et majorité, publicité, mention « en liquidation » | Statuts ; C. civ. art. 1844-7 ; C. com. L. 237-1 s. |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 237-1",
@@ -2733,7 +2809,8 @@
      "ligne": 47,
      "extrait": "| Dissolution anticipée | Organe et majorité, publicité, mention « en liquidation » | Statuts ; C. civ. art. 1844-7 ; C. com. L. 237-1 s. |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 237-2",
@@ -2754,7 +2831,8 @@
      "ligne": 48,
      "extrait": "| Liquidateur | Nomination, pouvoirs, durée, rapport | C. com. L. 237-2 s. ; C. civ. art. 1844-8 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-8",
@@ -2776,7 +2854,8 @@
      "ligne": 48,
      "extrait": "| Liquidateur | Nomination, pouvoirs, durée, rapport | C. com. L. 237-2 s. ; C. civ. art. 1844-8 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 237-9",
@@ -2797,7 +2876,8 @@
      "ligne": 49,
      "extrait": "| Comptes de clôture et partage | Approbation, quitus, partage du boni, attribution en nature | C. com. L. 237-9 s. ; C. civ. art. 1844-9 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-9",
@@ -2819,7 +2899,8 @@
      "ligne": 49,
      "extrait": "| Comptes de clôture et partage | Approbation, quitus, partage du boni, attribution en nature | C. com. L. 237-9 s. ; C. civ. art. 1844-9 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:112",
@@ -2864,7 +2945,8 @@
      "extrait": "| Remboursement par baisse du nominal | Dividende à hauteur des bénéfices et réserves non encore répartis, hors réserve légale | CGI 112, 1° ; CAA Bordeaux 15/0",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:161",
@@ -2886,7 +2968,8 @@
      "ligne": 50,
      "extrait": "| Boni de liquidation — associé PP | Part représentant le remboursement des apports / le surplus imposable ; prélèvements sociaux | CGI art. 112 et 161 ; règles"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:145",
@@ -2919,7 +3002,8 @@
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et ",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:216",
@@ -2958,7 +3042,8 @@
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et ",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:221",
@@ -3026,7 +3111,8 @@
      "extrait": "| Obligations déclaratives | État de suivi des plus-values en sursis (lire CGI art. 54 septies), déclaration de cessation et de résultat de la société absorbée ",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:746",
@@ -3064,7 +3150,8 @@
      "ligne": 78,
      "extrait": "| Régime matrimonial | Protection du conjoint, avantages matrimoniaux | Procédure de changement (notaire, information, homologation éventuelle) ; coût (droit de"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:119 bis",
@@ -3091,7 +3178,8 @@
      "ligne": 54,
      "extrait": "| Retenue sur dividendes versés à l'étranger, taux | CGI art. 119 bis et 187 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:811",
@@ -3113,7 +3201,8 @@
      "ligne": 55,
      "extrait": "| Droits d'enregistrement | Dissolution, partage, attribution | CGI art. 811, 746 et s. |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1137",
@@ -3149,7 +3238,8 @@
      "ligne": 287,
      "extrait": "connu (réticence dolosive, C. civ. art. 1137, al. 2) ; aucune formalité d'ordre"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1626",
@@ -3179,7 +3269,8 @@
      "extrait": "| Garantie légale | C. civ. art. 1626, 1641 | Porte sur les titres, pas sur l'actif social |",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1641",
@@ -3209,7 +3300,8 @@
      "extrait": "| Garantie légale | C. civ. art. 1626, 1641 | Porte sur les titres, pas sur l'actif social |",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1112-1",
@@ -3245,7 +3337,8 @@
      "extrait": "être limité ni exclu (C. civ. art. 1112-1, al. 5). La présenter au client comme",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1132",
@@ -3269,7 +3362,8 @@
      "extrait": "| Erreur sur les qualités essentielles | C. civ. art. 1132 | Nullité, pas indemnisation ; l'erreur sur la valeur n'est pas une cause de nullité (C. civ. art. 11",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1170",
@@ -3293,7 +3387,8 @@
      "extrait": "art. 1170) ; le devoir d'information précontractuel ne peut être ni limité ni",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 D",
@@ -3351,7 +3446,8 @@
      "extrait": "échéant des sommes reçues au titre de la GAP (CGI Art. 150-0 D, 14)",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:2224",
@@ -3381,7 +3477,8 @@
      "extrait": "l'exercer (C. civ. art. 2224, vérifié 26/10/2026).",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:2321",
@@ -3405,7 +3502,8 @@
      "extrait": "| Garantie autonome à première demande | C. civ. art. 2321 | Très forte — le garant ne peut opposer aucune exception tenant à l'obligation garantie, sauf abus o",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:2288",
@@ -3435,7 +3533,8 @@
      "extrait": "| Caution d'une personne physique (dirigeant ou associé de la holding cédante) | C. civ. art. 2288 s. ; mention apposée par la caution elle-même, montant en let",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1956",
@@ -3459,7 +3558,8 @@
      "extrait": "| Séquestre d'une fraction du prix | C. civ. art. 1956 s. | Forte | Immobilisation de trésorerie |",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:210 B",
@@ -3498,7 +3598,8 @@
      "extrait": "| Titres reçus en contrepartie d'un APA | Plus-value future calculée par référence à la valeur fiscale des biens apportés dans les écritures de l'apporteuse (CG",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 64 A",
@@ -3531,7 +3632,8 @@
      "ligne": 50,
      "extrait": "| Abus de droit | Substance de la holding, réinvestissement économique, calendrier | LPF L. 64 et L. 64 A ; avis du comité de l'abus de droit citant l'article e"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-9",
@@ -3572,7 +3674,8 @@
      "extrait": "- **SARL** : commissaire, ou dispense unanime dans les conditions de l'article L.",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-147",
@@ -3600,7 +3703,8 @@
      "extrait": "dispense par seuil** à la différence de la constitution (L. 225-147) ; exceptions",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:809",
@@ -3640,7 +3744,8 @@
      "extrait": "- Titres entièrement libérés dès l'émission. Droits d'enregistrement : CGI 809 et",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:810",
@@ -3685,7 +3790,8 @@
      "extrait": "810 (`constitution-societe`, fiche apports) ; acte ou déclaration à présenter dans",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-7",
@@ -3713,7 +3819,8 @@
      "ligne": 58,
      "extrait": "| Holding dirigeante | Personne morale présidente de SAS possible ; représentant ; responsabilité ; marchés publics et qualifications. La SARL est gérée par une"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-18",
@@ -3782,7 +3889,8 @@
      "ligne": 124,
      "extrait": "| SARL, qui décide | rémunération fixée par les statuts ou les associés ; le gérant associé peut voter | C. com. art. L. 223-18 ; Cass. com. 04/05/2010 n° 09-13"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 A",
@@ -3828,7 +3936,8 @@
      "extrait": "| Intégration fiscale | Incidences sur le périmètre et la neutralisation : lire CGI art. 223 A s. |",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:57",
@@ -3850,7 +3959,8 @@
      "ligne": 57,
      "extrait": "| Prix de transfert | CGI art. 57 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-22",
@@ -3891,7 +4001,8 @@
      "extrait": "- Courrier au greffe : le rapport de gestion n'est pas déposé (C. com. L. 232-22 pour les SARL ; L. 232-23 pour les sociétés par actions non cotées) ; il est se",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-23",
@@ -3932,7 +4043,8 @@
      "extrait": "- Courrier au greffe : le rapport de gestion n'est pas déposé (C. com. L. 232-22 pour les SARL ; L. 232-23 pour les sociétés par actions non cotées) ; il est se",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 210-6",
@@ -3972,7 +4084,8 @@
      "extrait": "| Personne morale | Continuité (L. 210-6) : contrats, bail, salariés, marques, numéro d'immatriculation conservés | Relire les clauses de changement de forme ; ",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-5",
@@ -4001,7 +4114,8 @@
      "extrait": "| **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de",
      "fichier": "references/dossier-repris-ou-nouveau.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-6",
@@ -4031,7 +4145,8 @@
      "extrait": "| **C — Nouvelle immatriculation** | 1. Statuts constitutifs et pièces de constitution du dossier interne ; 2. modèle du dépôt ; 3. précédents ECA anonymisés de",
      "fichier": "references/dossier-repris-ou-nouveau.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-26",
@@ -4054,7 +4169,8 @@
      "extrait": "| Délai d'approbation | Respect du délai légal ; prolongation à demander par requête au président du tribunal **avant** l'expiration du délai (une requête tardi",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-100",
@@ -4077,7 +4193,8 @@
      "extrait": "| Délai d'approbation | Respect du délai légal ; prolongation à demander par requête au président du tribunal **avant** l'expiration du délai (une requête tardi",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-9",
@@ -4134,7 +4251,8 @@
      "extrait": "| Associé unique | Décision consignée au registre ; pas de délégation (SASU et EURL) | C. com. L. 227-9, al. 3 (SASU) ; L. 223-31, al. 3 (EURL) — vérifiés 21/12",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-27",
@@ -4163,7 +4281,8 @@
      "extrait": "convoque l'assemblée à seule fin de le remplacer (L. 223-27) ; SAS, clause de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-31",
@@ -4192,7 +4311,8 @@
      "extrait": "| Associé unique | Décision consignée au registre ; pas de délégation (SASU et EURL) | C. com. L. 227-9, al. 3 (SASU) ; L. 223-31, al. 3 (EURL) — vérifiés 21/12",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-10",
@@ -4220,7 +4340,8 @@
      "extrait": "| Affectation | Dotation de la réserve légale jusqu'au plafond ; bénéfice distribuable = bénéfice de l'exercice, diminué des pertes antérieures et des dotations",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-11",
@@ -4255,7 +4376,8 @@
      "extrait": "priorité sur le bénéfice distribuable de l'exercice (L. 232-11, al. 2,",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-12",
@@ -4290,7 +4412,8 @@
      "extrait": "fictif** (L. 232-12, al. 3) : risque de répétition et de responsabilité.",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 136-3",
@@ -4324,7 +4447,8 @@
      "ligne": 57,
      "extrait": "| Seuil de 10 % : capital libéré, primes, comptes courants (moyenne annuelle) | CSS art. L. 136-3 et R. 131-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:117 quater",
@@ -4359,7 +4483,8 @@
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:242 ter",
@@ -4394,7 +4519,8 @@
      "extrait": "| Fiscalité de la distribution | Prélèvement à la source et déclaration des revenus distribués ; associé personne morale | CGI art. 117 quater, 242 ter, 145 et ",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-19",
@@ -4437,7 +4563,8 @@
      "ligne": 127,
      "extrait": "| Conventions | avantage consenti hors mandat : contrôle | C. com. art. L. 223-19 et L. 227-10 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-21",
@@ -4482,7 +4609,8 @@
      "extrait": "| Comptes courants débiteurs | Interdiction à peine de nullité du contrat. SARL : gérants **et associés** autres que les personnes morales, et représentants lég",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-10",
@@ -4526,7 +4654,8 @@
      "ligne": 127,
      "extrait": "| Conventions | avantage consenti hors mandat : contrôle | C. com. art. L. 223-19 et L. 227-10 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-38",
@@ -4554,7 +4683,8 @@
      "extrait": "| Conventions réglementées | Rapport spécial, vote, associé intéressé exclu du vote selon la forme ; conventions courantes. Flux sans écrit entre sociétés liées",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-42",
@@ -4607,7 +4737,8 @@
      "extrait": "- Capitaux propres inférieurs à la moitié du capital (C. com. L. 223-42 et L. 225-248, depuis la loi 2023-171) : à défaut de reconstitution à l'échéance, réduct",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-248",
@@ -4660,7 +4791,8 @@
      "extrait": "- Capitaux propres inférieurs à la moitié du capital (C. com. L. 223-42 et L. 225-248, depuis la loi 2023-171) : à défaut de reconstitution à l'échéance, réduct",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-43",
@@ -4705,7 +4837,8 @@
      "extrait": "| Comptes courants débiteurs | Interdiction à peine de nullité du contrat. SARL : gérants **et associés** autres que les personnes morales, et représentants lég",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-12",
@@ -4745,7 +4878,8 @@
      "extrait": "| Comptes courants débiteurs | Interdiction à peine de nullité du contrat. SARL : gérants **et associés** autres que les personnes morales, et représentants lég",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-21",
@@ -4768,7 +4902,8 @@
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-25",
@@ -4797,7 +4932,8 @@
      "extrait": "- Petite entreprise dotée d'un commissaire aux comptes qui demande la confidentialité de son compte de résultat (28/12/2026) : joindre à la déclaration de confi",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 823-1",
@@ -4821,7 +4957,8 @@
      "extrait": "| Commissaire aux comptes | Rapports à viser ; seuils, y compris de groupe, durée et fin de mandat : `redaction-acte`, fiche F14 | C. com. L. 821-40 s. (vérifié",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1123",
@@ -4843,7 +4980,8 @@
      "ligne": 65,
      "extrait": "- **C. civ. 1123 et 1124** — pacte de préférence ; promesse unilatérale"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1114",
@@ -4865,7 +5003,8 @@
      "ligne": 136,
      "extrait": "1114 C. civ. et ne forme ni vente ni promesse"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 23-10-1",
@@ -4911,7 +5050,8 @@
      "extrait": "Source à relire : C. com. art. L. 23-10-1 et L. 141-23",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:787 B",
@@ -4963,7 +5103,8 @@
      "ligne": 72,
      "extrait": "| Pacte Dutreil | Exonération partielle de droits | Engagements (collectif, individuel), direction, activité, holding animatrice, biens exclus — **régime modifi"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1843-4",
@@ -5014,7 +5155,8 @@
      "extrait": "- **Pactes et statuts** : toute modification d'un terme ou d'une clause oblige à anticiper ses répercussions sur tout le document et à proposer la rédaction la ",
      "fichier": "REGLES-ET-NOTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-14",
@@ -5091,7 +5233,8 @@
      "extrait": "| SARL | Transmission libre aux héritiers et au conjoint (L. 223-13) | Majorité et délais de l'article L. 223-14 au plus ; refus sans rachat dans les délais : a",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-14",
@@ -5132,7 +5275,8 @@
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-23",
@@ -5161,7 +5305,8 @@
      "extrait": "| Agrément | Statuts / L. 223-14, L. 227-14 et L. 227-15, L. 228-23 C. com. | Selon forme et statuts | Nullité de la cession |",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 2312-8",
@@ -5226,7 +5371,8 @@
      "extrait": "(Art. 1427 C. civ., vérifié 23/10/2026).",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 430-1",
@@ -5249,7 +5395,8 @@
      "extrait": "| Contrôle des concentrations | C. com. Art. L. 430-1 s. | Franchissement des seuils, relevés en 2026 avec des seuils propres au commerce de détail et à l'outre",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 151-3",
@@ -5272,7 +5419,8 @@
      "extrait": "| Contrôle des investissements étrangers | CMF Art. L. 151-3 (autorisation préalable) | Investisseur étranger, secteur sensible | Nullité (L. 151-4) ; injonctio",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 2312-1",
@@ -5324,7 +5472,8 @@
      "extrait": "L. 23-10-1 à L. 23-10-6. Le coût d'une formalité inutile est nul ; celui",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1592",
@@ -5358,7 +5507,8 @@
      "extrait": "**Tiers estimateur (Art. 1592 C. civ.)** — sa décision s'impose aux parties,",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 B bis",
@@ -5382,7 +5532,8 @@
      "fichier": "references/fiscalite.md"
     }
    ],
-   "note": "26/10/2026 : statut « vérifié » retiré — il provenait d'une marque de vérification visant une autre référence de la même ligne ; le skill renvoie à une lecture à la source (« à lire » / « lire »)."
+   "note": "26/10/2026 : statut « vérifié » retiré — il provenait d'une marque de vérification visant une autre référence de la même ligne ; le skill renvoie à une lecture à la source (« à lire » / « lire »).",
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1188",
@@ -5410,7 +5561,8 @@
      "extrait": "- **Acte ponctuel** : pas d'article d'interprétation ; définitions utiles et délais qualifiés dans la clause elle-même. Le doute se règle par la loi : commune i",
      "fichier": "CONTRATS.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-30",
@@ -5477,7 +5629,8 @@
      "extrait": "| SARL | Changement de nationalité : unanimité. Siège : associés représentant plus de la moitié des parts. Autres modifications : trois quarts des parts (SARL c",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-19",
@@ -5518,7 +5671,8 @@
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-36",
@@ -5553,7 +5707,8 @@
      "extrait": "| SA | AGE ; le conseil peut transférer le siège sur le territoire français et mettre les statuts en harmonie avec la loi, sous réserve de ratification | C. com",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1836",
@@ -5628,7 +5783,8 @@
      "extrait": "| SARL ou SAS → société civile | Unanimité : les associés deviennent tenus des dettes (C. civ. 1836) ; objet civil réel | Consultation préalable |",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-9",
@@ -5664,7 +5820,8 @@
      "extrait": "| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de l",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-4",
@@ -5692,7 +5849,8 @@
      "extrait": "| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de l",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-66",
@@ -5722,7 +5880,8 @@
      "extrait": "| Inscription modificative | Demande par le guichet unique dans le mois de tout fait ou acte la rendant nécessaire | C. com. R. 123-66 |",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:R. 561-55",
@@ -5764,7 +5923,8 @@
      "extrait": "| Bénéficiaires effectifs | Inscription modificative dans les trente jours calendaires suivant tout fait ou acte modifiant les informations déclarées ; radiatio",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-propriete-intellectuelle:L. 711-3",
@@ -5788,7 +5948,8 @@
      "extrait": "L. 711-3, vérifié 23/10/2026). Proposer le dépôt de la marque et du nom de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-47",
@@ -5823,7 +5984,8 @@
      "extrait": "déchéance (C. com. L. 145-47, vérifié) ; activité étrangère à la",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:37",
@@ -5846,7 +6008,8 @@
      "extrait": "est établie sur les bénéfices de la période écoulée (CGI art. 37, applicable",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-6",
@@ -5870,7 +6033,8 @@
      "extrait": "l'année qui suit l'expiration (C. civ. 1844-6).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-129-6",
@@ -5911,7 +6075,8 @@
      "extrait": "en numéraire (L. 225-129-6) : la soumettre, même pour la rejeter.",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-1",
@@ -5980,7 +6145,8 @@
      "extrait": "exclue pour la SAS par L. 227-1 (vérifié). ⚠️ INCERTAIN pour la SARL depuis la",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-33",
@@ -6008,7 +6174,8 @@
      "extrait": "souscripteurs solidaires pendant cinq ans (L. 223-33).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-34",
@@ -6042,7 +6209,8 @@
      "extrait": "| Décision de réduire, puis autorisation d'acheter un **nombre déterminé** de titres | L. 223-34 | L. 225-207 |",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-205",
@@ -6065,7 +6233,8 @@
      "extrait": "| Exécution | Immédiate | Interdite pendant le délai et jusqu'à la décision de première instance en SAS (L. 225-205) |",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-204",
@@ -6093,7 +6262,8 @@
      "extrait": "**Égalité** dans les deux cas (L. 223-34, L. 225-204) : même réduction pour tous,",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 231-1",
@@ -6122,7 +6292,8 @@
      "extrait": "Ouvert aux sociétés autres que les SA (L. 231-1). Entrées et sorties sans formalité",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-3",
@@ -6145,7 +6316,8 @@
      "extrait": "| **SARL → SAS** | Unanimité (L. 227-3) | Sans commissaire aux comptes : commissaire à la transformation, désigné à l'unanimité ou en justice, sur la valeur des",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-43",
@@ -6186,7 +6358,8 @@
      "extrait": "> articles L. 223-43 et L. 224-3 du Code de commerce, attestant que les capitaux",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 224-3",
@@ -6227,7 +6400,8 @@
      "extrait": "> articles L. 223-43 et L. 224-3 du Code de commerce, attestant que les capitaux",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-244",
@@ -6250,7 +6424,8 @@
      "extrait": "| **SAS → SARL** | Conditions de modification des statuts d'une SARL (L. 225-245) | Commissaire aux comptes s'il en existe : capitaux propres au moins égaux au ",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-245",
@@ -6273,7 +6448,8 @@
      "extrait": "| **SAS → SARL** | Conditions de modification des statuts d'une SARL (L. 225-245) | Commissaire aux comptes s'il en existe : capitaux propres au moins égaux au ",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-243",
@@ -6295,7 +6471,8 @@
      "extrait": "| **SAS → SARL** | Conditions de modification des statuts d'une SARL (L. 225-245) | Commissaire aux comptes s'il en existe : capitaux propres au moins égaux au ",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-13",
@@ -6335,7 +6512,8 @@
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:8",
@@ -6368,7 +6546,8 @@
      "ligne": 43,
      "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:206",
@@ -6401,7 +6580,8 @@
      "ligne": 43,
      "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:210-0 A",
@@ -6430,7 +6610,8 @@
      "extrait": "| Définitions des opérations éligibles | Fusion, scission, APA d'une ou plusieurs branches complètes, opérations sans échange de titres (CGI art. 210-0 A, I, vé",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-11",
@@ -6460,7 +6641,8 @@
      "extrait": "En fusion simplifiée (L. 236-11), le projet ne mentionne ni les modalités de",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-12",
@@ -6484,7 +6666,8 @@
      "extrait": "| Texte (vérifié) | C. civ. 1844-5 | C. com. L. 236-11 | C. com. L. 236-12 | C. com. L. 236-1 s. | C. com. L. 236-18 s. | C. com. L. 236-27 ; L. 236-28 |",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-1",
@@ -6514,7 +6697,8 @@
      "extrait": "| Rémunération | Aucune | Aucun échange de titres (L. 236-3, II) | Échange pour les minoritaires | Échange, soulte limitée à 10 % du nominal (L. 236-1) | Échang",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-18",
@@ -6544,7 +6728,8 @@
      "extrait": "| Rémunération | Aucune | Aucun échange de titres (L. 236-3, II) | Échange pour les minoritaires | Échange, soulte limitée à 10 % du nominal (L. 236-1) | Échang",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-27",
@@ -6585,7 +6770,8 @@
      "extrait": "Article 2   Objet : fusion par absorption / scission / APA (option L. 236-27)",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-28",
@@ -6614,7 +6800,8 @@
      "extrait": "| Décision des associés | Décision de dissolution de l'associé unique | Pas d'AGE des sociétés participantes (sauf demande d'associés de l'absorbante détenant 5",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-2",
@@ -6637,7 +6824,8 @@
      "extrait": "| Décision des associés | Décision de dissolution de l'associé unique | Pas d'AGE des sociétés participantes (sauf demande d'associés de l'absorbante détenant 5",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 236-2",
@@ -6690,7 +6878,8 @@
      "extrait": "R. 236-2, vérifiés) : **trente jours au moins** (délai légal, prévoir une",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 236-11",
@@ -6720,7 +6909,8 @@
      "extrait": "6. Délai d'opposition des créanciers (R. 236-11, vérifié) et décision sur les",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-15",
@@ -6755,7 +6945,8 @@
      "extrait": "Article 11  Créanciers : substitution sans novation, oppositions (L. 236-15)",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-4",
@@ -6808,7 +6999,8 @@
      "extrait": "(bornes de L. 236-4)",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-3",
@@ -6850,7 +7042,8 @@
      "extrait": "et transmission universelle (L. 236-3, I)",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 236-1",
@@ -6897,7 +7090,8 @@
      "extrait": "(R. 236-1, dernier alinéa, vérifié).",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-4",
@@ -6921,7 +7115,8 @@
      "extrait": "décidées aux conditions de modification des statuts (C. civ. 1844-4, vérifié) ;",
      "fichier": "references/choix-operation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:209",
@@ -6949,7 +7144,8 @@
      "extrait": "| Déficits | Transfert des déficits sur agrément ; dispense d'agrément possible pour une fusion si trois conditions sont réunies (montant cumulé sous le plafond",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:816",
@@ -6972,7 +7168,8 @@
      "extrait": "| Droits d'enregistrement | Fusion entre personnes morales passibles de l'IS : enregistrement gratuit, y compris la prise en charge du passif (CGI art. 816) ; é",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:817",
@@ -6995,7 +7192,8 @@
      "extrait": "| Droits d'enregistrement | Fusion entre personnes morales passibles de l'IS : enregistrement gratuit, y compris la prise en charge du passif (CGI art. 816) ; é",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:54 septies",
@@ -7018,7 +7216,8 @@
      "extrait": "| Obligations déclaratives | État de suivi des plus-values en sursis (lire CGI art. 54 septies), déclaration de cessation et de résultat de la société absorbée ",
      "fichier": "references/fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-10",
@@ -7048,7 +7247,8 @@
      "extrait": "commissaire (L. 236-10).",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-6",
@@ -7072,7 +7272,8 @@
      "extrait": "5. Dépôt du projet au greffe de chaque société et avis au BODACC (L. 236-6 ;",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 236-3",
@@ -7095,7 +7296,8 @@
      "extrait": "(R. 236-3).",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-17",
@@ -7118,7 +7320,8 @@
      "extrait": "⚠️ **Déclaration de conformité** : L. 236-17 (vérifié) l'impose aux sociétés",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-9",
@@ -7147,7 +7350,8 @@
      "extrait": "entre sociétés par actions uniquement, SAS comprises : L. 236-8 et L. 236-9 ;",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:235 ter",
@@ -7170,7 +7374,8 @@
      "extrait": "Source à relire : CSS art. L. 136-7 et L. 136-8 (I 2° et IV) + CGI art. 200 A et 235 ter",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:669",
@@ -7203,7 +7408,8 @@
      "ligne": 70,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:787 C",
@@ -7231,7 +7437,8 @@
      "ligne": 72,
      "extrait": "| Pacte Dutreil | Exonération partielle de droits | Engagements (collectif, individuel), direction, activité, holding animatrice, biens exclus — **régime modifi"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:150-0 F ter",
@@ -7258,7 +7465,8 @@
      "fichier": "references/pieges-dates.md"
     }
    ],
-   "note": "Cité comme article inexistant (mise en garde du socle) : contrôler qu'il n'existe toujours pas ; la CDHR figure à l'art. 224 CGI"
+   "note": "Cité comme article inexistant (mise en garde du socle) : contrôler qu'il n'existe toujours pas ; la CDHR figure à l'art. 224 CGI",
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:893",
@@ -7280,7 +7488,8 @@
      "ligne": 67,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1075",
@@ -7302,7 +7511,8 @@
      "ligne": 67,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:777",
@@ -7324,7 +7534,8 @@
      "ligne": 67,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:779",
@@ -7352,7 +7563,8 @@
      "ligne": 67,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:784",
@@ -7385,7 +7597,8 @@
      "ligne": 67,
      "extrait": "| Donation simple / donation-partage | Transmission anticipée, gel des valeurs (partage) | Réserve, rapport, accord des héritiers (partage) | C. civ. art. 893 s"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:578",
@@ -7407,7 +7620,8 @@
      "ligne": 70,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844",
@@ -7452,7 +7666,8 @@
      "ligne": 70,
      "extrait": "| Démembrement (donation de nue-propriété) | Assiette réduite, revenus conservés | Âge de l'usufruitier au jour de la donation ; droits de vote dans les société"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:587",
@@ -7474,7 +7689,8 @@
      "ligne": 71,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, **par acte authentique ou sous seing p"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:773",
@@ -7501,7 +7717,8 @@
      "ligne": 71,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, **par acte authentique ou sous seing p"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:774 bis",
@@ -7528,7 +7745,8 @@
      "ligne": 71,
      "extrait": "| Quasi-usufruit | Usufruitier dispose des sommes, créance de restitution | Convention écrite antérieure ou concomitante, **par acte authentique ou sous seing p"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:757 B",
@@ -7562,7 +7780,8 @@
      "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives ; dirigeant ou indépendant débiteur de cotisations :"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:990 I",
@@ -7589,7 +7808,8 @@
      "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives ; dirigeant ou indépendant débiteur de cotisations :"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-assurances:L. 132-12",
@@ -7639,7 +7859,8 @@
      "ligne": 77,
      "extrait": "| SCI familiale (détail : `sci-patrimoniale`) | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de p"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1397",
@@ -7661,7 +7882,8 @@
      "ligne": 78,
      "extrait": "| Régime matrimonial | Protection du conjoint, avantages matrimoniaux | Procédure de changement (notaire, information, homologation éventuelle) ; coût (droit de"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:929",
@@ -7683,7 +7905,8 @@
      "ligne": 79,
      "extrait": "| Pacte successoral (RAAR) | Renonciation anticipée à l'action en réduction | Acte authentique spécifique reçu par **deux notaires**, signé séparément par chaqu"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:964",
@@ -7705,7 +7928,8 @@
      "ligne": 80,
      "extrait": "| IFI | Assiette, dettes déductibles, biens professionnels | Qualification professionnelle, démembrement ; calcul par `calcul-ifi` | CGI art. 964 s. |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:13",
@@ -7727,7 +7951,8 @@
      "ligne": 73,
      "extrait": "| Cession à titre onéreux d'un usufruit temporaire | Trésorerie, acquisition par une société | Prix, ou valeur vénale si elle est supérieure, imposé dans la cat"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 169",
@@ -7756,7 +7981,8 @@
      "extrait": "| IR, IS | Fin de la troisième année suivant celle au titre de laquelle l'imposition est due | Dix ans : activité occulte, fausse domiciliation fiscale à l'étra",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 176",
@@ -7787,7 +8013,8 @@
      "extrait": "| TVA | Fin de la troisième année suivant celle de l'exigibilité de la taxe | Dix ans : activité occulte, flagrance fiscale | LPF art. L. 176 (vérifié 26/10/202",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 244-3",
@@ -7811,7 +8038,8 @@
      "extrait": "| Cotisations et contributions sociales | Trois ans à compter de la fin de l'année civile au titre de laquelle elles sont dues (travailleurs indépendants : à co",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:244 bis A",
@@ -7840,7 +8068,8 @@
      "extrait": "**Vérifié le 21/12/2026** (version en vigueur au 27/06/2026, loi n° 2026-534, art. 65). Les taux de CSG sont **différenciés** selon la nature du revenu (dividen",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:244 bis B",
@@ -7862,7 +8091,8 @@
      "ligne": 86,
      "extrait": "| Non-résidents | CGI art. 244 bis A, 244 bis B ; convention fiscale | Connecteurs juridiques (convention fiscale, à contrôler sur le PDF officiel) ; Legal Data"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1231-3",
@@ -7886,7 +8116,8 @@
      "extrait": "dolosive (C. civ. art. 1231-3) ; toute clause qui prive de sa substance",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1422",
@@ -7920,7 +8151,8 @@
      "extrait": "- Abandon de compte courant : convention non datée, date surlignée en jaune, jamais antidatée ; situation matrimoniale de l'associé demandée (C. civ. 1422) ; cl",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 59 A",
@@ -7950,7 +8182,8 @@
      "ligne": 89,
      "extrait": "consultatif) lus dans L. 59 s. et R*59-1. Compétence (LPF L. 59 A, vérifié 26/10/2026 ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:111",
@@ -7982,7 +8215,8 @@
      "ligne": 96,
      "extrait": "social, intérêt social, intérêts, et imposition possible à l'IS (CGI art. 111,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:54 quater",
@@ -8004,7 +8238,8 @@
      "ligne": 94,
      "extrait": "déductibles (CGI art. 39, 1, 1° et 111, d) et dépenses du relevé de l'article 54 quater ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1136",
@@ -8028,7 +8263,8 @@
      "extrait": "| Erreur sur les qualités essentielles | C. civ. art. 1132 | Nullité, pas indemnisation ; l'erreur sur la valeur n'est pas une cause de nullité (C. civ. art. 11",
      "fichier": "references/cadre-juridique.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:38",
@@ -8065,7 +8301,8 @@
      "extrait": "imposable de la cible à l'IS (CGI art. 38, 2), alors que le passif couvert peut",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:213",
@@ -8089,7 +8326,8 @@
      "extrait": "les sociétés (CGI art. 213). Le paiement à la cible crée alors un surcoût",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1205",
@@ -8113,7 +8351,8 @@
      "extrait": "cible suppose une stipulation pour autrui expresse (C. civ. art. 1205, vérifié",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:2254",
@@ -8137,7 +8376,8 @@
      "extrait": "(C. civ. art. 2254, vérifié 26/10/2026). Rédiger les deux expressément.",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:2297",
@@ -8166,7 +8406,8 @@
      "extrait": "| Caution d'une personne physique (dirigeant ou associé de la holding cédante) | C. civ. art. 2288 s. ; mention apposée par la caution elle-même, montant en let",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1310",
@@ -8190,7 +8431,8 @@
      "extrait": "**Ligne 18 — la solidarité ne se présume pas** (C. civ. art. 1310, vérifié",
      "fichier": "references/curseurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:641",
@@ -8211,7 +8453,8 @@
      "ligne": 27,
      "extrait": "déclaration de succession (CGI art. 641) et option successorale ; droits du conjoint"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-impositions-sur-les-biens-et-services:L. 211-107",
@@ -8339,7 +8582,8 @@
      "extrait": "| Dépôt et confidentialité | Dépôt dans le délai (un mois après l'approbation, deux mois par voie électronique) avec la proposition et la décision d'affectation",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-1",
@@ -8386,7 +8630,8 @@
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:238 bis",
@@ -8415,7 +8660,8 @@
      "extrait": "| Rapport de gestion | Vérifier d'abord s'il est obligatoire : dispense légale pour les micro et petites entreprises au sens de l'article L. 230-1, **sauf** soc",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 233-6",
@@ -8438,7 +8684,8 @@
      "extrait": "| Rapport de gestion | Vérifier d'abord s'il est obligatoire : dispense légale pour les micro et petites entreprises au sens de l'article L. 230-1, **sauf** soc",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 441-14",
@@ -8462,7 +8709,8 @@
      "extrait": "| Rapport de gestion | Vérifier d'abord s'il est obligatoire : dispense légale pour les micro et petites entreprises au sens de l'article L. 230-1, **sauf** soc",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-13",
@@ -8485,7 +8733,8 @@
      "extrait": "| Trésorerie et paiement du dividende | Capacité à payer à la date prévue (trésorerie, BFR, saisonnalité) ; à défaut, fixer une date de mise en paiement dans le",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-40",
@@ -8515,7 +8764,8 @@
      "extrait": "unipersonnelle (L. 821-40). Missions d'apport ou de fusion des deux derniers",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:243 bis",
@@ -8549,7 +8799,8 @@
      "extrait": "- Article 243 bis du CGI : rappel des dividendes des trois exercices précédents dans toute résolution d'affectation d'une société à l'IS, même sans distribution",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1865-1",
@@ -8620,7 +8871,8 @@
      "ligne": 77,
      "extrait": "| SCI familiale (détail : `sci-patrimoniale`) | Gestion, transmission progressive des parts | IS ou IR, gérance, clauses d'agrément ; **donation ou cession de p"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-l-urbanisme:L. 214-1",
@@ -8669,7 +8921,8 @@
      "extrait": "Droits d'auteur : écrit (Art. L131-2, al. 2 CPI) ; mention distincte de chaque",
      "fichier": "references/contrats-speciaux.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-14",
@@ -8695,7 +8948,8 @@
      "ligne": 52,
      "extrait": "| Commissaire aux apports | Obligation ou dispense selon la forme, l'opération et les seuils en vigueur ; responsabilité en cas de dispense ou de valeur différe"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-147-1",
@@ -8721,7 +8975,8 @@
      "extrait": "étroites de l'article L. 225-147-1 (évaluation par un commissaire dans les six",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-18-1",
@@ -8748,7 +9003,8 @@
      "extrait": "| Délai d'approbation | Respect du délai légal ; prolongation à demander par requête au président du tribunal **avant** l'expiration du délai (une requête tardi",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-64",
@@ -8775,7 +9031,8 @@
      "extrait": "| Délai d'approbation | Respect du délai légal ; prolongation à demander par requête au président du tribunal **avant** l'expiration du délai (une requête tardi",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 123-16-2",
@@ -8808,7 +9065,8 @@
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 230-1",
@@ -8835,7 +9093,8 @@
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 235-1",
@@ -8858,7 +9117,8 @@
      "extrait": "le 21/12/2026). ⚠️ Arrêt rendu au visa de C. com. L. 235-1, abrogé depuis le",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-10",
@@ -8890,7 +9150,8 @@
      "extrait": "date, la nullité se fonde sur C. civ. 1844-10, al. 3 (vérifié 21/12/2026) et",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-15",
@@ -8923,7 +9184,8 @@
      "extrait": "| Droit de préemption | Statuts ou pacte | Clause | Clause statutaire de SAS : **nullité** de la cession (C. com. L. 227-15, vérifié 21/12/2026) ; pacte ou autr",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 430-8",
@@ -8944,7 +9206,8 @@
      "extrait": "| Contrôle des concentrations | C. com. Art. L. 430-1 s. | Franchissement des seuils, relevés en 2026 avec des seuils propres au commerce de détail et à l'outre",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 151-4",
@@ -8965,7 +9228,8 @@
      "extrait": "| Contrôle des investissements étrangers | CMF Art. L. 151-3 (autorisation préalable) | Investisseur étranger, secteur sensible | Nullité (L. 151-4) ; injonctio",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 151-3-1",
@@ -8986,7 +9250,8 @@
      "extrait": "| Contrôle des investissements étrangers | CMF Art. L. 151-3 (autorisation préalable) | Investisseur étranger, secteur sensible | Nullité (L. 151-4) ; injonctio",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 151-3-2",
@@ -9007,7 +9272,8 @@
      "extrait": "| Contrôle des investissements étrangers | CMF Art. L. 151-3 (autorisation préalable) | Investisseur étranger, secteur sensible | Nullité (L. 151-4) ; injonctio",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:635-0 A",
@@ -9043,7 +9309,8 @@
      "extrait": "| Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé pa",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-17",
@@ -9081,7 +9348,8 @@
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-16",
@@ -9119,7 +9387,8 @@
      "extrait": "| SAS | Les statuts fixent les décisions collectives et leurs conditions ; certaines matières relèvent obligatoirement de la collectivité des associés (capital,",
      "fichier": "references/organes-formalites.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-207",
@@ -9140,7 +9409,8 @@
      "extrait": "| Décision de réduire, puis autorisation d'acheter un **nombre déterminé** de titres | L. 223-34 | L. 225-207 |",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-4",
@@ -9161,7 +9431,8 @@
      "extrait": "réel en société civile, écarté pour la SARL (C. com. L. 223-4) et la SAS",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-4",
@@ -9182,7 +9453,8 @@
      "extrait": "(C. com. L. 227-4) — vérifiés 21/12/2026. Adapter la gouvernance (registre,",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 236-8",
@@ -9209,7 +9481,8 @@
      "extrait": "entre sociétés par actions uniquement, SAS comprises : L. 236-8 et L. 236-9 ;",
      "fichier": "references/traite-calendrier.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:31",
@@ -9241,7 +9514,8 @@
      "extrait": "**5. Réintégration à la vente (vérifié le 21/12/2026** ; versions au 16/02/2025 et au 21/02/2026). Le prix d'acquisition est minoré des amortissements déduits, ",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:930",
@@ -9261,7 +9535,8 @@
      "ligne": 79,
      "extrait": "| Pacte successoral (RAAR) | Renonciation anticipée à l'action en réduction | Acte authentique spécifique reçu par **deux notaires**, signé séparément par chaqu"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-18",
@@ -9293,7 +9568,8 @@
      "ligne": 130,
      "extrait": "L. 227-16 et L. 227-18). **Exclusion : dans les statuts, jamais au seul pacte**,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-32-1",
@@ -9320,7 +9596,8 @@
      "extrait": "| Bail commercial : loi n° 2026-403 | Obtenir l'état des loyers, tout commandement en cours et la liste des garanties ; garanties plafonnées à un trimestre pour",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-40",
@@ -9347,7 +9624,8 @@
      "extrait": "| Bail commercial : loi n° 2026-403 | Obtenir l'état des loyers, tout commandement en cours et la liste des garanties ; garanties plafonnées à un trimestre pour",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-41",
@@ -9374,7 +9652,8 @@
      "extrait": "| Bail commercial : loi n° 2026-403 | Obtenir l'état des loyers, tout commandement en cours et la liste des garanties ; garanties plafonnées à un trimestre pour",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-38-1",
@@ -9395,7 +9674,8 @@
      "extrait": "- **Clause « tunnel »** (L. 145-38-1) : admise si elle encadre la variation de l'indice",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-46-1",
@@ -9428,7 +9708,8 @@
      "extrait": "| Bail commercial : loi n° 2026-403 | Obtenir l'état des loyers, tout commandement en cours et la liste des garanties ; garanties plafonnées à un trimestre pour",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-15",
@@ -9449,7 +9730,8 @@
      "extrait": "Clause contraire : non écrite (L. 145-15, qui ne vise pas L. 145-46-1). Le loyer",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 8222-1-1",
@@ -9593,7 +9875,8 @@
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 188 C",
@@ -9619,7 +9902,8 @@
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 188 AA",
@@ -9651,7 +9935,8 @@
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 80 O",
@@ -9678,7 +9963,8 @@
      "ligne": 38,
      "extrait": "de caisse et terminaux, contrôle inopiné (LPF L. 80 O, vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1770 quaterdecies",
@@ -9698,7 +9984,8 @@
      "ligne": 36,
      "extrait": "appareil non présenté (CGI 1770 quaterdecies)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1740 A bis",
@@ -9718,7 +10005,8 @@
      "ligne": 70,
      "extrait": "suivre une majoration de **40 %**, et plus seulement de 80 % (CGI art. 1740 A bis, vérifié"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1744",
@@ -9740,7 +10028,8 @@
      "ligne": 74,
      "extrait": "art. 1744 (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 243-7-7",
@@ -9749,12 +10038,12 @@
    "article": "L. 243-7-7",
    "cle_librejustice": "l243-7-7",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
-    "statut": "ABROGE_DIFF",
-    "version_depuis": "2026-06-27",
-    "version_jusqu_a": "2026-12-24",
-    "lecture": "version future existante, à relire à sa date d'effet"
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2026-12-25",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
    },
    "occurrences": [
     {
@@ -9762,7 +10051,8 @@
      "ligne": 45,
      "extrait": "L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire) ; privilège de"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 18",
@@ -9787,7 +10077,8 @@
      "ligne": 69,
      "extrait": "| Rescrit-valeur avant donation d'entreprise | Valeur opposable à l'administration | Donation envisagée de l'entreprise individuelle ou des titres d'une société"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 173",
@@ -9810,7 +10101,8 @@
      "extrait": "| Impôts locaux | Règle générale (dont taxe foncière) : fin de l'année suivant celle de l'imposition. CFE, CVAE, taxe d'habitation sur les résidences secondaire",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 174",
@@ -9839,7 +10131,8 @@
      "extrait": "| Impôts locaux | Règle générale (dont taxe foncière) : fin de l'année suivant celle de l'imposition. CFE, CVAE, taxe d'habitation sur les résidences secondaire",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 188 B",
@@ -9860,7 +10153,8 @@
      "extrait": "| Tous impôts : prorogations | — | Demande d'assistance internationale (L. 188 A), plainte pour fraude fiscale (L. 188 B), insuffisance révélée par une procédur",
      "fichier": "references/fiscalite-delais.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 247-1",
@@ -9881,7 +10175,8 @@
      "extrait": "| Holding, prises de participation | Mention des prises de participation et de l'activité des filiales dans le rapport, tableau des filiales en annexe ; omissio",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:990 E",
@@ -9910,7 +10205,8 @@
      "ligne": 118,
      "extrait": "et l'échéance (CGI art. 990 E ; socle § 5)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:990 F",
@@ -9931,7 +10227,8 @@
      "extrait": "| Immeuble détenu par la société | Taxe de 3 % : déclaration annuelle avant le 15 mai, l'engagement ne suffit plus | `socle-eca` § 5 ; CGI art. 990 E et 990 F (",
      "fichier": "references/controles.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 430-2",
@@ -9952,7 +10249,8 @@
      "extrait": "| Contrôle des concentrations | C. com. Art. L. 430-1 s. | Franchissement des seuils, relevés en 2026 avec des seuils propres au commerce de détail et à l'outre",
      "fichier": "references/formalites-ordre-public.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:990 D",
@@ -9973,7 +10271,8 @@
      "extrait": "Source à relire : CGI art. 990 D à 990 FA",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:990 FA",
@@ -9994,7 +10293,8 @@
      "extrait": "Source à relire : CGI art. 990 D à 990 FA",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 102 B",
@@ -10015,7 +10315,8 @@
      "extrait": "Source à relire : LPF art. L. 102 B (loi n° 2026-534, art. 36)",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 133-4-9",
@@ -10035,7 +10336,8 @@
      "ligne": 76,
      "extrait": "| Assurance-vie | Transmission hors succession | Âge aux versements, clause bénéficiaire, primes excessives ; dirigeant ou indépendant débiteur de cotisations :"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:757",
@@ -10057,7 +10359,8 @@
      "ligne": 58,
      "extrait": "- **Usufruit du conjoint survivant** : usufruit **légal** (C. civ. art. 757) ="
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:965",
@@ -10074,7 +10377,8 @@
      "ligne": 82,
      "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:973",
@@ -10091,7 +10395,8 @@
      "ligne": 82,
      "extrait": "Textes : CGI art. 965 et 973 (vérifié 21/12/2026) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:974",
@@ -10108,7 +10413,8 @@
      "ligne": 150,
      "extrait": "1. Passif : CGI art. 974 (vérifié 21/12/2026) et BOI-PAT-IFI-20-40-10 : dette"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:977",
@@ -10130,7 +10436,8 @@
      "ligne": 160,
      "extrait": "3. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:978",
@@ -10152,7 +10459,8 @@
      "ligne": 160,
      "extrait": "3. Impôt : CGI art. 977, décote comprise ; réductions pour dons (978) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:979",
@@ -10174,7 +10482,8 @@
      "ligne": 161,
      "extrait": "plafonnement (979) avec sa clause anti-abus sur les revenus logés dans une"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 180",
@@ -10196,7 +10505,8 @@
      "ligne": 182,
      "extrait": "- **Reprise** : CGI et LPF art. L. 180 (délai abrégé si l'exigibilité ressort"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 186",
@@ -10213,7 +10523,8 @@
      "ligne": 183,
      "extrait": "de la déclaration) et L. 186 (vérifié 21/12/2026). Une rubrique non remplie"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:4 B",
@@ -10235,7 +10546,8 @@
      "ligne": 52,
      "extrait": "| Domicile fiscal, primauté de la résidence conventionnelle | CGI art. 4 B |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:187",
@@ -10257,7 +10569,8 @@
      "ligne": 54,
      "extrait": "| Retenue sur dividendes versés à l'étranger, taux | CGI art. 119 bis et 187 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:182 B",
@@ -10279,7 +10592,8 @@
      "ligne": 55,
      "extrait": "| Prestations, redevances, revenus non salariaux payés à l'étranger | CGI art. 182 B |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:155 A",
@@ -10301,7 +10615,8 @@
      "ligne": 56,
      "extrait": "| Rémunération logée dans une société étrangère | CGI art. 155 A |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:238 A",
@@ -10323,7 +10638,8 @@
      "ligne": 58,
      "extrait": "| Charges vers un régime fiscal privilégié | CGI art. 238 A |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1649 A",
@@ -10345,7 +10661,8 @@
      "ligne": 59,
      "extrait": "| Comptes à l'étranger, sanctions, délai de reprise | CGI art. 1649 A et 1736 ; LPF art. L. 169 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1736",
@@ -10367,7 +10684,8 @@
      "ligne": 59,
      "extrait": "| Comptes à l'étranger, sanctions, délai de reprise | CGI art. 1649 A et 1736 ; LPF art. L. 169 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 136-6",
@@ -10389,7 +10707,8 @@
      "ligne": 60,
      "extrait": "| Prélèvements sociaux et affiliation européenne | CSS art. L. 136-6 et L. 136-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:259",
@@ -10411,7 +10730,8 @@
      "ligne": 79,
      "extrait": "- Opérations jusqu'au 31/12/2026 : CGI art. 259 et suivants, 283."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:283",
@@ -10433,7 +10753,8 @@
      "ligne": 79,
      "extrait": "- Opérations jusqu'au 31/12/2026 : CGI art. 259 et suivants, 283."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-impositions-sur-les-biens-et-services:L. 211-92",
@@ -10494,7 +10815,8 @@
      "ligne": 66,
      "extrait": "2. **Fiscal** : cessation (CGI art. 202 ; régime de date propre aux offices),"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:720",
@@ -10516,7 +10838,8 @@
      "ligne": 68,
      "extrait": "d'apport, droits (CGI art. 720), solidarité (CGI art. 1684)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:41",
@@ -10538,7 +10861,8 @@
      "ligne": 70,
      "extrait": "3. **Transmission familiale à titre gratuit** : CGI art. 41, donation notariée,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 311-3",
@@ -10547,8 +10871,13 @@
    "article": "L. 311-3",
    "cle_librejustice": "l311-3",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2027-01-01",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
+   },
    "occurrences": [
     {
      "skill": "constitution-societe",
@@ -10570,7 +10899,8 @@
      "ligne": 33,
      "extrait": "Textes : CSS art. L. 311-3 (11°, 23°) et L. 611-1 (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 611-1",
@@ -10587,7 +10917,8 @@
      "ligne": 33,
      "extrait": "Textes : CSS art. L. 311-3 (11°, 23°) et L. 611-1 (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 131-6",
@@ -10609,7 +10940,8 @@
      "ligne": 56,
      "extrait": "| Assiette sociale du TNS, abattement forfaitaire, plancher et plafond | CSS art. L. 131-6, L. 136-3 et D. 136-5 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 136-5",
@@ -10631,7 +10963,8 @@
      "ligne": 56,
      "extrait": "| Assiette sociale du TNS, abattement forfaitaire, plancher et plafond | CSS art. L. 131-6, L. 136-3 et D. 136-5 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:R. 131-7",
@@ -10653,7 +10986,8 @@
      "ligne": 57,
      "extrait": "| Seuil de 10 % : capital libéré, primes, comptes courants (moyenne annuelle) | CSS art. L. 136-3 et R. 131-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 621-1",
@@ -10675,7 +11009,8 @@
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 621-3",
@@ -10697,7 +11032,8 @@
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 613-1",
@@ -10719,7 +11055,8 @@
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 633-3",
@@ -10741,7 +11078,8 @@
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:D. 635-7",
@@ -10763,7 +11101,8 @@
      "ligne": 58,
      "extrait": "| Taux TNS par risque | CSS art. D. 621-1 à D. 621-3, D. 613-1, D. 633-3, D. 635-7 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:62",
@@ -10785,7 +11124,8 @@
      "ligne": 60,
      "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:158",
@@ -10808,7 +11148,8 @@
      "ligne": 60,
      "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:197",
@@ -10831,7 +11172,8 @@
      "ligne": 60,
      "extrait": "| Impôt : rémunération, dividendes, frais professionnels | CGI art. 62, 83, 158, 200 A et 197 |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:154 bis",
@@ -10853,7 +11195,8 @@
      "ligne": 105,
      "extrait": "prévoyance (CGI art. 154 bis pour le TNS), épargne salariale, frais réels et"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:239",
@@ -10897,7 +11240,8 @@
      "ligne": 43,
      "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:202 ter",
@@ -10931,7 +11275,8 @@
      "ligne": 43,
      "extrait": "Textes : CGI art. 8, 206, 239, 202 ter (vérifié 21/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:15",
@@ -10953,7 +11298,8 @@
      "ligne": 109,
      "extrait": "| Associé logé gratuitement | pas de loyer imposé pour le logement réservé (CGI art. 15, II), charges non déductibles | loyer normal réintégré et avantage distr"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1832-2",
@@ -10998,7 +11344,8 @@
      "ligne": 130,
      "extrait": "biens (C. civ. art. 1832-2)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1870-1",
@@ -11043,7 +11390,8 @@
      "ligne": 133,
      "extrait": "décès (C. civ. art. 1870-1). Indivision des parts : mandataire commun."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1869",
@@ -11077,7 +11425,8 @@
      "ligne": 134,
      "extrait": "4. **Retrait** : statuts, unanimité ou juste motif (C. civ. art. 1869) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1857",
@@ -11110,7 +11459,8 @@
      "ligne": 140,
      "extrait": "part (C. civ. art. 1857) : à dire avant l'entrée d'un enfant ou d'une"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 23 A",
@@ -11132,7 +11482,8 @@
      "ligne": 190,
      "extrait": "L. 23 A) ; préparer dès la déclaration valeurs, dettes et exonérations."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 quater",
@@ -11154,7 +11505,8 @@
      "ligne": 83,
      "extrait": "les comptes de l'exercice (CGI art. 223 quater) ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-24",
@@ -11177,7 +11529,8 @@
      "extrait": "- SARL : PV signé par le président de séance et par le ou les gérants (C. com. R. 223-24, al. 3) ; si le président de séance est le gérant, une seule signature ",
      "fichier": "FORME-ACTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1366",
@@ -11200,7 +11553,8 @@
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1367",
@@ -11223,7 +11577,8 @@
      "extrait": "- Si oui, insérer après la formule de clôture la mention de signature électronique, en application des articles 1366 et 1367 du Code civil et conformément au rè",
      "fichier": "FORME-ACTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:D. 230-1",
@@ -11246,7 +11601,8 @@
      "extrait": "- Rapport de gestion : uniquement s'il est obligatoire, c'est-à-dire si la société n'est pas une micro ou petite entreprise (C. com. L. 232-1, IV ; L. 230-1 ; D",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1856",
@@ -11269,7 +11625,8 @@
      "extrait": "- Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une ac",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 612-5",
@@ -11292,7 +11649,8 @@
      "extrait": "- Sociétés civiles : rapport écrit annuel de la gérance toujours (C. civ. 1856). Rapport sur les conventions (C. com. L. 612-5) seulement si la société a une ac",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:242 quater",
@@ -11315,7 +11673,8 @@
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:125 A",
@@ -11338,7 +11697,8 @@
      "extrait": "- Dispense du prélèvement de 12,8 % : attestation remise au plus tard le 30 novembre de l'année précédant le versement (CGI 242 quater) ; seuils de revenu fisca",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-18",
@@ -11361,7 +11721,8 @@
      "extrait": "- Convocation des associés de SARL : documents adressés quinze jours calendaires au moins avant l'assemblée (C. com. R. 223-18).",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-43",
@@ -11385,7 +11746,8 @@
      "extrait": "- Commissaire aux comptes : seuils de la société seule (D. 221-5 : 5 M€ de bilan, 10 M€ de chiffre d'affaires, 50 salariés, deux critères sur trois à la clôture",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-1",
@@ -11403,7 +11765,8 @@
      "extrait": "| Fonds commercial, industriel ou artisanal, locataire immatriculé | Statut : neuf ans au moins, renouvellement ou indemnité d'éviction (L. 145-1, L. 145-4, L. ",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-4",
@@ -11427,7 +11790,8 @@
      "extrait": "plus de neuf ans, local à usage unique, bureaux exclusifs ou stockage (L. 145-4).",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-14",
@@ -11445,7 +11809,8 @@
      "extrait": "| Fonds commercial, industriel ou artisanal, locataire immatriculé | Statut : neuf ans au moins, renouvellement ou indemnité d'éviction (L. 145-1, L. 145-4, L. ",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-5",
@@ -11463,7 +11828,8 @@
      "extrait": "| Première installation, essai | Bail dérogatoire de **trois ans au plus**, renouvellements compris, conclu à l'entrée dans les lieux (L. 145-5) | Locataire lai",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-5-1",
@@ -11481,7 +11847,8 @@
      "extrait": "| Occupation provisoire | Convention précaire, si une circonstance **indépendante de la volonté des parties** la justifie (L. 145-5-1) | Attendre un meilleur lo",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-2",
@@ -11490,8 +11857,13 @@
    "article": "L. 145-2",
    "cle_librejustice": "l145-2",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2027-01-01",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
+   },
    "occurrences": [
     {
      "skill": "analyse-contrat",
@@ -11499,7 +11871,8 @@
      "extrait": "| Profession libérale | Bail professionnel : écrit, six ans, départ du locataire à tout moment avec six mois de préavis (loi n° 86-1290, art. 57 A) ; adoption v",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 112-2",
@@ -11517,7 +11890,8 @@
      "extrait": "fin. L. 112-2) ; période de variation égale à l'intervalle entre deux révisions",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 112-1",
@@ -11535,7 +11909,8 @@
      "extrait": "(L. 112-1) ; jamais à la seule hausse (Cass. 3e civ. 12/01/2022 n° 21-11.169,",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-40-2",
@@ -11553,7 +11928,8 @@
      "extrait": "- **Charges** : inventaire **précis et limitatif** (L. 145-40-2). Interdits : grosses",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 145-35",
@@ -11571,7 +11947,8 @@
      "extrait": "gestion des loyers, part des locaux vacants (R. 145-35). Taxe foncière : la nommer ;",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 145-36",
@@ -11589,7 +11966,8 @@
      "extrait": "30 septembre (R. 145-36) ; travaux passés et à venir sur trois ans, à la signature",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1719",
@@ -11607,7 +11985,8 @@
      "extrait": "libère pas de son obligation de délivrance (C. civ. 1719 ; Cass. 3e civ. 10/04/2025",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-31",
@@ -11631,7 +12010,8 @@
      "extrait": "société liée : autorisation du bailleur et son concours à l'acte (L. 145-31).",
      "fichier": "references/comptes-courants-abandons-garanties.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:260",
@@ -11649,7 +12029,8 @@
      "extrait": "- **TVA** : option du bailleur de locaux nus (CGI 260, 2°, puis CIBS L. 231-27 et",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-impositions-sur-les-biens-et-services:L. 231-27",
@@ -11709,7 +12090,8 @@
      "extrait": "- **Annexes** : état des lieux d'entrée (L. 145-40-1, sans lui le bailleur perd une",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-l-environnement:L. 125-5",
@@ -11781,7 +12163,8 @@
      "extrait": "créanciers inscrits sur le fonds (L. 143-2). État des inscriptions avant de signer,",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-48",
@@ -11799,7 +12182,8 @@
      "extrait": "mois de silence valent accord, loyer et indemnité possibles (L. 145-48 à L. 145-50).",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-50",
@@ -11817,7 +12201,8 @@
      "extrait": "mois de silence valent accord, loyer et indemnité possibles (L. 145-48 à L. 145-50).",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-9",
@@ -11835,7 +12220,8 @@
      "extrait": "prolongation tacite, pour le dernier jour d'un trimestre civil (L. 145-9). Demande du",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-10",
@@ -11853,7 +12239,8 @@
      "extrait": "d'accord après trois mois de silence (L. 145-10). **Au-delà de douze ans par",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-34",
@@ -11871,7 +12258,8 @@
      "extrait": "prolongation, le plafonnement tombe** (L. 145-34) : date à l'échéancier dès la",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 145-60",
@@ -11889,7 +12277,8 @@
      "extrait": "signature. Actions : deux ans (L. 145-60).",
      "fichier": "references/bail-commercial.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 1222-5",
@@ -11923,7 +12312,8 @@
      "ligne": 50,
      "extrait": "| Dettes sociales | Limitées aux apports (L. 227-1) | Limitées aux apports (L. 223-1) | Obligation indéfinie, à proportion du capital (C. civ. 1857) |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1846",
@@ -11946,7 +12336,8 @@
      "extrait": "nommer un gérant ou fait désigner un mandataire sur requête (C. civ. 1846), et la",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-5",
@@ -11963,7 +12354,8 @@
      "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-29",
@@ -11991,7 +12383,8 @@
      "extrait": "seconde consultation sauf clause contraire (L. 223-29) ; extraordinaire,",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1852",
@@ -12014,7 +12407,8 @@
      "extrait": "- Sans clause, l'unanimité bloque tout (C. civ. 1836, 1852). Définir décisions",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1861",
@@ -12031,7 +12425,8 @@
      "ligne": 52,
      "extrait": "| Liberté statutaire | Direction, majorités, agrément, exclusion, inaliénabilité, changement de contrôle (L. 227-5, L. 227-9, L. 227-13 à L. 227-17) | Majorités"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-13",
@@ -12066,7 +12461,8 @@
      "extrait": "(L. 223-13 ; C. civ. 1870-1). La même valeur sert à la déclaration de succession et au",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1870",
@@ -12095,7 +12491,8 @@
      "extrait": "| Société civile | Continuation avec les héritiers (C. civ. 1870) | Valeur due par les nouveaux titulaires ou par la société qui annule les parts (C. civ. 1870-",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:239 bis AB",
@@ -12129,7 +12526,8 @@
      "extrait": "de l'article 239 bis AA ou 239 bis AB (CGI 206, 1 ; effets : CGI 202 ter, vérifié",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:239 bis AA",
@@ -12152,7 +12550,8 @@
      "extrait": "| SARL de famille à l'IR (sans terme) | Parents en ligne directe, frères et sœurs, conjoints ou partenaires ; activité industrielle, commerciale, artisanale ou ",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-20-1",
@@ -12180,7 +12579,8 @@
      "ligne": 90,
      "extrait": "Statuts de SAS violés : pas de nullité sans clause le prévoyant (L. 227-20-1 ;"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-7",
@@ -12208,7 +12608,8 @@
      "ligne": 42,
      "extrait": "SARL (L. 223-7), interdite en SAS (L. 225-131). Faire libérer d'abord."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-131",
@@ -12236,7 +12637,8 @@
      "extrait": "| Capital ancien entièrement libéré | L. 225-131 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 131-6-4",
@@ -12259,7 +12661,8 @@
      "extrait": "sécurité sociale, rien à partir de ce plafond (CSS L. 131-6-4). Ne plus",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:199 terdecies-0 A",
@@ -12293,7 +12696,8 @@
      "extrait": "cause de pertes (CGI 787 B, g et h ; 199 terdecies-0 A, IV).",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:151 octies",
@@ -12326,7 +12730,8 @@
      "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-3",
@@ -12344,7 +12749,8 @@
      "extrait": "| Souscription | Totale (L. 223-7) | Totale (L. 225-3) | Selon les statuts |",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-3",
@@ -12374,7 +12780,8 @@
      "extrait": "dépositaire (L. 225-15) ; en SARL, ils portent mention du dépôt (R. 223-3).",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-13",
@@ -12392,7 +12799,8 @@
      "extrait": "| Dépôt des fonds | Huit jours calendaires de leur réception : Caisse des dépôts, notaire, établissement de crédit (R. 223-3) | Même délai, avec la liste des so",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-8",
@@ -12410,7 +12818,8 @@
      "extrait": "| Retrait | Après immatriculation ; demande possible si la société n'est ni constituée ni immatriculée dans les six mois du premier dépôt (L. 223-8) | Mêmes pri",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-11",
@@ -12428,7 +12837,8 @@
      "extrait": "| Retrait | Après immatriculation ; demande possible si la société n'est ni constituée ni immatriculée dans les six mois du premier dépôt (L. 223-8) | Mêmes pri",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1843-3",
@@ -12452,7 +12862,8 @@
      "extrait": "en jouissance comme un bailleur (C. civ. 1843-3). Décrire l'état, l'origine de",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-27",
@@ -12470,7 +12881,8 @@
      "extrait": "et la suspension du dividende (L. 228-27 à L. 228-29). En SARL et en société",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-29",
@@ -12488,7 +12900,8 @@
      "extrait": "et la suspension du dividende (L. 228-27 à L. 228-29). En SARL et en société",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-14",
@@ -12506,7 +12919,8 @@
      "extrait": "signature (R. 225-14).",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 241-3",
@@ -12529,7 +12943,8 @@
      "ligne": 37,
      "extrait": "| Juge pénal | Usage contraire à l'intérêt social | Abus de biens sociaux, cinq ans et 375 000 € (L. 241-3, L. 242-6), sauf effort demandé dans un intérêt commu"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1843-2",
@@ -12547,7 +12962,8 @@
      "extrait": "celle du plus petit apporteur (C. civ. 1843-2 et 1844-1). Écrire : la prestation",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-1",
@@ -12577,7 +12993,8 @@
      "extrait": "(C. civ. 1844-1) ; engagement accru sans consentement (C. civ. 1836) ; renonciation",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1434",
@@ -12595,7 +13012,8 @@
      "extrait": "vaut qu'entre eux (C. civ. 1434).",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 121-4",
@@ -12613,7 +13031,8 @@
      "extrait": "salarié (C. com. L. 121-4 et L. 121-8). En SAS, il est salarié ou associé.",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 121-8",
@@ -12631,7 +13050,8 @@
      "extrait": "salarié (C. com. L. 121-4 et L. 121-8). En SAS, il est salarié ou associé.",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1832-1",
@@ -12649,7 +13069,8 @@
      "extrait": "**Époux associés ensemble** : permis (C. civ. 1832-1). Prévoir le divorce : sort",
      "fichier": "references/apports-fondateurs.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 210-2",
@@ -12667,7 +13088,8 @@
      "extrait": "objet, montant du capital (C. com. L. 210-2), apports et fonctionnement",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1835",
@@ -12685,7 +13107,8 @@
      "extrait": "(C. civ. 1835), évaluation des apports en nature et mention du dépôt des fonds",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-12-1",
@@ -12703,7 +13126,8 @@
      "extrait": "l'intérêt social (C. civ. 1844-12-1) ; elle se prescrit par deux ans (C. civ.",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1844-14",
@@ -12726,7 +13150,8 @@
      "ligne": 88,
      "extrait": "| Nullité | Règles de l'article L. 223-30 violées : annulable | Trois mois pour l'augmentation (L. 225-149-4) ; droits suspendus si elle est irrégulière (L. 225"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-149-4",
@@ -12755,7 +13180,8 @@
      "extrait": "- **Délais** : nullité de l'augmentation, trois mois (L. 225-149-4) ; responsabilité",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-25",
@@ -12773,7 +13199,8 @@
      "extrait": "intérêts sans juste motif (L. 223-25). Limites de pouvoirs inopposables aux",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-22",
@@ -12791,7 +13218,8 @@
      "extrait": "à l'action en responsabilité contre le gérant (L. 223-22) ; majorité plus sévère",
      "fichier": "references/clauses-statuts.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-15",
@@ -12809,7 +13237,8 @@
      "extrait": "dépositaire (L. 225-15) ; en SARL, ils portent mention du dépôt (R. 223-3).",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 123-11",
@@ -12827,7 +13256,8 @@
      "extrait": "- Titre d'occupation exigé : bail, propriété, contrat de domiciliation (L. 123-11) ;",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 123-11-1",
@@ -12851,7 +13281,8 @@
      "extrait": "notification préalable au bailleur ou au syndic (L. 123-11-1) ; confidentialité de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-54-1",
@@ -12875,7 +13306,8 @@
      "extrait": "déposés (R. 123-54-1) : la proposer.",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-3",
@@ -12893,7 +13325,8 @@
      "extrait": "signature des statuts (R. 210-3), avec les mentions de l'article R. 210-4 ; en",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1839",
@@ -12911,7 +13344,8 @@
      "extrait": "trois ans (C. civ. 1839) et responsabilité solidaire des fondateurs et premiers",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1840",
@@ -12929,7 +13363,8 @@
      "extrait": "dirigeants (C. civ. 1840).",
      "fichier": "references/formalites-options.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:R. 561-1",
@@ -12953,7 +13388,8 @@
      "extrait": "ses propres représentants personnes physiques (R. 561-1). Remonter chaque chaîne de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 561-47",
@@ -12977,7 +13413,8 @@
      "extrait": "- **Sanction** : mise en demeure, puis radiation d'office après trois mois (L. 561-47,",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 574-5",
@@ -13001,7 +13438,8 @@
      "extrait": "déclaration ou la déclaration inexacte (L. 574-5, version du 28/05/2026). Banques,",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 5141-1",
@@ -13037,7 +13475,8 @@
      "extrait": "société (C. com. L. 210-6 ; C. civ. 1843). La reprise libère donc le fondateur et",
      "fichier": "references/societe-en-formation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 621-2",
@@ -13054,7 +13493,8 @@
      "ligne": 35,
      "extrait": "| Liquidateur | Flux sans écrit, sans intérêt, sans remboursement | Extension de la procédure (L. 621-2), nullités de la période suspecte (L. 632-1) |"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 632-1",
@@ -13089,7 +13529,8 @@
      "extrait": "(L. 632-1, I, 3° et 4°). Ne pas solder les comptes du groupe à la veille d'un",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 242-6",
@@ -13106,7 +13547,8 @@
      "ligne": 37,
      "extrait": "| Juge pénal | Usage contraire à l'intérêt social | Abus de biens sociaux, cinq ans et 375 000 € (L. 241-3, L. 242-6), sauf effort demandé dans un intérêt commu"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-39",
@@ -13123,7 +13565,8 @@
      "ligne": 72,
      "extrait": "| SA | Autorisation **préalable** et motivée du conseil (L. 225-38), sauf entre sociétés détenues à 100 % (L. 225-39) ; garanties autorisées par le conseil (L. "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-35",
@@ -13146,7 +13589,8 @@
      "extrait": "| **SA** | Autorisation préalable du conseil, montant limité, globale et annuelle pour les sociétés contrôlées (L. 225-35) | Délibération jointe |",
      "fichier": "references/comptes-courants-abandons-garanties.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-20",
@@ -13163,7 +13607,8 @@
      "ligne": 76,
      "extrait": "conditions normales (L. 223-20, L. 227-11) ne se présume pas : par défaut,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-11",
@@ -13180,7 +13625,8 @@
      "ligne": 76,
      "extrait": "conditions normales (L. 223-20, L. 227-11) ne se présume pas : par défaut,"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 233-3",
@@ -13198,7 +13644,8 @@
      "extrait": "> groupe] au sens de l'article L. 233-3 du Code de commerce, ou à laquelle une",
      "fichier": "references/clauses.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:216 A",
@@ -13216,7 +13663,8 @@
      "extrait": "| Débiteur | Produit imposable, à mettre face à ses déficits | Imposable, sauf CGI 216 A : fraction non déduite chez une mère qui détient une participation au s",
      "fichier": "references/comptes-courants-abandons-garanties.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39 quaterdecies",
@@ -13234,7 +13682,8 @@
      "extrait": "inscrite et valeur réelle (CGI 39 quaterdecies, 2 bis).",
      "fichier": "references/comptes-courants-abandons-garanties.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 227-6",
@@ -13258,7 +13707,8 @@
      "extrait": "envers les tiers malgré les limites statutaires (L. 223-18, L. 227-6) ; le gérant de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 N",
@@ -13282,7 +13732,8 @@
      "extrait": "| Acomptes de la première année payés par la mère pour la filiale | CGI 223 N, 2 | Remboursement à date fixe |",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 L",
@@ -13300,7 +13751,8 @@
      "extrait": "si elle était imposée séparément (CGI 223 L, 5).",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 E",
@@ -13324,7 +13776,8 @@
      "extrait": "déficit peut revenir à la filiale sortante (CGI 223 E, second alinéa).",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 F",
@@ -13342,7 +13795,8 @@
      "extrait": "| Réintégrations chez la mère (plus-values internes, aides antérieures à 2019) | CGI 223 F, 223 R | Qui les supporte |",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 R",
@@ -13360,7 +13814,8 @@
      "extrait": "| Réintégrations chez la mère (plus-values internes, aides antérieures à 2019) | CGI 223 F, 223 R | Qui les supporte |",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:223 B",
@@ -13390,7 +13845,8 @@
      "extrait": "retranchés si le régime des sociétés mères ne s'applique pas (CGI 223 B, deuxième",
      "fichier": "references/integration-fiscale.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1165",
@@ -13408,7 +13864,8 @@
      "extrait": "l'abus ouvre droit à réparation (C. civ. 1165).",
      "fichier": "references/prestations-animation-personnel.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 441-10",
@@ -13417,8 +13874,13 @@
    "article": "L. 441-10",
    "cle_librejustice": "l441-10",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2027-01-01",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
+   },
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
@@ -13426,7 +13888,8 @@
      "extrait": "facture (C. com. L. 441-10).",
      "fichier": "references/prestations-animation-personnel.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:231",
@@ -13435,8 +13898,13 @@
    "article": "231",
    "cle_librejustice": "231",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2027-01-01",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
+   },
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
@@ -13444,7 +13912,8 @@
      "extrait": "d'affaires de l'année civile précédente a été soumis à la TVA (CGI 231). Les",
      "fichier": "references/prestations-animation-personnel.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:289 bis",
@@ -13462,7 +13931,8 @@
      "extrait": "art. 3 ; CGI 289 bis).",
      "fichier": "references/prestations-animation-personnel.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:256 C",
@@ -13471,8 +13941,13 @@
    "article": "256 C",
    "cle_librejustice": "256-c",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "statut": "VERSION NOUVELLE",
+    "version_depuis": "2027-01-01",
+    "classement": "MODIFIE",
+    "confrontation": "nouvelle version lue, passage inchangé (effet nul)"
+   },
    "occurrences": [
     {
      "skill": "conventions-intragroupe",
@@ -13480,7 +13955,8 @@
      "extrait": "- **Assujetti unique** (CGI 256 C, puis CIBS L. 234-6 et suivants au 01/01/2027) :",
      "fichier": "references/prestations-animation-personnel.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-impositions-sur-les-biens-et-services:L. 234-6",
@@ -13534,7 +14010,8 @@
      "extrait": "| Sociétés liées par le capital, l'une contrôlant **effectivement** l'autre (mère, filiale, sœurs) | Opérations de trésorerie permises (C. mon. fin. L. 511-7, I",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 511-5",
@@ -13552,7 +14029,8 @@
      "extrait": "| Sociétés sans lien de contrôle | Monopole bancaire si l'activité est habituelle (L. 511-5), délit puni de trois ans et 375 000 € (L. 571-3) ; le contrat n'est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 571-3",
@@ -13570,7 +14048,8 @@
      "extrait": "| Sociétés sans lien de contrôle | Monopole bancaire si l'activité est habituelle (L. 511-5), délit puni de trois ans et 375 000 € (L. 571-3) ; le contrat n'est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 511-6",
@@ -13588,7 +14067,8 @@
      "extrait": "| Sociétés sans lien de contrôle | Monopole bancaire si l'activité est habituelle (L. 511-5), délit puni de trois ans et 375 000 € (L. 571-3) ; le contrat n'est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:R. 511-2-1-1",
@@ -13606,7 +14086,8 @@
      "extrait": "| Sociétés sans lien de contrôle | Monopole bancaire si l'activité est habituelle (L. 511-5), délit puni de trois ans et 375 000 € (L. 571-3) ; le contrat n'est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:R. 511-2-1-2",
@@ -13624,7 +14105,8 @@
      "extrait": "| Sociétés sans lien de contrôle | Monopole bancaire si l'activité est habituelle (L. 511-5), délit puni de trois ans et 375 000 € (L. 571-3) ; le contrat n'est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 312-2",
@@ -13648,7 +14130,8 @@
      "extrait": "| Salarié vers la société | 10 % des capitaux propres au plus (L. 312-2) | Oui, par écrit |",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1907",
@@ -13666,7 +14149,8 @@
      "extrait": "- **Écrit** : le taux conventionnel est fixé par écrit (C. civ. 1907) ; tout écrit",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 313-4",
@@ -13684,7 +14168,8 @@
      "extrait": "constatant un prêt mentionne le taux effectif global (C. mon. fin. L. 313-4 ;",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-consommation:L. 314-5",
@@ -13702,7 +14187,8 @@
      "extrait": "C. conso. L. 314-5). Capitalisation des intérêts d'une année entière si elle est",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1343-2",
@@ -13720,7 +14206,8 @@
      "extrait": "stipulée (C. civ. 1343-2).",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:212",
@@ -13738,7 +14225,8 @@
      "extrait": "indépendant, preuve à sa charge (CGI 212, I). Capital de l'emprunteur",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:261 C",
@@ -13756,7 +14244,8 @@
      "extrait": "- **TVA** : intérêts exonérés (CGI 261 C jusqu'au 31/12/2026, puis CIBS L. 213-137),",
      "fichier": "references/tresorerie-et-prets.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-des-impositions-sur-les-biens-et-services:L. 213-137",
@@ -13809,7 +14298,8 @@
      "ligne": 48,
      "extrait": "C. civ. 1836) ; majorer le nominal hors incorporation exige l'unanimité (L."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-99",
@@ -13832,7 +14322,8 @@
      "extrait": "distribution de réserves ou de modification du bénéfice (L. 228-98, L. 228-99,",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-132",
@@ -13855,7 +14346,8 @@
      "extrait": "renonciations individuelles au profit du bénéficiaire dénommé (L. 225-132, R.",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-135",
@@ -13872,7 +14364,8 @@
      "ligne": 83,
      "extrait": "| Droit préférentiel | Aucun dans la loi (Cass. com. 18/04/2000 n° 97-21.569) : statuts, ou l'organiser dans la décision | Légal (L. 225-132) ; suppression sur "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-138",
@@ -13895,7 +14388,8 @@
      "extrait": "- **SAS, bénéficiaire désigné** (L. 225-138) : suppression du droit préférentiel par",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 223-32",
@@ -13923,7 +14417,8 @@
      "extrait": "réalisée dans les six mois du premier dépôt (L. 223-32).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-144",
@@ -13963,7 +14458,8 @@
      "extrait": "| Échec dans les six mois de l'ouverture : restitution | L. 225-144 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-146",
@@ -13992,7 +14488,8 @@
      "extrait": "effet, qui tient lieu de certificat du dépositaire (L. 225-146). Le prévoir au",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-35",
@@ -14015,7 +14512,8 @@
      "extrait": "| Créanciers | Pas d'opposition | Opposition : SARL un mois (R. 223-35), SAS vingt jours calendaires (R. 225-152), à compter du **dépôt du procès-verbal au gref",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-152",
@@ -14038,7 +14536,8 @@
      "extrait": "| Créanciers | Pas d'opposition | Opposition : SARL un mois (R. 223-35), SAS vingt jours calendaires (R. 225-152), à compter du **dépôt du procès-verbal au gref",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-150",
@@ -14061,7 +14560,8 @@
      "extrait": "régularisation, et ceux déjà exercés ou versés sont nuls (L. 225-150).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:814 C",
@@ -14089,7 +14589,8 @@
      "extrait": "et le rachat paie le droit de cession : 3 % ou 0,1 % (CGI 814 C et 726 ; BOI-ENR-AVS-20-20,",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-129",
@@ -14113,7 +14614,8 @@
      "extrait": "| Décision des associés, réalisation dans les cinq ans | L. 225-129 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-113",
@@ -14131,7 +14633,8 @@
      "extrait": "| Rapport du président : motifs, marche des affaires, montant maximal | L. 225-129, R. 225-113 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-120",
@@ -14149,7 +14652,8 @@
      "extrait": "| Avis aux associés par lettre recommandée avec demande d'avis de réception, **quatorze jours calendaires au moins avant la clôture** de la souscription | R. 22",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-141",
@@ -14167,7 +14671,8 @@
      "extrait": "| Souscription : cinq jours de bourse au moins ; clôture anticipée si tout est souscrit après renonciations individuelles | L. 225-141 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-143",
@@ -14185,7 +14690,8 @@
      "extrait": "| Bulletin signé, nombre de titres **en toutes lettres**, copie remise | L. 225-143, R. 225-128 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-128",
@@ -14209,7 +14715,8 @@
      "extrait": "Bulletin : mentions de l'article R. 225-128, date, signature, nombre de titres en",
      "fichier": "references/resolutions.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-129",
@@ -14227,7 +14734,8 @@
      "extrait": "| Dépôt des fonds sous huit jours calendaires, certificat du dépositaire : date de réalisation | R. 225-129, R. 22-10-6, L. 225-146, R. 225-135 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-135",
@@ -14245,7 +14753,8 @@
      "extrait": "| Dépôt des fonds sous huit jours calendaires, certificat du dépositaire : date de réalisation | R. 225-129, R. 22-10-6, L. 225-146, R. 225-135 |",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-134",
@@ -14263,7 +14772,8 @@
      "extrait": "**Souscription insuffisante** (L. 225-134) : l'ordre se décide à l'avance. Titres",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-122",
@@ -14287,7 +14797,8 @@
      "extrait": "renonciations individuelles au profit du bénéficiaire dénommé (L. 225-132, R.",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-134",
@@ -14305,7 +14816,8 @@
      "extrait": "- **SAS** : arrêté de compte établi par le président et certifié (R. 225-134) ;",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-136",
@@ -14329,7 +14841,8 @@
      "extrait": "il évalue chaque droit (L. 228-15, R. 225-136). Le titulaire d'actions à convertir",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-10",
@@ -14347,7 +14860,8 @@
      "extrait": "apport et ses actions ne comptent pas (L. 225-10).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:638 A",
@@ -14365,7 +14879,8 @@
      "extrait": "le mois (CGI 635, 1, 5° et 638 A).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-140",
@@ -14383,7 +14898,8 @@
      "extrait": "- Usufruit : les titres nouveaux suivent la nue-propriété et l'usufruit (L.",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-114",
@@ -14401,7 +14917,8 @@
      "extrait": "clôture remonte à plus de six mois (R. 225-114, R. 225-115) ; rapport spécial d'un",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-115",
@@ -14419,7 +14936,8 @@
      "extrait": "clôture remonte à plus de six mois (R. 225-114, R. 225-115) ; rapport spécial d'un",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-129-2",
@@ -14437,7 +14955,8 @@
      "extrait": "complémentaire (L. 225-129-2, R. 225-116).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-116",
@@ -14455,7 +14974,8 @@
      "extrait": "complémentaire (L. 225-129-2, R. 225-116).",
      "fichier": "references/augmentation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-33",
@@ -14473,7 +14993,8 @@
      "extrait": "| Commissaire aux comptes, s'il en existe | SARL, projet communiqué quarante-cinq jours calendaires avant (R. 223-33) ; SAS, rapport à disposition quinze jours ",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-150",
@@ -14491,7 +15012,8 @@
      "extrait": "| Commissaire aux comptes, s'il en existe | SARL, projet communiqué quarante-cinq jours calendaires avant (R. 223-33) ; SAS, rapport à disposition quinze jours ",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-153",
@@ -14509,7 +15031,8 @@
      "extrait": "| Offre | Égalité : proposer à tous ou recueillir l'accord de tous | Offre à **tous** les associés, par avis ou lettre recommandée, prix, nombre, durée de vingt",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-154",
@@ -14527,7 +15050,8 @@
      "extrait": "| Offre | Égalité : proposer à tous ou recueillir l'accord de tous | Offre à **tous** les associés, par avis ou lettre recommandée, prix, nombre, durée de vingt",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-155",
@@ -14545,7 +15069,8 @@
      "extrait": "| Offre | Égalité : proposer à tous ou recueillir l'accord de tous | Offre à **tous** les associés, par avis ou lettre recommandée, prix, nombre, durée de vingt",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-34",
@@ -14563,7 +15088,8 @@
      "extrait": "| Achat | Dans les trois mois qui suivent la fin du délai d'opposition ; il emporte annulation (R. 223-34) | À l'issue du délai ; annulation un mois au plus tar",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-158",
@@ -14581,7 +15107,8 @@
      "extrait": "| Achat | Dans les trois mois qui suivent la fin du délai d'opposition ; il emporte annulation (R. 223-34) | À l'issue du délai ; annulation un mois au plus tar",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-216",
@@ -14599,7 +15126,8 @@
      "extrait": "propres actions par un tiers (L. 225-216) ; elle peut emprunter pour son propre",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-208",
@@ -14623,7 +15151,8 @@
      "extrait": "rachat préalable (L. 225-208).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-209-2",
@@ -14641,7 +15170,8 @@
      "extrait": "pour les salariés (L. 225-208) ou dans le cadre de l'article L. 225-209-2 (10 % ou",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-210",
@@ -14659,7 +15189,8 @@
      "extrait": "au plus (L. 225-210).",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-24",
@@ -14677,7 +15208,8 @@
      "extrait": "refusé, avec l'accord du cédant (L. 223-14, L. 228-24).",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-36",
@@ -14695,7 +15227,8 @@
      "extrait": "(R. 223-36, R. 225-166).",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-166",
@@ -14713,7 +15246,8 @@
      "extrait": "(R. 223-36, R. 225-166).",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-37",
@@ -14731,7 +15265,8 @@
      "extrait": "3. À défaut, si le capital dépasse 1 % du total du bilan (R. 223-37 en SARL,",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 225-166-1",
@@ -14749,7 +15284,8 @@
      "extrait": "R. 225-166-1 en SAS) : le ramener à ce seuil avant la clôture du deuxième exercice",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 231-5",
@@ -14767,7 +15303,8 @@
      "extrait": "(L. 231-5). En contrepartie : droit de **retrait** de chaque associé, sauf clause",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 231-6",
@@ -14785,7 +15322,8 @@
      "extrait": "contraire, et maintien de sa responsabilité cinq ans (L. 231-6) ; mention « à capital",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 231-2",
@@ -14803,7 +15341,8 @@
      "extrait": "variable » sur tous les actes (L. 231-2). Conséquence souvent ignorée : un associé peut",
      "fichier": "references/reduction-rachat-accordeon.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 137-13",
@@ -14827,7 +15366,8 @@
      "extrait": "le mois suivant (CSS L. 137-13). Exonération des PME et entreprises de taille",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-11",
@@ -14845,7 +15385,8 @@
      "extrait": "- Droits définis **dans les statuts** (L. 228-11) : vote, dividende prioritaire,",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-12",
@@ -14875,7 +15416,8 @@
      "extrait": "échéance) si les statuts en fixent les modalités (L. 228-12, I ; L. 228-14) : rapport du",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-15",
@@ -14905,7 +15447,8 @@
      "extrait": "catégorie garde son nom (L. 228-15, al. 2 ; même arrêt).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-99",
@@ -14923,7 +15466,8 @@
      "extrait": "spéciale de l'article L. 225-99 est écartée par l'article L. 227-1, mais la collectivité",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-14",
@@ -14947,7 +15491,8 @@
      "extrait": "l'opposition des créanciers (L. 228-14).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-92",
@@ -14965,7 +15510,8 @@
      "extrait": "droit préférentiel des associés, sauf suppression (L. 228-92).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-98",
@@ -14989,7 +15535,8 @@
      "extrait": "(L. 228-98), agrément administratif ou ordinal attaché à la forme, clause d'un prêt",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-103",
@@ -15007,7 +15554,8 @@
      "extrait": "L. 228-103).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-197-1",
@@ -15031,7 +15579,8 @@
      "extrait": "- **Coupures de ligne** : aucun montant, mot ou chiffre isolé en fin ou début de ligne. Nom et prénom, référence d'article (« L. 225-197-1 », trait d'union insé",
      "fichier": "FORME-ACTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-197-5",
@@ -15049,7 +15598,8 @@
      "extrait": "## 4. Actions gratuites (L. 225-197-1 à L. 225-197-5)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:80 quaterdecies",
@@ -15067,7 +15617,8 @@
      "extrait": "l'article 200 A, 3, jusqu'à 300 000 € par an (CGI 80 quaterdecies) ; gain de cession",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:163 bis H",
@@ -15101,7 +15652,8 @@
      "extrait": "| Gains de dirigeants et salariés (CGI 163 bis H) | Le multiple de performance n'est plus de 3 : 1 à l'origine, plus 1 par an à partir de la troisième année éco",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:163 bis G",
@@ -15119,7 +15671,8 @@
      "extrait": "## 5. BSPCE (CGI 163 bis G, version du 21/02/2026)",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 137-42",
@@ -15137,7 +15690,8 @@
      "extrait": "de 10 % (CSS L. 137-42). La limite est **diminuée** des dividendes et des sommes reçues",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 225-197-4",
@@ -15155,7 +15709,8 @@
      "extrait": "- Rapport annuel spécial sur les actions gratuites (L. 225-197-4).",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 210-11",
@@ -15173,7 +15728,8 @@
      "extrait": "celui du nouveau, avec ses mentions propres (R. 210-11) ; statuts déposés au nouveau",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-40",
@@ -15191,7 +15747,8 @@
      "extrait": "(R. 123-40). Dépôt, chantier, simple bureau de passage : non, mais à vérifier au",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-41",
@@ -15209,7 +15766,8 @@
      "extrait": "- **Formalités**, dans le mois **avant ou après** l'ouverture (R. 123-41) : hors du",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-63",
@@ -15227,7 +15785,8 @@
      "extrait": "ressort du greffe, immatriculation secondaire (R. 123-63) ; dans le même ressort,",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-67",
@@ -15245,7 +15804,8 @@
      "extrait": "inscription complémentaire (R. 123-67). CFE : déclaration provisoire avant le",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1477",
@@ -15263,7 +15823,8 @@
      "extrait": "1er janvier de l'année suivante (CGI 1477, II). Fermeture et transfert : mêmes",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-44",
@@ -15281,7 +15842,8 @@
      "extrait": "ou trois si la désignation est volontaire ou due au groupe (L. 821-44, L. 821-46).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-46",
@@ -15299,7 +15861,8 @@
      "extrait": "ou trois si la désignation est volontaire ou due au groupe (L. 821-44, L. 821-46).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-51",
@@ -15317,7 +15880,8 @@
      "extrait": "(L. 821-51). Pas de révocation par les associés : récusation ou relèvement en",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-49",
@@ -15335,7 +15899,8 @@
      "extrait": "justice, 5 % du capital (L. 821-49, L. 821-50).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-50",
@@ -15353,7 +15918,8 @@
      "extrait": "justice, 5 % du capital (L. 821-49, L. 821-50).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 821-47",
@@ -15371,7 +15937,8 @@
      "extrait": "- **Omission** : tout associé peut faire désigner un commissaire en justice (L.",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 561-47-1",
@@ -15389,7 +15956,8 @@
      "extrait": "L. 561-47-1) ; amende de 200 000 € et interdiction de gérer pour l'absence de",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 561-45-2",
@@ -15407,7 +15975,8 @@
      "extrait": "- Bénéficiaire qui ne répond pas : référé, au besoin sous astreinte (L. 561-45-2).",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1846-1",
@@ -15425,7 +15994,8 @@
      "extrait": "dissolution peut être demandée après un an sans gérant (C. civ. 1846-1). Banque,",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1849",
@@ -15443,7 +16013,8 @@
      "extrait": "société civile, par les seuls actes entrant dans l'objet social (C. civ. 1849). La",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 224-3",
@@ -15461,7 +16032,8 @@
      "extrait": "disponible au siège huit jours calendaires au moins avant la décision (R. 224-3). Si",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:111 bis",
@@ -15490,7 +16062,8 @@
      "extrait": "| Sortie de l'IS | Cessation d'entreprise ; réserves réputées distribuées (CGI 111 bis) | Chiffrer avant |",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:680",
@@ -15508,7 +16081,8 @@
      "extrait": "| Enregistrement | Acte à présenter dans le mois (CGI 635, 1, 5°), droit fixe des actes innommés, 125 € (CGI 680) | Échéancier |",
      "fichier": "references/transformation.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:238 bis AB",
@@ -15526,7 +16100,8 @@
      "extrait": "- Œuvres d'artistes vivants (CGI 238 bis AB, vérifié 22/12/2026) : affectation à la réserve spéciale d'une somme égale à la déduction, au plus tard à la clôture",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 123-110",
@@ -15549,7 +16124,8 @@
      "extrait": "greffe avec la liste des sièges antérieurs (R. 123-110) ; nouvelle déclaration des",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:221 bis",
@@ -15572,7 +16148,8 @@
      "extrait": "vaut cessation d'entreprise (CGI 221, 2, atténuation de l'article 221 bis ;",
      "fichier": "references/fiches-modifications.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 228-10",
@@ -15594,7 +16171,8 @@
      "extrait": "**Procédure** : formes de notification admises, date d'envoi **et** de réception pour chacune (remise, recommandé, courriel avec heure limite), changement d'adr",
      "fichier": "CONTRATS.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:A. 123-51",
@@ -15612,7 +16190,8 @@
      "extrait": "- **Non-condamnation et filiation** : une par dirigeant ; fondement C. com. art. A. 123-51 (vérifié 24/12/2026), jamais l'arrêté du 9 février 1988 ni le décret ",
      "fichier": "FORME-ACTES.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-sante-publique:R. 4127-259",
@@ -15776,7 +16355,8 @@
      "ligne": 54,
      "extrait": "| Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte. **SARL à plusieurs associés, holding encore étrangère à la société** :"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 223-12",
@@ -15793,7 +16373,8 @@
      "ligne": 54,
      "extrait": "| Agrément et préemption | Apport = mutation soumise aux clauses statutaires et au pacte. **SARL à plusieurs associés, holding encore étrangère à la société** :"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 228-20",
@@ -15811,7 +16392,8 @@
      "extrait": "décrite dans les statuts (R. 228-20). Une conversion qui réduit le capital ouvre",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 228-17",
@@ -15829,7 +16411,8 @@
      "extrait": "- **Fusion ou scission** : sans échange contre des droits équivalents, l'article L. 228-17",
      "fichier": "references/titres-donnant-acces-et-salaries.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:L. 232-26",
@@ -15853,7 +16436,8 @@
      "extrait": "- Petite entreprise dotée d'un commissaire aux comptes qui demande la confidentialité de son compte de résultat (28/12/2026) : joindre à la déclaration de confi",
      "fichier": "JURIDIQUE-ANNUEL.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39 C",
@@ -15885,7 +16469,8 @@
      "extrait": "Source à relire : CGI art. 39 C, 150 U, V et 150 VB, III, version à la date utile ; loi n° 2026-1330, art. 17, 23 et 105 ; BOFiP à paraître",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:R. 243-46",
@@ -15912,7 +16497,8 @@
      "ligne": 47,
      "extrait": "exiger l'attestation (CSS R. 243-46, vérifié 31/12/2026)."
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:R. 243-48",
@@ -15934,7 +16520,8 @@
      "extrait": "| Dette sociale du cédant | Le privilège de l'Urssaf et de la MSA dure quatre ans et n'est plus inscrit au registre : un **état des inscriptions vierge ne prouv",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 521-2",
@@ -15956,7 +16543,8 @@
      "extrait": "| Dette sociale du cédant | Le privilège de l'Urssaf et de la MSA dure quatre ans et n'est plus inscrit au registre : un **état des inscriptions vierge ne prouv",
      "fichier": "references/formalites-fiscalite.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:721",
@@ -15984,7 +16572,8 @@
      "extrait": "| **Acquéreur salarié, fonds ou clientèle** : droits à **0,1 %** au-delà de 23 000 € | PME ; ancienneté ci-dessus ; exploitation et conservation cinq ans ; plaf",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-commerce:R. 237-7",
@@ -16005,7 +16594,8 @@
      "ligne": 56,
      "extrait": "| Formalités | Publicité, dépôt, radiation, déclaration de cessation. Clôture, société civile comprise : attestation sociale (si la société est redevable de cot"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:1681 G",
@@ -16032,7 +16622,8 @@
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1304",
@@ -16053,7 +16644,8 @@
      "ligne": 179,
      "extrait": "- **Erreur du modèle, à corriger dans tout pacte, sans nouvelle analyse** (C. civ. 1304, lu le"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:80 duodecies",
@@ -16086,7 +16678,8 @@
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-de-la-securite-sociale:L. 136-1-1",
@@ -16119,7 +16712,8 @@
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:790 G",
@@ -16152,7 +16746,8 @@
      "ligne": 68,
      "extrait": "| Don de sommes d'argent (année 2027) | Exonération relevée et taux unique de 6 % au-delà, sans rappel fiscal | Pleine propriété, donataire majeur, déclaration "
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:790 A bis",
@@ -16174,7 +16769,8 @@
      "extrait": "Source à relire : loi n° 2026-1330, art. 9 ; CGI art. 779, 784, 790 G et 790 A bis",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:122",
@@ -16196,7 +16792,8 @@
      "extrait": "| Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:151 octies D",
@@ -16218,7 +16815,8 @@
      "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 47 A",
@@ -16240,7 +16838,8 @@
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39 decies H",
@@ -16262,7 +16861,8 @@
      "extrait": "| Investissement industriel des PME et ETI | Déduction exceptionnelle (CGI 39 decies H), acquisitions 2027-2029 | 35 |",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-civil:1190",
@@ -16284,7 +16884,8 @@
      "extrait": "- **Acte ponctuel** : pas d'article d'interprétation ; définitions utiles et délais qualifiés dans la clause elle-même. Le doute se règle par la loi : commune i",
      "fichier": "CONTRATS.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-monetaire-et-financier:L. 211-40-1",
@@ -16306,7 +16907,8 @@
      "extrait": "- **Actions** : l'article 1195 est déjà écarté par la loi pour les opérations sur titres financiers (C. mon. fin. art. L. 211-40-1) ; la renonciation garde son ",
      "fichier": "CONTRATS.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-du-travail:L. 1331-2",
@@ -16372,7 +16974,8 @@
      "extrait": "- **Violation du pacte** : jamais mêlée à la décote de départ, qui tomberait avec elle (CA Rennes 2026) ; le manquement reproché doit relever de la qualité d'as",
      "fichier": "CONTRATS.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "code-general-des-impots:39 decies J",
@@ -16400,7 +17003,8 @@
      "extrait": "| **Entreprise cédée** : déduction de **60 %** (micro) ou **30 %** (PME, biens listés) des investissements postérieurs | Activité de cinq ans au moins ; vente d",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   },
   {
    "id": "livre-des-procedures-fiscales:L. 47 AB",
@@ -16422,7 +17026,8 @@
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
-   ]
+   ],
+   "controle_versions": "2026-12-31"
   }
  ],
  "bofip": [
@@ -18905,7 +19510,7 @@
     "analyse-contrat",
     "due-diligence-juridique"
    ],
-   "etat": "liste des documents trouvée le 31/12/2026 (C. trav. D. 8222-1-2) ; CSS L. 243-7-7 à relire"
+   "etat": "traité le 31/12/2026 : D. 8222-1-2 et CSS L. 243-7-7 lus"
   },
   {
    "date": "2027-01-01",
@@ -19030,6 +19635,22 @@
    "action": "Alerte clients",
    "skills": [
     "calcul-plus-value"
+   ]
+  },
+  {
+   "date": "2027-10-05",
+   "objet": "Tâche trimestrielle : passage de janvier retiré du calendrier le 31/12/2026, à la demande de Yoann (avril, juillet et octobre restent)",
+   "action": "Rappeler à Yoann de rétablir le passage de janvier 2028",
+   "skills": [
+    "maintenance-skills"
+   ]
+  },
+  {
+   "date": "2027-04-05",
+   "objet": "33 références non balayées le 31/12/2026 (travail, assurances, CIBS, santé publique, environnement, urbanisme, construction, rural)",
+   "action": "Les contrôler en premier",
+   "skills": [
+    "tous"
    ]
   }
  ]

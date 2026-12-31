@@ -4,7 +4,7 @@ Créé le 2026-10-23 — dernière maintenance : 2026-12-31. Tenu par `maintenan
 
 Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.
 
-**616 articles** (616 vérifiés, 0 à vérifier) · 28 BOFiP · 168 décisions · 31 textes · 18 pièges datés · 22 échéances
+**616 articles** (616 vérifiés, 0 à vérifier) · 28 BOFiP · 168 décisions · 31 textes · 18 pièges datés · 24 échéances
 
 ## Échéances annoncées
 
@@ -32,6 +32,8 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | 2027-12-31 | Fin des dons à 6 %, du plafond de 70 000 € (790 G) et des ventes LMNP avec remploi | Retirer ou proroger les rubriques | socle-eca, strategie-patrimoniale, calcul-plus-value |
 | 2029-12-31 | Fin des régimes de reprise par les salariés et des investissements après cession (loi de finances pour 2027, art. 35 et 36) | Retirer ou proroger | protocole-cession, cession-fonds, acte-definitif-titres |
 | 2036-12-31 | Fin d’imputation du stock d’amortissements LMNP (CGI 39 C, II, 3, a) | Alerte clients | calcul-plus-value |
+| 2027-10-05 | Tâche trimestrielle : passage de janvier retiré du calendrier le 31/12/2026, à la demande de Yoann (avril, juillet et octobre restent) | Rappeler à Yoann de rétablir le passage de janvier 2028 | maintenance-skills |
+| 2027-04-05 | 33 références non balayées le 31/12/2026 (travail, assurances, CIBS, santé publique, environnement, urbanisme, construction, rural) | Les contrôler en premier | tous |
 
 ## Articles
 
@@ -139,7 +141,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 145-15 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-commerce | L. 145-16 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds, dissolution-liquidation-tup, restructurations |
 | code-de-commerce | L. 145-16-2 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
-| code-de-commerce | L. 145-2 | 2026-12-22 |  | analyse-contrat |
+| code-de-commerce | L. 145-2 | 2026-12-31 | VERSION NOUVELLE | analyse-contrat |
 | code-de-commerce | L. 145-31 | 2026-12-22 |  | analyse-contrat, conventions-intragroupe |
 | code-de-commerce | L. 145-32-1 | 2026-12-21 | VIGUEUR | analyse-contrat, cession-fonds |
 | code-de-commerce | L. 145-34 | 2026-12-22 |  | analyse-contrat |
@@ -307,7 +309,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-commerce | L. 430-1 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-de-commerce | L. 430-2 | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-de-commerce | L. 430-8 | 2026-12-21 | VIGUEUR | protocole-cession |
-| code-de-commerce | L. 441-10 | 2026-12-22 |  | conventions-intragroupe |
+| code-de-commerce | L. 441-10 | 2026-12-31 | VERSION NOUVELLE | conventions-intragroupe |
 | code-de-commerce | L. 441-14 | 2026-12-21 | VIGUEUR | juridique-annuel |
 | code-de-commerce | L. 442-1 | 2026-12-21 | VIGUEUR | analyse-contrat |
 | code-de-commerce | L. 612-5 | 2026-12-22 |  | conventions-intragroupe, second-cerveau |
@@ -411,9 +413,9 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-de-la-securite-sociale | L. 136-8 | 2026-12-21 | VIGUEUR | calcul-plus-value, remuneration-dirigeant, socle-eca |
 | code-de-la-securite-sociale | L. 137-13 | 2026-12-22 |  | operations-capital |
 | code-de-la-securite-sociale | L. 137-42 | 2026-12-22 |  | operations-capital |
-| code-de-la-securite-sociale | L. 243-7-7 | 2026-12-21 | ABROGE_DIFF jusqu'au 2026-12-24 | due-diligence-juridique |
+| code-de-la-securite-sociale | L. 243-7-7 | 2026-12-31 | VERSION NOUVELLE | due-diligence-juridique |
 | code-de-la-securite-sociale | L. 244-3 | 2026-12-21 | VIGUEUR | gap |
-| code-de-la-securite-sociale | L. 311-3 | 2026-12-21 |  | constitution-societe, operations-capital, remuneration-dirigeant |
+| code-de-la-securite-sociale | L. 311-3 | 2026-12-31 | VERSION NOUVELLE | constitution-societe, operations-capital, remuneration-dirigeant |
 | code-de-la-securite-sociale | L. 611-1 | 2026-12-21 |  | remuneration-dirigeant |
 | code-de-la-securite-sociale | R. 131-7 | 2026-12-21 | VIGUEUR | remuneration-dirigeant |
 | code-de-la-securite-sociale | R. 243-46 | 2026-12-31 |  | cession-fonds, due-diligence-juridique |
@@ -517,7 +519,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 223 quater | 2026-12-22 | VIGUEUR | juridique-annuel |
 | code-general-des-impots | 223 sexies | 2026-12-21 | VIGUEUR | holding-apport |
 | code-general-des-impots | 224 | 2026-12-21 | VIGUEUR | holding-apport, socle-eca |
-| code-general-des-impots | 231 | 2026-12-22 |  | conventions-intragroupe |
+| code-general-des-impots | 231 | 2026-12-31 | VERSION NOUVELLE | conventions-intragroupe |
 | code-general-des-impots | 235 ter | 2026-12-21 | VIGUEUR | socle-eca |
 | code-general-des-impots | 238 A | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 238 bis | 2026-12-21 | ABROGE_DIFF ; version future au 2027-01-01 | juridique-annuel |
@@ -531,7 +533,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 243 bis | 2026-12-21 | VIGUEUR | juridique-annuel, second-cerveau |
 | code-general-des-impots | 244 bis A | 2026-12-31 | VIGUEUR | calcul-plus-value, socle-eca |
 | code-general-des-impots | 244 bis B | 2026-12-21 | VIGUEUR | calcul-plus-value |
-| code-general-des-impots | 256 C | 2026-12-22 |  | conventions-intragroupe |
+| code-general-des-impots | 256 C | 2026-12-31 | VERSION NOUVELLE | conventions-intragroupe |
 | code-general-des-impots | 257 bis | 2026-12-21 | ABROGE_DIFF jusqu'au 2027-01-01 | cession-fonds, restructurations, socle-eca |
 | code-general-des-impots | 259 | 2026-12-21 | VIGUEUR | flux-internationaux |
 | code-general-des-impots | 260 | 2026-12-22 |  | analyse-contrat |
