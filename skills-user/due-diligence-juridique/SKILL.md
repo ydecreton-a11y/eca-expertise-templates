@@ -42,7 +42,9 @@ supplémentaires ; litiges et provisions ; travail dissimulé et sous-traitance 
 attestations de vigilance, solidarité du donneur d'ordre et, pour les opérations engagées
 à compter du 25/12/2026, du maître de l'ouvrage (C. trav. L. 8222-1-1, vérifié
 21/12/2026) ; majorations de redressement et réitération dans les cinq ans (CSS
-L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire).
+L. 243-7-7, vérifié 21/12/2026 ; nouvelle version au 25/12/2026 à relire) ; privilège de
+l'Urssaf hors registre et porté à quatre ans : l'état des inscriptions ne suffit plus,
+exiger l'attestation (CSS R. 243-46, vérifié 31/12/2026).
 
 **Actifs** : propriété ou bail (durée restante, loyers, garanties, commandements :
 `analyse-contrat/references/bail-commercial.md`) ; sûretés ; marques, brevets, logiciels

@@ -21,7 +21,7 @@ Toujours vérifier en outre : décisions qui augmentent les engagements
 
 | Formalité | Règle | Texte |
 |---|---|---|
-| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de la nouvelle | C. com. R. 210-9 (liste des mentions de l'avis de constitution : lire R. 210-4) |
+| Annonce légale | Avis de modification lorsque la modification rend caduque une mention de l'avis de constitution ; il reproduit l'ancienne mention à côté de la nouvelle ; dispense lorsque l'adresse change par décision administrative (décret n° 2026-1315, vérifié 31/12/2026) | C. com. R. 210-9 (liste des mentions de l'avis de constitution : lire R. 210-4) |
 | Dépôt des actes | Actes, délibérations ou décisions modifiant les pièces déposées : dépôt dans le délai d'un mois à compter de leur date, avec un exemplaire des statuts à jour certifié conforme | C. com. R. 123-105 |
 | Inscription modificative | Demande par le guichet unique dans le mois de tout fait ou acte la rendant nécessaire | C. com. R. 123-66 |
 | Bénéficiaires effectifs | Inscription modificative dans les trente jours calendaires suivant tout fait ou acte modifiant les informations déclarées ; radiation d'office et amende à défaut (fiche F15) | C. mon. fin. R. 561-55 (vérifié 22/12/2026) ; L. 561-46 (version en vigueur jusqu'au 31/12/2028, nouvelle rédaction au 01/01/2029 issue de l'ordonnance n° 2025-1091) |

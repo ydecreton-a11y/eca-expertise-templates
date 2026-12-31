@@ -169,7 +169,12 @@ Le dossier touche un de ces sujets : lire la rubrique correspondante de
 
 - **Prélèvements sociaux du patrimoine** : CSG différenciée selon le revenu ;
   jamais de taux global (17,2 % ou 30 %) de mémoire ; non-résidents à part.
-- **LMNP** : amortissements réintégrés dans la plus-value, avec exceptions.
+- **LMNP** : amortissement plafonné (LF 2027), dès l'exercice clos le 31/12/2026 ;
+  report supprimé ensuite ; réintégration dans la plus-value ; remploi en 2027.
+- **Dons de sommes d'argent** : régime propre à 2027 (exonération relevée, taux de 6 %) ;
+  pas de nouvel abattement de 100 000 €.
+- **Cession à un salarié ou crédit-vendeur** : régimes 2027-2029 (« pacte Papin »).
+- **Indemnités de rupture ou de révocation** : exonération ramenée à un plafond annuel.
 - **Barème de l'article 669** : erreur fréquente d'une tranche d'âge.
 - **Droit de partage** : taux réduit réservé au divorce, à la séparation de
   corps et à la rupture de PACS.
@@ -183,7 +188,7 @@ Le dossier touche un de ces sujets : lire la rubrique correspondante de
 - **Conservation des pièces fiscales** : dix ans à compter du 01/01/2027.
 - **Report 150-0 B ter** : quotient écarté par les décisions identifiées, sans
   décision du Conseil d'État ; règles de réinvestissement selon la date de cession
-  des titres apportés.
+  des titres apportés ; donation après cession : fin du report (apports dès 2027).
 - **CDHR** : article 224 CGI (l'« article 150-0 F ter » n'existe pas) ; à
   chiffrer dans chaque scénario ; plafonnement global des niches.
 

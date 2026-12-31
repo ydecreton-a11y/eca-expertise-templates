@@ -103,11 +103,16 @@ qui a moins de trois ans d'activité à la cession, au taux forfaitaire de l'art
 ## 6. Plafond des gains de dirigeants et salariés (CGI 163 bis H)
 
 Le gain tiré de titres acquis **en contrepartie des fonctions** est un salaire, sauf
-la part inférieure à trois fois la performance de la société, imposée en plus-value
+la part inférieure à un multiple de la performance de la société, imposée en plus-value
 si les titres présentent un risque de perte et, pour les titres autres que ceux des
 § 4 et 5, ont été détenus deux ans. Fraction excédentaire : contribution salariale
 de 10 % (CSS L. 137-42). La limite est **diminuée** des dividendes et des sommes reçues
-après une réduction de capital. Donner les titres avant la vente n'efface plus
+après une réduction de capital. Le multiple, de 3 pour les cessions antérieures, vaut
+pour celles réalisées à compter du 01/01/2027 1 à l'origine, puis augmente de 1 par an à
+partir de la troisième année écoulée, sans dépasser 5 : une sortie rapide est moins
+favorable qu'avant. L'apport des titres à une société de détention non
+contrôlée est neutre (loi n° 2026-1330, art. 11, vérifié 31/12/2026) : relire le II et le
+IV de l'article dans leur version consolidée. Donner les titres avant la vente n'efface plus
 l'impôt, calculé au nom du donateur. À simuler avant toute entrée d'un cadre et avant
 toute cession (→ `calcul-plus-value`).
 
