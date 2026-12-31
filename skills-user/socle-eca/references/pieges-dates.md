@@ -101,6 +101,7 @@ Source à relire : LPF art. L. 102 B (loi n° 2026-534, art. 36)
 **Donation après cession (LF 2027, art. 10 ; vérifié le 31/12/2026 au JO). Apports réalisés à compter du 01/01/2027.** La donation des titres reçus en échange, ou des parts de la société interposée, **met fin au report** si les titres apportés ont été cédés, rachetés, remboursés ou annulés **plus de trois ans et au plus huit ans** après l'apport et si le produit n'a pas été réinvesti dans le délai et la proportion du 2° du I.
 - Fin du report limitée à la part du produit non réinvestie ; délai de réinvestissement encore ouvert au jour de la donation : imposition **au nom du donateur** à son expiration.
 - Exceptions : opérations intercalaires listées (fusion, apport en report, dissolution 1844-5…), don à une fondation reconnue d'utilité publique, un fonds de dotation ou de pérennité.
+- Titres transmis valant moins qu'au jour de l'apport : la moins-value se déduit de la plus-value en report.
 - Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).
 - Apports antérieurs au 01/01/2027 : ancienne règle. Conséquence de conseil : dater l'apport, et après trois ans arbitrer entre réinvestir et attendre huit ans avant de donner.
 
@@ -158,7 +159,7 @@ Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consoli
 | Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès le 01/10/2026 ; anciens contrats au 01/07/2027) ; décès dès le 01/07/2027 : droits de succession selon le lien de parenté si le contrat ne respecte pas les conditions de CGI 122, 3 (757 B, II bis) | 16 |
 | Gains de dirigeants et salariés (CGI 163 bis H) | Le multiple de performance n'est plus de 3 : 1 à l'origine, plus 1 par an à partir de la troisième année écoulée, 5 au plus (**moins favorable les premières années**) ; apport à une société de détention non contrôlée neutre ; cessions dès le 01/01/2027 | 11 |
 | Départ à la retraite, titres de SEL | L'exercice de la **profession** compte ; il faut aussi cesser de l'exercer (CGI 150-0 D ter, II, 2°) ; cessions dès le 01/01/2027 | 13 |
-| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu si option 151 octies D, II | 15 |
+| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Titres reçus **cédés** sous leur valeur d'apport : moins-value imputable, par dérogation à 150-0 D, 11, sur la plus-value en report du même fonds, imposable du fait de cette cession ; cessions dès le 01/01/2027. ⚠️ INCERTAIN — annulation des titres (liquidation) : non citée par le texte. 151 septies exclu si option 151 octies D, II | 15 |
 | Location nue amortie (CGI 31, I, 1°, i et j) | Plafond de 8 000 € porté à 10 000 € ; location à un parent ou allié permise ; loyers plafonds majorés de 10 % | 23 et 24 |
 | Pensions de retraite | Abattement de 10 % plafonné à 1 000 €, dès les revenus 2026 (tempérament au II) | 7 |
 | Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé par un expert-comptable habilité ; copie d'un acte signé électroniquement admise | 101 |
