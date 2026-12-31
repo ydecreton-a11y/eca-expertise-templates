@@ -6,7 +6,7 @@
 
 | Paramètre | Pro cédant | Pro acquéreur |
 |---|---|---|
-| Conditions suspensives | Peu nombreuses, levée rapide, caducité courte | Financement, agrément du bailleur, transfert des contrats clés, absence de préemption, état des inscriptions purgé, autorisations |
+| Conditions suspensives | Peu nombreuses, levée rapide, caducité courte | Financement, agrément du bailleur, transfert des contrats clés, absence de préemption, état des inscriptions purgé, attestation sociale récente et vérifiée, autorisations |
 | Indemnité ou dépôt de garantie au compromis | Élevé, acquis au cédant si défaillance de l'acquéreur hors condition | Faible ou nul, séquestré, restitué en cas de défaillance d'une condition |
 | Séquestre du prix | Montant limité aux oppositions et à la période de solidarité fiscale | Couvre oppositions, solidarité fiscale, dettes sociales, et la durée correspondante |
 | Garanties du cédant | Déclarations limitées à la connaissance du cédant | Déclarations sur le chiffre d'affaires, la clientèle, le matériel, l'absence de litiges, la conformité ; indemnisation |
@@ -43,7 +43,8 @@ curseur structurant par inadvertance rédactionnelle.
     condition réputée accomplie si la partie intéressée en a empêché
     l'accomplissement, vérifié 23/10/2026) ;
     accord du bailleur ; absence d'exercice de la préemption de la commune ;
-    état des inscriptions ; transfert des contrats et autorisations
+    état des inscriptions ; attestation de l'Urssaf ou de la MSA (privilège non inscrit :
+    `formalites-fiscalite.md`) ; transfert des contrats et autorisations
 9.  Date butoir de réalisation (date certaine) et caducité ; prorogation par
     avenant écrit uniquement
 10. Formalités préalables — information des salariés (accomplie avant la

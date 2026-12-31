@@ -60,7 +60,9 @@ Source à relire : C. com. art. L. 23-10-1 et L. 141-23
 
 **Vérifié le 21/12/2026** (CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus). Les articles TVA du CGI (ex. art. 257 bis) sont abrogés à effet différé au **01/01/2027** par l'ordonnance n° 2025-1247 (transfert au Code des impositions sur les biens et services). Pour tout livrable couvrant une opération à cheval sur 2027 : citer la référence applicable à la date de l'opération, et la nouvelle référence en regard. **257 bis → CIBS L. 211-107 (définition) et L. 211-108 (effets)** : le texte ne parle plus d'« universalité » mais de « transmission d'une activité économique autonome » ; adapter les clauses des actes signés à compter du 01/01/2027. Ordonnances ratifiées et retouchées par la LF 2027 (art. 62 à 67). Numérotation à lire dans la rédaction de l'ordonnance n° 2026-671 du 27/07/2026 : une table de concordance antérieure à cette date peut être fausse.
 
-Source à relire : Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération
+**Ancienne référence au CGI : pas une erreur (vérifié le 31/12/2026).** Article quarante-six de l'ordonnance n° 2025-1247 : dans les textes, factures et contrats **existants** au 01/01/2027, le renvoi au CGI vaut de plein droit renvoi au CIBS, sans limite de durée (I, 1°) ; même règle pour les factures et contrats **postérieurs** « susceptibles de produire des effets jusqu'au 30 juin 2028 » (II), et l'acte reste valable pour ses effets ultérieurs (BOI-RES-TVA-000253, 3.1 et 3.2, 07/10/2026). La doctrine antérieure reste opposable (III). En relecture : ne pas traiter un renvoi au CGI comme un vice ni exiger un avenant ; proposer la mise à jour à l'occasion. En rédaction : CIBS. Format des factures et facturation électronique : toujours le CGI.
+
+Source à relire : Ordonnances n° 2025-1247 du 17/12/2025 (dont son article quarante-six) et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération
 
 ## Délais de réclamation fiscale
 
