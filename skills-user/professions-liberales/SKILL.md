@@ -66,7 +66,10 @@ statuts compatibles ; mention professionnelle exigée ; dossier ordinal prêt.
 2. **Fiscal** : cessation (CGI art. 202 ; régime de date propre aux offices),
    plus-value professionnelle et exonérations (→ `calcul-plus-value`), report
    d'apport, droits (CGI art. 720), solidarité (CGI art. 1684).
-   Vérifié 21/12/2026.
+   Vérifié 21/12/2026. Titres de SEL cédés lors du départ à la retraite, à compter
+   du 01/01/2027 : l'exercice de la **profession** compte pour l'abattement, et il
+   faut aussi cesser de l'exercer (CGI art. 150-0 D ter, II, 2°, issu de
+   l'article treize de la loi n° 2026-1330, vérifié 31/12/2026) : à concilier avec tout accompagnement ou cumul.
 3. **Transmission familiale à titre gratuit** : CGI art. 41, donation notariée,
    poursuite d'activité, cumul à étudier avec la retraite et le Dutreil.
 4. **Date** : immatriculation après inscription ; actes signés avant

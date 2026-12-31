@@ -464,7 +464,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | code-general-des-impots | 150-0 B bis | 2026-12-21 | VIGUEUR | protocole-cession |
 | code-general-des-impots | 150-0 B ter | 2026-12-31 | VIGUEUR | calcul-plus-value, holding-apport, protocole-cession, socle-eca, strategie-patrimoniale |
 | code-general-des-impots | 150-0 D | 2026-12-21 | VIGUEUR | gap, operations-capital, protocole-cession |
-| code-general-des-impots | 150-0 D ter | 2026-12-31 | VIGUEUR | calcul-plus-value, socle-eca |
+| code-general-des-impots | 150-0 D ter | 2026-12-31 | VIGUEUR | calcul-plus-value, professions-liberales, socle-eca |
 | code-general-des-impots | 150-0 E | 2026-12-21 | VIGUEUR | calcul-plus-value |
 | code-general-des-impots | 150-0 F ter | 2026-12-21 | cité comme inexistant | socle-eca |
 | code-general-des-impots | 151 nonies | 2026-12-21 | VIGUEUR | calcul-plus-value |
@@ -908,7 +908,7 @@ Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée
 | Barème usufruit / nue-propriété | 21/12/2026 | CGI art. 669 |
 | Droit de partage | 21/12/2026 | CGI art. 746 |
 | Information des salariés (cession titres / fonds) | 21/12/2026 — loi n° 2026-403 | C. com. art. L. 23-10-1 et L. 141-23 |
-| Recodification de la TVA | 21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus | Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération |
+| Recodification de la TVA | 21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus | Ordonnances n° 2025-1247 du 17/12/2025 (dont son article quarante-six) et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération |
 | Délais de réclamation fiscale | 21/12/2026 | LPF R*196-1 et R*196-3 |
 | Pacte Dutreil | 21/12/2026 — ACTU-2026-00114 lue ; BOI-ENR-DMTG-10-20-40-10 lu aux § 1 à 190 et 300 | CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt |
 | Cession de titres à prépondérance immobilière : forme à peine de nullité | 21/12/2026 — textes et réponse lus en entier | C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; CGI art. 635-0 A, réécrit par la LF 2027, art. 101 ; ordonnance n° 45-2138, art. 22, 2° ; loi n° 71-1130, art. 59 ; Rép. min. n° 17718, JOAN 08/12/2026, p. 11494 |

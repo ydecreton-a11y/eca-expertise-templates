@@ -363,7 +363,7 @@
     },
     {
      "skill": "cession-fonds",
-     "ligne": 65,
+     "ligne": 66,
      "extrait": "enregistrement (CGI art. 635, 2, 5° et 676)",
      "fichier": "references/curseurs-ossatures.md"
     },
@@ -504,13 +504,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 81,
+     "ligne": 83,
      "extrait": "**Vérifié le 21/12/2026** (textes et réponse lus en entier). Depuis le **27/06/2026**, la cession de parts **ou d'actions** d'une personne morale à prépondéranc",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 128,
+     "ligne": 130,
      "extrait": "| **Acquéreur salarié, parts sociales** : droits à **0,1 %** | PME ; ni actions, ni prépondérance immobilière, ni pure gestion mobilière ; conservation et direc",
      "fichier": "references/pieges-dates.md"
     }
@@ -538,7 +538,7 @@
     },
     {
      "skill": "cession-fonds",
-     "ligne": 65,
+     "ligne": 66,
      "extrait": "enregistrement (CGI art. 635, 2, 5° et 676)",
      "fichier": "references/curseurs-ossatures.md"
     },
@@ -739,13 +739,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 139,
+     "ligne": 141,
      "extrait": "**Vérifié le 31/12/2026 au JO** (LF 2027, art. 14). CGI 1681 F, I bis étendu au cédant qui consent un crédit-vendeur au repreneur, personne physique ou morale. ",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 142,
+     "ligne": 144,
      "extrait": "Source à relire : CGI art. 1681 F, I bis et III",
      "fichier": "references/pieges-dates.md"
     }
@@ -1224,13 +1224,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 118,
+     "ligne": 120,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 118,
+     "ligne": 120,
      "extrait": "- **Art. 200 A, 2 ter CGI** : version à la date du fait générateur.",
      "fichier": "references/pieges-dates.md"
     }
@@ -1259,14 +1259,19 @@
      "extrait": "| PV mobilière PP | CGI art. 150-0 A à 150-0 E, 200 A ; abattements éventuels (dont départ à la retraite art. 150-0 D ter : montant relevé si vente à un salarié"
     },
     {
+     "skill": "professions-liberales",
+     "ligne": 71,
+     "extrait": "faut aussi cesser de l'exercer (CGI art. 150-0 D ter, II, 2°, issu de"
+    },
+    {
      "skill": "socle-eca",
-     "ligne": 126,
+     "ligne": 128,
      "extrait": "| **Cédant** : abattement de départ à la retraite porté à **1 000 000 €** | Conditions ordinaires remplies ; vente à un ou des salariés, ou à une société qu'ils",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 158,
+     "ligne": 160,
      "extrait": "| Départ à la retraite, titres de SEL | L'exercice de la **profession** compte ; il faut aussi cesser de l'exercer (CGI 150-0 D ter, II, 2°) ; cessions dès le 0",
      "fichier": "references/pieges-dates.md"
     }
@@ -1340,7 +1345,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 117,
+     "ligne": 119,
      "extrait": "- **Versions de l'art. 150-0 B ter CGI** : condition de contrôle appréciée à la date de l'apport ; règles de réinvestissement dans la version à la date de la ce",
      "fichier": "references/pieges-dates.md"
     },
@@ -1667,19 +1672,19 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 173,
+     "ligne": 175,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 175,
+     "ligne": 177,
      "extrait": "Source à relire : CGI art. 224",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 177,
+     "ligne": 179,
      "extrait": "**Plafonnement global des niches** (règle du 10/12/2026) : dans l'impôt sur le revenu retenu pour la contribution différentielle (CGI art. 224), ne pas ajouter ",
      "fichier": "references/pieges-dates.md"
     }
@@ -1709,7 +1714,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 102,
+     "ligne": 104,
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
@@ -2552,13 +2557,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 67,
+     "ligne": 69,
      "extrait": "**Vérifié le 21/12/2026**. R*196-1 LPF modifié par le décret n° 2026-692 du 27/07/2026 (en vigueur au 30/07/2026), qui **supprime les délais spéciaux** expirant",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 69,
+     "ligne": 71,
      "extrait": "Source à relire : LPF R*196-1 et R*196-3",
      "fichier": "references/pieges-dates.md"
     }
@@ -2611,13 +2616,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 67,
+     "ligne": 69,
      "extrait": "**Vérifié le 21/12/2026**. R*196-1 LPF modifié par le décret n° 2026-692 du 27/07/2026 (en vigueur au 30/07/2026), qui **supprime les délais spéciaux** expirant",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 69,
+     "ligne": 71,
      "extrait": "Source à relire : LPF R*196-1 et R*196-3",
      "fichier": "references/pieges-dates.md"
     }
@@ -5094,7 +5099,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 75,
+     "ligne": 77,
      "extrait": "Source à relire : CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt",
      "fichier": "references/pieges-dates.md"
     },
@@ -7428,7 +7433,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 75,
+     "ligne": 77,
      "extrait": "Source à relire : CGI art. 787 B et 787 C ; BOI-ENR-DMTG-10-20-40-10 à 40, version à la date de transmission ; dossier Dutreil 2026 du dépôt",
      "fichier": "references/pieges-dates.md"
     },
@@ -7460,7 +7465,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 173,
+     "ligne": 175,
      "extrait": "**Vérifié le 21/12/2026** (version au 21/02/2026, LF 2026 art. 2). Elle figure à l'**art. 224 CGI** — l'« art. 150-0 F ter » cité dans les anciennes versions de",
      "fichier": "references/pieges-dates.md"
     }
@@ -7771,7 +7776,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 156,
+     "ligne": 158,
      "extrait": "| Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès",
      "fichier": "references/pieges-dates.md"
     },
@@ -8856,13 +8861,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 83,
+     "ligne": 85,
      "extrait": "Source à relire : C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; CGI art. 635-0 A, réécrit par la LF 2027, art. 101 ; ordonnance n° 45-2138, art. 22, 2° ; loi",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 162,
+     "ligne": 164,
      "extrait": "| Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé pa",
      "fichier": "references/pieges-dates.md"
     },
@@ -9299,13 +9304,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 83,
+     "ligne": 85,
      "extrait": "Source à relire : C. civ. art. 1865-1 (loi n° 2026-534, art. 68) ; CGI art. 635-0 A, réécrit par la LF 2027, art. 101 ; ordonnance n° 45-2138, art. 22, 2° ; loi",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 162,
+     "ligne": 164,
      "extrait": "| Enregistrement des cessions soumises à C. civ. 1865-1 | CGI 635-0 A réécrit : enregistrement donné sur l'acte authentique, l'acte d'avocat ou l'acte rédigé pa",
      "fichier": "references/pieges-dates.md"
     }
@@ -9511,7 +9516,7 @@
     {
      "skill": "socle-eca",
      "ligne": 24,
-     "extrait": "**5. Réintégration à la vente (vérifié le 21/12/2026** ; versions au 16/02/2025 et au 21/02/2026). Le prix d'acquisition est minoré des amortissements déduits, ",
+     "extrait": "**5. Réintégration à la vente.** Vérifié le 21/12/2026 (versions au 16/02/2025 et au 21/02/2026). Le prix d'acquisition est minoré des amortissements déduits, *",
      "fichier": "references/pieges-dates.md"
     }
    ],
@@ -10267,7 +10272,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 89,
+     "ligne": 91,
      "extrait": "Source à relire : CGI art. 990 D à 990 FA",
      "fichier": "references/pieges-dates.md"
     }
@@ -10289,7 +10294,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 89,
+     "ligne": 91,
      "extrait": "Source à relire : CGI art. 990 D à 990 FA",
      "fichier": "references/pieges-dates.md"
     }
@@ -10311,7 +10316,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 95,
+     "ligne": 97,
      "extrait": "Source à relire : LPF art. L. 102 B (loi n° 2026-534, art. 36)",
      "fichier": "references/pieges-dates.md"
     }
@@ -10858,7 +10863,7 @@
    "occurrences": [
     {
      "skill": "professions-liberales",
-     "ligne": 70,
+     "ligne": 73,
      "extrait": "3. **Transmission familiale à titre gratuit** : CGI art. 41, donation notariée,"
     }
    ],
@@ -12068,7 +12073,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 163,
+     "ligne": 165,
      "extrait": "| TVA | Ordonnances n° 2025-1247 et n° 2026-671 ratifiées et retouchées (loyers sur option : accord exprès du preneur non assujetti, CIBS L. 231-28) | 62 à 67 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -12726,7 +12731,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 159,
+     "ligne": 161,
      "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
      "fichier": "references/pieges-dates.md"
     }
@@ -15648,7 +15653,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 157,
+     "ligne": 159,
      "extrait": "| Gains de dirigeants et salariés (CGI 163 bis H) | Le multiple de performance n'est plus de 3 : 1 à l'origine, plus 1 par an à partir de la troisième année éco",
      "fichier": "references/pieges-dates.md"
     }
@@ -16568,7 +16573,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 127,
+     "ligne": 129,
      "extrait": "| **Acquéreur salarié, fonds ou clientèle** : droits à **0,1 %** au-delà de 23 000 € | PME ; ancienneté ci-dessus ; exploitation et conservation cinq ans ; plaf",
      "fichier": "references/pieges-dates.md"
     }
@@ -16618,7 +16623,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 102,
+     "ligne": 104,
      "extrait": "- Impôt étalé sur **dix ans** sur demande, avec garanties (CGI 1681 G) ; coordination de l'exit tax (167 bis, VII).",
      "fichier": "references/pieges-dates.md"
     }
@@ -16668,13 +16673,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 146,
+     "ligne": 148,
      "extrait": "**Vérifié le 31/12/2026 au JO.** Impôt : l'ensemble des indemnités de rupture visées n'est exonéré que dans la limite d'**un plafond annuel de la sécurité socia",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 148,
+     "ligne": 150,
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
@@ -16702,13 +16707,13 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 146,
+     "ligne": 148,
      "extrait": "**Vérifié le 31/12/2026 au JO.** Impôt : l'ensemble des indemnités de rupture visées n'est exonéré que dans la limite d'**un plafond annuel de la sécurité socia",
      "fichier": "references/pieges-dates.md"
     },
     {
      "skill": "socle-eca",
-     "ligne": 148,
+     "ligne": 150,
      "extrait": "Source à relire : CGI art. 80 duodecies ; CSS art. L. 136-1-1, versions consolidées",
      "fichier": "references/pieges-dates.md"
     }
@@ -16788,7 +16793,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 156,
+     "ligne": 158,
      "extrait": "| Assurance-vie | Fonds dédiés : actifs émis ou dus par le souscripteur, un bénéficiaire, leurs proches ou une société qu'ils contrôlent interdits (contrats dès",
      "fichier": "references/pieges-dates.md"
     }
@@ -16811,7 +16816,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 159,
+     "ligne": 161,
      "extrait": "| Apport d'entreprise individuelle (CGI 151 octies, 151 octies D) | Moins-value sur les titres reçus imputable sur la plus-value en report ; 151 septies exclu s",
      "fichier": "references/pieges-dates.md"
     }
@@ -16834,7 +16839,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 164,
+     "ligne": 166,
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -16857,7 +16862,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 167,
+     "ligne": 169,
      "extrait": "| Investissement industriel des PME et ETI | Déduction exceptionnelle (CGI 39 decies H), acquisitions 2027-2029 | 35 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -16999,7 +17004,7 @@
     },
     {
      "skill": "socle-eca",
-     "ligne": 129,
+     "ligne": 131,
      "extrait": "| **Entreprise cédée** : déduction de **60 %** (micro) ou **30 %** (PME, biens listés) des investissements postérieurs | Activité de cinq ans au moins ; vente d",
      "fichier": "references/pieges-dates.md"
     }
@@ -17022,7 +17027,7 @@
    "occurrences": [
     {
      "skill": "socle-eca",
-     "ligne": 164,
+     "ligne": 166,
      "extrait": "| Contrôle fiscal | Comptabilités informatisées (LPF L. 47 A, L. 47 AB), contrôles dès le 01/01/2027 | 103 |",
      "fichier": "references/pieges-dates.md"
     }
@@ -19376,7 +19381,7 @@
   {
    "piege": "Recodification de la TVA",
    "verifie": "21/12/2026 — CGI 257 bis, CIBS L. 211-107 et L. 211-108 lus",
-   "sources": "Ordonnances n° 2025-1247 du 17/12/2025 et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération"
+   "sources": "Ordonnances n° 2025-1247 du 17/12/2025 (dont son article quarante-six) et n° 2026-671 du 27/07/2026 ; statut de l'article cité à la date de l'opération"
   },
   {
    "piege": "Délais de réclamation fiscale",
