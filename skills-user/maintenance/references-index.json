@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date_creation": "2026-10-23",
- "derniere_maintenance": "2026-12-21",
+ "derniere_maintenance": "2026-12-31",
  "regle": "Une entrée 'verifie' a été lue à la source à la date indiquée. Une entrée 'a_verifier' n'a pas encore été contrôlée dans sa version en vigueur : la prochaine maintenance la lit en entier et confronte le passage du skill au texte. Les numéros de ligne sont indicatifs (ils bougent avec les skills) ; l'extrait sert d'ancre.",
  "references": [
   {
@@ -422,13 +422,14 @@
    "article": "726",
    "cle_librejustice": "726",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2024-01-01",
-    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 21 et 119",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 36",
     "lecture": "I, 1° (actions), 1° bis (parts sociales, abattement par part), 2° (prépondérance immobilière)",
-    "classement": "INCHANGE"
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -669,12 +670,13 @@
    "article": "1681 F",
    "cle_librejustice": "1681-f",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2025-02-16",
-    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 77 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 14",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -871,12 +873,13 @@
    "article": "150 U",
    "cle_librejustice": "150-u",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 52",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 17 et 28",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -925,12 +928,13 @@
    "article": "150 VB",
    "cle_librejustice": "150-vb",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 47 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 23",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -968,12 +972,13 @@
    "article": "1609 nonies G",
    "cle_librejustice": "1609-nonies-g",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2024-01-01",
-    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 9 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 17",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -1147,12 +1152,13 @@
    "article": "150-0 D ter",
    "cle_librejustice": "150-0-d-ter",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 70 (V) ; LOI n°2026-103 du 19 février 2026 - art. 11 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 13 et 36",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -1191,12 +1197,13 @@
    "article": "150-0 B ter",
    "cle_librejustice": "150-0-b-ter",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "LOI n°2026-103 du 19 février 2026 - art. 11 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 10",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -1268,18 +1275,19 @@
    "article": "39",
    "cle_librejustice": "39",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2026-02-21",
-    "dernier_texte_modificateur": "LOI n° 2026-103 du 19/02/2026, art. 7 et 13 ; version future : ordonnance n° 2025-1247, art. 8",
-    "classement": "MODIFICATION_DIFFEREE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 83",
+    "classement": "CONSOLIDATION EN ATTENTE",
     "versions_futures": [
      {
       "statut": "VIGUEUR_DIFF",
       "depuis": "2027-01-01"
      }
-    ]
+    ],
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -1386,12 +1394,13 @@
    "article": "238 quindecies",
    "cle_librejustice": "238-quindecies",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2025-02-16",
-    "dernier_texte_modificateur": "LOI n° 2025-127 du 14/02/2025, art. 70 et 77",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 15",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -1563,12 +1572,13 @@
    "article": "167 bis",
    "cle_librejustice": "167-bis",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2024-01-01",
-    "dernier_texte_modificateur": "LOI n°2023-1322 du 29 décembre 2023 - art. 11 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 10",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -5539,12 +5549,12 @@
    "article": "R. 210-9",
    "cle_librejustice": "r210-9",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2007-05-10",
-    "dernier_texte_modificateur": "Décret n° 2007-750 du 9 mai 2007, art. 32",
-    "classement": "INCHANGE",
+    "dernier_texte_modificateur": "décret n° 2026-1315 du 28/12/2026, art. 1er, 27°",
+    "classement": "MODIFIE",
     "confrontation": "texte lu, passages non reconfrontés (inchangé depuis la vérification précédente)"
    },
    "occurrences": [
@@ -6312,12 +6322,13 @@
    "article": "210-0 A",
    "cle_librejustice": "210-0-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2025-02-16",
-    "dernier_texte_modificateur": "LOI n°2025-127 du 14 février 2025 - art. 65 (V)",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 60",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -7426,12 +7437,13 @@
    "article": "757 B",
    "cle_librejustice": "757-b",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2023-03-11",
-    "dernier_texte_modificateur": "LOI n° 2023-171 du 09/03/2023, art. 3",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 16",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -7702,12 +7714,13 @@
    "article": "244 bis A",
    "cle_librejustice": "244-bis-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2024-01-01",
-    "dernier_texte_modificateur": "LOI n° 2023-1322 du 29/12/2023, art. 9",
-    "classement": "INCHANGE"
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 17",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -8891,10 +8904,13 @@
    "article": "635-0 A",
    "cle_librejustice": "635-0-a",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
-    "version_depuis": "2026-06-27"
+    "version_depuis": "2026-06-27",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 101",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -9078,7 +9094,7 @@
    "article": "31",
    "cle_librejustice": "31",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "ABROGE_DIFF",
     "version_depuis": "2026-02-21",
@@ -9089,7 +9105,10 @@
       "depuis": "2027-01-01"
      }
     ],
-    "lecture": "I, 1°, i et j seulement"
+    "lecture": "I, 1°, i et j seulement",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 23 et 24",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -9315,10 +9334,12 @@
    "article": "L. 8222-1-1",
    "cle_librejustice": "l8222-1-1",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR_DIFF",
-    "version_depuis": "2026-12-26"
+    "version_depuis": "2026-12-26",
+    "classement": "INCHANGE",
+    "confrontation": "décret d'application n° 2026-1253 lu ; passage relu"
    },
    "occurrences": [
     {
@@ -9745,10 +9766,13 @@
    "article": "990 E",
    "cle_librejustice": "990-e",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
-    "version_depuis": "2026-06-27"
+    "version_depuis": "2026-06-27",
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 34",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
    },
    "occurrences": [
     {
@@ -10646,12 +10670,13 @@
    "article": "158",
    "cle_librejustice": "158",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-07-01",
-    "classement": "NOUVEAU",
-    "confrontation": "texte lu à la source lors de la création des six skills"
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 2 et 7"
    },
    "occurrences": [
     {
@@ -10668,12 +10693,13 @@
    "article": "197",
    "cle_librejustice": "197",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-31",
    "etat_source": {
     "statut": "VIGUEUR",
     "version_depuis": "2026-02-21",
-    "classement": "NOUVEAU",
-    "confrontation": "texte lu à la source lors de la création des six skills"
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 2"
    },
    "occurrences": [
     {
@@ -12146,8 +12172,12 @@
    "article": "151 octies",
    "cle_librejustice": "151-octies",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 15",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
+   },
    "occurrences": [
     {
      "skill": "constitution-societe",
@@ -14904,8 +14934,12 @@
    "article": "163 bis H",
    "cle_librejustice": "163-bis-h",
    "statut_verification": "verifie",
-   "derniere_verification": "2026-12-22",
-   "etat_source": null,
+   "derniere_verification": "2026-12-31",
+   "etat_source": {
+    "classement": "CONSOLIDATION EN ATTENTE",
+    "dernier_texte_modificateur": "loi n° 2026-1330 du 30/12/2026, art. 11",
+    "confrontation": "loi lue au JO du 31/12/2026 ; effet sur les passages examiné"
+   },
    "occurrences": [
     {
      "skill": "operations-capital",
@@ -17906,6 +17940,80 @@
    "derniere_verification": "2026-12-28",
    "statut_verification": "verifie",
    "etat": "en vigueur au 06/03/2026"
+  },
+  {
+   "id": "Loi n° 2026-1330 du 30/12/2026",
+   "objet": "loi de finances pour 2027",
+   "skills": [
+    "tous"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "JO du 31/12/2026 ; articles 1 à 177 lus, sauf partie du tableau de l’article 113 et fin de l’article 177 à 180, états annexés non lus"
+  },
+  {
+   "id": "Loi n° 2026-1331 du 30/12/2026",
+   "objet": "loi de financement de la sécurité sociale pour 2027",
+   "skills": [
+    "remuneration-dirigeant",
+    "socle-eca"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "JO du 31/12/2026 ; lecture partielle : fin de l’article 19, article 20, début de l’article 21 et dépenses après l’article 30 non lus"
+  },
+  {
+   "id": "Cons. const. n° 2026-919 DC du 30/12/2026",
+   "objet": "contrôle de la loi de finances pour 2027",
+   "skills": [
+    "socle-eca"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "§§ 1 à 125 et dispositif lus"
+  },
+  {
+   "id": "Décret n° 2026-1253 du 25/12/2026",
+   "objet": "vigilance du maître de l’ouvrage : documents et fréquence (C. trav. D. 8222-1-2)",
+   "skills": [
+    "analyse-contrat"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "en vigueur au 26/12/2026"
+  },
+  {
+   "id": "Décret n° 2026-1291 du 26/12/2026",
+   "objet": "privilège de la sécurité sociale : quatre ans, hors registre",
+   "skills": [
+    "cession-fonds",
+    "due-diligence-juridique"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "publié le 29/12/2026 ; créances exigibles à compter de la publication"
+  },
+  {
+   "id": "Décret n° 2026-1315 du 28/12/2026",
+   "objet": "formalités d’entreprises : liquidation, adresse, radiation d’office",
+   "skills": [
+    "dissolution-liquidation-tup",
+    "redaction-acte"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "verifie",
+   "etat": "en vigueur au 31/12/2026, sauf dispositions au 01/07/2027"
+  },
+  {
+   "id": "Règlement (UE) 2026/2814 du 16/12/2026",
+   "objet": "nouveau règlement général d’exemption, remplace le n° 651/2014 au 01/01/2027",
+   "skills": [
+    "protocole-cession",
+    "strategie-patrimoniale"
+   ],
+   "derniere_verification": "2026-12-31",
+   "statut_verification": "a_verifier",
+   "etat": "annoncé par la Commission ; texte introuvable sur EUR-Lex par les connecteurs, non lu"
   }
  ],
  "pieges_dates_socle": [
@@ -18012,7 +18120,8 @@
    "action": "Vérifier au Journal officiel de l'Union sa prolongation ou son remplacement, puis la rédaction de CGI 1681 F, I bis",
    "skills": [
     "protocole-cession"
-   ]
+   ],
+   "etat": "traité le 31/12/2026 : nouveau règlement (UE) 2026/2814, texte à lire"
   },
   {
    "date": "2027-01-01",
@@ -18039,7 +18148,8 @@
    "action": "Maintenance en mode loi de finances dès publication (dont CGI 150-0 B ter, 787 B, 224, 235 ter, 635-0 A ; CSS L. 136-3, L. 136-7, L. 136-8)",
    "skills": [
     "tous"
-   ]
+   ],
+   "etat": "traité le 31/12/2026 (lois n° 2026-1330 et n° 2026-1331) ; relire les versions consolidées"
   },
   {
    "date": "2026-12-25",
@@ -18048,7 +18158,8 @@
    "skills": [
     "analyse-contrat",
     "due-diligence-juridique"
-   ]
+   ],
+   "etat": "liste des documents trouvée le 31/12/2026 (C. trav. D. 8222-1-2) ; CSS L. 243-7-7 à relire"
   },
   {
    "date": "2027-01-01",
@@ -18093,7 +18204,7 @@
     "remuneration-dirigeant",
     "calcul-ifi"
    ],
-   "etat": "à faire"
+   "etat": "barème des revenus 2026 mis à jour le 31/12/2026 (branche) ; taux de cotisations 2027 et frais professionnels à lire"
   },
   {
    "date": "2027-01-01",
@@ -18119,6 +18230,60 @@
    "skills": [
     "operations-capital",
     "conventions-intragroupe"
+   ]
+  },
+  {
+   "date": "dès parution",
+   "objet": "BOFiP et versions consolidées de la loi de finances pour 2027",
+   "action": "Relire CGI 39 C, 80 duodecies, 150 U, 150 VB, 150-0 B ter, 150-0 D ter, 163 bis H, 721, 726, 635-0 A, 1681 F, 1681 G et 39 decies J ; lever les ⚠️ de pieges-dates (plafond LMNP 2026, dons 2027, crédit-vendeur)",
+   "skills": [
+    "socle-eca",
+    "calcul-plus-value",
+    "strategie-patrimoniale"
+   ]
+  },
+  {
+   "date": "2027-07-01",
+   "objet": "Assurance-vie : actifs interdits dans les anciens contrats et CGI 757 B, II bis",
+   "action": "Relire C. assur. L. 131-1-3 et le décret attendu",
+   "skills": [
+    "strategie-patrimoniale"
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "objet": "Contributions pour la justice (loi de finances pour 2027, art. 98)",
+   "action": "Lire les décrets ; montants et champ avant tout recours",
+   "skills": [
+    "contentieux-fiscal"
+   ]
+  },
+  {
+   "date": "2027-12-31",
+   "objet": "Fin des dons à 6 %, du plafond de 70 000 € (790 G) et des ventes LMNP avec remploi",
+   "action": "Retirer ou proroger les rubriques",
+   "skills": [
+    "socle-eca",
+    "strategie-patrimoniale",
+    "calcul-plus-value"
+   ]
+  },
+  {
+   "date": "2029-12-31",
+   "objet": "Fin des régimes de reprise par les salariés et des investissements après cession (loi de finances pour 2027, art. 35 et 36)",
+   "action": "Retirer ou proroger",
+   "skills": [
+    "protocole-cession",
+    "cession-fonds",
+    "acte-definitif-titres"
+   ]
+  },
+  {
+   "date": "2036-12-31",
+   "objet": "Fin d’imputation du stock d’amortissements LMNP (CGI 39 C, II, 3, a)",
+   "action": "Alerte clients",
+   "skills": [
+    "calcul-plus-value"
    ]
   }
  ]
