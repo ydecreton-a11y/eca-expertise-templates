@@ -76,7 +76,9 @@ REMAP = {('code-de-commerce', '123-51'): ('code-de-commerce', 'A. 123-51'),
          ('code-de-la-securite-sociale', 'L. 223-18'): ('code-de-commerce', 'L. 223-18'),
          ('code-de-commerce', 'L. 151-4'): ('code-monetaire-et-financier', 'L. 151-4'),
          (CGI, 'L. 136-7'): ('code-de-la-securite-sociale', 'L. 136-7'),
-         (CGI, 'L. 136-8'): ('code-de-la-securite-sociale', 'L. 136-8')}
+         (CGI, 'L. 136-8'): ('code-de-la-securite-sociale', 'L. 136-8'),
+         (CGI, '39 decies'): (CGI, '39 decies J'),
+         ('livre-des-procedures-fiscales', 'L. 47'): ('livre-des-procedures-fiscales', 'L. 47 AB')}
 DROP = {('code-de-commerce', '09-13'), ('code-de-commerce', '205'), ('code-civil', '2026-534'), ('code-civil', '68'), ('code-civil', '22'),
         ('code-de-commerce', '2026-403'), ('code-de-commerce', '22'), (CGI, '2 bis'),
         ('code-de-la-securite-sociale', '2026-534'), ('code-de-la-securite-sociale', '65'),
@@ -87,7 +89,11 @@ DROP = {('code-de-commerce', '09-13'), ('code-de-commerce', '205'), ('code-civil
         ('code-civil', '98-18'), ('code-de-commerce', 'L. 188'),
         ('code-des-impositions-sur-les-biens-et-services', '257 bis'),
         ('code-des-impositions-sur-les-biens-et-services', '2026-671'),
-        ('code-de-commerce', '2023-171'), (CGI, '000')}
+        ('code-de-commerce', '2023-171'), (CGI, '000'),
+        # numéros d'articles de lois et de décrets (LF et LFSS 2027, décrets de 12/2026)
+        (CGI, '9'), (CGI, '10'), (CGI, '14'), (CGI, '17'), (CGI, '22'), (CGI, '36'), (CGI, '101'),
+        ('code-de-commerce', '10'), ('code-de-la-securite-sociale', '8'),
+        ('livre-des-procedures-fiscales', '103')}
 INEXISTANTS = {(CGI, '150-0 F ter')}
 
 def _code_for(line, a_start, a_end, art):

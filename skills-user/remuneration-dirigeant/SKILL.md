@@ -126,6 +126,7 @@ cession future et perte de protection, jamais sur le seul net.
 | SAS | organe et forme fixés par les statuts : les lire ; à défaut de clause, le faire régulariser | statuts |
 | Conventions | avantage consenti hors mandat : contrôle | C. com. art. L. 223-19 et L. 227-10 |
 | Rémunération excessive | non déductible et distribuée | CGI art. 39, 62 et 111 |
+| Indemnité de départ ou de révocation | exonérations ramenées à un plafond annuel ; cotisations au premier euro au-delà de cinq plafonds pour un mandataire | CGI art. 80 duodecies ; CSS L. 136-1-1 ; `pieges-dates.md` (vérifié 31/12/2026) |
 | Prime | décidée et exigible avant la clôture pour l'exercice visé | exercice à vérifier, pas de décision rétroactive |
 | Dividendes | comptes approuvés, bénéfice distribuable, réserve légale ; acompte sur bilan certifié | `juridique-annuel` |
 

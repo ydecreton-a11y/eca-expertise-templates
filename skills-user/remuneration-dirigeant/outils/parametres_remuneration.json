@@ -1,7 +1,7 @@
 {
- "verifie_le": "21/12/2026",
- "periode": "cotisations 2026 ; barème de l'impôt sur le revenu applicable aux revenus 2025 (dernier publié)",
- "avertissement": "Valeurs lues à cette date, données pour l'exécution du script, jamais à citer sans relecture. Plafond 2027 : 48 900 € (arrêté du 18/11/2026). À reprendre après la loi de finances et la LFSS.",
+ "verifie_le": "31/12/2026",
+ "periode": "cotisations 2026 ; barème de l'impôt sur le revenu applicable aux revenus 2026 (loi n° 2026-1330, art. 2)",
+ "avertissement": "Valeurs lues à cette date, données pour l'exécution du script, jamais à citer sans relecture. Plafond 2027 : 48 900 € (arrêté du 18/11/2026). Barème, plafond du quotient et décote lus au JO du 31/12/2026 ; bornes des frais professionnels : valeurs des revenus 2025, revalorisation 2026 à lire au BOFiP ; taux de cotisations 2027 à lire à leur publication.",
  "pass": 48060,
  "smic_horaire": 12.02,
  "tns": {
@@ -23,8 +23,8 @@
  "is": {"taux_reduit": 0.15, "limite": 42500, "taux_normal": 0.25},
  "dividendes": {"ir_forfaitaire": 0.128, "prelevements_sociaux": 0.186, "abattement_bareme": 0.40, "csg_deductible": 0.068, "seuil_tns": 0.10},
  "ir": {
-  "tranches": [[11600, 0], [29579, 0.11], [84577, 0.30], [181917, 0.41], [null, 0.45]],
-  "plafond_demi_part": 1807, "decote_seul": 897, "decote_couple": 1483, "decote_taux": 0.4525,
+  "tranches": [[11855, 0], [30230, 0.11], [86438, 0.30], [185919, 0.41], [null, 0.45]],
+  "plafond_demi_part": 1847, "decote_seul": 915, "decote_couple": 1513, "decote_taux": 0.4525,
   "frais_pro": {"taux": 0.10, "min": 509, "max": 14555}
  },
  "sources": {

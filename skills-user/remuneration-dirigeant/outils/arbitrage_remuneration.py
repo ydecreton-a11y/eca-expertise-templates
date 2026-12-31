@@ -186,7 +186,7 @@ def test(P):
     v("Invalidité-décès minimale (72 €)", cotis_tns(0, P)["invalidite_deces"], 72, .5)
     v("Indemnités journalières minimales (96 €)", cotis_tns(0, P)["indemnites_journalieres"], 96, .5)
     v("Retraite de base minimale (967 €)", cotis_tns(0, P)["retraite_base"], 967, 1)
-    v("IR : célibataire, 50 000 €", ir(50000, 1, False, P), 17979 * .11 + (50000 - 29579) * .30, .01)
+    v("IR : célibataire, 50 000 €", ir(50000, 1, False, P), 18375 * .11 + (50000 - 30230) * .30, .01)
     pat, sal, _ = paie(S, P)
     v("Salarié au plafond : retenues salariales / brut", sal / S,
       .069 + .004 + .0315 + .0086 + .00024 + .097 * .9825, 1e-6)

@@ -53,7 +53,7 @@ sociales, salariés.
 | SCI à l'IS | Imposition du boni et de l'actif réévalué, partage d'un immeuble | CGI art. 221 ; droits de partage art. 746 |
 | Associés non-résidents | Retenue à la source, convention fiscale applicable | Connecteurs juridiques, à défaut Casus (convention fiscale, à contrôler sur le PDF officiel) ; CGI art. 119 bis |
 | Droits d'enregistrement | Dissolution, partage, attribution | CGI art. 811, 746 et s. |
-| Formalités | Publicité, dépôt, radiation, déclaration de cessation | Formalités en vigueur (guichet unique) |
+| Formalités | Publicité, dépôt, radiation, déclaration de cessation. Clôture, société civile comprise : attestation sociale (si la société est redevable de cotisations) et certificat fiscal toujours exigés, mais comme pièces justificatives, non plus annexés au registre (à compter du 31/12/2026) | Guichet unique ; C. com. R. 237-7 ; décret n° 78-704, art. 10 (décret n° 2026-1315, vérifié 31/12/2026) |
 
 ## Phase 3 — Actes
 

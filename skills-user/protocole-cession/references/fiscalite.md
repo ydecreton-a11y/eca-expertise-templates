@@ -18,7 +18,12 @@ différentiel de taux est significatif. La même qualification commande la
 **forme de l'acte, à peine de nullité** (C. civ. art. 1865-1) : la trancher dès
 l'ouverture, sur l'actif actuel et sur celui de l'année précédant la cession. L'enregistrement
 de la cession est subordonné à la présentation de la copie de cet acte (CGI
-art. 635-0 A, vérifié 21/12/2026).
+art. 635-0 A, réécrit par la loi n° 2026-1330, art. 101, vérifié 31/12/2026).
+
+**Acquéreur salarié, 2027-2029** : parts sociales de PME à 0,1 % (CGI art. 726, I, 1° et
+III, C), contre des engagements de conservation et de direction de cinq ans pris **lors
+de la mutation** : les stipuler dans l'acte. Conditions : `socle-eca/references/pieges-dates.md`,
+rubrique Reprise par les salariés.
 
 ⚠️ **Protocole sous conditions et enregistrement (vérifié 23/10/2026)** — les
 actes portant cession d'actions ou de parts sociales s'enregistrent dans le
@@ -36,7 +41,7 @@ partie qui accomplit la formalité.
 | Fait générateur | Date de la cession, c'est-à-dire du transfert de propriété. Sous condition suspensive : la doctrine retient la date de réalisation de la condition pour les plus-values immobilières (BOI-RFPI-PVI-30-10, § 30, vérifié 21/12/2026) ; pour les titres des particuliers, elle retient la date du transfert de propriété (BOI-RPPM-PVBMI-30-10-10, § 60), quelles que soient les modalités de paiement du prix (§ 10) — vérifiés 21/12/2026 | ⚠️ **La fraction séquestrée du prix est imposable dès la cession**, même si elle n'est perçue que plus tard. Piège de trésorerie majeur — l'anticiper avec le client ; l'année d'imposition dépend de la date de levée de la dernière condition |
 | Complément de prix (earn-out) | CGI Art. 150-0 A, I, 2 (vérifié 23/10/2026) — imposable au titre de l'année de perception ; le prix d'acquisition retenu par le cessionnaire en est augmenté (150-0 D, 2) | L'application au complément de l'abattement éventuellement applicable au prix principal (CGI Art. 150-0 D, 1) se vérifie à la source avant de l'affirmer au client ; report possible, sur option expresse, du gain retiré de l'**apport de la créance** de complément de prix **avant qu'elle ne soit exigible en numéraire** (un complément encaissé puis réinvesti n'y ouvre pas droit), si le cédant a exercé des fonctions de direction dans la société pendant les cinq années précédant la cession : CGI Art. 150-0 B bis (vérifié 21/12/2026) |
 | Crédit-vendeur | **CGI Art. 1681 F, I bis** — plan de règlement échelonné de l'IR sur demande | Conditions cumulatives strictes (voir ci-dessous) |
-| Régimes de faveur | 150-0 D ter, 150-0 B ter, exonérations professionnelles | Vérifier l'antériorité des conditions **avant** de figer le calendrier |
+| Régimes de faveur | 150-0 D ter, 150-0 B ter, exonérations professionnelles | Vérifier l'antériorité des conditions **avant** de figer le calendrier. Vente à un salarié, 2027-2029 : abattement relevé à 1 000 000 €, mais remis en cause si le **repreneur** cesse de diriger ou revend dans les cinq ans : engagement et indemnisation *pro cédant*, plafond *pro acquéreur* (loi n° 2026-1330, art. 36, vérifié 31/12/2026) |
 
 **Crédit-vendeur — CGI Art. 1681 F, I bis (vérifié 23/10/2026).** Le plan de
 règlement échelonné de l'impôt sur le revenu suppose un paiement différé ou
@@ -50,9 +55,11 @@ dont deux sont souvent découvertes trop tard :
   chiffre d'affaires n'excédant pas dix millions d'euros au titre de l'exercice
   de la cession, et répond à la définition de petite entreprise de l'annexe I du
   règlement (UE) n° 651/2014 (tenir compte des entreprises partenaires et
-  liées). ⚠️ INCERTAIN — ce règlement est applicable jusqu'au 31/12/2026
-  (art. 59, lu le 21/12/2026) : pour une cession postérieure, vérifier sa
-  prolongation ou son remplacement et la rédaction de l'Art. 1681 F ;
+  liées). ⚠️ INCERTAIN — ce règlement cesse de s'appliquer le 31/12/2026
+  (art. 59) ; la Commission a adopté le 16/12/2026 un nouveau règlement
+  d'exemption (n° 2026/2814, applicable au 01/01/2027 ; annoncé sur son site,
+  texte non lu). L'Art. 1681 F et la loi de finances pour 2027 renvoient toujours
+  à l'ancien : retenir sa définition et relire le nouveau texte ;
 - l'imposition ne résulte ni d'une rectification ni d'une procédure
   d'imposition d'office ;
 - le redevable respecte ses obligations fiscales courantes et **constitue des
@@ -65,6 +72,12 @@ dont deux sont souvent découvertes trop tard :
   au-delà du 31 décembre de la cinquième année qui suit celle de la cession ;
   les échéances d'impôt suivent les modalités de paiement du prix prévues à
   l'acte.
+
+**Seconde voie (loi n° 2026-1330, art. 14, vérifié 31/12/2026)** : crédit-vendeur
+consenti au repreneur, avec des seuils propres (95 % des droits et du capital,
+50 % du prix au plus) et un étalement limité au 31 décembre de la **troisième**
+année. Articulation avec la voie ci-dessus incertaine : `pieges-dates.md`, rubrique
+Crédit-vendeur. Tant qu'elle n'est pas éclaircie, ne pas garantir cinq ans au cédant.
 
 **Conséquence de posture** : *pro cédant*, calibrer le crédit-vendeur pour rester
 dans ces bornes — si le prix est échelonné au-delà, le plan reste plafonné au

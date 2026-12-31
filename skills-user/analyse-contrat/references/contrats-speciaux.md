@@ -11,9 +11,11 @@
 Opérations engagées à compter du 25/12/2026 (vérifié 21/12/2026) : le maître de
 l'ouvrage, hors particulier pour son usage personnel, vérifie périodiquement les obligations déclaratives du sous-traitant
 (C. trav. L. 8222-1-1 ; seuil et date : décret n° 2026-1213 du 18/12/2026, à
-lire), sous peine de solidarité (L. 8222-2, version à venir). Prévoir la remise
-et l'authentification des attestations. ⚠️ INCERTAIN — liste des documents non
-trouvée : retenir par prudence celle du donneur d'ordre.
+lire), sous peine de solidarité (L. 8222-2). Il est réputé l'avoir fait s'il obtient,
+à la conclusion du contrat puis **tous les six mois** jusqu'à son terme, les documents
+exigés du donneur d'ordre (D. 8222-5 ; sous-traitant étranger : D. 8222-7) et contrôle
+leur authenticité (D. 8222-1-2, créé par le décret n° 2026-1253, en vigueur le
+26/12/2026 ; vérifié 31/12/2026). Le stipuler avec un calendrier de remise.
 
 ## Assurance professionnelle
 

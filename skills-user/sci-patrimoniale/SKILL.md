@@ -108,7 +108,7 @@ charge de l'impôt de plus-value quand celui qui paie n'est pas celui qui reçoi
 |---|---|---|
 | Associé logé gratuitement | pas de loyer imposé pour le logement réservé (CGI art. 15, II), charges non déductibles | loyer normal réintégré et avantage distribué : TA Nîmes 16/02/2024 n° 2202021 ; TA Nice 12/12/2024 n° 2203671 |
 | Location à la société d'exploitation | bail écrit, loyer de marché prouvé, TVA sur option, aménagements du locataire : `analyse-contrat`, fiche bail, § 4 | idem ; conventions entre sociétés liées |
-| Location meublée | risque d'IS de plein droit | à valider avec l'objet social |
+| Location meublée | risque d'IS de plein droit ; à l'IR, plafonds d'amortissement du loueur non professionnel applicables aussi par société (CGI art. 39 C, socle § 5) | à valider avec l'objet social |
 
 Mise à disposition gratuite : objet social **et** décision des associés ;
 sans eux, la responsabilité du gérant et la validité de l'acte sont en jeu.
