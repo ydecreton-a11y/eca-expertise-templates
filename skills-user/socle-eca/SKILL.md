@@ -14,7 +14,8 @@ pièges (§ 5) et les mentions « vérifié JJ/MM/AAAA » sont des alarmes daté
 
 **À chaque livrable** : lire en entier `00_Second_Cerveau/REGLES-ET-NOTES.md`
 dans le clone du dépôt (§ 4), puis le fichier du même dossier qu'il désigne pour
-l'acte en cause. Il prime sur les habitudes de rédaction et cède devant les
+l'acte en cause ; dans un fil long, les relire juste avant de rédiger (second
+cerveau § 1). Il prime sur les habitudes de rédaction et cède devant les
 textes en vigueur. Clone impossible : lire ces fichiers en ligne (dépôt public) ; à
 défaut, le dire, et ne pas mettre un acte en forme de mémoire.
 
@@ -58,7 +59,7 @@ au suivant, sans baisser le niveau de contrôle.
 | Droit de l'Union, CJUE, TVA, mère-fille | OpenEU | Connecteurs juridiques (versions consolidées), Pourvoi, LibreJustice |
 | Droit étranger | Legal Data Hunter | — |
 | Conventions fiscales | Connecteurs juridiques (Modèle et doctrine OCDE compris), puis texte officiel | Casus |
-| Réponses ministérielles, avis du CADF, BOSS, guide DGFiP d'évaluation, PCG et ANC, normes des CAC | Connecteurs juridiques | Casus (réponses ministérielles), BOSS en ligne, dépôt |
+| Réponses ministérielles, avis du CADF, BOSS, guide DGFiP d'évaluation, PCG et ANC, normes des CAC | Connecteurs juridiques | BOSS en ligne, dépôt ; Casus (réponses ministérielles) |
 | Question ouverte à défricher ; contrôle des références d'un texte | LibreJustice, Connecteurs juridiques | Source primaire de chaque référence |
 | Conventions collectives | Légifrance | Connecteurs juridiques |
 | Société : du cabinet / toute autre | Juriacte / Radar | Radar / data.gouv |
